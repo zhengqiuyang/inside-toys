@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Stone arch",
+    "intro": "Watch the red keystone settle. The wooden support drops away only once the gap is closed.",
+    "action": "Remove form",
+    "stages": [
+      "Support",
+      "Lock",
+      "Lower"
+    ],
+    "parts": {
+      "piers": [
+        "Abutments",
+        "The abutments take the outward thrust at the ends."
+      ],
+      "form": [
+        "Formwork",
+        "Temporary formwork supports the blocks before closure."
+      ],
+      "left": [
+        "Left arch stones",
+        "The wedge blocks are wider at the top of the arch than along its inner face."
+      ],
+      "right": [
+        "Right arch stones",
+        "The wedge blocks are wider at the top of the arch than along its inner face."
+      ],
+      "key": [
+        "Keystone",
+        "The final wedge closes the gap and completes the load path."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "拱桥合龙",
+      "Stone arch"
+    ],
+    "hint": [
+      "抽掉拱架",
+      "Remove form"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "拱石紧挨着，荷载沿着拱圈传到两头。桥台抵住向外的推力，临时木架就能撤掉。",
+      "The wedges transmit compression along the curve. With the ends restrained by the abutments, the temporary support can come out."
+    ],
+    "steps": [
+      [
+        "piers",
+        "左右桥台留出河道。",
+        "Set the abutments on opposite banks."
+      ],
+      [
+        "form",
+        "临时木架放在河道上方。",
+        "Stand the temporary form over the channel."
+      ],
+      [
+        "left",
+        "左边从桥台往上排五块。",
+        "Fit five stones up from the left bank."
+      ],
+      [
+        "right",
+        "右边也排五块，留出顶上的空位。",
+        "Add five from the right, leaving the crown open."
+      ],
+      [
+        "key",
+        "把红色拱顶石放在正中间。",
+        "Centre the red keystone at the top."
+      ]
+    ]
+  },
+  "keywords": "桥梁 石拱桥 拱顶石 arch keystone wedge",
+  "scope": [
+    "简化为十一块拱石，不作承重计算。",
+    "Eleven blocks illustrate the arch without a load calculation."
+  ],
+  "poster": 0.871
+}

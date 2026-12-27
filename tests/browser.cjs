@@ -1271,3 +1271,32 @@ test('Every assembly guide covers the real parts exactly once in both languages'
     }
   }
 });
+test('Topics narrow the tray for shuffle and exact searches cross topics', async (t) => {
+  const p = await opened(t, pageUrl, { viewport: { width: 360, height: 760 }, hasTouch: true });
+  const labs = catalog.topics.findIndex((g) => g.name[1] === 'Lab');
+  const select = '#pickTopic',
+    key = 'topic-' + labs;
+  await p.selectOption(select, key);
+  const cards = p.locator('#pickGrid a');
+  const ids = await cards.evaluateAll((els) => els.map((a) => a.dataset.id));
+  assert.deepEqual(
+    ids,
+    catalog.order.filter((id) => catalog.topics[labs].items.includes(id)).slice(0, 80)
+  );
+  await p.tap('#pickRandom');
+  await p.waitForSelector('#act[data-model]');
+  assert(catalog.topics[labs].items.includes(await p.getAttribute('#act', 'data-model')));
+  await p.tap('#pickAll');
+  assert.equal(await p.inputValue(select), key);
+  await p.fill('#pickSearch', 'bell');
+  assert.equal(await cards.first().getAttribute('data-id'), 'bell');
+  assert.equal(await p.inputValue(select), 'all');
+  await p.press('#pickSearch', 'Enter');
+  await p.waitForSelector('#act[data-model=bell]');
+  await p.click('#inspect');
+  await p.waitForSelector('nav a[href="#inspect-bell"][aria-current]');
+  const other = await p.locator('nav a[href="#inspect-prism"]').elementHandle();
+  await other.click();
+  await p.waitForSelector('nav a[href="#inspect-prism"][aria-current]');
+  assert(await other.evaluate((a) => a.isConnected && a.hasAttribute('aria-current')));
+});

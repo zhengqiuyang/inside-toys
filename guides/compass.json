@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Drawing compass",
+    "action": "Trace",
+    "stages": [
+      "Start",
+      "Quarter",
+      "Half",
+      "Return",
+      "Close"
+    ],
+    "intro": "Turn around the point. Where does the lead finish?",
+    "parts": {
+      "lead": [
+        "Lead leg",
+        "The lead traces a path around the point. Their separation is the radius of the circle."
+      ],
+      "board": [
+        "Drawing board",
+        "The small dot marks the centre. Faint rules help compare distances."
+      ],
+      "pin": [
+        "Point leg",
+        "This leg turns about the steel point. The tip stays fixed on the sheet."
+      ],
+      "hinge": [
+        "Hinge",
+        "The hinge below the grip fixes the leg angle and keeps the tips apart."
+      ],
+      "screw": [
+        "Adjuster",
+        "The knurled nut adjusts the opening. It stays fixed during this turn."
+      ],
+      "trace": [
+        "First semicircle",
+        "The first half turn carries the lead across the diameter."
+      ],
+      "finish": [
+        "Second semicircle",
+        "The line closes at the starting point and clears before the next turn."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "圆规",
+      "Compass"
+    ],
+    "hint": [
+      "绕针尖画一圈，笔尖会回到哪个位置？",
+      "Turn around the point. Where does the lead finish?"
+    ],
+    "paper": "#e6e8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "钢针固定圆心，夹角固定半径。只要两脚间距不变，铅芯经过的位置离圆心就一样远。",
+      "The steel tip fixes the centre and the angle sets the radius. Every point along the path lies the same distance from the centre."
+    ],
+    "steps": [
+      [
+        "board",
+        "把画纸压平，找好圆心。",
+        "Flatten the sheet and locate the centre."
+      ],
+      [
+        "pin",
+        "把钢针尖放在圆心。",
+        "Seat the point on the centre mark."
+      ],
+      [
+        "hinge",
+        "用横轴接上钢针脚。",
+        "Fit the point leg to the hinge pin."
+      ],
+      [
+        "lead",
+        "装上铅芯脚，两只尖端落在同一高度。",
+        "Set the lead tip level with the point."
+      ],
+      [
+        "screw",
+        "螺杆横穿两脚，螺母放在中间。",
+        "Pass the screw across both legs with the nut in the centre."
+      ],
+      [
+        "trace finish",
+        "让纸上的线条在起笔处相接。",
+        "Join the ends of the trace at the start."
+      ]
+    ]
+  },
+  "keywords": "圆规 画圆 尺规 铅芯 几何 数学 drawing compass drafting radius circle",
+  "scope": [
+    "固定两脚间距，轨迹由两段半圆依次显出，省略调距操作。",
+    "The span is fixed and two semicircles reveal the path in sequence."
+  ],
+  "poster": 0.893
+}

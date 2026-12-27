@@ -189,20 +189,34 @@
     }
     function guide(anchor, cam, w, h) {
       if (!active() || complete()) return;
-      const p = poses.find((p) => p.id === steps[index].ids[0]);
-      const here = anchor(p.id);
-      if (!here) {
+      // A part moving along the viewing axis may barely move on screen.
+      // Prefer a visible partner in the same step. Keep it fixed during the drag.
+      const ids = grab ? [grab.id] : steps[index].ids;
+      let best = null;
+      for (const id of ids) {
+        const here = anchor(id);
+        if (!here) continue;
+        const [x, y] = here,
+          to = poses
+            .find((p) => p.id === id)
+            .target.clone()
+            .project(cam);
+        const dx = ((to.x + 1) * w) / 2 - x,
+          dy = ((1 - to.y) * h) / 2 - y,
+          len = Math.hypot(dx, dy);
+        const margin = Math.min(x, w - x, y, h - y);
+        const score = margin >= 20 ? len : -1 + margin;
+        if (!best || score > best.score) best = { id, x, y, dx, dy, len, score };
+        if (score >= 32) break;
+      }
+      aim = best;
+      if (!aim) {
         $('#fitGuide').hidden = true;
-        aim = null;
         return;
       }
-      const to = p.target.clone().project(cam);
-      const x = here[0],
-        y = here[1],
-        tx = ((to.x + 1) * w) / 2,
-        ty = ((1 - to.y) * h) / 2;
-      const len = Math.hypot(tx - x, ty - y);
-      aim = { x, y, dx: tx - x, dy: ty - y, len };
+      const { x, y, dx, dy, len } = aim,
+        tx = x + dx,
+        ty = y + dy;
       const root = $('#fitGuide');
       root.hidden = false;
       root.style.setProperty('--fx', x + 'px');

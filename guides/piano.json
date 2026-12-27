@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Piano action",
+    "action": "Strike",
+    "stages": [
+      "Rest",
+      "Lift",
+      "Strike",
+      "Rebound",
+      "Damp"
+    ],
+    "intro": "Hold the white key. Where does the hammer rest after contact?",
+    "parts": {
+      "key": [
+        "Ivory key",
+        "The right end rises as the left goes down. Distances from the pivot set the travel ratio."
+      ],
+      "rail": [
+        "Frame",
+        "Three strings span the top. A brass pin supports the key below."
+      ],
+      "jack": [
+        "Jack",
+        "The key lifts the jack. Just before impact, it pivots clear to let the hammer fall back."
+      ],
+      "hammer": [
+        "Hammer",
+        "Felt covers one end of a long shank. The hammer bounces clear even while the key stays down."
+      ],
+      "damper": [
+        "Damper",
+        "The red felt lifts away on the downstroke and touches the strings again to damp the vibration on release."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "琴键",
+      "Piano"
+    ],
+    "hint": [
+      "按住白键，看看槌头碰弦后停在哪里。",
+      "Hold the white key. Where does the hammer rest after contact?"
+    ],
+    "paper": "#eee5d9",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "琴键通过顶杆把弦槌送向琴弦。撞击前顶杆脱开，槌头靠惯性完成最后一小段行程，随后弹开，琴弦才有空间振动。",
+      "The key pushes the jack, which launches the hammer. The jack escapes before impact. Momentum carries the hammer to the strings, then it rebounds so the strings can vibrate."
+    ],
+    "steps": [
+      [
+        "rail",
+        "把琴架放平，琴弦向上。",
+        "Set the frame down with strings above."
+      ],
+      [
+        "key",
+        "把琴键放在黄铜销上。",
+        "Rest the key on the brass pin."
+      ],
+      [
+        "jack",
+        "顶杆底端抵住琴键后端。",
+        "Seat the jack at the rear of the key."
+      ],
+      [
+        "hammer",
+        "槌柄套在右侧的横轴上。",
+        "Mount the shank on its right pivot."
+      ],
+      [
+        "damper",
+        "让制音毡轻贴琴弦。",
+        "Rest the damper felt on the strings."
+      ]
+    ]
+  },
+  "keywords": "钢琴 琴键 击弦机 制音器 乐器 piano key hammer jack damper",
+  "scope": [
+    "单键击弦动作示意，部分传动件省略，未模拟弦振动和音高。",
+    "One action with simplified linkages. String vibration and pitch are not modelled."
+  ],
+  "poster": 0.38
+}

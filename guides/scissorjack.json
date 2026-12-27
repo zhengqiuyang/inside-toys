@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Scissor jack",
+    "action": "Wind",
+    "stages": [
+      "Low",
+      "Rising",
+      "Halfway",
+      "High",
+      "Full height"
+    ],
+    "intro": "Slide right. Compare the gap between the square nuts with the height of the black saddle.",
+    "parts": {
+      "screw": [
+        "Opposed screw",
+        "Opposite threads move the two nuts towards or away from each other as the square end turns."
+      ],
+      "left": [
+        "Left nut",
+        "The nut rides on the screw. Its pin joins an upper and lower arm."
+      ],
+      "l-upper": [
+        "Left upper link",
+        "The two holes stay a fixed distance apart. The nearer the link gets to vertical, the higher its top rises."
+      ],
+      "l-lower": [
+        "Left lower link",
+        "The bottom end turns on the base pin. Its other end follows the nut inward."
+      ],
+      "right": [
+        "Right nut",
+        "As the screw turns the nut moves inward and rises with the links."
+      ],
+      "r-upper": [
+        "Right upper link",
+        "The two holes stay a fixed distance apart. The nearer the link gets to vertical, the higher its top rises."
+      ],
+      "r-lower": [
+        "Right lower link",
+        "The bottom end turns on the base pin. Its other end follows the nut inward."
+      ],
+      "saddle": [
+        "Saddle",
+        "Two upper links meet at one pin beneath the grooved rubber pad."
+      ],
+      "base": [
+        "Foot plate",
+        "Two ears support the lower pin, which stays at the centre throughout the stroke."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "千斤顶",
+      "Jack"
+    ],
+    "hint": [
+      "把两边往中间收，看四根撑臂怎样把托盘顶高。",
+      "Bring the side nuts together to lift the saddle."
+    ],
+    "paper": "#e3e8e5"
+  },
+  "keywords": "剪式升降 千斤顶 螺纹 丝杠 菱形 升降 scissor jack screw linkage",
+  "poster": 0.68,
+  "scope": [
+    "双向螺纹用环纹标记，按等长连杆的位置演示升降，未模拟载荷。",
+    "Rings indicate the opposed threads. Equal link lengths set the lift without a load simulation."
+  ],
+  "notes": {
+    "why": [
+      "四根等长撑臂围成菱形。两个螺母向内收，菱形就从扁变高。试着每次把滑块推一样远，越靠近顶端，托盘每次升高得越少。",
+      "Four equal links form a diamond. As the screw pulls the side nuts together it gets taller. Try equal slider movements. The saddle gains less height near the top."
+    ],
+    "steps": [
+      [
+        "base",
+        "放平底座，找出中央的横轴。",
+        "Set down the foot and find its centre pin."
+      ],
+      [
+        "l-lower r-lower",
+        "左右下撑臂共用底部的销轴。",
+        "Join both lower links to the base pin."
+      ],
+      [
+        "screw left right",
+        "让两只螺母座分居丝杠两端。",
+        "Fit one nut at each end of the screw."
+      ],
+      [
+        "l-upper r-upper",
+        "接上两根上臂，合成菱形。",
+        "Attach the upper links to complete the diamond."
+      ],
+      [
+        "saddle",
+        "把托盘放在上方的交点上。",
+        "Fit the saddle over the upper joint."
+      ]
+    ]
+  }
+}

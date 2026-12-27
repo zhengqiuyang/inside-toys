@@ -1076,3 +1076,56 @@
 #pickTabs button[data-group='all'] {
   min-width: 30px;
 }
+#pickTopic {
+  height: 72%;
+  width: 5.25em;
+  flex: none;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 580;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-left: 1px solid var(--line);
+  border-radius: 0;
+  padding-left: 6px;
+  cursor: pointer;
+}
+#pickTopic:has(option:not(:first-child):checked) {
+  color: var(--burn);
+}
+@media (min-width: 1170px) {
+  .pickFind {
+    width: clamp(187px, 19vw, 284px);
+  }
+}
+@media (max-width: 1280px) {
+  .pickFind kbd {
+    display: none;
+  }
+  .pickFind {
+    gap: 5px;
+    padding-inline: 8px 4px;
+  }
+}
+@media (max-width: 470px) {
+  .pickFind svg {
+    display: none;
+  }
+  #pickTopic {
+    font-size: 12px;
+    width: 5.14em;
+    padding-left: 3px;
+  }
+}
+@media (max-width: 374px) {
+  .pickFind {
+    gap: 2px;
+  }
+  #pickTopic {
+    font-size: 11px;
+  }
+  .pickFind input::placeholder {
+    font-size: 11.5px;
+  }
+}

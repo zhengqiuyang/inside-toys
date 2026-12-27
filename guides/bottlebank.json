@@ -1,0 +1,76 @@
+{
+  "english": {
+    "name": "Coin sorter",
+    "intro": "The brass coin rolls past the small gap. Follow the red dot until it drops through the larger one.",
+    "action": "Roll a coin",
+    "stages": [
+      "Feed",
+      "Pass",
+      "Drop",
+      "Reset"
+    ],
+    "parts": {
+      "case": [
+        "Case",
+        "A central divider separates the receiving bins."
+      ],
+      "rail": [
+        "Track",
+        "The descending track lets gravity roll the coin rightwards."
+      ],
+      "slots": [
+        "Slots",
+        "The first gap is narrower than the coin. At the next gap the support runs out."
+      ],
+      "coin": [
+        "Coin",
+        "The dot circles the centre. At the larger gap there is no support under the coin."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "硬币分选盒",
+      "Coin sorter"
+    ],
+    "hint": [
+      "放一枚",
+      "Roll a coin"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "只看直径就能分选。小口的两边还能托住这枚硬币，宽口两边都够不着，它就落进了右边那一格。",
+      "The gaps sort by diameter. This coin bridges the narrow gap but loses support and drops at the wider one."
+    ],
+    "steps": [
+      [
+        "case",
+        "两格开口朝上。",
+        "Face the two bins up."
+      ],
+      [
+        "rail",
+        "左边的支柱高，右边低。",
+        "Place the taller support to the left."
+      ],
+      [
+        "slots",
+        "把短缺口放在上游，宽缺口留给右格。",
+        "Position the shorter gap above the left bin."
+      ],
+      [
+        "coin",
+        "把硬币立在斜轨的左端。",
+        "Set the coin on edge at the top."
+      ]
+    ]
+  },
+  "keywords": "硬币 分类 存钱罐 coin sorter diameter gravity",
+  "scope": [
+    "只画一种直径，落下后自动回到起点。",
+    "One coin size follows a preset path and resets after the drop."
+  ],
+  "poster": 0.32
+}

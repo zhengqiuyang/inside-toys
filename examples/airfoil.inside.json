@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "id": "airfoil",
+  "name": "小风洞",
+  "intro": "拉动滑块，机翼的前缘会抬起来。再看右边的指针。",
+  "motion": "slide",
+  "action": "调迎角",
+  "seconds": 2.2,
+  "stages": [
+    "平放",
+    "抬头",
+    "迎风"
+  ],
+  "span": 9.1,
+  "expandedSpan": 13.923,
+  "view": [
+    0.35,
+    0.32,
+    1
+  ],
+  "parts": [
+    {
+      "id": "duct",
+      "name": "风道",
+      "note": "风从左向右吹，透明外罩能挡住侧风。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.56,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.02,
+            0
+          ],
+          "size": [
+            7.36,
+            0.38,
+            2.94
+          ],
+          "round": 0.13,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.18,
+            0
+          ],
+          "size": [
+            7.12,
+            0.22,
+            2.7
+          ],
+          "round": 0.11,
+          "color": "#47232a",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            -1.41
+          ],
+          "size": [
+            6.91,
+            3.88,
+            0.16
+          ],
+          "round": 0.051,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.34
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.87,
+            0
+          ],
+          "size": [
+            6.92,
+            0.096,
+            2.98
+          ],
+          "round": 0.048,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.34
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.32,
+            0,
+            -1.32
+          ],
+          "radius": 0.11,
+          "height": 3.88,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.32,
+            0,
+            -1.32
+          ],
+          "radius": 0.11,
+          "height": 3.88,
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "name": "风向标",
+      "note": "橙色小箭头标出气流从哪边来。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.67,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            -2.89,
+            -0.96,
+            0.02
+          ],
+          "points": [
+            [
+              -0.415,
+              -0.07055
+            ],
+            [
+              0.1577,
+              -0.07055
+            ],
+            [
+              0.1577,
+              -0.1992
+            ],
+            [
+              0.415,
+              0
+            ],
+            [
+              0.1577,
+              0.1992
+            ],
+            [
+              0.1577,
+              0.07055
+            ],
+            [
+              -0.415,
+              0.07055
+            ]
+          ],
+          "depth": 0.071,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            -2.89,
+            -0.03,
+            0.02
+          ],
+          "points": [
+            [
+              -0.415,
+              -0.07055
+            ],
+            [
+              0.1577,
+              -0.07055
+            ],
+            [
+              0.1577,
+              -0.1992
+            ],
+            [
+              0.415,
+              0
+            ],
+            [
+              0.1577,
+              0.1992
+            ],
+            [
+              0.1577,
+              0.07055
+            ],
+            [
+              -0.415,
+              0.07055
+            ]
+          ],
+          "depth": 0.071,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            -2.89,
+            0.9,
+            0.02
+          ],
+          "points": [
+            [
+              -0.415,
+              -0.07055
+            ],
+            [
+              0.1577,
+              -0.07055
+            ],
+            [
+              0.1577,
+              -0.1992
+            ],
+            [
+              0.415,
+              0
+            ],
+            [
+              0.1577,
+              0.1992
+            ],
+            [
+              0.1577,
+              0.07055
+            ],
+            [
+              -0.415,
+              0.07055
+            ]
+          ],
+          "depth": 0.071,
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "wing",
+      "name": "翼型",
+      "note": "圆头朝向来风，尖细的尾缘在下游。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.85
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              -1.83,
+              0
+            ],
+            [
+              -1.67,
+              0.22
+            ],
+            [
+              -1.26,
+              0.337
+            ],
+            [
+              -0.64,
+              0.369
+            ],
+            [
+              0.2,
+              0.29
+            ],
+            [
+              1.94,
+              -0.16
+            ],
+            [
+              0.26,
+              -0.24
+            ],
+            [
+              -1.28,
+              -0.275
+            ],
+            [
+              -1.72,
+              -0.19
+            ]
+          ],
+          "depth": 2.25,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            1.22
+          ],
+          "radius": 0.196,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            1.36
+          ],
+          "radius": 0.134,
+          "height": 0.05,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            1.388
+          ],
+          "size": [
+            0.19296,
+            0.039396,
+            0.01
+          ],
+          "round": 0.005,
+          "color": "#1c3954",
+          "material": "dark",
+          "rotate": [
+            0,
+            0,
+            43
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauge",
+      "name": "刻度盘",
+      "note": "指针示意小迎角范围内升力的相对变化。",
+      "evidence": "illustrative",
+      "explode": [
+        1.35,
+        0.34,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            3,
+            0.12,
+            0.5
+          ],
+          "radius": 0.977,
+          "height": 0.24,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3,
+            0.12,
+            0.64
+          ],
+          "radius": 0.864,
+          "height": 0.078,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.716,
+            0.12,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.661498,
+            0.394001,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.506288,
+            0.626288,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.274001,
+            0.781498,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3,
+            0.836,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.725999,
+            0.781498,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.493712,
+            0.626288,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.338502,
+            0.394001,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.284,
+            0.12,
+            0.698
+          ],
+          "radius": 0.056,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "needle",
+      "name": "指针",
+      "note": "同样的来流速度下，机翼改变气流方向，受到的力也会变。",
+      "evidence": "illustrative",
+      "explode": [
+        1.41,
+        0,
+        1.58
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            2.696,
+            0.12,
+            0.735
+          ],
+          "size": [
+            0.72,
+            0.085,
+            0.073
+          ],
+          "round": 0.0365,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3,
+            0.12,
+            0.776
+          ],
+          "radius": 0.125,
+          "height": 0.097,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "pivot": [
+        3,
+        0.12,
+        0.735
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -146
+          ]
+        }
+      ]
+    }
+  ]
+}

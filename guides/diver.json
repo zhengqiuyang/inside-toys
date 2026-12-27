@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Cartesian diver",
+    "intro": "Hold the red cap. The white bubble shrinks before the diver sinks.",
+    "action": "Press the cap",
+    "stages": [
+      "Float",
+      "Dive",
+      "Surface"
+    ],
+    "parts": {
+      "jar": [
+        "Bottle",
+        "The water transmits pressure to the open base of the diver."
+      ],
+      "sub": [
+        "Diver",
+        "Ballast keeps the opening underwater and facing down."
+      ],
+      "bubble": [
+        "Air pocket",
+        "More water enters under pressure and squeezes the trapped air."
+      ],
+      "cap": [
+        "Plunger",
+        "The sliding seal raises the pressure in the closed bottle."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "瓶中浮沉子",
+      "Cartesian diver"
+    ],
+    "hint": [
+      "压瓶盖",
+      "Press the cap"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "水进入小潜水员，气泡被压小，整只浮沉子的平均密度增加，于是下沉。松手后空气膨胀，水被挤出去。",
+      "Water entering the diver raises its average density. On release, the air expands and pushes the water out."
+    ],
+    "steps": [
+      [
+        "jar",
+        "瓶口朝上，卡好蓝色底圈。",
+        "Stand the bottle on its blue foot."
+      ],
+      [
+        "sub",
+        "开口朝下，放入小潜水员。",
+        "Lower the diver opening first."
+      ],
+      [
+        "bubble",
+        "在潜水员肚子里留一团空气。",
+        "Leave an air pocket in the diver."
+      ],
+      [
+        "cap",
+        "把压盖套在瓶口，留出向下的行程。",
+        "Seat the plunger with room to move down."
+      ]
+    ]
+  },
+  "keywords": "浮力 潜水员 压力 buoyancy density diver bottle",
+  "scope": [
+    "压盖代替软瓶壁，气泡只画高度变化。",
+    "A sliding cap replaces a flexible wall. Only the height of the air pocket changes."
+  ],
+  "poster": 0.354
+}

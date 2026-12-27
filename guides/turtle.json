@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Shy turtle",
+    "intro": "Hold the shell to tuck the feet in. Which comes back first, the head or the feet?",
+    "action": "Tuck in",
+    "stages": [
+      "Peek",
+      "Fold",
+      "Hide",
+      "Extend",
+      "Peek"
+    ],
+    "parts": {
+      "head": [
+        "Head",
+        "The head sits on a rod. Look down to see it travel straight back along the centre guide."
+      ],
+      "foot-1": [
+        "Left rear",
+        "The rear toes point back as they pull in."
+      ],
+      "foot-2": [
+        "Left front",
+        "The front foot slides diagonally to clear the neck."
+      ],
+      "foot-3": [
+        "Right rear",
+        "The rear feet move symmetrically on either side of the tail."
+      ],
+      "foot-4": [
+        "Right front",
+        "Lift the shell to see the little slider behind the toes."
+      ],
+      "guide": [
+        "Guide plate",
+        "A central guide runs to the head. Four shorter guides lead to the feet."
+      ],
+      "shell": [
+        "Upper shell",
+        "The hexagons decorate the shell. Look beneath the rim for openings between the two plates."
+      ],
+      "belly": [
+        "Lower shell",
+        "The lower plate supports the guides. This toy uses sliders while a real turtle bends its neck and limbs."
+      ],
+      "rock": [
+        "Pebble base",
+        "A flat stone supports the belly as the head and feet move."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "小乌龟",
+      "Turtle"
+    ],
+    "hint": [
+      "按住龟背，让四只脚收进去。松手以后，头和脚哪边先伸出来？",
+      "Hold the shell to tuck the feet in. Which comes back first, the head or the feet?"
+    ],
+    "paper": "#e7eedc"
+  },
+  "notes": {
+    "why": [
+      "玩具的头颈沿直槽滑，四只脚分走四条斜槽。小滑块错开时间移动，进出时就不容易相撞。真乌龟收头时会弯曲颈部，这里用滑块演示。",
+      "The head uses a straight guide and the feet use diagonal ones. Staggering the sliders helps them clear each other. A real turtle bends its neck to retract it."
+    ],
+    "steps": [
+      [
+        "rock belly",
+        "让腹甲坐在扁石头上。",
+        "Seat the lower plate on the flat stone."
+      ],
+      [
+        "guide",
+        "摆好导轨，把长槽朝向头部。",
+        "Point the long guide towards the head."
+      ],
+      [
+        "head",
+        "把头颈后面的直杆放进中间的槽。",
+        "Seat the neck rod in the centre guide."
+      ],
+      [
+        "foot-1 foot-2 foot-3 foot-4",
+        "四只脚分到四个角，爪尖朝外。",
+        "Fit the feet at the corners, toes out."
+      ],
+      [
+        "shell",
+        "扣上背甲，黄边沿着壳口排开。",
+        "Fit the upper shell with its yellow rim level."
+      ]
+    ]
+  },
+  "keywords": "小乌龟 缩头 滑槽 龟壳 turtle shell slider",
+  "scope": [
+    "玩具用预设的错时滑块，省略内部驱动。真龟缩头时的颈椎形变没有模拟。",
+    "The toy uses timed sliders. Their drive and the anatomy of a real neck are omitted."
+  ],
+  "poster": 0.036
+}

@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Sand pendulum",
+    "intro": "Look across the tray. A brass point traces an ellipse in the sand.",
+    "action": "Nudge",
+    "stages": [
+      "Front",
+      "Back",
+      "Front"
+    ],
+    "parts": {
+      "tray": [
+        "Sand tray",
+        "The tip skims a shallow layer of sand."
+      ],
+      "frame": [
+        "Frame",
+        "The midpoint of the crossbar fixes one end of the cord."
+      ],
+      "line": [
+        "Cord",
+        "The taut line constrains the weight to swing about the suspension."
+      ],
+      "plumb": [
+        "Bob",
+        "The bob keeps a sideways component of velocity as it swings back, tracing a curve."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "沙摆",
+      "Sand pendulum"
+    ],
+    "hint": [
+      "推一下",
+      "Nudge"
+    ],
+    "paper": "#f1e5d3"
+  },
+  "notes": {
+    "why": [
+      "把摆锤拉向自己，再往旁边轻推，摆尖可以走出椭圆。沙面留下的线正好把路径记下来。",
+      "Swinging in two directions can produce an elliptical path. The track in the sand records that path."
+    ],
+    "steps": [
+      [
+        "tray",
+        "把沙摊平，四周留下窄边。",
+        "Level the sand inside the rim."
+      ],
+      [
+        "frame",
+        "跨过沙盘，装好两侧立柱。",
+        "Set the uprights at opposite ends of the tray."
+      ],
+      [
+        "line",
+        "把细线挂在顶梁中央。",
+        "Hang the cord at the centre."
+      ],
+      [
+        "plumb",
+        "锤尖朝下，接在悬线下端。",
+        "Attach the bob with its point down."
+      ]
+    ]
+  },
+  "keywords": "沙画 轨迹 摆锤 pendulum sand trace ellipse",
+  "scope": [
+    "用固定椭圆表示近似轨迹，微调绳长使摆尖贴住沙面。",
+    "A fixed ellipse approximates the path. The cord length adjusts to keep the point down."
+  ],
+  "poster": 0.24
+}

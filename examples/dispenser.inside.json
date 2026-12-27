@@ -1,0 +1,1141 @@
+{
+  "version": 1,
+  "id": "dispenser",
+  "name": "桌面切胶带座",
+  "intro": "看胶带越过齿口，再向下折断。",
+  "motion": "press",
+  "action": "拉一段",
+  "seconds": 1.24,
+  "stages": [
+    "抬起",
+    "拉长",
+    "压齿",
+    "撕下",
+    "复位"
+  ],
+  "view": [
+    0.456,
+    0.677,
+    1
+  ],
+  "span": 7.227,
+  "expandedSpan": 10.137,
+  "parts": [
+    {
+      "id": "end",
+      "name": "自由端",
+      "note": "松手时短条离开齿口。为了反复试拉，下一次操作前胶带卷会复位。",
+      "evidence": "illustrative",
+      "explode": [
+        0.946,
+        0.902,
+        0.727
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            1,
+            0.037,
+            1.057
+          ],
+          "round": 0.017,
+          "at": [
+            0.5,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.093,
+            0.02,
+            1.048
+          ],
+          "round": 0.009,
+          "at": [
+            0.951,
+            0.013,
+            0
+          ],
+          "material": "ivory",
+          "color": "#f6ce79"
+        }
+      ],
+      "at": [
+        1.333,
+        0.535,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.498,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            18
+          ],
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.118,
+          "scale": [
+            0.671,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            19
+          ],
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.252,
+          "scale": [
+            1.237,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            11
+          ],
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.354,
+          "scale": [
+            1.742,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            4
+          ],
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            1.742,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            -41
+          ],
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.663,
+          "scale": [
+            1.742,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            -22
+          ],
+          "move": [
+            0.277,
+            0.393,
+            0
+          ]
+        },
+        {
+          "t": 0.747,
+          "scale": [
+            1.517,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            -8
+          ],
+          "move": [
+            0.394,
+            0.72,
+            0
+          ]
+        },
+        {
+          "t": 0.835,
+          "scale": [
+            0.067,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            12
+          ],
+          "move": [
+            0.188,
+            0.24,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.498,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            18
+          ],
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "name": "配重底座",
+      "note": "宽底板贴着桌面，后端挖出圆槽，给胶带卷留位置。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.413,
+        -1.306,
+        0.039
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            4.729,
+            0.533,
+            1.661
+          ],
+          "round": 0.21853,
+          "at": [
+            -0.268,
+            -1.299,
+            0
+          ],
+          "material": "red",
+          "color": "#b94035"
+        },
+        {
+          "type": "box",
+          "size": [
+            4.549,
+            0.118,
+            1.53
+          ],
+          "round": 0.04838,
+          "at": [
+            -0.268,
+            -1.582,
+            0
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              -2.593,
+              -1.305
+            ],
+            [
+              -2.579,
+              -0.286
+            ],
+            [
+              -2.363,
+              0.152
+            ],
+            [
+              -2.073,
+              0.303
+            ],
+            [
+              -1.419,
+              0.334
+            ],
+            [
+              -0.998,
+              0.229
+            ],
+            [
+              -0.575,
+              -0.592
+            ],
+            [
+              0.631,
+              -0.738
+            ],
+            [
+              1.052,
+              0.18
+            ],
+            [
+              1.688,
+              0.179
+            ],
+            [
+              1.808,
+              -1.298
+            ]
+          ],
+          "depth": 0.248,
+          "at": [
+            0,
+            0,
+            -0.672
+          ],
+          "material": "red",
+          "color": "#b94035"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              -2.593,
+              -1.305
+            ],
+            [
+              -2.579,
+              -0.286
+            ],
+            [
+              -2.363,
+              0.152
+            ],
+            [
+              -2.073,
+              0.303
+            ],
+            [
+              -1.419,
+              0.334
+            ],
+            [
+              -0.998,
+              0.229
+            ],
+            [
+              -0.575,
+              -0.592
+            ],
+            [
+              0.631,
+              -0.738
+            ],
+            [
+              1.052,
+              0.18
+            ],
+            [
+              1.688,
+              0.179
+            ],
+            [
+              1.808,
+              -1.298
+            ]
+          ],
+          "depth": 0.248,
+          "at": [
+            0,
+            0,
+            0.672
+          ],
+          "material": "red",
+          "color": "#b94035"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.709,
+            1.379,
+            1.462
+          ],
+          "round": 0.29069,
+          "at": [
+            1.374,
+            -0.432,
+            0
+          ],
+          "material": "red",
+          "color": "#b94035"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.174,
+            0.386,
+            0.088
+          ],
+          "round": 0.03608,
+          "at": [
+            -0.109,
+            -0.991,
+            0.807
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.131488,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            -0.415414,
+            -0.991,
+            0.866
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.131488,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            -0.211138,
+            -0.991,
+            0.866
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.131488,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            -0.006862,
+            -0.991,
+            0.866
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.131488,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            0.197414,
+            -0.991,
+            0.866
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "axle",
+      "name": "卷芯座",
+      "note": "两端短轴搭在侧板上，纸芯套在中间粗圆柱外。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.456,
+        0.355,
+        -1.46
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.369,
+          "height": 1.184,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.135,
+          "height": 1.79,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.211,
+          "height": 0.096,
+          "at": [
+            0,
+            0,
+            -0.846
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.211,
+          "height": 0.096,
+          "at": [
+            0,
+            0,
+            0.846
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        -1.301,
+        -0.159,
+        0
+      ]
+    },
+    {
+      "id": "rim",
+      "name": "胶带卷",
+      "note": "纸芯和外面的胶带一起旋转。盯着侧面的橙色记号，拉得越远，它转得越多。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.587,
+        1.216,
+        0.516
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 1.105,
+          "inner": 0.501,
+          "height": 1.073,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 0.511,
+          "inner": 0.389,
+          "height": 1.088,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.568,
+          "wire": 0.008,
+          "at": [
+            0,
+            0,
+            0.544
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.662,
+          "wire": 0.008,
+          "at": [
+            0,
+            0,
+            0.544
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.756,
+          "wire": 0.008,
+          "at": [
+            0,
+            0,
+            0.544
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.85,
+          "wire": 0.008,
+          "at": [
+            0,
+            0,
+            0.544
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.944,
+          "wire": 0.008,
+          "at": [
+            0,
+            0,
+            0.544
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 1.038,
+          "wire": 0.008,
+          "at": [
+            0,
+            0,
+            0.544
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.094,
+          "height": 0.028,
+          "at": [
+            0,
+            0.901,
+            -0.548
+          ],
+          "material": "red",
+          "color": "#e9432a",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.094,
+          "height": 0.028,
+          "at": [
+            0,
+            0.901,
+            0.548
+          ],
+          "material": "red",
+          "color": "#e9432a",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        -1.301,
+        -0.159,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.101,
+          "rotate": [
+            0,
+            0,
+            -4
+          ]
+        },
+        {
+          "t": 0.238,
+          "rotate": [
+            0,
+            0,
+            -35
+          ]
+        },
+        {
+          "t": 0.349,
+          "rotate": [
+            0,
+            0,
+            -67
+          ]
+        },
+        {
+          "t": 0.888,
+          "rotate": [
+            0,
+            0,
+            -67
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blade",
+      "name": "锯齿刀片",
+      "note": "一排尖齿先戳出小口子，裂口再连成一条线。",
+      "evidence": "illustrative",
+      "explode": [
+        1.095,
+        -0.39,
+        -0.592
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.143,
+            0.377,
+            1.424
+          ],
+          "round": 0.05863,
+          "at": [
+            1.329,
+            0.263,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.611
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.517
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.423
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.329
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.235
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.141
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            -0.047
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.047
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.141
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.235
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.329
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.423
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.517
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.118,
+          "at": [
+            1.331,
+            0.478,
+            0.611
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "sides": 4,
+          "topRadius": 0
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.052,
+          "height": 0.075,
+          "at": [
+            1.369,
+            0.331,
+            -0.528
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.052,
+          "height": 0.075,
+          "at": [
+            1.369,
+            0.331,
+            0.528
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tape",
+      "name": "拉出的胶带",
+      "note": "跨过空隙这一段方便捏起。自由端向下折，胶带才会碰到齿尖。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.162,
+        1.54,
+        -0.765
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            2.681,
+            0.026,
+            1.071
+          ],
+          "round": 0.012,
+          "at": [
+            0.016,
+            0.751,
+            0
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -9.06
+          ],
+          "opacity": 0.704
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

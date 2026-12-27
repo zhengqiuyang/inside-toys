@@ -1,0 +1,98 @@
+{
+  "english": {
+    "name": "Dino jaws",
+    "intro": "Press the tail. How wide can the jaws open? Let go to snap them shut.",
+    "action": "Press tail",
+    "stages": [
+      "Closed",
+      "Rising",
+      "Open",
+      "Snap",
+      "Closed"
+    ],
+    "parts": {
+      "tail": [
+        "Tail lever",
+        "The tail and head share one beam. Pressing the orange pad raises the other end of the beam."
+      ],
+      "head": [
+        "Upper jaw",
+        "Track the dark nostrils. They rise along an arc as the tail drops and retrace it on release."
+      ],
+      "teeth": [
+        "Upper teeth",
+        "The teeth point down along both sides. A tooth near the nose sweeps farther than one by the pivot."
+      ],
+      "jaw": [
+        "Lower jaw",
+        "The lower jaw and tongue stay put. The teeth come down beside the tongue, leaving its tip visible."
+      ],
+      "pin": [
+        "Neck pivot",
+        "The brass axle passes through the neck and beam. Notice its distance from the base stays constant throughout the motion."
+      ],
+      "spring": [
+        "Return spring",
+        "A coil shortens as the tail drops. On release it pushes the tail up and brings the upper jaw down."
+      ],
+      "body": [
+        "Body",
+        "Green cheeks support the axle. The feet and spring seat stand on the same base."
+      ],
+      "base": [
+        "Stand",
+        "Four corner pads spread out under the base. The pads below the tail help support a press near the end."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "小恐龙",
+      "Dino"
+    ],
+    "hint": [
+      "压尾巴张嘴，松手咬合。",
+      "Press the tail to open the jaws. Release to chomp."
+    ],
+    "paper": "#e7efde"
+  },
+  "notes": {
+    "why": [
+      "把尾巴和上颚想成跷跷板的两头。手指把尾巴往下压，上颚就抬起来。松手时，尾根的弹簧推着横梁往反方向转，牙齿又合上了。",
+      "The tail and upper jaw work like opposite ends of a seesaw. Lowering the tail lifts the jaw. Release the pad and a spring reverses the motion to close the teeth."
+    ],
+    "steps": [
+      [
+        "base body",
+        "把恐龙和弹簧座放上底座。",
+        "Seat the dinosaur and the spring mount on the stand."
+      ],
+      [
+        "spring tail",
+        "弹簧立好，尾巴下方的铜片压在簧顶。",
+        "Rest the brass strip beneath the tail on the spring."
+      ],
+      [
+        "pin",
+        "用颈轴把横梁和两侧的支架串起来。",
+        "Pin the beam between the two neck supports."
+      ],
+      [
+        "jaw",
+        "装好下颚，让红舌头朝上。",
+        "Fit the lower jaw with the tongue facing up."
+      ],
+      [
+        "head teeth",
+        "上颚接到横梁前端，牙尖朝下。",
+        "Fit the upper jaw to the beam with the teeth pointing down."
+      ]
+    ]
+  },
+  "keywords": "恐龙 咬合 霸王龙 开合 跷跷板 dinosaur lever chomp t rex",
+  "scope": [
+    "玩具通过尾杆驱动上颚，省略了弹簧上端的小滑动。",
+    "The toy’s tail drives the upper jaw. A small sliding contact at the spring is omitted."
+  ],
+  "poster": 0.491
+}

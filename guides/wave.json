@@ -1,0 +1,132 @@
+{
+  "english": {
+    "name": "Wave machine",
+    "intro": "Follow the red bead. The wave travels right but the bead never moves along the rail.",
+    "action": "Send a wave",
+    "stages": [
+      "Crest",
+      "Trough",
+      "Crest"
+    ],
+    "parts": {
+      "base": [
+        "Rail",
+        "Evenly spaced pivots line the base."
+      ],
+      "axis": [
+        "Torsion wire",
+        "Twist in the common wire couples neighbouring bars."
+      ],
+      "bar0": [
+        "Rod 1",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar1": [
+        "Rod 2",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar2": [
+        "Rod 3",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar3": [
+        "Rod 4",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar4": [
+        "Rod 5",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar5": [
+        "Rod 6",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar6": [
+        "Rod 7",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar7": [
+        "Red marker",
+        "In side view the red bead traces an arc around the wire."
+      ],
+      "bar8": [
+        "Rod 9",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar9": [
+        "Rod 10",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar10": [
+        "Rod 11",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar11": [
+        "Rod 12",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar12": [
+        "Rod 13",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar13": [
+        "Rod 14",
+        "Each bar follows its neighbour with a short delay."
+      ],
+      "bar14": [
+        "Rod 15",
+        "Each bar follows its neighbour with a short delay."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "波动演示架",
+      "Wave machine"
+    ],
+    "hint": [
+      "摇出一列波",
+      "Send a wave"
+    ],
+    "paper": "#f5ead3"
+  },
+  "notes": {
+    "why": [
+      "相邻的摆杆开始摆动的时刻不同。一个接一个摆起来，波峰就从一端传到另一端。",
+      "The rods move with a phase delay. A crest travels down the line even though each rod stays on its pivot."
+    ],
+    "steps": [
+      [
+        "base",
+        "两只短脚朝下，固定长轨。",
+        "Set the rail on its feet."
+      ],
+      [
+        "axis",
+        "把扭线拉在长轨两端之间。",
+        "Stretch the wire between the posts."
+      ],
+      [
+        "bar0 bar1 bar2 bar3 bar4 bar5 bar6",
+        "从左向右装好前七根横杆。",
+        "Fit seven bars from the left."
+      ],
+      [
+        "bar7",
+        "把红珠杆装在中间。",
+        "Put the red marker in the middle."
+      ],
+      [
+        "bar8 bar9 bar10 bar11 bar12 bar13 bar14",
+        "接上右边七根，珠子都朝前。",
+        "Fit the seven right bars, beads facing forward."
+      ]
+    ]
+  },
+  "keywords": "波动 机械波 传播 相位 wave machine physics",
+  "scope": [
+    "按正弦波安排相位，忽略端部反射。",
+    "Preset sine motion omits reflection at the ends."
+  ],
+  "poster": 0.04
+}

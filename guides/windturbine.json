@@ -1,0 +1,106 @@
+{
+  "english": {
+    "name": "Offshore wind turbine",
+    "action": "Spin",
+    "stages": [
+      "Start",
+      "Quarter",
+      "Half",
+      "Three quarters",
+      "Full turn"
+    ],
+    "intro": "Turn the rotor and open the nacelle. Which orange mark goes around faster?",
+    "parts": {
+      "blade-0": [
+        "Blade 1",
+        "The blade narrows towards its tip. Red bands trace its path."
+      ],
+      "blade-1": [
+        "Blade 2",
+        "Root and tip each turn once, but the tip traces a longer arc."
+      ],
+      "blade-2": [
+        "Blade 3",
+        "Real blades twist along their length. The model uses a thin curved outline."
+      ],
+      "hub": [
+        "Hub and shaft",
+        "Three blades meet at the hub. From the side, follow its shaft into the nacelle."
+      ],
+      "gear": [
+        "Large gear",
+        "This model wheel has twenty-four teeth and turns with the main shaft."
+      ],
+      "pinion": [
+        "Pinion",
+        "The pinion has eight teeth. As twenty-four teeth pass, it turns three times in the opposite direction."
+      ],
+      "generator": [
+        "Generator",
+        "The high-speed shaft enters the front of this generator."
+      ],
+      "shell": [
+        "Nacelle",
+        "The cover shelters the gearbox and generator. The poles mark a place for wind sensors."
+      ],
+      "tower": [
+        "Tower",
+        "The tower widens at the base. A yellow deck surrounds its foot."
+      ],
+      "sea": [
+        "Offshore base",
+        "The blue disc marks the water surface. The underwater foundation is omitted."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "风电机组",
+      "Wind turbine"
+    ],
+    "hint": [
+      "叶片转得慢，机舱里的小齿轮转得快。",
+      "Compare the slow blades with the small gear in the nacelle."
+    ],
+    "paper": "#e2eef0"
+  },
+  "keywords": "风力发电 风车 海上 增速箱 风机 wind turbine rotor gearbox energy",
+  "poster": 0.092,
+  "scope": [
+    "单级齿轮示意增速，叶片为薄板，未模拟气流和发电。",
+    "Flat blades and one gear pair show the speed increase. Airflow and electricity are omitted."
+  ],
+  "notes": {
+    "why": [
+      "风轮带动主轴，主轴上的大轮又推着小轮转。这台模型的大轮有二十四齿，小轮只有八齿，所以主轴转一圈，发电机前的轴会反向转三圈。",
+      "The blades drive a 24-tooth wheel on the main shaft. It meshes with an eight-tooth pinion. Each turn of the main shaft gives three turns in the opposite direction at the generator."
+    ],
+    "steps": [
+      [
+        "sea tower",
+        "把塔筒下端放进蓝色底盘。",
+        "Seat the tower in the blue base."
+      ],
+      [
+        "generator pinion",
+        "将小轮的轴插进发电机。",
+        "Fit the pinion shaft to the generator."
+      ],
+      [
+        "gear hub",
+        "套上大轮，把主轴接到轮毂上。",
+        "Fit the large gear to the hub shaft."
+      ],
+      [
+        "shell",
+        "罩上机舱，主轴从前面伸出。",
+        "Close the nacelle around the main shaft."
+      ],
+      [
+        "blade-0 blade-1 blade-2",
+        "三支桨叶均匀排开，红条朝外。",
+        "Space the blades evenly with the bands outwards."
+      ]
+    ]
+  }
+}

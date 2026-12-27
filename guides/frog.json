@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Jumping frog",
+    "intro": "Press the back fold to flatten the paper legs. Release to lift all four feet clear of the leaf.",
+    "action": "Jump",
+    "stages": [
+      "Rest",
+      "Fold",
+      "Loaded",
+      "Leap",
+      "Land"
+    ],
+    "parts": {
+      "face": [
+        "Frog face",
+        "Both eyes sit on one fold. Watch them to see which way the head tilts during takeoff and landing."
+      ],
+      "back": [
+        "Back fold",
+        "A ridge runs along the back. The pale triangle at the rear transfers pressure to the two folds below."
+      ],
+      "left": [
+        "Left fold",
+        "The fold mirrors the opposite leg. Opening both folds together pushes the frog upwards."
+      ],
+      "right": [
+        "Right fold",
+        "Look from the side. The two edges move close together under pressure and spring apart on release."
+      ],
+      "feet": [
+        "Front feet",
+        "The points fan out like toes. The front feet meet the leaf as the folds behind them bend on landing."
+      ],
+      "pad": [
+        "Lily pad",
+        "The leaf has a notch and veins radiating from the middle. It stays still when the frog jumps."
+      ],
+      "pond": [
+        "Pond",
+        "View the blue rim beneath the leaf from the side. Use that fixed edge to gauge the height of a jump."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "纸青蛙",
+      "Frog"
+    ],
+    "hint": [
+      "按住把纸腿叠紧，松手跳起来。",
+      "Flatten the folds, then release to jump."
+    ],
+    "paper": "#e8f0db"
+  },
+  "notes": {
+    "why": [
+      "把折纸压扁时，纸面弯曲，储存了一点弹性势能。放开手，后腿的折痕迅速张开，脚掌向下推荷叶，荷叶给它一个向上的力，纸蛙就跳起来了。",
+      "Bending the paper stores elastic energy. On release, the rear folds open quickly and push down on the leaf. The leaf pushes back, launching the frog."
+    ],
+    "steps": [
+      [
+        "pond pad",
+        "把荷叶放在水盘上，叶脉朝上。",
+        "Set the leaf on the water tray with its veins up."
+      ],
+      [
+        "left right",
+        "左右两道腿折相对，脚尖向外。",
+        "Place the leg folds opposite each other with the tips out."
+      ],
+      [
+        "back",
+        "把纸背搭在两道折痕上。",
+        "Bridge the two folds with the back."
+      ],
+      [
+        "feet face",
+        "把前脚放到脸的下方，眼睛朝前。",
+        "Set the front feet below the face with both eyes forward."
+      ]
+    ]
+  },
+  "keywords": "纸青蛙 折纸 蹦跳 青蛙 弹性 frog origami leap spring",
+  "scope": [
+    "这是折纸弹跳原理的玩具模型。面部和脚趾经过夸张处理，纸折压缩与跳跃按预设轨迹演示。",
+    "A toy interpretation of a paper jumper. The face and feet are stylized, and fold compression and flight are animated."
+  ],
+  "poster": 0.638
+}

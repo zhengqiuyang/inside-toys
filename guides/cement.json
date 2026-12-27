@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Concrete mixer",
+    "action": "Mix",
+    "stages": [
+      "Start",
+      "Quarter",
+      "Half",
+      "Three quarters",
+      "Full turn"
+    ],
+    "intro": "Track a red dot around the drum. Then open the cutaway to find the two spirals inside.",
+    "parts": {
+      "drum": [
+        "Mixer drum",
+        "The mouth on the left sits above the far end. A red spot follows the drum wall."
+      ],
+      "ribs": [
+        "Twin flights",
+        "Two flights spiral along the drum toward the mouth. Both are fixed to the wall."
+      ],
+      "drive": [
+        "Drive unit",
+        "The drive meets the lower end of the drum. Its shaft follows the drum’s tilt."
+      ],
+      "chute": [
+        "Discharge chute",
+        "The grey chute is fixed to the chassis. Look above its lip to see the drum turn."
+      ],
+      "cab": [
+        "Cab",
+        "The cab shares the chassis rails with the drum supports. The chute sits at the rear."
+      ],
+      "truck": [
+        "Chassis",
+        "Two closely spaced rear axles sit beneath the drum. The truck stays still for this demonstration."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "搅拌车",
+      "Mixer"
+    ],
+    "hint": [
+      "转动斜着的搅拌筒，看看里面的螺旋叶片。",
+      "Rotate the sloping drum and look inside at the spiral blades."
+    ],
+    "paper": "#ece9db"
+  },
+  "keywords": "混凝土车 水泥 搅拌车 滚筒 螺旋 mixer concrete truck drum",
+  "poster": 0.061,
+  "scope": [
+    "用双螺旋轮廓示意叶片，省略混合料与液压系统。",
+    "Twin spirals indicate the flights. Mix and hydraulics are omitted."
+  ],
+  "notes": {
+    "why": [
+      "滚筒内壁焊着螺旋叶片。桶一转，叶片把混合料带高，混合料又落下来。改变转向，螺旋就能把料往桶口送。模型里留空了桶身，方便看叶片。",
+      "The drum’s spiral flights lift the mix and let it tumble. Reversing the drum can feed the mix toward the opening. The model leaves the drum empty so the flights remain visible."
+    ],
+    "steps": [
+      [
+        "truck cab",
+        "车架放平，把驾驶室安在单排前轮上。",
+        "Place the cab over the single front axle."
+      ],
+      [
+        "drive",
+        "让驱动轴朝着车尾斜向上。",
+        "Tilt the shaft upward towards the rear."
+      ],
+      [
+        "ribs drum",
+        "把两道螺旋放回滚筒里，窄口朝后。",
+        "Fit the flights inside the drum, mouth aft."
+      ],
+      [
+        "chute",
+        "把灰色卸料槽接到滚筒口下方。",
+        "Fit the discharge chute below the mouth."
+      ]
+    ]
+  }
+}

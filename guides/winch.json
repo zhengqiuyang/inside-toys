@@ -1,0 +1,186 @@
+{
+  "english": {
+    "name": "Anchor windlass",
+    "action": "Weigh anchor",
+    "stages": [
+      "Down",
+      "Clear",
+      "Halfway",
+      "Haul",
+      "Home"
+    ],
+    "intro": "Follow the gold link over the wheel. Where does the extra chain go as the anchor rises?",
+    "parts": {
+      "anchor": [
+        "Anchor",
+        "The chain pulls the top ring. The shank and flukes rise together. The model keeps them upright."
+      ],
+      "wheel": [
+        "Pocket wheel",
+        "Raised pockets between the flanges engage the links and carry them over the top."
+      ],
+      "cap": [
+        "Front flange",
+        "The red disc keeps links on the wheel. Cut it away to see the chain pass over the rim."
+      ],
+      "link-0": [
+        "Link 1",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-1": [
+        "Link 2",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-2": [
+        "Link 3",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-3": [
+        "Link 4",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-4": [
+        "Link 5",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-5": [
+        "Link 6",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-6": [
+        "Link 7",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-7": [
+        "Link 8",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-8": [
+        "Link 9",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-9": [
+        "Link 10",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-10": [
+        "Link 11",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-11": [
+        "Gold link",
+        "The gold link climbs on the right and descends on the left after going over the wheel."
+      ],
+      "link-12": [
+        "Link 13",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-13": [
+        "Link 14",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-14": [
+        "Link 15",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-15": [
+        "Link 16",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-16": [
+        "Link 17",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-17": [
+        "Link 18",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-18": [
+        "Link 19",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-19": [
+        "Link 20",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-20": [
+        "Link 21",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-21": [
+        "Link 22",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-22": [
+        "Link 23",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-23": [
+        "Link 24",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "link-24": [
+        "Link 25",
+        "Interlocking neighbours can change direction at the top of the wheel."
+      ],
+      "support": [
+        "Bearing frame",
+        "The wheel shaft runs in the bearing frame. Turn it over to see the rear collar."
+      ],
+      "locker": [
+        "Chain locker",
+        "The opening to the left collects the descending links while the anchor rises."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "船锚绞盘",
+      "Windlass"
+    ],
+    "hint": [
+      "向右拖把锚收起来，向左拖把锚放下。",
+      "Slide right to raise the anchor and left to lower it."
+    ],
+    "paper": "#e1edeb"
+  },
+  "keywords": "船锚 锚链 绞盘 链轮 船舶 anchor windlass chain ship",
+  "poster": 0.264,
+  "scope": [
+    "链环沿预设切线和圆弧移动，省略舱内堆叠及锚的摆动。",
+    "Links follow tangents and a semicircle. The locker pile and anchor swing are omitted."
+  ],
+  "notes": {
+    "why": [
+      "链轮的凸块托住锚链，把右边的链环一个个带过轮顶。右侧收短多少，左边就往链舱里多送入多少。链条靠轮槽牵引，收回后堆在舱里。",
+      "The wheel catches each link and carries it over the top. A shorter span on the anchor side means the same length has gone into the locker on the other side."
+    ],
+    "steps": [
+      [
+        "locker support",
+        "把支座装在锚链舱边上。",
+        "Fit the bearing frame to the locker."
+      ],
+      [
+        "wheel",
+        "把带槽链轮套进支座轴孔。",
+        "Seat the wheel shaft in the bearing."
+      ],
+      [
+        "link-0 link-1 link-2 link-3 link-4 link-5 link-6 link-7 link-8 link-9 link-10 link-11 link-12 link-13 link-14 link-15 link-16 link-17 link-18 link-19 link-20 link-21 link-22 link-23 link-24",
+        "锚链绕过轮顶，左端垂进舱口。",
+        "Run the chain over the wheel into the locker."
+      ],
+      [
+        "cap",
+        "装上红挡盘，把锚链留在槽里。",
+        "Close the red flange over the chain."
+      ],
+      [
+        "anchor",
+        "把右端链环接到锚顶的圆环。",
+        "Join the right end to the anchor eye."
+      ]
+    ]
+  }
+}

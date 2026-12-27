@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Periscope",
+    "intro": "Take off the front to see how the yellow dot gets from the upper left to the lower right.",
+    "action": "Trace the beam",
+    "stages": [
+      "Enter",
+      "Down",
+      "Exit"
+    ],
+    "parts": {
+      "tube": [
+        "Housing",
+        "The body holds both mirrors with a vertical path between them."
+      ],
+      "first": [
+        "Upper mirror",
+        "A mirror tilted at 45 degrees directs the horizontal beam downwards."
+      ],
+      "second": [
+        "Lower mirror",
+        "A parallel second mirror turns the downward beam horizontal again."
+      ],
+      "ray": [
+        "Ray marker",
+        "After two reflections the yellow marker leaves travelling in its original direction."
+      ],
+      "pane": [
+        "Front panel",
+        "The yellow line marks the path of the beam."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "双镜潜望镜",
+      "Periscope"
+    ],
+    "hint": [
+      "送一束光",
+      "Trace the beam"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "水平的入射光在两面平行镜上各转一次直角。人站在下面，就能看见高处窗口外面的东西。",
+      "Two right-angle turns at parallel mirrors carry light from the higher opening to a lower eye."
+    ],
+    "steps": [
+      [
+        "tube",
+        "让上面的窗口朝左，下面的朝右。",
+        "Point the top opening left and the bottom one right."
+      ],
+      [
+        "first",
+        "上面的镜子左高右低。",
+        "Tilt the upper mirror down to the right."
+      ],
+      [
+        "second",
+        "让下镜和上镜平行。",
+        "Set the lower mirror parallel to the upper one."
+      ],
+      [
+        "ray",
+        "把示踪点对准上面的窗口。",
+        "Aim the marker at the upper opening."
+      ],
+      [
+        "pane",
+        "沿镜筒边缘合上透明前盖。",
+        "Fit the clear cover to the rim."
+      ]
+    ]
+  },
+  "keywords": "反射 潜望镜 光路 optics mirrors periscope",
+  "scope": [
+    "用放慢的光点标出一条中心光线，不模拟完整成像。",
+    "One slow marker represents the central ray. Image formation is omitted."
+  ],
+  "poster": 0.53
+}

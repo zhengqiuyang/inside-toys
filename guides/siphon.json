@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Siphon",
+    "intro": "Watch water climb over the bend and descend into the lower cup.",
+    "action": "Drain",
+    "stages": [
+      "Primed",
+      "Flow",
+      "Stop"
+    ],
+    "parts": {
+      "stand": [
+        "Steps",
+        "The cups match, but one sits on a lower step."
+      ],
+      "upper": [
+        "Upper cup",
+        "The inlet stays below the surface."
+      ],
+      "feed": [
+        "Source",
+        "The lower cup gains the same amount the upper one loses."
+      ],
+      "lower": [
+        "Lower cup",
+        "The outlet sits below the upper water level."
+      ],
+      "fill": [
+        "Receiver",
+        "The lower cup gains the same amount the upper one loses."
+      ],
+      "pipe": [
+        "Primed tube",
+        "Priming gives a continuous column of water from inlet to outlet."
+      ],
+      "mark": [
+        "Flow marker",
+        "A travelling yellow marker shows the direction of flow."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "虹吸管",
+      "Siphon"
+    ],
+    "hint": [
+      "放水",
+      "Drain"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "长管里先灌满水，出水端放得更低。两头有了高度差，水就能越过杯沿流向低处。",
+      "With the tube full of water, a lower outlet lets the height difference drive flow over the rim."
+    ],
+    "steps": [
+      [
+        "stand",
+        "高台摆左边。",
+        "Place the higher step at the left."
+      ],
+      [
+        "upper",
+        "两只杯子分别放在高台和低台上。",
+        "Set one cup on each step."
+      ],
+      [
+        "feed lower",
+        "先给左边的杯子加水。",
+        "Fill the upper cup."
+      ],
+      [
+        "fill",
+        "右杯留一点水。",
+        "Keep a little water in the lower cup."
+      ],
+      [
+        "pipe",
+        "把灌满水的长管跨在两个杯口上。",
+        "Bridge the cups with a water-filled tube."
+      ],
+      [
+        "mark",
+        "标记从左边的管口出发。",
+        "Start at the left inlet."
+      ]
+    ]
+  },
+  "keywords": "虹吸 水位 弯管 siphon fluid water",
+  "scope": [
+    "演示一次放水，末端手动停住，不计算瞬时流量。",
+    "The slider stops a demonstration flow. It does not model flow rate."
+  ],
+  "poster": 0.48
+}

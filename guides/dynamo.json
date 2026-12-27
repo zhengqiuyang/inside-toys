@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Hand generator",
+    "action": "Crank",
+    "stages": [
+      "Start",
+      "Flash",
+      "Half",
+      "Flash",
+      "Turn"
+    ],
+    "intro": "Turn once slowly. How many times do the rays appear around the bulb?",
+    "parts": {
+      "crank": [
+        "Crank",
+        "The offset handle turns the full shaft."
+      ],
+      "magnet": [
+        "Rotor magnet",
+        "Red and blue mark the two poles. They swap places after half a turn."
+      ],
+      "coil": [
+        "Coil",
+        "The winding stays on the stand while the magnet turns inside it."
+      ],
+      "case": [
+        "Guard and bearing",
+        "Cut away the coil to expose the magnet. Two posts support the shaft."
+      ],
+      "lamp": [
+        "Bulb",
+        "Rays mark positions of high induced voltage during steady rotation. Pausing freezes the illustration."
+      ],
+      "rays": [
+        "Flash marks",
+        "Two opposite voltage peaks per ideal revolution both bring out the yellow rays."
+      ],
+      "base": [
+        "Base and terminals",
+        "Two leads join the winding to the lamp. Wiring under the base is omitted."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "发电机",
+      "Generator"
+    ],
+    "hint": [
+      "摇动红把手，看看线圈里转动的两块磁极。",
+      "Turn the crank and follow the magnet inside the coil."
+    ],
+    "paper": "#ede8dc"
+  },
+  "keywords": "磁铁 发电 手摇 电磁感应 交流 generator dynamo magnet coil",
+  "poster": 0.234,
+  "scope": [
+    "黄线按理想匀速旋转的电压峰值显示，未模拟灯丝和电路。",
+    "Rays indicate voltage peaks for ideal steady rotation. Filament and circuit dynamics are omitted."
+  ],
+  "notes": {
+    "why": [
+      "磁铁在固定线圈里转动，穿过线圈的磁通量跟着变化，线圈两端就产生感应电压。匀速转一圈，电压会出现一正一负两个峰值。",
+      "Turning the magnet changes the magnetic flux through a fixed coil. The changing flux induces a voltage. One steady turn gives a positive and a negative peak."
+    ],
+    "steps": [
+      [
+        "base",
+        "底板放平，接线柱朝上。",
+        "Set down the base with the terminals upright."
+      ],
+      [
+        "coil magnet",
+        "把红蓝磁铁放在线圈中央。",
+        "Centre the rotor inside the winding."
+      ],
+      [
+        "case crank",
+        "让曲拐轴穿过轴承和磁铁。",
+        "Pass the crankshaft through the bearings and magnet."
+      ],
+      [
+        "lamp rays",
+        "装好灯泡和表示明暗的短线。",
+        "Fit the bulb and its flash markers."
+      ]
+    ]
+  }
+}

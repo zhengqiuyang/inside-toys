@@ -1,0 +1,88 @@
+{
+  "english": {
+    "name": "Tripod turnstile",
+    "action": "Push",
+    "stages": [
+      "Start",
+      "Next arm",
+      "Next arm",
+      "Home"
+    ],
+    "intro": "Follow the striped arm down and watch its neighbour take its place.",
+    "parts": {
+      "bar-0": [
+        "Gate arm 1",
+        "The yellow bands identify this arm. It turns down as the head advances a third of a revolution."
+      ],
+      "bar-1": [
+        "Gate arm 2",
+        "The three equal rods attach at equal intervals around the disc."
+      ],
+      "bar-2": [
+        "Gate arm 3",
+        "Each bar meets the rotor at an angle. Only the top position brings it level."
+      ],
+      "disk": [
+        "Index disc",
+        "Each of three notches marks a resting position for one arm."
+      ],
+      "roller": [
+        "Detent roller",
+        "The rim pushes the roller away until the next notch comes around."
+      ],
+      "case": [
+        "Cabinet",
+        "The shaft angles downward out of the cabinet. Cut away the panel to reveal the index disc."
+      ],
+      "frame": [
+        "Shaft support",
+        "The post supports the sloping axle from below."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "三辊闸机",
+      "Turnstile"
+    ],
+    "hint": [
+      "推一圈，看看三根栏杆怎样轮流横过来。",
+      "Watch the three arms take turns across the passage."
+    ],
+    "paper": "#dee8ec"
+  },
+  "keywords": "刷卡 闸机 三辊 门禁 栏杆 车站 旋转 tripod gate turnstile station",
+  "poster": 0.013,
+  "scope": [
+    "按斜轴与三处定位缺口演示换杆，未模拟控制电路。",
+    "The inclined rotor and three notches show indexing. Controls are omitted."
+  ],
+  "notes": {
+    "why": [
+      "三根栏杆均匀装在斜轴上。转盘每走三分之一圈，原来横着的杆就往下让开，下一根接替它。铜盘上的缺口和小滚轮帮助转盘停准。",
+      "Three arms share a tilted shaft. Every third of a turn the level bar drops and another replaces it. A roller and three notches index the resting positions."
+    ],
+    "steps": [
+      [
+        "frame",
+        "把斜轴支座接到底板上。",
+        "Seat the angled bearing on its base."
+      ],
+      [
+        "disk roller",
+        "把小滚轮靠在铜盘的缺口上。",
+        "Seat the roller in a notch."
+      ],
+      [
+        "case",
+        "合上机箱，让转盘从正面露出来。",
+        "Fit the cabinet behind the rotor."
+      ],
+      [
+        "bar-0 bar-1 bar-2",
+        "等分圆周，装好三根栏杆。",
+        "Fit the three arms at equal angles."
+      ]
+    ]
+  }
+}

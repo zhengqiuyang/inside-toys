@@ -1,0 +1,1862 @@
+{
+  "version": 1,
+  "id": "dino",
+  "name": "咬合小恐龙",
+  "intro": "压一压尾巴，看看恐龙的嘴张开多大。手一松，白牙就合上了。",
+  "motion": "press",
+  "action": "压尾巴",
+  "seconds": 1.669,
+  "stages": [
+    "合嘴",
+    "抬头",
+    "张嘴",
+    "咬合",
+    "合嘴"
+  ],
+  "span": 9.313,
+  "expandedSpan": 16.723,
+  "view": [
+    0.488,
+    0.237,
+    1
+  ],
+  "parts": [
+    {
+      "id": "tail",
+      "name": "长尾巴",
+      "note": "尾巴和恐龙头共用一根横梁。按下尾端的橙色软垫，横梁另一头就向上翘。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.297,
+        1.238,
+        -0.761
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              -3.611,
+              1.291
+            ],
+            [
+              -2.291,
+              0.518
+            ],
+            [
+              -0.36,
+              0.932
+            ],
+            [
+              0.796,
+              0.773
+            ],
+            [
+              0.562,
+              0.112
+            ],
+            [
+              -2.442,
+              0.073
+            ],
+            [
+              -3.688,
+              0.882
+            ]
+          ],
+          "depth": 0.797,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.341,
+            1.096,
+            0
+          ],
+          "size": [
+            0.88,
+            0.331,
+            1.134
+          ],
+          "round": 0.143,
+          "color": "#e43a22",
+          "material": "red",
+          "rotate": [
+            0,
+            0,
+            -23
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.335,
+            0.729,
+            0
+          ],
+          "radius": 0.238,
+          "height": 0.533,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            18
+          ],
+          "topRadius": 0.021
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.895,
+            0.798,
+            0
+          ],
+          "radius": 0.238,
+          "height": 0.607,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            18
+          ],
+          "topRadius": 0.021
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.455,
+            0.867,
+            0
+          ],
+          "radius": 0.238,
+          "height": 0.681,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            18
+          ],
+          "topRadius": 0.021
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.015,
+            0.936,
+            0
+          ],
+          "radius": 0.238,
+          "height": 0.755,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            18
+          ],
+          "topRadius": 0.021
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.926,
+            0.064,
+            0
+          ],
+          "size": [
+            0.894,
+            0.116,
+            0.607
+          ],
+          "round": 0.055,
+          "color": "#c78029",
+          "material": "brass"
+        }
+      ],
+      "pivot": [
+        -0.387,
+        0.452,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.065,
+          "rotate": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "t": 0.152,
+          "rotate": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "t": 0.251,
+          "rotate": [
+            0,
+            0,
+            17
+          ]
+        },
+        {
+          "t": 0.366,
+          "rotate": [
+            0,
+            0,
+            24
+          ]
+        },
+        {
+          "t": 0.451,
+          "rotate": [
+            0,
+            0,
+            27
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            28
+          ]
+        },
+        {
+          "t": 0.581,
+          "rotate": [
+            0,
+            0,
+            26
+          ]
+        },
+        {
+          "t": 0.647,
+          "rotate": [
+            0,
+            0,
+            21
+          ]
+        },
+        {
+          "t": 0.705,
+          "rotate": [
+            0,
+            0,
+            11
+          ]
+        },
+        {
+          "t": 0.764,
+          "rotate": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "t": 0.819,
+          "rotate": [
+            0,
+            0,
+            4.381
+          ]
+        },
+        {
+          "t": 0.867,
+          "rotate": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "t": 0.921,
+          "rotate": [
+            0,
+            0,
+            1.194
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "anchor": [
+        -3.131,
+        1.21,
+        0.433
+      ]
+    },
+    {
+      "id": "head",
+      "name": "上颚",
+      "note": "看鼻孔边的两个黑点。压下尾巴，它们会沿着圆弧抬高，松手后沿原来的路落回来。",
+      "evidence": "illustrative",
+      "explode": [
+        1.289,
+        1.047,
+        0.306
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            1.625,
+            0.848,
+            0
+          ],
+          "size": [
+            3.525,
+            1.127,
+            1.921
+          ],
+          "round": 0.526,
+          "color": "#8ec73f",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.769,
+            1.242,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            1.061,
+            0.952,
+            1.099
+          ],
+          "color": "#8ec73f",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.55,
+            0.934,
+            0
+          ],
+          "size": [
+            1.728,
+            1.043,
+            1.958
+          ],
+          "round": 0.499,
+          "color": "#8ec73f",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.931,
+            1.611,
+            -0.841
+          ],
+          "radius": 0.413,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.054,
+            1.612,
+            -1.087
+          ],
+          "radius": 0.317,
+          "color": "#fff3d6",
+          "material": "ivory",
+          "rotate": [
+            -180,
+            34,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.201661,
+            1.644,
+            -1.305916
+          ],
+          "radius": 0.186396,
+          "color": "#291f24",
+          "material": "dark",
+          "rotate": [
+            -180,
+            34,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.333544,
+            1.701783,
+            -1.411442
+          ],
+          "radius": 0.043244,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            34,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.211,
+            1.235,
+            -0.525
+          ],
+          "radius": 1,
+          "scale": [
+            0.161,
+            0.056,
+            0.112
+          ],
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -29
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.444,
+            0.88,
+            -0.961
+          ],
+          "radius": 1,
+          "scale": [
+            0.258,
+            0.14,
+            0.068
+          ],
+          "color": "#ee6656",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.993,
+            0.861,
+            -0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.294,
+            1.004,
+            -0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.595,
+            0.861,
+            -0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.896,
+            1.004,
+            -0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.931,
+            1.611,
+            0.841
+          ],
+          "radius": 0.413,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.054,
+            1.612,
+            1.087
+          ],
+          "radius": 0.317,
+          "color": "#fff3d6",
+          "material": "ivory",
+          "rotate": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.201661,
+            1.644,
+            1.305916
+          ],
+          "radius": 0.186396,
+          "color": "#291f24",
+          "material": "dark",
+          "rotate": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.250098,
+            1.701783,
+            1.467727
+          ],
+          "radius": 0.043244,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.211,
+            1.235,
+            0.525
+          ],
+          "radius": 1,
+          "scale": [
+            0.161,
+            0.056,
+            0.112
+          ],
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -29
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.444,
+            0.88,
+            0.961
+          ],
+          "radius": 1,
+          "scale": [
+            0.258,
+            0.14,
+            0.068
+          ],
+          "color": "#ee6656",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.993,
+            0.861,
+            0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.294,
+            1.004,
+            0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.595,
+            0.861,
+            0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.896,
+            1.004,
+            0.971
+          ],
+          "radius": 0.051,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.106,
+            1.638,
+            0
+          ],
+          "radius": 0.27,
+          "height": 0.867,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            29
+          ],
+          "topRadius": 0.025
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.287,
+            1.83,
+            0
+          ],
+          "radius": 0.27,
+          "height": 0.867,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            29
+          ],
+          "topRadius": 0.025
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.68,
+            2.022,
+            0
+          ],
+          "radius": 0.27,
+          "height": 0.867,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            29
+          ],
+          "topRadius": 0.025
+        }
+      ],
+      "pivot": [
+        -0.387,
+        0.452,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.065,
+          "rotate": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "t": 0.152,
+          "rotate": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "t": 0.251,
+          "rotate": [
+            0,
+            0,
+            17
+          ]
+        },
+        {
+          "t": 0.366,
+          "rotate": [
+            0,
+            0,
+            24
+          ]
+        },
+        {
+          "t": 0.451,
+          "rotate": [
+            0,
+            0,
+            27
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            28
+          ]
+        },
+        {
+          "t": 0.581,
+          "rotate": [
+            0,
+            0,
+            26
+          ]
+        },
+        {
+          "t": 0.647,
+          "rotate": [
+            0,
+            0,
+            21
+          ]
+        },
+        {
+          "t": 0.705,
+          "rotate": [
+            0,
+            0,
+            11
+          ]
+        },
+        {
+          "t": 0.764,
+          "rotate": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "t": 0.819,
+          "rotate": [
+            0,
+            0,
+            4.381
+          ]
+        },
+        {
+          "t": 0.867,
+          "rotate": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "t": 0.921,
+          "rotate": [
+            0,
+            0,
+            1.194
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "shell": true,
+      "anchor": [
+        2.727,
+        1.164,
+        0.855
+      ]
+    },
+    {
+      "id": "teeth",
+      "name": "上排牙齿",
+      "note": "白牙沿着上颚两边排开，牙尖朝下。对比靠近轴心和靠近鼻尖的两颗，后者走过的路更长。",
+      "evidence": "illustrative",
+      "explode": [
+        1.931,
+        0.073,
+        1.738
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0.699,
+            0.216,
+            -0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.134,
+            0.216,
+            -0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.569,
+            0.216,
+            -0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.004,
+            0.216,
+            -0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.439,
+            0.216,
+            -0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.874,
+            0.216,
+            -0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.699,
+            0.216,
+            0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.134,
+            0.216,
+            0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.569,
+            0.216,
+            0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.004,
+            0.216,
+            0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.439,
+            0.216,
+            0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.874,
+            0.216,
+            0.796
+          ],
+          "radius": 0.021,
+          "height": 0.414,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.184
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.204,
+            0.217,
+            -0.309
+          ],
+          "radius": 0.024,
+          "height": 0.405,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.171
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.204,
+            0.217,
+            0.309
+          ],
+          "radius": 0.024,
+          "height": 0.405,
+          "color": "#fff9eb",
+          "material": "ivory",
+          "topRadius": 0.171
+        }
+      ],
+      "pivot": [
+        -0.387,
+        0.452,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.065,
+          "rotate": [
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "t": 0.152,
+          "rotate": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "t": 0.251,
+          "rotate": [
+            0,
+            0,
+            17
+          ]
+        },
+        {
+          "t": 0.366,
+          "rotate": [
+            0,
+            0,
+            24
+          ]
+        },
+        {
+          "t": 0.451,
+          "rotate": [
+            0,
+            0,
+            27
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            28
+          ]
+        },
+        {
+          "t": 0.581,
+          "rotate": [
+            0,
+            0,
+            26
+          ]
+        },
+        {
+          "t": 0.647,
+          "rotate": [
+            0,
+            0,
+            21
+          ]
+        },
+        {
+          "t": 0.705,
+          "rotate": [
+            0,
+            0,
+            11
+          ]
+        },
+        {
+          "t": 0.764,
+          "rotate": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "t": 0.819,
+          "rotate": [
+            0,
+            0,
+            4.381
+          ]
+        },
+        {
+          "t": 0.867,
+          "rotate": [
+            0,
+            0,
+            0.1
+          ]
+        },
+        {
+          "t": 0.921,
+          "rotate": [
+            0,
+            0,
+            1.194
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "anchor": [
+        2.435,
+        0.113,
+        0.81
+      ]
+    },
+    {
+      "id": "jaw",
+      "name": "下颚与舌头",
+      "note": "下颚固定在身体上，红舌头不动。白牙落在舌头的两侧，舌尖就从中间露出来。",
+      "evidence": "illustrative",
+      "explode": [
+        2.225,
+        -1.413,
+        0.687
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            1.565,
+            -0.336,
+            0
+          ],
+          "size": [
+            3.41,
+            0.603,
+            1.794
+          ],
+          "round": 0.293,
+          "color": "#ffcf54",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.901,
+            -0.051,
+            0
+          ],
+          "size": [
+            2.637,
+            0.214,
+            1.204
+          ],
+          "round": 0.104,
+          "color": "#ee6656",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.109,
+            -0.033,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.216,
+            0.099,
+            0.546
+          ],
+          "color": "#ee6656",
+          "material": "plastic"
+        }
+      ],
+      "anchor": [
+        2.345,
+        -0.311,
+        0.822
+      ]
+    },
+    {
+      "id": "pin",
+      "name": "颈轴",
+      "note": "铜轴穿过横梁和颈部的轴孔。压住尾巴不放，看看铜轴离底座的距离，支点一直没有挪动。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.344,
+        0.22,
+        2.07
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -0.387,
+            0.452,
+            0
+          ],
+          "radius": 0.164,
+          "height": 2.259,
+          "color": "#ffbd3d",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.387,
+            0.452,
+            -1.122
+          ],
+          "radius": 0.253,
+          "height": 0.086,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.387,
+            0.452,
+            -1.177
+          ],
+          "radius": 0.154,
+          "height": 0.069,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.387,
+            0.452,
+            1.122
+          ],
+          "radius": 0.253,
+          "height": 0.086,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.387,
+            0.452,
+            1.177
+          ],
+          "radius": 0.154,
+          "height": 0.069,
+          "color": "#126d70",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "name": "回位弹簧",
+      "note": "尾巴下面的线圈先缩短再伸长。松手时它把横梁后端顶起来，前面的上颚跟着落下。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.718,
+        -0.418,
+        1.418
+      ],
+      "shapes": [
+        {
+          "type": "spring",
+          "at": [
+            0,
+            0.888,
+            0
+          ],
+          "radius": 0.291,
+          "wire": 0.046,
+          "height": 1.776,
+          "turns": 7,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.741,
+            0
+          ],
+          "radius": 0.328,
+          "height": 0.095,
+          "color": "#c78029",
+          "material": "brass"
+        }
+      ],
+      "at": [
+        -1.963,
+        -1.764,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.065,
+          "scale": [
+            1,
+            0.968861,
+            1
+          ]
+        },
+        {
+          "t": 0.152,
+          "scale": [
+            1,
+            0.872851,
+            1
+          ]
+        },
+        {
+          "t": 0.251,
+          "scale": [
+            1,
+            0.717378,
+            1
+          ]
+        },
+        {
+          "t": 0.366,
+          "scale": [
+            1,
+            0.581464,
+            1
+          ]
+        },
+        {
+          "t": 0.451,
+          "scale": [
+            1,
+            0.517547,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            1,
+            0.495324,
+            1
+          ]
+        },
+        {
+          "t": 0.581,
+          "scale": [
+            1,
+            0.539295,
+            1
+          ]
+        },
+        {
+          "t": 0.647,
+          "scale": [
+            1,
+            0.641738,
+            1
+          ]
+        },
+        {
+          "t": 0.705,
+          "scale": [
+            1,
+            0.822872,
+            1
+          ]
+        },
+        {
+          "t": 0.764,
+          "scale": [
+            1,
+            0.998451,
+            1
+          ]
+        },
+        {
+          "t": 0.819,
+          "scale": [
+            1,
+            0.931289,
+            1
+          ]
+        },
+        {
+          "t": 0.867,
+          "scale": [
+            1,
+            0.998451,
+            1
+          ]
+        },
+        {
+          "t": 0.921,
+          "scale": [
+            1,
+            0.981451,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "恐龙身体",
+      "note": "两侧的绿色支架托住颈轴，底下的短脚和弹簧座一起固定在台面上。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.572,
+        -1.183,
+        -1.422
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            -0.187,
+            -0.968,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            1.21,
+            1.006,
+            0.881
+          ],
+          "color": "#8ec73f",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.493,
+            -0.964,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.691,
+            0.799,
+            0.637
+          ],
+          "color": "#ffcf54",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.387,
+            -0.116,
+            -0.727
+          ],
+          "size": [
+            0.715,
+            1.763,
+            0.416
+          ],
+          "round": 0.204,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.459,
+            -1.874,
+            -0.742
+          ],
+          "size": [
+            1.562,
+            0.712,
+            0.762
+          ],
+          "round": 0.277,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.261,
+            -2.014,
+            -0.934
+          ],
+          "radius": 1,
+          "scale": [
+            0.188,
+            0.123,
+            0.092
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.261,
+            -2.014,
+            -0.743
+          ],
+          "radius": 1,
+          "scale": [
+            0.188,
+            0.123,
+            0.092
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.261,
+            -2.014,
+            -0.552
+          ],
+          "radius": 1,
+          "scale": [
+            0.188,
+            0.123,
+            0.092
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.575,
+            -0.881,
+            -0.733
+          ],
+          "radius": 1,
+          "scale": [
+            0.566,
+            0.182,
+            0.153
+          ],
+          "color": "#258860",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -25
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.387,
+            -0.116,
+            0.727
+          ],
+          "size": [
+            0.715,
+            1.763,
+            0.416
+          ],
+          "round": 0.204,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.459,
+            -1.874,
+            0.742
+          ],
+          "size": [
+            1.562,
+            0.712,
+            0.762
+          ],
+          "round": 0.277,
+          "color": "#258860",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.261,
+            -2.014,
+            0.552
+          ],
+          "radius": 1,
+          "scale": [
+            0.188,
+            0.123,
+            0.092
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.261,
+            -2.014,
+            0.743
+          ],
+          "radius": 1,
+          "scale": [
+            0.188,
+            0.123,
+            0.092
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.261,
+            -2.014,
+            0.934
+          ],
+          "radius": 1,
+          "scale": [
+            0.188,
+            0.123,
+            0.092
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.575,
+            -0.881,
+            0.733
+          ],
+          "radius": 1,
+          "scale": [
+            0.566,
+            0.182,
+            0.153
+          ],
+          "color": "#258860",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -25
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.963,
+            -1.984,
+            0
+          ],
+          "radius": 0.422,
+          "height": 0.438,
+          "color": "#126d70",
+          "material": "plastic"
+        }
+      ],
+      "anchor": [
+        -0.456,
+        -0.849,
+        0.961
+      ]
+    },
+    {
+      "id": "base",
+      "name": "橙边底座",
+      "note": "底座上的四个脚垫分布在角上。手指压在尾端时，尾巴下方的脚垫也能帮着支撑。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.331,
+        -2.731,
+        -0.417
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.066,
+            -2.453,
+            0
+          ],
+          "size": [
+            7.366,
+            0.527,
+            3.264
+          ],
+          "round": 0.25,
+          "color": "#126d70",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.066,
+            -2.321,
+            0
+          ],
+          "size": [
+            7.351,
+            0.174,
+            3.255
+          ],
+          "round": 0.087,
+          "color": "#e43a22",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.062,
+            -2.763,
+            -1.128
+          ],
+          "radius": 0.272,
+          "height": 0.169,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.062,
+            -2.763,
+            1.128
+          ],
+          "radius": 0.272,
+          "height": 0.169,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.062,
+            -2.763,
+            -1.128
+          ],
+          "radius": 0.272,
+          "height": 0.169,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.062,
+            -2.763,
+            1.128
+          ],
+          "radius": 0.272,
+          "height": 0.169,
+          "color": "#1c3954",
+          "material": "rubber"
+        }
+      ]
+    }
+  ]
+}

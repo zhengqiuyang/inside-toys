@@ -1,0 +1,1172 @@
+{
+  "version": 1,
+  "id": "telescope",
+  "name": "黄铜折射望远镜",
+  "intro": "看靠近眼睛的那一端。目镜往外走时，哪一段银色套管露出来了？",
+  "motion": "slide",
+  "action": "拉出目镜",
+  "seconds": 3.034,
+  "stages": [
+    "收拢",
+    "拉出",
+    "中段",
+    "调节",
+    "伸足"
+  ],
+  "view": [
+    0.497,
+    0.227,
+    1
+  ],
+  "span": 8.826,
+  "expandedSpan": 14.382,
+  "parts": [
+    {
+      "id": "eye",
+      "name": "目镜",
+      "note": "眼罩开口比物镜小得多。目镜跟着银色套管一起进退。",
+      "evidence": "illustrative",
+      "explode": [
+        -2.546,
+        -0.964,
+        0.514
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.336,
+          "height": 0.612,
+          "at": [
+            -1.98174,
+            -0.177129,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "torus",
+          "radius": 0.349,
+          "wire": 0.042,
+          "at": [
+            -1.817302,
+            -0.103917,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.348,
+          "wire": 0.042,
+          "at": [
+            -2.132475,
+            -0.244241,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "torus",
+          "radius": 0.38,
+          "wire": 0.042,
+          "at": [
+            -2.278642,
+            -0.309319,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.238,
+          "height": 0.041,
+          "at": [
+            -2.253976,
+            -0.298337,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#4f8aa3"
+        }
+      ],
+      "anchor": [
+        -2.052996,
+        -0.208855,
+        0.19
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "move": [
+            -1.294494,
+            -0.576346,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "draw",
+      "name": "调焦套管",
+      "note": "套管上的短线相隔一样远。盯住最靠外的一道线，就能看出目镜相对外筒移动了多少。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.849,
+        0.749,
+        1.423
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 0.183,
+          "radius": 0.246,
+          "height": 2.478,
+          "at": [
+            -0.670802,
+            0.406538,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.188,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -1.528653,
+            0.073856,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -1.434558,
+            0.11575,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -1.340463,
+            0.157644,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -1.246368,
+            0.199538,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -1.152273,
+            0.241432,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.188,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -1.058178,
+            0.283326,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.964082,
+            0.32522,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.869987,
+            0.367114,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.775892,
+            0.409007,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.681797,
+            0.450901,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.188,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.587702,
+            0.492795,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.493606,
+            0.534689,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.399511,
+            0.576583,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.024,
+            0.089,
+            0.022
+          ],
+          "round": 0.009,
+          "at": [
+            -0.305416,
+            0.618477,
+            0.236
+          ],
+          "rotate": [
+            0,
+            0,
+            24
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        -0.996024,
+        0.26174,
+        0.186
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "move": [
+            -1.294494,
+            -0.576346,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collar",
+      "name": "导向环",
+      "note": "导向环固定在外筒末端，套管从中间的小圆孔穿过。内外两圈共用一条轴线。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.174,
+        -1.819,
+        0.998
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 0.256,
+          "radius": 0.431,
+          "height": 0.314,
+          "at": [
+            -1.440921,
+            0.063659,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "torus",
+          "radius": 0.414,
+          "wire": 0.04,
+          "at": [
+            -1.566077,
+            0.007936,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "torus",
+          "radius": 0.431,
+          "wire": 0.017,
+          "at": [
+            -1.385195,
+            0.08847,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.431,
+          "wire": 0.017,
+          "at": [
+            -1.427218,
+            0.06976,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.431,
+          "wire": 0.017,
+          "at": [
+            -1.469241,
+            0.05105,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.431,
+          "wire": 0.017,
+          "at": [
+            -1.511264,
+            0.03234,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        }
+      ],
+      "anchor": [
+        -1.48203,
+        0.045356,
+        0.321
+      ]
+    },
+    {
+      "id": "tube",
+      "name": "黄铜外筒",
+      "note": "长筒固定在支架上。剖面里能看到调焦套管和物镜之间还留着多长的空腔。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.714,
+        2.177,
+        -1.79
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 0.422,
+          "radius": 0.497,
+          "height": 3.943,
+          "at": [
+            0.431847,
+            0.897469,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "torus",
+          "radius": 0.509,
+          "wire": 0.039,
+          "at": [
+            -1.232632,
+            0.156395,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.509,
+          "wire": 0.039,
+          "at": [
+            -1.090119,
+            0.219846,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.509,
+          "wire": 0.039,
+          "at": [
+            -0.071516,
+            0.673357,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.509,
+          "wire": 0.039,
+          "at": [
+            0.644703,
+            0.992239,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "torus",
+          "radius": 0.509,
+          "wire": 0.039,
+          "at": [
+            1.899915,
+            1.551095,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "torus",
+          "radius": 0.509,
+          "wire": 0.039,
+          "at": [
+            1.998578,
+            1.595022,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        0.583496,
+        0.964987,
+        0.506
+      ],
+      "shell": true
+    },
+    {
+      "id": "objective",
+      "name": "前端物镜",
+      "note": "物镜留在远离眼睛的那一端。远处物体发来的光通过它，在镜筒里会聚。图里蓝色只用来辨认镜片。",
+      "evidence": "illustrative",
+      "explode": [
+        1.421,
+        1.143,
+        0.858
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 0.451,
+          "radius": 0.636,
+          "height": 0.344,
+          "at": [
+            2.252543,
+            1.708095,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            2.405106,
+            1.77602,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "scale": [
+            0.483,
+            0.109,
+            0.483
+          ],
+          "material": "plastic",
+          "color": "#4f8aa3"
+        },
+        {
+          "type": "torus",
+          "radius": 0.536,
+          "wire": 0.059,
+          "at": [
+            2.38044,
+            1.765038,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        }
+      ],
+      "anchor": [
+        2.402365,
+        1.7748,
+        0.313
+      ]
+    },
+    {
+      "id": "shade",
+      "name": "遮光筒",
+      "note": "遮光筒的边缘比镜片伸得更远，能挡住一部分从斜侧面照来的光。",
+      "evidence": "illustrative",
+      "explode": [
+        2.616,
+        0.157,
+        -1.286
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 0.551,
+          "radius": 0.673,
+          "height": 0.726,
+          "at": [
+            2.744031,
+            1.926919,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "tube",
+          "inner": 0.523,
+          "radius": 0.549,
+          "height": 0.719,
+          "at": [
+            2.746772,
+            1.92814,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "torus",
+          "radius": 0.641,
+          "wire": 0.043,
+          "at": [
+            3.064685,
+            2.069684,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        }
+      ],
+      "anchor": [
+        2.744031,
+        1.926919,
+        0.624
+      ]
+    },
+    {
+      "id": "mount",
+      "name": "俯仰支架",
+      "note": "圆环抱住外筒，底下的横轴负责俯仰。这次只移动目镜，仰角固定。",
+      "evidence": "illustrative",
+      "explode": [
+        2.437,
+        -0.992,
+        1.232
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 0.511,
+          "radius": 0.589,
+          "height": 0.498,
+          "at": [
+            0.289334,
+            0.834018,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -66
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.363,
+          "height": 0.907,
+          "at": [
+            0.314,
+            0.117,
+            0
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.218,
+          "height": 0.197,
+          "at": [
+            0.314,
+            0.117,
+            0.526
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.214,
+          "height": 0.684,
+          "at": [
+            0.314,
+            -0.319,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.536,
+          "height": 0.269,
+          "at": [
+            0.314,
+            -0.669,
+            0
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        }
+      ],
+      "anchor": [
+        0.314,
+        0.155,
+        0.407
+      ]
+    },
+    {
+      "id": "tripod",
+      "name": "三脚架",
+      "note": "从顶部往下看，三只脚在地面上围成三角形。靠近支架的一端连在同一个圆台上。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.091,
+        -2.237,
+        0.333
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.568,
+          "height": 0.146,
+          "at": [
+            0.314,
+            -0.821,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.154,
+          "height": 3.337,
+          "at": [
+            0.314,
+            -2.099,
+            1.043116
+          ],
+          "rotate": [
+            0,
+            -90,
+            27.76
+          ],
+          "material": "plastic",
+          "color": "#b55f32"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.181,
+          "height": 0.191,
+          "at": [
+            0.314,
+            -1.686,
+            0.825878
+          ],
+          "rotate": [
+            0,
+            -90,
+            27.76
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.173,
+          "height": 0.256,
+          "at": [
+            0.314,
+            -3.524,
+            1.792666
+          ],
+          "rotate": [
+            0,
+            -90,
+            27.76
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.154,
+          "height": 3.337,
+          "at": [
+            1.217365,
+            -2.099,
+            -0.521558
+          ],
+          "rotate": [
+            0,
+            30,
+            27.76
+          ],
+          "material": "plastic",
+          "color": "#b55f32"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.181,
+          "height": 0.191,
+          "at": [
+            1.029231,
+            -1.686,
+            -0.412939
+          ],
+          "rotate": [
+            0,
+            30,
+            27.76
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.173,
+          "height": 0.256,
+          "at": [
+            1.866494,
+            -3.524,
+            -0.896333
+          ],
+          "rotate": [
+            0,
+            30,
+            27.76
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.154,
+          "height": 3.337,
+          "at": [
+            -0.589365,
+            -2.099,
+            -0.521558
+          ],
+          "rotate": [
+            0,
+            150,
+            27.76
+          ],
+          "material": "plastic",
+          "color": "#b55f32"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.181,
+          "height": 0.191,
+          "at": [
+            -0.401231,
+            -1.686,
+            -0.412939
+          ],
+          "rotate": [
+            0,
+            150,
+            27.76
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.173,
+          "height": 0.256,
+          "at": [
+            -1.238494,
+            -3.524,
+            -0.896333
+          ],
+          "rotate": [
+            0,
+            150,
+            27.76
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        1.303,
+        -2.664,
+        1.119
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "拆开看 · 原创模型与简化说明",
+      "url": "https://github.com/zhengqiuyang/inside-toys/blob/main/SOURCES.md"
+    }
+  ]
+}

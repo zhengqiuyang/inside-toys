@@ -1,0 +1,620 @@
+{
+  "version": 1,
+  "id": "diver",
+  "name": "瓶中浮沉子",
+  "intro": "压住红盖。看潜水员肚子里的白气泡先变小，过一会儿人才往下沉。",
+  "motion": "press",
+  "action": "压瓶盖",
+  "seconds": 2.42,
+  "stages": [
+    "浮起",
+    "下潜",
+    "回到水面"
+  ],
+  "span": 8.5,
+  "expandedSpan": 13.005,
+  "view": [
+    0.31,
+    0.19,
+    1
+  ],
+  "parts": [
+    {
+      "id": "jar",
+      "name": "水瓶",
+      "note": "水把压强变化传递到浮沉子底部的小孔。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.81,
+        -0.76,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 1.76,
+          "inner": 1.67,
+          "height": 5.5,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.22
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 1.66,
+          "height": 5.12,
+          "color": "#32add6",
+          "material": "plastic",
+          "opacity": 0.12
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -2.82,
+            0
+          ],
+          "radius": 1.8,
+          "height": 0.34,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            2.61,
+            0
+          ],
+          "radius": 1.74,
+          "wire": 0.079,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            -2.14,
+            1.26
+          ],
+          "size": [
+            0.47,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            -1.67,
+            1.26
+          ],
+          "size": [
+            0.24,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            -1.2,
+            1.26
+          ],
+          "size": [
+            0.24,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            -0.73,
+            1.26
+          ],
+          "size": [
+            0.47,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            -0.26,
+            1.26
+          ],
+          "size": [
+            0.24,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            0.21,
+            1.26
+          ],
+          "size": [
+            0.24,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            0.68,
+            1.26
+          ],
+          "size": [
+            0.47,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            1.15,
+            1.26
+          ],
+          "size": [
+            0.24,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            1.62,
+            1.26
+          ],
+          "size": [
+            0.24,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.25,
+            2.09,
+            1.26
+          ],
+          "size": [
+            0.47,
+            0.043,
+            0.056
+          ],
+          "round": 0.0215,
+          "color": "#1477ad",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "sub",
+      "name": "浮沉子",
+      "note": "底部配重让开口始终朝下，水能从下面进出。",
+      "evidence": "illustrative",
+      "explode": [
+        1.73,
+        0.49,
+        0.44
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            0,
+            1,
+            0
+          ],
+          "radius": 0.686,
+          "inner": 0.615,
+          "height": 1.27,
+          "color": "#74cbbb",
+          "material": "plastic",
+          "opacity": 0.34
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.376,
+            0
+          ],
+          "radius": 0.756,
+          "height": 0.22,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.245,
+            0
+          ],
+          "radius": 0.41,
+          "height": 0.128,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.716,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.82,
+            0.74,
+            0.81
+          ],
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.74,
+            0.64
+          ],
+          "size": [
+            1.13,
+            0.535,
+            0.365
+          ],
+          "round": 0.157,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.232,
+            1.74,
+            0.836
+          ],
+          "radius": 0.13,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.748,
+            1.62,
+            0
+          ],
+          "radius": 0.256,
+          "height": 0.205,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.232,
+            1.74,
+            0.836
+          ],
+          "radius": 0.13,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.748,
+            1.62,
+            0
+          ],
+          "radius": 0.256,
+          "height": 0.205,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            -0.14,
+            0
+          ]
+        },
+        {
+          "t": 0.17,
+          "move": [
+            0,
+            -0.14,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -2.48,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            0,
+            -2.48,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            -0.14,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bubble",
+      "name": "气泡",
+      "note": "压强升高，水挤进来，困在里面的空气体积变小。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        2.3
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.1,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.55,
+            0.51,
+            0.55
+          ],
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        1.61,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            -0.14,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.17,
+          "move": [
+            0,
+            -0.14,
+            0
+          ],
+          "scale": [
+            1,
+            0.49,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -2.48,
+            0
+          ],
+          "scale": [
+            1,
+            0.49,
+            1
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            0,
+            -2.48,
+            0
+          ],
+          "scale": [
+            1,
+            0.49,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            -0.14,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "name": "压盖",
+      "note": "压盖下移，密闭瓶里的压强就升高。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.68,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.95,
+            0
+          ],
+          "radius": 1.8,
+          "height": 0.38,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            3.25,
+            0
+          ],
+          "radius": 1.39,
+          "height": 0.31,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.661,
+            0
+          ],
+          "radius": 1.63,
+          "height": 0.33,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            0,
+            -0.156,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -0.156,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            0,
+            -0.156,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

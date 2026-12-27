@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Shy snail",
+    "intro": "Touch the snail. One eye ducks first. Watch which feeler comes back out first.",
+    "action": "Touch",
+    "stages": [
+      "Look",
+      "Duck",
+      "Hide",
+      "Peek",
+      "Look"
+    ],
+    "parts": {
+      "shell": [
+        "Spiral shell",
+        "Follow the orange coil outwards. Each turn moves farther from the centre."
+      ],
+      "foot": [
+        "Foot and head",
+        "The long foot rests on the leaf. The toy moves its feelers while the foot stays put."
+      ],
+      "left": [
+        "Left eyestalk",
+        "The eye sits on the long feeler. Three nesting tubes demonstrate a change of length."
+      ],
+      "eye-l": [
+        "Left eye",
+        "The left eye emerges first. Pause partway to compare the heights."
+      ],
+      "right": [
+        "Right eyestalk",
+        "The right eye ducks first and takes longer to return. Watch it at the sleeve rim."
+      ],
+      "eye-r": [
+        "Right eye",
+        "The toy eye keeps its shape even as its support shortens."
+      ],
+      "palps": [
+        "Short feelers",
+        "The short pair near the mouth senses nearby surfaces. The eyes sit on the longer pair above."
+      ],
+      "leaf": [
+        "Leaf stand",
+        "The central vein stays still. Use it to compare the two stalk heights."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "蜗牛",
+      "Snail"
+    ],
+    "hint": [
+      "轻碰一下，小蜗牛先收回一只眼睛。等一等，看看哪根触角先探出来。",
+      "Touch the snail. One eye ducks first. Watch which feeler comes back out first."
+    ],
+    "paper": "#eaf0d9"
+  },
+  "notes": {
+    "why": [
+      "蜗牛的两只眼睛长在长触角顶端。受到碰触时，肌肉把眼柄往里拉，像把手套指头翻进里面。玩具用套在一起的细管表现这种伸缩。",
+      "The eyes sit at the ends of the long feelers. A touch can make muscles draw them inward like the fingers of a glove turning inside out. The toy uses sliding tubes."
+    ],
+    "steps": [
+      [
+        "leaf foot",
+        "把腹足沿着叶子中间的叶脉摆好。",
+        "Align the foot with the middle vein."
+      ],
+      [
+        "shell",
+        "把螺旋壳放到腹足上方。",
+        "Seat the coil on the back of the foot."
+      ],
+      [
+        "palps left right",
+        "短触角靠近嘴边，长眼柄放在头顶。",
+        "Set the short pair by the mouth and the stalks on the head."
+      ],
+      [
+        "eye-l eye-r",
+        "把两颗眼球分别装到长触角顶端。",
+        "Fit one eye at the tip of each long feeler."
+      ]
+    ]
+  },
+  "keywords": "蜗牛 触角 眼柄 伸缩 snail feelers eyestalk",
+  "scope": [
+    "套管只示意长度变化，实际的内翻结构和腹足运动没有模拟。",
+    "Sliding tubes show the change in length. The actual inversion and crawling motion are omitted."
+  ],
+  "poster": 0.879
+}

@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Abacus",
+    "action": "Slide beads",
+    "stages": [
+      "Zero",
+      "Three",
+      "Reset",
+      "Eight",
+      "Nine"
+    ],
+    "intro": "Slide right and read the middle column.",
+    "parts": {
+      "five": [
+        "Five bead",
+        "Bring the top bead down for five. Add three lower beads to show eight."
+      ],
+      "frame": [
+        "Wooden frame",
+        "A seven-rod frame. Only beads touching the bar or another counted bead contribute."
+      ],
+      "rails": [
+        "Rods and beam",
+        "The beam crosses all seven rods. The centre dot can mark the units column."
+      ],
+      "rows": [
+        "Adjacent columns",
+        "One upper bead is five, each lower bead is one. One column to the left multiplies a value by ten."
+      ],
+      "ones": [
+        "First lower bead",
+        "Slide the first lower bead up for one."
+      ],
+      "pair": [
+        "Next two beads",
+        "Move this pair up to join the first bead for three."
+      ],
+      "last": [
+        "Fourth lower bead",
+        "Raise the fourth bead. Five above and four below give nine."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "算盘",
+      "Abacus"
+    ],
+    "hint": [
+      "向右慢慢拖，读一读中间这档的数。",
+      "Slide right and read the middle column."
+    ],
+    "paper": "#efe8d8",
+    "start": 0.8
+  },
+  "notes": {
+    "why": [
+      "一颗上珠抵五颗下珠。中央先拨出三，再把下珠退回，改用上珠表示五，最后加上四颗下珠就成了九。",
+      "One upper bead equals five lower units. This column shows three, clears, then shows five. Four more lower beads bring it to nine."
+    ],
+    "steps": [
+      [
+        "frame",
+        "摆正外框，长边横放。",
+        "Set the long sides horizontally."
+      ],
+      [
+        "rails",
+        "穿好七根杆，点标朝前。",
+        "Fit all seven rods with the dot facing you."
+      ],
+      [
+        "rows",
+        "从外侧六档开始，每档上一下四。",
+        "Load one upper and four lower beads on each outer rod."
+      ],
+      [
+        "five",
+        "把红色上珠放在中梁上面。",
+        "Place the red bead above the beam."
+      ],
+      [
+        "ones pair",
+        "三颗浅色下珠装进中间一档。",
+        "Fit the three light beads below the centre mark."
+      ],
+      [
+        "last",
+        "装好最后一颗，留出滑动的余地。",
+        "Fit the last bead with room to slide."
+      ]
+    ]
+  },
+  "keywords": "算珠 计数 算盘 珠算 算术 计算 abacus counting beads math",
+  "scope": [
+    "采用一上四下的七档布局，仅中间一档按固定顺序拨动。",
+    "Seven rods with one upper and four lower beads. Only the middle rod moves in this sequence."
+  ],
+  "poster": 0.805
+}

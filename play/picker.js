@@ -9,7 +9,7 @@
     '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6M12 7v5l3 2"/></svg>';
   const die =
     '<svg viewBox="0 0 132 118" aria-hidden="true"><g transform="translate(66 60) rotate(12)"><path d="M-45-23q0-5 5-7l35-16q5-2 10 0l35 16q5 2 5 7v44q0 5-5 7L5 45q-5 2-10 0l-35-17q-5-2-5-7Z" fill="#fffdf0"/><path d="M0-3v49l5-1 35-17q5-2 5-7v-44Z" fill="#e4c594"/><path d="M0-3v49l-5-1-35-17q-5-2-5-7v-44Z" fill="#f8e5bd"/><ellipse cy="-25" rx="9" ry="5" fill="#eb4619"/><g fill="#352e2a" transform="skewY(26)"><ellipse cx="-34" cy="9" rx="4.3" ry="5"/><ellipse cx="-12" cy="33" rx="4.3" ry="5"/></g><g fill="#352e2a" transform="skewY(-26)"><ellipse cx="11" cy="9" rx="4" ry="5"/><ellipse cx="22" cy="21" rx="4" ry="5"/><ellipse cx="33" cy="33" rx="4" ry="5"/></g></g></svg>';
-  const { order, fresh } = scope.InsideCatalog;
+  const { order, fresh, topics = [] } = scope.InsideCatalog;
   const paper = Object.fromEntries(
     Object.entries(scope.InsideManifest)
       .filter(([, info]) => info.paper)
@@ -44,6 +44,7 @@
       more,
       index = new Map(),
       names = new Map();
+    const groups = topics.map(({ name, items }) => ({ name, ids: new Set(items) }));
     let mode = 'all',
       query = '',
       all = [],
@@ -108,28 +109,35 @@
       <div class="pickIntro"><h2 id="pickTitle">${t('选玩具', 'Pick a toy')}</h2><small id="shelfTotal"></small>
       <button id="pickRandom" class="lucky" title="${t('随机玩一个', 'Surprise me')}" aria-label="${t('随机玩一个', 'Surprise me')}">${die}<span>${t('随机', 'Shuffle')}</span></button></div>
       <div id="pickTabs" role="group" aria-label="${t('筛选玩具', 'Filter toys')}"></div>
-      <label class="pickFind">
+      <div class="pickFind">
       <svg viewBox="0 0 20 20" width="18" height="18" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.9"/><path d="m13 13 4 4"/></svg>
-      <input type="search" id="pickSearch" autocomplete="off" maxlength="60" placeholder="${t('搜玩具', 'Find a toy')}" aria-label="${t('搜索玩具', 'Search toys')}"><kbd>/</kbd></label>
+      <input type="search" id="pickSearch" autocomplete="off" maxlength="60" placeholder="${t('搜玩具', 'Search')}" aria-label="${t('搜索玩具', 'Search toys')}"><kbd>/</kbd>
+      <select id="pickTopic" aria-label="${t('按主题选玩具', 'Browse by topic')}"></select></div>
     </div>
     <div id="pickGrid"></div>
     <div id="pickPages" hidden><button id="pickNext">${t('再看一组', 'Show more')}</button></div>
     <div id="pickEmpty" hidden><p></p><button>${t('查看全部', 'Show all')}</button></div>
     <div class="pickFoot"><span id="pickCount" role="status"></span><span>${t('星标和最近玩过的记录保存在这个浏览器。', 'Stars and recent toys stay in this browser.')}</span></div>`;
       app.append(view);
-      const tabs = $('#pickTabs');
+      const tabs = $('#pickTabs'),
+        select = $('#pickTopic');
+      const filter = (id) => {
+        mode = id;
+        limit = batch;
+        query = $('#pickSearch').value = '';
+        window.scrollTo(0, 0);
+        draw();
+      };
+      select.add(new Option(t('主题', 'Topics'), 'all'));
+      groups.forEach(({ name }, i) => select.add(new Option(t(...name), 'topic-' + i)));
+      select.hidden = !groups.length;
+      select.onchange = () => filter(select.value);
       for (const [id, name, symbol] of buttons()) {
         const b = make('button', '');
         b.dataset.group = id;
         if (symbol) b.innerHTML = symbol;
         b.append(make('span', name));
-        b.onclick = () => {
-          mode = id;
-          limit = batch;
-          query = $('#pickSearch').value = '';
-          window.scrollTo(0, 0);
-          draw();
-        };
+        b.onclick = () => filter(id);
         tabs.append(b);
       }
       $('#pickSearch').value = query;
@@ -169,7 +177,10 @@
     function draw(offset = 0) {
       const normalized = normalize(query);
       if (!offset) {
+        const group = mode.startsWith('topic-') ? groups[Number(mode.slice(6))] : null;
+        $('#pickTopic').value = group ? mode : 'all';
         cards = all.filter((o) => {
+          if (group) return group.ids.has(o.id);
           if (normalized && !index.get(o.id).includes(normalized)) return false;
           return (
             mode === 'all' ||
@@ -307,6 +318,7 @@
     }
     function key(e) {
       const browsing = app.classList.contains('browsing');
+      if (browsing && e.target === $('#pickTopic')) return true;
       if (!browsing && e.target.matches('input,select')) return false;
       if (e.key === '/' && e.target !== $('#pickSearch')) {
         e.preventDefault();

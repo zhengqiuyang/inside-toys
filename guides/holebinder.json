@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Ring binder",
+    "action": "Open rings",
+    "stages": [
+      "Closed",
+      "Lift",
+      "Part",
+      "Open",
+      "Release"
+    ],
+    "intro": "Move the red tabs and watch all three rings part.",
+    "parts": {
+      "tabs": [
+        "Release tabs",
+        "The end tabs lift the centre seam and part all three pairs."
+      ],
+      "cover": [
+        "Binder cover",
+        "The stiff covers carry the metal spine and support loose sheets on either side."
+      ],
+      "rail": [
+        "Spine channel",
+        "The channel presses the plates together. A springy cover lets them settle either side of centre."
+      ],
+      "rear": [
+        "Rear halves",
+        "These halves tip the other way. The ends meet at the top of each closed ring."
+      ],
+      "front": [
+        "Front halves",
+        "Three front halves share one plate and open together."
+      ],
+      "page": [
+        "Paper and eyelets",
+        "One hole fits each ring. The holes shift outwards as the tips part."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "活页夹",
+      "Binder"
+    ],
+    "hint": [
+      "拉动两端红片，看看三只圆环在哪儿分开。",
+      "Move the red tabs and watch all three rings part."
+    ],
+    "paper": "#eee5d9",
+    "start": 0.49
+  },
+  "notes": {
+    "why": [
+      "六个半环分装在两块长板上。两块板朝相反方向翻转，三个圆环便会同时打开或合上。",
+      "Six half-rings share two long plates. Tilting the plates in opposite directions opens or closes all three rings at once."
+    ],
+    "steps": [
+      [
+        "cover",
+        "摊开封面，中间对准书脊。",
+        "Lay the cover flat with the spine in the middle."
+      ],
+      [
+        "rail",
+        "沿封面中线放好底槽。",
+        "Centre the channel on the spine."
+      ],
+      [
+        "rear",
+        "把后半环放进底槽后侧。",
+        "Set the rear halves into the far side."
+      ],
+      [
+        "front",
+        "接上前半环，三个端头逐一对齐。",
+        "Align all three front tips."
+      ],
+      [
+        "tabs",
+        "压片的短端伸到底板下方。",
+        "Tuck each short tab beneath the plates."
+      ],
+      [
+        "page",
+        "纸孔对齐三个环，再将环合拢。",
+        "Align all three holes before closing."
+      ]
+    ]
+  },
+  "keywords": "活页 夹子 环形夹 纸张 笔记本 书脊 binder ring stationery notebook",
+  "scope": [
+    "底板的翻转直接按开合角度示意，省略弹片形变和穿纸过程。",
+    "The plates follow the opening angle. Spring flex and paper threading are omitted."
+  ],
+  "poster": 0.732
+}

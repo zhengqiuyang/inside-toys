@@ -1,0 +1,128 @@
+{
+  "english": {
+    "name": "Sea serpent",
+    "intro": "Look at the leftmost segment. It only moves up and down, yet the creature seems to swim right.",
+    "action": "Crank",
+    "stages": [
+      "Rise",
+      "Dip",
+      "Return"
+    ],
+    "parts": {
+      "box": [
+        "Frame",
+        "Holes in the top constrain each follower to a vertical path."
+      ],
+      "shaft": [
+        "Crankshaft",
+        "The crank at the right turns the entire row of cams."
+      ],
+      "cam0": [
+        "Cam 1",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "cam1": [
+        "Cam 2",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "cam2": [
+        "Cam 3",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "cam3": [
+        "Cam 4",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "cam4": [
+        "Cam 5",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "cam5": [
+        "Cam 6",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "cam6": [
+        "Cam 7",
+        "Each disc is mounted off-centre at a slightly different angle."
+      ],
+      "rod0": [
+        "Section 1",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ],
+      "rod1": [
+        "Section 2",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ],
+      "rod2": [
+        "Section 3",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ],
+      "rod3": [
+        "Section 4",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ],
+      "rod4": [
+        "Section 5",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ],
+      "rod5": [
+        "Section 6",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ],
+      "rod6": [
+        "Head",
+        "The flat shoe follows the cam rim and lifts the block above."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "起伏小海怪",
+      "Sea serpent"
+    ],
+    "hint": [
+      "摇曲柄",
+      "Crank"
+    ],
+    "paper": "#e7efe9"
+  },
+  "notes": {
+    "why": [
+      "七片偏心轮错开角度，依次顶起七根杆。每节木头都留在原处，最高点却从尾巴跑到了头顶。",
+      "Seven staggered eccentric discs lift the rods in turn. The crest travels from tail to head while each section stays in place."
+    ],
+    "steps": [
+      [
+        "box",
+        "把两端立板托在底板上。",
+        "Stand the end panels on the base."
+      ],
+      [
+        "shaft",
+        "从右边穿入长轴。",
+        "Insert the shaft from the right."
+      ],
+      [
+        "cam0 cam1 cam2 cam3 cam4 cam5 cam6",
+        "按顺序装上七片错开角度的偏心轮。",
+        "Fit the seven eccentric cams in order."
+      ],
+      [
+        "rod0 rod1 rod2 rod3 rod4 rod5",
+        "把托脚放在各自的圆盘上方。",
+        "Place the followers above their cams."
+      ],
+      [
+        "rod6",
+        "最后装上带眼睛的头。",
+        "Finish with the head."
+      ]
+    ]
+  },
+  "keywords": "凸轮 海蛇 联动 玩具 cam sea monster automaton",
+  "scope": [
+    "滑杆穿孔省略，按圆盘最高点计算杆的位置。",
+    "Guide holes are omitted. Each rod follows the highest point on its disc."
+  ],
+  "poster": 0.21
+}

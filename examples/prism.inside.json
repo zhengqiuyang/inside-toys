@@ -1,0 +1,579 @@
+{
+  "version": 1,
+  "id": "prism",
+  "name": "棱镜分光台",
+  "intro": "把黑色挡片提起来。入射的一束白光从玻璃另一面散成了几种颜色。",
+  "motion": "slide",
+  "action": "拉开挡片",
+  "seconds": 2.24,
+  "stages": [
+    "遮住",
+    "过棱镜",
+    "展开"
+  ],
+  "span": 8.77,
+  "expandedSpan": 13.4181,
+  "view": [
+    0.11,
+    0.24,
+    1
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "光学台",
+      "note": "台上的凹槽把光源、玻璃和屏放在一条线上。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.58,
+        -0.44
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.12,
+            0
+          ],
+          "size": [
+            7.48,
+            0.38,
+            2.77
+          ],
+          "round": 0.13,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.28,
+            0
+          ],
+          "size": [
+            7.24,
+            0.22,
+            2.53
+          ],
+          "round": 0.11,
+          "color": "#47232a",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.14,
+            -0.63,
+            0
+          ],
+          "radius": 0.176,
+          "height": 2.7,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.11,
+            0.818,
+            0
+          ],
+          "size": [
+            1.13,
+            1.2,
+            1.53
+          ],
+          "round": 0.164,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.55,
+            0.818,
+            0
+          ],
+          "radius": 0.486,
+          "height": 0.32,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.367,
+            0.818,
+            0
+          ],
+          "radius": 0.299,
+          "height": 0.05,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            3.58,
+            -0.317,
+            0
+          ],
+          "size": [
+            0.134,
+            3.61,
+            2.42
+          ],
+          "round": 0.051,
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "玻璃三棱镜",
+      "note": "白光中不同波长的光，进入玻璃后偏转的角度稍有差别。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.85,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              -1.302,
+              -1.93
+            ],
+            [
+              1.302,
+              -1.93
+            ],
+            [
+              0,
+              1.865
+            ]
+          ],
+          "depth": 1.76,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.34
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.651,
+            -0.0325,
+            -0.9
+          ],
+          "radius": 0.051,
+          "height": 4.012135,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            161.063777
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.651,
+            -0.0325,
+            -0.9
+          ],
+          "radius": 0.051,
+          "height": 4.012135,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -161.063777
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.651,
+            -0.0325,
+            0.9
+          ],
+          "radius": 0.051,
+          "height": 4.012135,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            161.063777
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.651,
+            -0.0325,
+            0.9
+          ],
+          "radius": 0.051,
+          "height": 4.012135,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -161.063777
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.865,
+            0
+          ],
+          "radius": 0.051,
+          "height": 1.8,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slit",
+      "name": "挡片",
+      "note": "向上抽出挡片，光就能从小孔出来。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.87,
+        0.28,
+        1.39
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -2.28,
+            0.816,
+            0
+          ],
+          "size": [
+            0.09,
+            1.22,
+            1.12
+          ],
+          "round": 0.045,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.28,
+            1.56,
+            0
+          ],
+          "radius": 0.16,
+          "height": 1.22,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.24,
+          "move": [
+            0,
+            1.17,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            1.17,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beam",
+      "name": "白光",
+      "note": "狭窄的光束先照到左侧斜面。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.42
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.32,
+            0.81,
+            0
+          ],
+          "radius": 0.091,
+          "height": 1.9,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.035,
+            0.715,
+            0
+          ],
+          "radius": 0.091,
+          "height": 0.831986,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -103.201087
+          ]
+        }
+      ],
+      "pivot": [
+        -2.27,
+        0.81,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.02,
+            0.02,
+            0.02
+          ]
+        },
+        {
+          "t": 0.142,
+          "scale": [
+            0.02,
+            0.02,
+            0.02
+          ]
+        },
+        {
+          "t": 0.403
+        },
+        {
+          "t": 1
+        }
+      ]
+    },
+    {
+      "id": "fan",
+      "name": "光谱",
+      "note": "在这个方向上，红光偏得小，紫光偏得大。",
+      "evidence": "illustrative",
+      "explode": [
+        1,
+        -0.6,
+        1.97
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            0.344,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.099549,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -100.258552
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            0.211,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.157788,
+          "color": "#ff9e14",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -105.013232
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            0.078,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.236905,
+          "color": "#f9be16",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -109.565713
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            -0.055,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.335416,
+          "color": "#309778",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -113.875281
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            -0.188,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.45166,
+          "color": "#32add6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -117.916256
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            -0.321,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.583912,
+          "color": "#1477ad",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -121.676627
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.965,
+            -0.454,
+            0
+          ],
+          "radius": 0.051,
+          "height": 3.73047,
+          "color": "#8848ad",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -125.155593
+          ]
+        }
+      ],
+      "pivot": [
+        0.44,
+        0.62,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.02,
+            0.02,
+            0.02
+          ]
+        },
+        {
+          "t": 0.427,
+          "scale": [
+            0.02,
+            0.02,
+            0.02
+          ]
+        },
+        {
+          "t": 0.688
+        },
+        {
+          "t": 1
+        }
+      ]
+    }
+  ]
+}

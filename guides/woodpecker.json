@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Pecking slider",
+    "intro": "Watch the beak and brass sleeve. Each peck moves the bird down the pole.",
+    "action": "Peck",
+    "stages": [
+      "Top",
+      "Slide",
+      "Peck",
+      "Bottom",
+      "Reset"
+    ],
+    "parts": {
+      "bird": [
+        "Bird",
+        "The head dips towards the pole, the tail rises and the spring swings the bird back."
+      ],
+      "beak": [
+        "Beak",
+        "Seen from the side, the tip traces an arc that ends in a tap against the pole."
+      ],
+      "spring": [
+        "Spring",
+        "The spring supports the bird while allowing it to swing. Here an overall tilt stands in for bending."
+      ],
+      "sleeve": [
+        "Sleeve",
+        "The sleeve is slightly wider than the pole. A tilt brings opposite edges into contact and slows the slide."
+      ],
+      "pole": [
+        "Pole",
+        "The pole stays fixed. A red stop keeps the sliding sleeve from passing over the top."
+      ],
+      "base": [
+        "Stump",
+        "A socket rises between the growth rings. The sleeve returns to the top after each run."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "啄木鸟",
+      "Bird"
+    ],
+    "hint": [
+      "盯着鸟嘴和铜套。每次鸟嘴碰到立杆，铜套就往下挪一小段。",
+      "Watch the beak and brass sleeve. Each peck moves the bird down the pole."
+    ],
+    "paper": "#e6eddf"
+  },
+  "notes": {
+    "why": [
+      "鸟身摆动时，弹簧带着铜套改变倾角。铜套较直时容易下滑，歪过来时，两端孔沿抵住杆子，摩擦力增大。这样一松一紧，鸟就一段一段地往下走。",
+      "The spring changes the tilt of the sleeve. When straight it can slide. When tilted its edges press against the pole and friction increases. Alternating grip and slip carries the bird down in steps."
+    ],
+    "steps": [
+      [
+        "base pole",
+        "把立杆插到树桩底座里。",
+        "Seat the pole in the stump."
+      ],
+      [
+        "sleeve",
+        "把铜套套到立杆上，红帽留在上端。",
+        "Fit the sleeve beneath the top stop."
+      ],
+      [
+        "spring",
+        "横向接上六圈弹簧。",
+        "Attach the six-turn spring sideways."
+      ],
+      [
+        "bird beak",
+        "把鸟身接到簧端，鸟嘴朝着立杆。",
+        "Fit the bird with the beak facing the pole."
+      ]
+    ]
+  },
+  "keywords": "啄木鸟 铜套 摩擦 粘滑 woodpecker friction spring pole",
+  "scope": [
+    "分段下滑和鸟身摆动用关键帧示意，结束后自动回到顶端。",
+    "Stepped motion and pecking are keyframed. The sleeve automatically resets."
+  ],
+  "poster": 0.342
+}

@@ -1,0 +1,501 @@
+{
+  "version": 1,
+  "id": "periscope",
+  "name": "双镜潜望镜",
+  "intro": "左上方进来的黄点，怎么绕到右下方去了？把前盖拆了，再走一遍。",
+  "motion": "slide",
+  "action": "送一束光",
+  "seconds": 2.2,
+  "stages": [
+    "进光",
+    "向下",
+    "出光"
+  ],
+  "span": 8,
+  "expandedSpan": 12.24,
+  "view": [
+    0.27,
+    0.1,
+    1
+  ],
+  "parts": [
+    {
+      "id": "tube",
+      "name": "镜筒",
+      "note": "筒身撑住两块镜子，中间留了一条竖直通道。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.68
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            -0.89
+          ],
+          "size": [
+            1.96,
+            5.98,
+            0.27
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.89,
+            -1.04,
+            0
+          ],
+          "size": [
+            0.231,
+            3.95,
+            1.81
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.91,
+            0
+          ],
+          "size": [
+            1.94,
+            0.2,
+            1.83
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.45,
+            2.012,
+            -0.864
+          ],
+          "size": [
+            1.71,
+            1.99,
+            0.243
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.45,
+            2.92,
+            0
+          ],
+          "size": [
+            1.7,
+            0.194,
+            1.84
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.45,
+            1.123,
+            0
+          ],
+          "size": [
+            1.7,
+            0.19,
+            1.84
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "tube",
+          "at": [
+            -2.25,
+            2.01,
+            0
+          ],
+          "radius": 0.998,
+          "inner": 0.713,
+          "height": 0.333,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.89,
+            1.04,
+            0
+          ],
+          "size": [
+            0.231,
+            3.95,
+            1.81
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.91,
+            0
+          ],
+          "size": [
+            1.94,
+            0.2,
+            1.83
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.45,
+            -2.012,
+            -0.864
+          ],
+          "size": [
+            1.71,
+            1.99,
+            0.243
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.45,
+            -2.92,
+            0
+          ],
+          "size": [
+            1.7,
+            0.194,
+            1.84
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.45,
+            -1.123,
+            0
+          ],
+          "size": [
+            1.7,
+            0.19,
+            1.84
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "tube",
+          "at": [
+            2.25,
+            -2.01,
+            0
+          ],
+          "radius": 0.998,
+          "inner": 0.713,
+          "height": 0.333,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "name": "上反光镜",
+      "note": "镜面倾斜四十五度，把水平方向的光转向下方。",
+      "evidence": "illustrative",
+      "explode": [
+        1.42,
+        0.771,
+        1.18
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0.061,
+            2.071,
+            0
+          ],
+          "size": [
+            2.17,
+            0.17,
+            1.47
+          ],
+          "round": 0.04,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.0985,
+            2.071,
+            0.764
+          ],
+          "radius": 0.052,
+          "height": 2.103128,
+          "color": "#1477ad",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -136.676189
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "name": "下反光镜",
+      "note": "第二面镜子与上面平行，让向下的光再次转为水平。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.42,
+        -0.771,
+        1.18
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.061,
+            -2.071,
+            0
+          ],
+          "size": [
+            2.17,
+            0.17,
+            1.47
+          ],
+          "round": 0.04,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.0375,
+            -2.071,
+            0.764
+          ],
+          "radius": 0.052,
+          "height": 2.188635,
+          "color": "#1477ad",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -134.352095
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ray",
+      "name": "示踪点",
+      "note": "黄点经过两次反射。拉到最右端，出光方向又和起初相同。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        2.22
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.241,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.365,
+          "color": "#ff9e14",
+          "material": "plastic",
+          "opacity": 0.19
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            -3,
+            2.01,
+            0
+          ]
+        },
+        {
+          "t": 0.3,
+          "move": [
+            0,
+            2.01,
+            0
+          ]
+        },
+        {
+          "t": 0.7,
+          "move": [
+            0,
+            -2.01,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            3,
+            -2.01,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pane",
+      "name": "透明前盖",
+      "note": "黄线标出光路。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        3.18
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            0.891
+          ],
+          "size": [
+            1.92,
+            5.86,
+            0.068
+          ],
+          "round": 0.034,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.15
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.5,
+            2.01,
+            0
+          ],
+          "radius": 0.034,
+          "height": 3,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.034,
+          "height": 4.02,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.5,
+            -2.01,
+            0
+          ],
+          "radius": 0.034,
+          "height": 3,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ]
+    }
+  ]
+}

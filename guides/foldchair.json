@@ -1,0 +1,104 @@
+{
+  "english": {
+    "name": "Folding chair",
+    "action": "Fold",
+    "stages": [
+      "Open",
+      "Lift",
+      "Close",
+      "Fold",
+      "Packed"
+    ],
+    "intro": "Slide right to fold. Watch the crease down the seat.",
+    "parts": {
+      "left": [
+        "Left frame",
+        "The wooden bars support the seat and rest on the floor. The crossing changes but the bars stay the same length."
+      ],
+      "right": [
+        "Right frame",
+        "Lifting the seat closes the two frames and brings the feet closer."
+      ],
+      "pins": [
+        "Scissor pins",
+        "Pins pass through the bars at the front and rear. Both pins rise as the chair folds."
+      ],
+      "left-seat": [
+        "Left seat",
+        "The outer seam follows the seat rail. The central fold deepens as the chair closes."
+      ],
+      "right-seat": [
+        "Right seat",
+        "The panel folds at the centre without changing its span."
+      ],
+      "left-arm": [
+        "Left armrest",
+        "The back post and armrest rise with the edge of the seat."
+      ],
+      "right-arm": [
+        "Right armrest",
+        "The right arm follows the seat rail and stays level."
+      ],
+      "canvas": [
+        "Canvas back",
+        "The cloth slips over both posts. A narrowing panel represents slack fabric as the chair folds."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "折叠椅",
+      "Chair"
+    ],
+    "hint": [
+      "向右收起椅子，注意座布中间的折痕。",
+      "Slide right to fold. Watch the crease down the seat."
+    ],
+    "paper": "#ebe6d8",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "交叉支架转得越直，两个椅脚越靠近。横档一边向上走一边向内收，座布也从中间折起来。",
+      "As the crossed legs become more upright, the feet draw closer. The upper rails rise and move inward, folding the seat at its centre."
+    ],
+    "steps": [
+      [
+        "left",
+        "左架的两只脚套朝下。",
+        "Set the first pair of rubber feet down."
+      ],
+      [
+        "right",
+        "对齐两组长杆的中孔。",
+        "Align the holes at the centre."
+      ],
+      [
+        "pins",
+        "穿入前后两根短销。",
+        "Insert the front and rear pins."
+      ],
+      [
+        "left-seat",
+        "左边座布铺在横档上。",
+        "Fit the left seam along the rail."
+      ],
+      [
+        "right-seat",
+        "把两半座布接在中缝上。",
+        "Join the panels at their crease."
+      ],
+      [
+        "left-arm right-arm canvas",
+        "扶手朝上，靠背布接到两根后柱。",
+        "Fit the arms face up and attach the backrest to the posts."
+      ]
+    ]
+  },
+  "keywords": "导演椅 露营 帆布 家具 折叠 folding chair camping director scissor",
+  "scope": [
+    "交叉杆和两半座布保持原长，靠背布的褶皱与限位结构省略。",
+    "Legs and seat panels keep their length. Backrest folds and travel stops are omitted."
+  ],
+  "poster": 0.062
+}

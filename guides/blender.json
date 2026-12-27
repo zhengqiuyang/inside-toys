@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Blender",
+    "action": "Blend",
+    "stages": [
+      "Spin",
+      "Swirl",
+      "Vortex",
+      "Slow",
+      "Settle"
+    ],
+    "intro": "Watch the vortex from the side, then follow fruit in Cutaway.",
+    "parts": {
+      "blade": [
+        "Cross blade",
+        "One pair of tips angles up. The other runs lower, sweeping a second level."
+      ],
+      "base": [
+        "Motor base",
+        "A drive coupling on top of the base engages the blade shaft."
+      ],
+      "jar": [
+        "Jar",
+        "Four ribs interrupt the swirl. Rotate the jar to read the scale."
+      ],
+      "juice": [
+        "Liquid surface",
+        "Liquid rises near the wall and dips in the middle. Watch the centre as the speed changes."
+      ],
+      "fruit": [
+        "Fruit pieces",
+        "Two colours mark pieces travelling past the blades. They stay whole so you can follow them."
+      ],
+      "lid": [
+        "Lid and cap",
+        "The rim grips the jug and the small stopper fits the centre opening."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "搅拌机",
+      "Blender"
+    ],
+    "hint": [
+      "从侧面看旋涡，再切到剖面追踪果块。",
+      "Watch the vortex from the side, then follow fruit in Cutaway."
+    ],
+    "paper": "#e2eae2",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "刀片带动液体旋转。杯壁附近的液面比中心高，果块一边绕圈一边上下翻动，反复经过不同高度的刀刃。",
+      "The blades set the liquid spinning. Its level rises at the wall while pieces circulate past the upper and lower cutting edges."
+    ],
+    "steps": [
+      [
+        "base",
+        "把电机座放稳，旋钮朝前。",
+        "Set the base with the dial forward."
+      ],
+      [
+        "blade",
+        "十字刀头对准底座中间的齿盘。",
+        "Align the blades with the centre coupling."
+      ],
+      [
+        "jar",
+        "杯底套住刀轴，手柄留在右边。",
+        "Fit the jar around the shaft with its handle right."
+      ],
+      [
+        "juice",
+        "液面围着刀轴，中心留给旋涡。",
+        "Centre the liquid surface on the shaft."
+      ],
+      [
+        "fruit",
+        "把果块放在刀片上方。",
+        "Place the fruit above the blades."
+      ],
+      [
+        "lid",
+        "压好杯盖，中央嵌入小塞。",
+        "Press the lid and stopper into place."
+      ]
+    ]
+  },
+  "keywords": "果汁机 搅拌机 破壁机 刀片 旋涡 blender smoothie kitchen fruit",
+  "scope": [
+    "用旋转曲面示意液面，果块按预设路线运动，不模拟切碎效果。",
+    "An animated surface and fixed fruit paths illustrate flow without chopping the pieces."
+  ],
+  "poster": 0.39
+}

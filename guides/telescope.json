@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Brass refractor",
+    "action": "Extend",
+    "stages": [
+      "In",
+      "Extending",
+      "Middle",
+      "Adjust",
+      "Out"
+    ],
+    "intro": "Watch the viewing end. Which silver tube appears as the eyepiece moves out?",
+    "parts": {
+      "eye": [
+        "Eyepiece",
+        "The viewing opening is smaller than the objective. The eyepiece travels with the silver tube."
+      ],
+      "draw": [
+        "Drawtube",
+        "The marks are equally spaced. Follow one mark past the fixed rim to see how far the eyepiece has moved."
+      ],
+      "collar": [
+        "Guide collar",
+        "This collar stays on the barrel. Its bore centres the sliding tube on the optical axis."
+      ],
+      "tube": [
+        "Brass barrel",
+        "The barrel rests on the stand. Cut it away to inspect the gap between drawtube and objective."
+      ],
+      "objective": [
+        "Objective",
+        "The objective collects light from a distant object and forms an image inside the tube. Blue marks the glass."
+      ],
+      "shade": [
+        "Dew shield",
+        "The rim extends past the glass and shades it from some off-axis light."
+      ],
+      "mount": [
+        "Tilt mount",
+        "A band holds the barrel above a tilt joint. The angle stays fixed during this focus demonstration."
+      ],
+      "tripod": [
+        "Tripod",
+        "The feet define a triangle seen from above. The upper ends share one mounting plate."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "望远镜",
+      "Telescope"
+    ],
+    "hint": [
+      "把目镜慢慢抽出来，留意黄铜筒口的刻线。",
+      "Extend the eyepiece. Watch the marks emerge past the brass rim."
+    ],
+    "paper": "#eae6db"
+  },
+  "keywords": "古典 观星 目镜 物镜 套筒 望远镜 telescope stargaze refractor tripod optical",
+  "scope": [
+    "以套筒伸缩演示调焦，省略光路和镜片组细节。",
+    "The drawtube illustrates focusing without ray tracing or multi-element lenses."
+  ],
+  "notes": {
+    "why": [
+      "物镜先把远处的景物成像在筒内，目镜再把这个像放大给眼睛看。调焦时前端的物镜保持不动，抽拉后方套管，改变目镜与中间像的距离。",
+      "The objective forms an image inside the tube. The eyepiece magnifies that image. Moving the drawtube changes the distance between the eyepiece and the image while the objective stays fixed."
+    ],
+    "steps": [
+      [
+        "tripod mount",
+        "把三条支腿接到圆台上。",
+        "Fit the legs beneath the mount."
+      ],
+      [
+        "tube",
+        "把长筒穿过支架上的圆环。",
+        "Slide the barrel into the mounting ring."
+      ],
+      [
+        "objective shade",
+        "放好前镜片，套上遮光筒。",
+        "Seat the objective behind its shade."
+      ],
+      [
+        "collar draw",
+        "把银管穿过导向环。",
+        "Fit the silver tube through the guide."
+      ],
+      [
+        "eye",
+        "把带眼罩的目镜装在套管末端。",
+        "Fit the eyepiece at the end of the drawtube."
+      ]
+    ]
+  }
+}

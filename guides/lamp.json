@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Spring lamp",
+    "action": "Adjust",
+    "stages": [
+      "Low",
+      "Lift",
+      "Extend",
+      "Raise",
+      "High"
+    ],
+    "intro": "Lift the shade. When is the spring longest?",
+    "parts": {
+      "lower": [
+        "Lower arm",
+        "The elbow follows an arc at a fixed distance from the base pivot."
+      ],
+      "base": [
+        "Weighted foot",
+        "The base holds the lower pivot and anchors the spring on the left."
+      ],
+      "upper": [
+        "Upper arm",
+        "Lift the shade and compare the motion at the base and elbow."
+      ],
+      "spring": [
+        "Tension spring",
+        "The spring length changes with the arm angle. Its pull helps support the lower arm."
+      ],
+      "shade": [
+        "Enamel shade",
+        "The shade pivots at the tip. As the arm rises, the opening keeps facing down."
+      ],
+      "bulb": [
+        "Bulb and socket",
+        "The bulb sits behind the rolled rim, which screens a direct side view."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "台灯",
+      "Lamp"
+    ],
+    "hint": [
+      "抬起灯罩，看看弹簧什么时候最长。",
+      "Lift the shade. When is the spring longest?"
+    ],
+    "paper": "#f1e9d9",
+    "start": 0.502
+  },
+  "notes": {
+    "why": [
+      "灯罩的重量会让灯臂绕轴转动。拉簧从另一侧牵住摆臂，分担一部分力矩，调整高度时就更省力。",
+      "The weight of the shade turns the arm about the pivot. The spring pulls from the other side to offset part of that turning effect."
+    ],
+    "steps": [
+      [
+        "base",
+        "底盘放平，短耳朝左。",
+        "Seat the base with its spring tab to the left."
+      ],
+      [
+        "lower",
+        "把下臂的圆孔对准底轴。",
+        "Align the lower arm with the base pin."
+      ],
+      [
+        "upper",
+        "上臂接到下臂的另一端。",
+        "Pin the upper arm at the elbow."
+      ],
+      [
+        "spring",
+        "把弹簧两头挂在底座和下臂的小销上。",
+        "Hook the spring over the base and arm pins."
+      ],
+      [
+        "shade",
+        "灯罩颈部扣在上臂末端的销轴上。",
+        "Seat the shade neck on the end pin."
+      ],
+      [
+        "bulb",
+        "灯泡底端接到灯罩内的灯座。",
+        "Fit the bulb into the socket."
+      ]
+    ]
+  },
+  "keywords": "弹簧 灯具 阅读灯 平衡臂 摆臂 桌灯 lamp light hinge spring",
+  "scope": [
+    "两段摆臂由一条滑杆控制，仅示意拉簧作用，不计算静力平衡。",
+    "One control moves both arms. The spring illustrates tension without solving static equilibrium."
+  ],
+  "poster": 0.411
+}

@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Glass prism",
+    "intro": "Lift the shutter. A single white beam fans out into colours on the other side of the glass.",
+    "action": "Open slit",
+    "stages": [
+      "Block",
+      "Enter",
+      "Disperse"
+    ],
+    "parts": {
+      "base": [
+        "Stand",
+        "The base aligns the light source, glass and screen."
+      ],
+      "glass": [
+        "Prism",
+        "Light of different wavelengths bends by slightly different angles in the glass."
+      ],
+      "slit": [
+        "Shutter",
+        "Raising the shutter clears the aperture."
+      ],
+      "beam": [
+        "Beam",
+        "The narrow beam first meets the sloping left face."
+      ],
+      "fan": [
+        "Spectrum",
+        "Here the red beam bends least and violet most."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "棱镜分光台",
+      "Glass prism"
+    ],
+    "hint": [
+      "拉开挡片",
+      "Open slit"
+    ],
+    "paper": "#eae6f1"
+  },
+  "notes": {
+    "why": [
+      "玻璃对不同波长的光有不同的折射率。阳光里原本混在一起的各种颜色，穿过三棱镜后各走各的方向。",
+      "Glass has a different refractive index at each wavelength. The colours that make up white light leave the prism in different directions."
+    ],
+    "steps": [
+      [
+        "base",
+        "把光源安在左端，圆孔朝右。",
+        "Fit the source at the left, opening to the right."
+      ],
+      [
+        "glass",
+        "三角形的尖端朝上，放在台子中间。",
+        "Set the prism in the middle, apex up."
+      ],
+      [
+        "slit",
+        "在圆孔前插入黑色挡片。",
+        "Slot the dark shutter in front of the aperture."
+      ],
+      [
+        "beam",
+        "把白色光束对准左边的斜面。",
+        "Aim at the left face of the prism."
+      ],
+      [
+        "fan",
+        "把光谱的宽端对准屏幕。",
+        "Face the wide end of the spectrum towards the screen."
+      ]
+    ]
+  },
+  "keywords": "分光 彩虹 三棱镜 光谱 prism rainbow light spectrum",
+  "scope": [
+    "将连续光谱简化为七色，偏折角放大。",
+    "The continuous spectrum is drawn as seven rays with exaggerated separation."
+  ],
+  "poster": 0.96
+}

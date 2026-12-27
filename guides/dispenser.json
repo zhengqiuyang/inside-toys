@@ -1,0 +1,95 @@
+{
+  "english": {
+    "name": "Tape dispenser",
+    "action": "Tear off",
+    "stages": [
+      "Lift",
+      "Pull",
+      "Press",
+      "Tear",
+      "Reset"
+    ],
+    "intro": "Watch the tape pull out and fold over the teeth.",
+    "parts": {
+      "end": [
+        "Free end",
+        "On release the strip leaves the teeth. The roll resets before the next pull."
+      ],
+      "base": [
+        "Weighted base",
+        "The broad foot rests on the desk. A deep recess leaves room for the roll."
+      ],
+      "axle": [
+        "Core support",
+        "Short journals rest on both cheeks and a wide drum supports the cardboard core."
+      ],
+      "rim": [
+        "Tape roll",
+        "The orange mark turns with the roll. Pull farther and it travels through a larger angle."
+      ],
+      "blade": [
+        "Serrated edge",
+        "The teeth puncture the tape in several places. The openings join to form a tear."
+      ],
+      "tape": [
+        "Tape span",
+        "The gap gives fingers room to lift the tape. The free end touches the teeth as it folds down."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "胶带座",
+      "Tape"
+    ],
+    "hint": [
+      "看胶带越过齿口，再向下折断。",
+      "Watch the tape pull out and fold over the teeth."
+    ],
+    "paper": "#ede7df"
+  },
+  "notes": {
+    "why": [
+      "平着拉，胶带卷跟着转。把自由端压向齿口，同样的拉力集中到一排小尖上，胶带就容易撕开。",
+      "A level pull turns the roll. Bending the end over the teeth concentrates the pulling force at their tips so the strip tears more easily."
+    ],
+    "steps": [
+      [
+        "base",
+        "底座平放，窄端朝右。",
+        "Set the base down with its narrow end to the right."
+      ],
+      [
+        "axle",
+        "短轴两头放进侧板的槽里。",
+        "Rest the journals in the side slots."
+      ],
+      [
+        "rim",
+        "纸芯套上卷轴，胶面朝下。",
+        "Fit the core with the sticky side facing down."
+      ],
+      [
+        "blade",
+        "齿尖朝上，卡入前端。",
+        "Seat the teeth at the front, points up."
+      ],
+      [
+        "tape",
+        "从卷顶拉到锯齿上方。",
+        "Draw the top layer over the teeth."
+      ],
+      [
+        "end",
+        "把末端稍微往上挑。",
+        "Lift the end slightly above the teeth."
+      ]
+    ]
+  },
+  "keywords": "透明胶 胶纸 封箱胶 透明胶带 切胶台 stationery tape cutter roll",
+  "scope": [
+    "胶带伸出和分离按关键帧演示，忽略卷径变化。",
+    "The feed and tear are animated at a fixed roll radius."
+  ],
+  "poster": 0.34
+}

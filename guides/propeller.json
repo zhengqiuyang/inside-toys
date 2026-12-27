@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Ballast submarine",
+    "action": "Dive",
+    "stages": [
+      "Surface",
+      "Filling",
+      "Dive",
+      "Draining",
+      "Rise"
+    ],
+    "intro": "Cut away the hull and hold. The water in the tanks rises as the boat sinks.",
+    "parts": {
+      "hull": [
+        "Yellow hull",
+        "The hull surrounds the two tanks. Its outside dimensions stay the same during a dive."
+      ],
+      "tower": [
+        "Tower and scope",
+        "A bent tube rises above the cabin. Follow its red rim to see how far the boat moves."
+      ],
+      "core": [
+        "Inner platform",
+        "Both tanks share a floor. The narrow pipe marks the route in and out."
+      ],
+      "fore": [
+        "Forward tank",
+        "Blue shows the incoming water. The space above it represents air."
+      ],
+      "water-a": [
+        "Forward level",
+        "The blue column rises from the bottom before the hull starts descending."
+      ],
+      "aft": [
+        "Aft tank",
+        "Both tanks fill together. The boat stays level without a trim calculation."
+      ],
+      "water-b": [
+        "Aft level",
+        "Release to see the water level drop as the tank empties."
+      ],
+      "screw": [
+        "Propeller",
+        "The propeller turns about a horizontal shaft for forward thrust. The tank levels illustrate diving and surfacing."
+      ],
+      "reef": [
+        "Seabed",
+        "Use the seaweed to judge the gap between hull and seabed."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "潜水艇",
+      "Submarine"
+    ],
+    "hint": [
+      "按住下潜。松开后，看看压载舱里的蓝色水柱。",
+      "Hold to dive. Watch the water columns when you release."
+    ],
+    "paper": "#dcefee"
+  },
+  "keywords": "潜艇 压载 浮力 水下 观察 船舱 submarine buoyancy ballast tank propeller",
+  "poster": 0.219,
+  "scope": [
+    "舱内水量与艇体升降按预设曲线变化，未计算流体力和配平。",
+    "Tank level and depth are preset. Fluid dynamics and trim are omitted."
+  ],
+  "notes": {
+    "why": [
+      "压载舱进水，艇的总质量增加。水的浮力托不住它时，艇就下沉。让空气把水挤出去，质量变小，艇又能上浮。图里用蓝色水柱标出舱内的水量。",
+      "Flooding the tanks adds mass. When weight exceeds buoyancy the boat sinks. Air can push the water out, reducing the mass so the boat rises. Blue columns show the amount of water aboard."
+    ],
+    "steps": [
+      [
+        "reef core",
+        "把舱内平台摆到沙盘上方。",
+        "Place the inner platform over the seabed."
+      ],
+      [
+        "fore water-a aft water-b",
+        "让两只压载舱对齐底板上的管口。",
+        "Fit both tanks above the pipe openings."
+      ],
+      [
+        "hull tower",
+        "合拢黄壳，把观察镜安到顶部。",
+        "Seat the hull with its scope above."
+      ],
+      [
+        "screw",
+        "让尾桨套在最后方的横轴上。",
+        "Fit the propeller to the shaft at the stern."
+      ]
+    ]
+  }
+}

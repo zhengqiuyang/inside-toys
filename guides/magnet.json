@@ -1,0 +1,92 @@
+{
+  "english": {
+    "name": "Electromagnet",
+    "intro": "Close the red switch. Washers jump to the coil and fall back when the circuit opens.",
+    "action": "Power on",
+    "stages": [
+      "Off",
+      "Lift",
+      "Drop"
+    ],
+    "parts": {
+      "rack": [
+        "Stand",
+        "The hook puts the coil directly above the tray."
+      ],
+      "core": [
+        "Iron core",
+        "Current in the coil magnetises the iron core."
+      ],
+      "coil": [
+        "Coil",
+        "Current through successive turns adds to the field inside."
+      ],
+      "switch": [
+        "Switch",
+        "Press the red button to complete the circuit. Release to interrupt the current."
+      ],
+      "ring0": [
+        "Washer 1",
+        "The steel washer drops under gravity after power is cut."
+      ],
+      "ring1": [
+        "Washer 2",
+        "The steel washer drops under gravity after power is cut."
+      ],
+      "ring2": [
+        "Washer 3",
+        "The steel washer drops under gravity after power is cut."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "电磁吊盘",
+      "Electromagnet"
+    ],
+    "hint": [
+      "通电",
+      "Power on"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "电流一断，软铁心的磁性大幅减弱。磁力托不住垫圈，垫圈就掉下来。",
+      "When the current stops, the soft iron loses most of its magnetisation. Gravity pulls the washers down."
+    ],
+    "steps": [
+      [
+        "rack",
+        "立柱放左边，接上横梁。",
+        "Fit the post at the left and add the beam."
+      ],
+      [
+        "core",
+        "把铁心竖直装到横梁下。",
+        "Attach the core beneath the beam."
+      ],
+      [
+        "coil",
+        "把线圈套在铁心外面。",
+        "Fit the winding around the core."
+      ],
+      [
+        "switch",
+        "把红色按钮装在底座右端。",
+        "Seat the red button at the right."
+      ],
+      [
+        "ring0 ring1 ring2",
+        "把三片垫圈摆在白盘上。",
+        "Place the three washers on the dish."
+      ]
+    ]
+  },
+  "keywords": "电磁铁 磁力 线圈 electromagnet solenoid washer",
+  "scope": [
+    "没有画电源和引线，垫圈运动用关键帧表示。",
+    "Power source and wires are omitted. The washer paths are illustrative."
+  ],
+  "poster": 0.256
+}

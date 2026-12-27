@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "id": "magnet",
+  "name": "电磁吊盘",
+  "intro": "红色开关一合，铁垫圈跳上去。断电时它们会掉回盘里。",
+  "motion": "press",
+  "action": "通电",
+  "seconds": 1.75,
+  "stages": [
+    "断开",
+    "吸起",
+    "落下"
+  ],
+  "span": 8.64,
+  "expandedSpan": 13.2192,
+  "view": [
+    0.31,
+    0.19,
+    1
+  ],
+  "parts": [
+    {
+      "id": "rack",
+      "name": "支架",
+      "note": "横梁把线圈悬在小盘正上方。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.5,
+        -0.9,
+        -0.57
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.47,
+            0
+          ],
+          "size": [
+            6.49,
+            0.38,
+            2.87
+          ],
+          "round": 0.13,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.63,
+            0
+          ],
+          "size": [
+            6.25,
+            0.22,
+            2.63
+          ],
+          "round": 0.11,
+          "color": "#47232a",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.48,
+            0.07,
+            0
+          ],
+          "size": [
+            0.42,
+            4.94,
+            0.42
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.74,
+            2.55,
+            0
+          ],
+          "size": [
+            4.01,
+            0.42,
+            0.55
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.42,
+            2.05,
+            0
+          ],
+          "radius": 0.228,
+          "height": 0.7,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.42,
+            -2.18,
+            0
+          ],
+          "radius": 1.33,
+          "height": 0.21,
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "name": "铁心",
+      "note": "线圈通电后，铁心会被磁化。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.75,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0.42,
+            0.77,
+            0
+          ],
+          "radius": 0.594,
+          "height": 2.24,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.42,
+            1.78,
+            0
+          ],
+          "radius": 1.036,
+          "height": 0.15,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.42,
+            -0.121,
+            0
+          ],
+          "radius": 1.036,
+          "height": 0.15,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "coil",
+      "name": "线圈",
+      "note": "电流绕着铁心流过许多圈，磁场在里面叠加。",
+      "evidence": "illustrative",
+      "explode": [
+        1.93,
+        0.4,
+        0.18
+      ],
+      "shapes": [
+        {
+          "type": "spring",
+          "at": [
+            0.42,
+            0.8,
+            0
+          ],
+          "radius": 0.77,
+          "wire": 0.097,
+          "height": 1.62,
+          "turns": 8,
+          "color": "#c78029",
+          "material": "copper"
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "name": "开关",
+      "note": "按下红钮，电路接通。松手，线圈里就没有持续的电流了。",
+      "evidence": "illustrative",
+      "explode": [
+        1.35,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            2.52,
+            -2.02,
+            0
+          ],
+          "radius": 0.401,
+          "height": 0.48,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.52,
+            -1.8,
+            0
+          ],
+          "radius": 0.42,
+          "height": 0.12,
+          "color": "#df3229",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            0,
+            -0.317,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -0.317,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            0,
+            -0.317,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring0",
+      "name": "垫圈1",
+      "note": "薄钢垫圈受磁力吸引，断电后靠重力落下。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.45,
+        0.3,
+        1.87
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            -0.256,
+            -1.983,
+            0
+          ],
+          "radius": 0.33,
+          "inner": 0.159,
+          "height": 0.16,
+          "color": "#c5d0cd",
+          "material": "steel"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.14,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.29,
+          "move": [
+            0,
+            1.707,
+            0
+          ]
+        },
+        {
+          "t": 0.56,
+          "move": [
+            0,
+            1.707,
+            0
+          ]
+        },
+        {
+          "t": 0.75,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.81,
+          "move": [
+            0,
+            0.176,
+            0
+          ]
+        },
+        {
+          "t": 0.885,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring1",
+      "name": "垫圈2",
+      "note": "薄钢垫圈受磁力吸引，断电后靠重力落下。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0.3,
+        1.87
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            0.42,
+            -1.983,
+            0.265
+          ],
+          "radius": 0.33,
+          "inner": 0.159,
+          "height": 0.16,
+          "color": "#c5d0cd",
+          "material": "steel"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.171,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.307,
+          "move": [
+            0,
+            1.707,
+            0
+          ]
+        },
+        {
+          "t": 0.584,
+          "move": [
+            0,
+            1.707,
+            0
+          ]
+        },
+        {
+          "t": 0.769,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.829,
+          "move": [
+            0,
+            0.176,
+            0
+          ]
+        },
+        {
+          "t": 0.907,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring2",
+      "name": "垫圈3",
+      "note": "薄钢垫圈受磁力吸引，断电后靠重力落下。",
+      "evidence": "illustrative",
+      "explode": [
+        1.45,
+        0.3,
+        1.87
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            1.096,
+            -1.983,
+            0
+          ],
+          "radius": 0.33,
+          "inner": 0.159,
+          "height": 0.16,
+          "color": "#c5d0cd",
+          "material": "steel"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.202,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.324,
+          "move": [
+            0,
+            1.707,
+            0
+          ]
+        },
+        {
+          "t": 0.608,
+          "move": [
+            0,
+            1.707,
+            0
+          ]
+        },
+        {
+          "t": 0.788,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.848,
+          "move": [
+            0,
+            0.176,
+            0
+          ]
+        },
+        {
+          "t": 0.929,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

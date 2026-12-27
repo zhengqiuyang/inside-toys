@@ -2,9 +2,16 @@
 
 [在线试玩](https://zhengqiuyang.github.io/inside-toys/) · [怎么贡献](CONTRIBUTING.md) · [模型格式](skills/inside-explainer/references/format.md) · [English](#english)
 
-图鉴里有 **100 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
+图鉴里有 **150 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
 
 ## 已经可以玩
+
+### v0.10.0 · 按主题挑玩具
+
+想看凸轮怎么工作，试试[起伏小海怪](https://zhengqiuyang.github.io/inside-toys/#play-camtoy)。盯住一节看，木片只会上下动，整条海怪却像是在游泳。换到[显微镜](https://zhengqiuyang.github.io/inside-toys/#inspect-microscope)，转手轮，载物台会沿着齿条升降。
+
+- 搜索框旁边可以挑主题。选「动物」再点骰子，每次都会从这些动物里抽一只。
+- 装回零件时，如果拖动起点离终点太近，会去找同组中更容易看清的零件。
 
 ### v0.9.0 · 一百件玩具
 

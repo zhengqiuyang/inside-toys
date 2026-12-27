@@ -1,0 +1,1263 @@
+{
+  "version": 1,
+  "id": "dynamo",
+  "name": "手摇发电机",
+  "intro": "慢慢转一圈，数一数小灯泡周围的黄线伸出来几次。",
+  "motion": "turn",
+  "action": "摇一圈",
+  "seconds": 2.912,
+  "stages": [
+    "起点",
+    "闪亮",
+    "半圈",
+    "闪亮",
+    "一圈"
+  ],
+  "view": [
+    0.346,
+    0.219,
+    1
+  ],
+  "span": 8.139,
+  "expandedSpan": 13.55,
+  "parts": [
+    {
+      "id": "crank",
+      "name": "红柄曲拐",
+      "note": "红色握把离中心轴有一段距离。转动握把，整根轴跟着转。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.92,
+        0.715,
+        1.843
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.099,
+          "height": 3.139,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.287,
+            0.197,
+            0.181
+          ],
+          "round": 0.0905,
+          "at": [
+            -0.546,
+            0,
+            1.539
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.147,
+          "height": 0.823,
+          "at": [
+            -1.111,
+            0,
+            1.944
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ea3c24"
+        },
+        {
+          "type": "torus",
+          "radius": 0.144,
+          "wire": 0.026,
+          "at": [
+            -1.111,
+            0,
+            2.298
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.081,
+          "at": [
+            0,
+            0,
+            1.69
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.1139,
+            0.0194,
+            0.017
+          ],
+          "round": 0.007,
+          "at": [
+            0,
+            0,
+            1.733
+          ],
+          "rotate": [
+            0,
+            0,
+            31
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        -0.895,
+        0,
+        2.015
+      ],
+      "at": [
+        -1.234,
+        0.241,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "两极磁铁",
+      "note": "红蓝两半分别标出磁铁的两极。转过半圈，朝向线圈的磁极就换了。",
+      "evidence": "illustrative",
+      "explode": [
+        -2.047,
+        -1.048,
+        1.162
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.694,
+            0.954,
+            0.713
+          ],
+          "round": 0.096,
+          "at": [
+            0,
+            -0.529,
+            0
+          ],
+          "material": "plastic",
+          "color": "#174563"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.307,
+            0.061,
+            0.023
+          ],
+          "round": 0.011,
+          "at": [
+            0,
+            -0.702,
+            0.364
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.307,
+            0.061,
+            0.023
+          ],
+          "round": 0.011,
+          "at": [
+            0,
+            -0.549,
+            0.364
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.307,
+            0.061,
+            0.023
+          ],
+          "round": 0.011,
+          "at": [
+            0,
+            -0.396,
+            0.364
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.06,
+            0.162,
+            0.022
+          ],
+          "round": 0.011,
+          "at": [
+            0.131,
+            -0.625,
+            0.363
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.06,
+            0.162,
+            0.022
+          ],
+          "round": 0.011,
+          "at": [
+            -0.131,
+            -0.473,
+            0.363
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.694,
+            0.954,
+            0.713
+          ],
+          "round": 0.096,
+          "at": [
+            0,
+            0.529,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ea3c24"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.066,
+            0.364,
+            0.021
+          ],
+          "round": 0.01,
+          "at": [
+            -0.142,
+            0.56,
+            0.367
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.066,
+            0.364,
+            0.021
+          ],
+          "round": 0.01,
+          "at": [
+            0.142,
+            0.56,
+            0.367
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.065,
+            0.429,
+            0.023
+          ],
+          "round": 0.011,
+          "at": [
+            0,
+            0.56,
+            0.367
+          ],
+          "rotate": [
+            0,
+            0,
+            38
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.286,
+          "height": 0.914,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "torus",
+          "radius": 0.239,
+          "wire": 0.043,
+          "at": [
+            0,
+            0,
+            0.439
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        }
+      ],
+      "anchor": [
+        0.051,
+        0.716,
+        0.381
+      ],
+      "at": [
+        -1.234,
+        0.241,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coil",
+      "name": "固定线圈",
+      "note": "铜线绕在深色骨架上。磁铁在圈里转，骨架和接线柱留在底座上。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.397,
+        2.053,
+        -1.764
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "inner": 1.182,
+          "radius": 1.394,
+          "height": 0.208,
+          "at": [
+            -2.195,
+            0.241,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "tube",
+          "inner": 1.182,
+          "radius": 1.394,
+          "height": 0.208,
+          "at": [
+            -0.273,
+            0.241,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "spring",
+          "radius": 1.263,
+          "wire": 0.059,
+          "height": 1.824,
+          "turns": 14,
+          "at": [
+            -1.234,
+            0.241,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#c87839"
+        }
+      ],
+      "anchor": [
+        -0.265,
+        0.241,
+        0.414
+      ],
+      "shell": true
+    },
+    {
+      "id": "case",
+      "name": "护罩和轴承",
+      "note": "切到剖面，铜线圈隐去就能看清红蓝磁铁。前后两根立柱托着横轴。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.02,
+        -1.362,
+        -1.973
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.178,
+            1.571,
+            0.207
+          ],
+          "round": 0.089,
+          "at": [
+            -1.234,
+            -0.519,
+            -1.299
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.314,
+          "height": 0.317,
+          "at": [
+            -1.234,
+            0.241,
+            -1.287
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "torus",
+          "radius": 0.196,
+          "wire": 0.043,
+          "at": [
+            -1.234,
+            0.241,
+            -1.438
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.178,
+            1.571,
+            0.207
+          ],
+          "round": 0.089,
+          "at": [
+            -1.234,
+            -0.519,
+            1.299
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.314,
+          "height": 0.317,
+          "at": [
+            -1.234,
+            0.241,
+            1.287
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "torus",
+          "radius": 0.196,
+          "wire": 0.043,
+          "at": [
+            -1.234,
+            0.241,
+            1.438
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            2.437,
+            0.278,
+            2.96
+          ],
+          "round": 0.129,
+          "at": [
+            -1.234,
+            -1.231,
+            0
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        }
+      ],
+      "anchor": [
+        -1.234,
+        0.241,
+        1.369
+      ]
+    },
+    {
+      "id": "lamp",
+      "name": "小灯泡",
+      "note": "灯泡旁的短线标出感应电压较大的位置。手停下来，演示也停在这一帧。",
+      "evidence": "illustrative",
+      "explode": [
+        1.437,
+        1.92,
+        0.091
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.591,
+          "height": 1.059,
+          "at": [
+            2.106,
+            -0.824,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.429,
+          "height": 0.562,
+          "at": [
+            2.106,
+            -0.153,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "torus",
+          "radius": 0.451,
+          "wire": 0.044,
+          "at": [
+            2.106,
+            -0.322,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "torus",
+          "radius": 0.451,
+          "wire": 0.044,
+          "at": [
+            2.106,
+            -0.228,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "torus",
+          "radius": 0.451,
+          "wire": 0.044,
+          "at": [
+            2.106,
+            -0.134,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "torus",
+          "radius": 0.451,
+          "wire": 0.044,
+          "at": [
+            2.106,
+            -0.04,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            2.106,
+            0.713,
+            0
+          ],
+          "scale": [
+            0.818,
+            0.941,
+            0.818
+          ],
+          "material": "plastic",
+          "color": "#ffd557"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            1.842,
+            1.142,
+            0.648
+          ],
+          "rotate": [
+            0,
+            -15,
+            36
+          ],
+          "scale": [
+            0.161,
+            0.079,
+            0.047
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        }
+      ],
+      "anchor": [
+        2.106,
+        0.713,
+        0.68
+      ]
+    },
+    {
+      "id": "rays",
+      "name": "明暗标记",
+      "note": "理想匀速转动一周时，电压有两个方向相反的峰值，两次都用黄线标出。",
+      "evidence": "illustrative",
+      "explode": [
+        1.437,
+        1.92,
+        0.091
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            -1.298718,
+            -0.068063,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            93
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            -1.148273,
+            0.610548,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            62
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            -0.669807,
+            1.114746,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            31
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            0,
+            1.3005,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            0.669807,
+            1.114746,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -31
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            1.148273,
+            0.610548,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -62
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.066,
+          "height": 0.363,
+          "topRadius": 0.041,
+          "at": [
+            1.298718,
+            -0.068063,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -93
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        }
+      ],
+      "anchor": [
+        0,
+        1.168,
+        0.041
+      ],
+      "at": [
+        2.106,
+        0.713,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.017,
+            0.017,
+            1
+          ]
+        },
+        {
+          "t": 0.041667,
+          "scale": [
+            0.508743,
+            0.508743,
+            1
+          ]
+        },
+        {
+          "t": 0.083333,
+          "scale": [
+            0.707107,
+            0.707107,
+            1
+          ]
+        },
+        {
+          "t": 0.125,
+          "scale": [
+            0.840896,
+            0.840896,
+            1
+          ]
+        },
+        {
+          "t": 0.166667,
+          "scale": [
+            0.930605,
+            0.930605,
+            1
+          ]
+        },
+        {
+          "t": 0.208333,
+          "scale": [
+            0.982815,
+            0.982815,
+            1
+          ]
+        },
+        {
+          "t": 0.25,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.291667,
+          "scale": [
+            0.982815,
+            0.982815,
+            1
+          ]
+        },
+        {
+          "t": 0.333333,
+          "scale": [
+            0.930605,
+            0.930605,
+            1
+          ]
+        },
+        {
+          "t": 0.375,
+          "scale": [
+            0.840896,
+            0.840896,
+            1
+          ]
+        },
+        {
+          "t": 0.416667,
+          "scale": [
+            0.707107,
+            0.707107,
+            1
+          ]
+        },
+        {
+          "t": 0.458333,
+          "scale": [
+            0.508743,
+            0.508743,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.017,
+            0.017,
+            1
+          ]
+        },
+        {
+          "t": 0.541667,
+          "scale": [
+            0.508743,
+            0.508743,
+            1
+          ]
+        },
+        {
+          "t": 0.583333,
+          "scale": [
+            0.707107,
+            0.707107,
+            1
+          ]
+        },
+        {
+          "t": 0.625,
+          "scale": [
+            0.840896,
+            0.840896,
+            1
+          ]
+        },
+        {
+          "t": 0.666667,
+          "scale": [
+            0.930605,
+            0.930605,
+            1
+          ]
+        },
+        {
+          "t": 0.708333,
+          "scale": [
+            0.982815,
+            0.982815,
+            1
+          ]
+        },
+        {
+          "t": 0.75,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.791667,
+          "scale": [
+            0.982815,
+            0.982815,
+            1
+          ]
+        },
+        {
+          "t": 0.833333,
+          "scale": [
+            0.930605,
+            0.930605,
+            1
+          ]
+        },
+        {
+          "t": 0.875,
+          "scale": [
+            0.840896,
+            0.840896,
+            1
+          ]
+        },
+        {
+          "t": 0.916667,
+          "scale": [
+            0.707107,
+            0.707107,
+            1
+          ]
+        },
+        {
+          "t": 0.958333,
+          "scale": [
+            0.508743,
+            0.508743,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.017,
+            0.017,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "name": "底板和接线柱",
+      "note": "两根引线从线圈接到灯座。模型没有画出底板内部的回路。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.036,
+        -2.639,
+        0.414
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            6.974,
+            0.811,
+            3.349
+          ],
+          "round": 0.246,
+          "at": [
+            0,
+            -1.667,
+            0
+          ],
+          "material": "plastic",
+          "color": "#16766f"
+        },
+        {
+          "type": "box",
+          "size": [
+            6.744,
+            0.211,
+            3.231
+          ],
+          "round": 0.099,
+          "at": [
+            0,
+            -2.061,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.144,
+          "height": 0.421,
+          "at": [
+            0.719,
+            -1.134,
+            -0.691
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.167,
+          "height": 0.194,
+          "at": [
+            0.719,
+            -0.92,
+            -0.691
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.041,
+          "height": 1.019738,
+          "topRadius": 0.041,
+          "at": [
+            0.1955,
+            -0.798,
+            -0.691
+          ],
+          "rotate": [
+            0,
+            0,
+            -100.395305
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.041,
+          "height": 1.224565,
+          "topRadius": 0.041,
+          "at": [
+            1.32,
+            -1.049,
+            -0.42842
+          ],
+          "rotate": [
+            0,
+            0,
+            -101.016299
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.144,
+          "height": 0.421,
+          "at": [
+            0.719,
+            -1.134,
+            0.691
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.167,
+          "height": 0.194,
+          "at": [
+            0.719,
+            -0.92,
+            0.691
+          ],
+          "material": "plastic",
+          "color": "#df4436"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.041,
+          "height": 1.019738,
+          "topRadius": 0.041,
+          "at": [
+            0.1955,
+            -0.798,
+            0.691
+          ],
+          "rotate": [
+            0,
+            0,
+            -100.395305
+          ],
+          "material": "plastic",
+          "color": "#df4436"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.041,
+          "height": 1.224565,
+          "topRadius": 0.041,
+          "at": [
+            1.32,
+            -1.049,
+            0.42842
+          ],
+          "rotate": [
+            0,
+            0,
+            -101.016299
+          ],
+          "material": "plastic",
+          "color": "#df4436"
+        }
+      ],
+      "anchor": [
+        0.826,
+        -1.568,
+        1.388
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "拆开看 · 原创模型与简化说明",
+      "url": "https://github.com/zhengqiuyang/inside-toys/blob/main/SOURCES.md"
+    }
+  ]
+}

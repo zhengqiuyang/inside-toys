@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Ratchet wrench",
+    "action": "Ratchet",
+    "stages": [
+      "Start",
+      "Quarter",
+      "Half",
+      "Three quarters",
+      "Full turn"
+    ],
+    "intro": "Watch the red dot on the square drive. Does it come back on the return stroke?",
+    "parts": {
+      "driver": [
+        "Square drive",
+        "The red mark stays where it was while the handle lifts back."
+      ],
+      "wheel": [
+        "Ratchet wheel",
+        "Each tooth has a ramp and a steep face. This model uses eight large teeth for clarity."
+      ],
+      "pawl": [
+        "Sliding pawl",
+        "The tip pushes a steep face on the drive stroke and climbs a ramp on return. It clears two teeth each time."
+      ],
+      "spring": [
+        "Pawl spring",
+        "The spring shortens at the crest and pushes the pawl back into the next gap."
+      ],
+      "handle": [
+        "Steel handle",
+        "Far from the pivot, the grip moves through a much longer arc than the pawl."
+      ],
+      "body": [
+        "Head and guide",
+        "The round seat holds the wheel. A straight channel guides the pawl. Use cutaway to see its spring."
+      ],
+      "cover": [
+        "Bezel",
+        "Use cutaway to see where the pawl meets the teeth behind the cover."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "棘轮扳手",
+      "Ratchet"
+    ],
+    "hint": [
+      "看金色棘爪滑过齿背，再顶住下一个齿面。",
+      "Watch the pawl ride over a ramp and catch the next face."
+    ],
+    "paper": "#ebe8df"
+  },
+  "keywords": "棘轮 套筒 扭力 扳手 止逆 棘爪 ratchet tool wrench socket pawl",
+  "poster": 0.039,
+  "scope": [
+    "采用八齿和滑动棘爪示意，假设回程中输出轴保持不动。",
+    "Eight teeth and a sliding pawl illustrate the action. The output stays fixed on return."
+  ],
+  "notes": {
+    "why": [
+      "往下扳，棘爪顶住齿轮的直面，方榫跟着转。往回抬，斜面把棘爪推开，弹簧再把它压回齿缝。这样，手柄来回摆，方榫只朝一个方向转。",
+      "On the drive stroke the pawl catches the steep tooth face. On return it rides up the ramp and the spring pushes it back. The handle swings both ways while the square drive turns one way."
+    ],
+    "steps": [
+      [
+        "body handle",
+        "把钢柄接到圆座旁边的直槽。",
+        "Fit the handle to the guide beside the head."
+      ],
+      [
+        "wheel driver",
+        "把方榫装进棘轮中央。",
+        "Fit the square drive through the wheel."
+      ],
+      [
+        "pawl",
+        "把金色棘爪的尖端对着轮齿。",
+        "Aim the gold pawl tip at the teeth."
+      ],
+      [
+        "spring",
+        "把短弹簧放到棘爪后面。",
+        "Seat the short spring behind the pawl."
+      ],
+      [
+        "cover",
+        "扣上护盖，让方榫露在外面。",
+        "Close the cover around the square drive."
+      ]
+    ]
+  }
+}

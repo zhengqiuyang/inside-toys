@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Float gauge",
+    "intro": "The red float rises on the left while a small pointer descends on the right.",
+    "action": "Raise level",
+    "stages": [
+      "Low",
+      "Middle",
+      "High"
+    ],
+    "parts": {
+      "tank": [
+        "Reservoir",
+        "The clear wall shows how far the float sits in the water."
+      ],
+      "water": [
+        "Level",
+        "The slider sets the height of the water column."
+      ],
+      "dial": [
+        "Indicator",
+        "The scale stays fixed as the pointer turns about its centre."
+      ],
+      "arm": [
+        "Arm",
+        "The long arm and short pointer swing together through the same angle."
+      ],
+      "float": [
+        "Float",
+        "The hollow float lifts the arm as the level rises."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "浮球水位尺",
+      "Float gauge"
+    ],
+    "hint": [
+      "升水位",
+      "Raise level"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "浮球跟着水面升降，带动长杆绕轴摆动。轴的另一边只要接一根短指针，就能在小表盘上读出水位。",
+      "A rising float turns the long arm. A short pointer on the other side translates the same angular change to a small dial."
+    ],
+    "steps": [
+      [
+        "tank",
+        "箱底放平，立好后侧的标尺。",
+        "Level the tank and fit the rear scale."
+      ],
+      [
+        "water",
+        "让水面从第一道刻线起步。",
+        "Start the water near the lower mark."
+      ],
+      [
+        "dial",
+        "标盘固定在水箱右边。",
+        "Secure the indicator on the right."
+      ],
+      [
+        "arm",
+        "把连杆套到轴上，短针朝右。",
+        "Fit the lever with the pointer to the right."
+      ],
+      [
+        "float",
+        "把空心红球扣在长臂末端。",
+        "Clip the red float to the tip of the arm."
+      ]
+    ]
+  },
+  "keywords": "浮球 液位计 水箱 杠杆 level float gauge arm",
+  "scope": [
+    "浮球保持固定浸入深度，刻度为示意。",
+    "The float has a fixed draft. The dial is illustrative."
+  ],
+  "poster": 0.63
+}

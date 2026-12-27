@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Film projector",
+    "action": "Advance",
+    "stages": [
+      "Feed",
+      "Gate",
+      "Mask",
+      "Reel",
+      "Feed"
+    ],
+    "intro": "Compare the red dots as the reels turn.",
+    "parts": {
+      "supply": [
+        "Supply reel",
+        "The fuller reel on the left feeds film with each turn."
+      ],
+      "case": [
+        "Lamp housing",
+        "The lamp points at the film gate. The side vents let heat escape on a real projector."
+      ],
+      "optic": [
+        "Lens and gate",
+        "The gate exposes one frame. The lens projects an enlarged image."
+      ],
+      "takeup": [
+        "Take-up reel",
+        "With half the winding radius, this reel turns twice as far to collect the same length."
+      ],
+      "film": [
+        "Film and rollers",
+        "Trace the black strip around the rollers, past the gate and back up."
+      ],
+      "shutter": [
+        "Shutter",
+        "Each blade briefly blocks the beam. A projector advances the film during a dark interval."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "放映机",
+      "Projector"
+    ],
+    "hint": [
+      "盯住两盘的红点，看看哪边绕得快。",
+      "Compare the red dots as the reels turn."
+    ],
+    "paper": "#f1e9db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "卷得越厚，送出同样长的胶片时转过的角度越小。遮光片负责在换格时短暂挡住光束。",
+      "A larger reel feeds the same length with less rotation. A shutter blocks the beam during frame changes."
+    ],
+    "steps": [
+      [
+        "case",
+        "让镜筒开口朝左，放稳机身。",
+        "Place the body with the lens opening to the left."
+      ],
+      [
+        "optic",
+        "镜筒、片门和灯泡排成一条直线。",
+        "Line up the lens, gate and lamp."
+      ],
+      [
+        "supply",
+        "厚卷挂在左边的轴上。",
+        "Mount the fuller reel on the left."
+      ],
+      [
+        "takeup",
+        "把空一些的收片盘挂在右轴。",
+        "Fit the thinner reel on the right."
+      ],
+      [
+        "film",
+        "按导轮的位置绕好胶片。",
+        "Run the film over both rollers."
+      ],
+      [
+        "shutter",
+        "遮光片装在灯和片门之间。",
+        "Seat the shutter between the lamp and gate."
+      ]
+    ]
+  },
+  "keywords": "胶片 电影 影院 放映机 光学 film movie projector reel",
+  "scope": [
+    "卷径固定，绕片路线为示意，不模拟间歇抓片和光学投影。",
+    "Fixed radii and schematic film path. Intermittent advance and optical projection are omitted."
+  ],
+  "poster": 0.167
+}

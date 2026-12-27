@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Monkey on a bar",
+    "intro": "The monkey swings back, tucks and flips over the bar. Its feet keep moving after the turn.",
+    "action": "Flip",
+    "stages": [
+      "Hang",
+      "Swing",
+      "Flip",
+      "Return",
+      "Rest"
+    ],
+    "parts": {
+      "body": [
+        "Body",
+        "The torso and arms move together. The head passes close to the bar at the top of the flip."
+      ],
+      "feet": [
+        "Legs",
+        "The hips add a second rotation. The feet tuck in front of the body at the top."
+      ],
+      "tail": [
+        "Tail",
+        "The tail turns with the body. As the monkey flips, look for the curl behind the red shirt."
+      ],
+      "axle": [
+        "Bar and crank",
+        "The handle is offset from the bar. A turn of the crank rotates both grips with the bar."
+      ],
+      "frame": [
+        "Frame",
+        "Tall posts leave room for the feet and tail to pass under the bar."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "单杠猴",
+      "Flip monkey"
+    ],
+    "hint": [
+      "小猴先往后荡一下，再抬腿翻过单杠。看它落下来时，脚尖还会晃几下。",
+      "The monkey swings back, tucks and flips over the bar. Its feet keep moving after the turn."
+    ],
+    "paper": "#eee6d5"
+  },
+  "notes": {
+    "why": [
+      "两只手固定在横杠上，身体跟着杠转。髋部还有一道轴，能让双腿弯到身前。把脚收近横杠，转动惯量就会减小，翻身也更容易。",
+      "The hands turn with the bar. A second axle at the hips lets the legs tuck forwards. Drawing the feet towards the bar reduces the moment of inertia and makes a flip easier."
+    ],
+    "steps": [
+      [
+        "frame",
+        "把双立柱立在星星底座两端。",
+        "Set the two posts at the ends of the star base."
+      ],
+      [
+        "axle",
+        "穿过横杠，转把放在柱子外面。",
+        "Slide the bar through with the crank outside."
+      ],
+      [
+        "feet tail",
+        "把双腿装到髋轴上，卷尾朝后。",
+        "Seat the legs on the hip axle with the tail behind."
+      ],
+      [
+        "body",
+        "合上红衣，把两只手扣到横杠上。",
+        "Fit the red shirt and clasp the bar with both hands."
+      ]
+    ]
+  },
+  "keywords": "单杠 猴子 翻跟头 转动惯量 monkey gym flip bar",
+  "scope": [
+    "翻身与收腿按预设角度演示，省去驱动髋轴的机构。",
+    "The flip and tuck are scripted. The drive for the hip joint is omitted."
+  ],
+  "poster": 0.228
+}

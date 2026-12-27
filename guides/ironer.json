@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Steam iron",
+    "action": "Steam",
+    "stages": [
+      "Rest",
+      "Pump",
+      "Steam",
+      "Fade",
+      "Reset"
+    ],
+    "intro": "Press the orange button and check the outlets underneath.",
+    "parts": {
+      "button": [
+        "Steam button",
+        "The orange button moves a plunger down the silver sleeve."
+      ],
+      "sole": [
+        "Soleplate",
+        "The pointed nose reaches around collars and buttons. Look underneath for the steam holes."
+      ],
+      "chamber": [
+        "Steam chamber",
+        "Water vaporises in the hot chamber above the plate. Steam exits through holes along both sides."
+      ],
+      "tank": [
+        "Reservoir",
+        "Check the water through the blue window. The pump meters a small dose to the plate."
+      ],
+      "handle": [
+        "Handle",
+        "The tank sits between the handle and the plate. The cord exits at the heel."
+      ],
+      "steam": [
+        "Steam mist",
+        "White mist represents condensed droplets. Water vapour itself is invisible."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "熨斗",
+      "Iron"
+    ],
+    "hint": [
+      "按一下橙色小键，从下方看看哪几排孔出汽。",
+      "Press the orange button and check the outlets underneath."
+    ],
+    "paper": "#e5e9ef",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "喷汽键推动小泵，把少量水送进热的汽化室。水变成蒸汽后沿底板的通道分散，从许多小孔喷出。",
+      "The button pumps a little water into a hot chamber. Steam spreads through channels behind the plate and leaves through many small holes."
+    ],
+    "steps": [
+      [
+        "sole",
+        "把底板平放，尖端朝左。",
+        "Place the soleplate with the point left."
+      ],
+      [
+        "chamber",
+        "汽化室的两排出口对准底板。",
+        "Line up both outlet rows with the plate."
+      ],
+      [
+        "tank",
+        "水箱放在汽化室上方。",
+        "Seat the tank above the chamber."
+      ],
+      [
+        "handle",
+        "握柄对准尾座，把开口留给喷汽键。",
+        "Fit the handle to the heel with room for the steam button."
+      ],
+      [
+        "button",
+        "喷汽键下的小杆伸进套筒。",
+        "Guide the plunger into the sleeve."
+      ],
+      [
+        "steam",
+        "让白雾对准底板侧边的孔。",
+        "Align the mist with the side holes."
+      ]
+    ]
+  },
+  "keywords": "熨斗 衣服 蒸汽 熨烫 水箱 熨衣 ironer iron steam laundry",
+  "scope": [
+    "仅演示按泵和出汽的关系，不模拟加热或实际温度。",
+    "Only pumping and steam release are shown. Heat and temperature are not modelled."
+  ],
+  "poster": 0.516
+}

@@ -187,6 +187,61 @@ These original illustrations use authored motion and group parts for clarity. As
 | [吸尘器](examples/vacuum.inside.json) | 只展示地刷和一截吸尘管，省略风机和滤尘系统，碎屑路线为动画示意。 | Only the nozzle and part of the wand are shown. The fan and filters are omitted and the crumb path is animated. |
 | [雨棍](examples/rainstick.inside.json) | 透明管里分五组演示下落路径，略去颗粒之间的碰撞。 | Five groups follow set paths. Grain-to-grain collisions are omitted. |
 
+### v0.10 · 原创模型和示意范围 · Model notes
+
+| 模型 · Model | 画法与省略 | Scope |
+| --- | --- | --- |
+| [千斤顶](examples/scissorjack.inside.json) | 双向螺纹用环纹标记，按等长连杆的位置演示升降，未模拟载荷。 | Rings indicate the opposed threads. Equal link lengths set the lift without a load simulation. |
+| [纸青蛙](examples/frog.inside.json) | 这是折纸弹跳原理的玩具模型。面部和脚趾经过夸张处理，纸折压缩与跳跃按预设轨迹演示。 | A toy interpretation of a paper jumper. The face and feet are stylized, and fold compression and flight are animated. |
+| [胶带座](examples/dispenser.inside.json) | 胶带伸出和分离按关键帧演示，忽略卷径变化。 | The feed and tear are animated at a fixed roll radius. |
+| [瓶中浮沉子](examples/diver.inside.json) | 压盖代替软瓶壁，气泡只画高度变化。 | A sliding cap replaces a flexible wall. Only the height of the air pocket changes. |
+| [棘轮扳手](examples/ratchet.inside.json) | 采用八齿和滑动棘爪示意，假设回程中输出轴保持不动。 | Eight teeth and a sliding pawl illustrate the action. The output stays fixed on return. |
+| [喷水象](examples/elephant.inside.json) | 水滴轨迹已编排，阀膜开合与管道内的流动省略。 | Droplets follow set paths. Valve flex and flow inside the tubes are omitted. |
+| [修正带](examples/corrector.inside.json) | 用移动的纸面示意相对运动，卷径保持不变，省略打滑调节。 | The paper moves to show relative motion. Reel radii are fixed and the slip clutch is omitted. |
+| [电磁吊盘](examples/magnet.inside.json) | 没有画电源和引线，垫圈运动用关键帧表示。 | Power source and wires are omitted. The washer paths are illustrative. |
+| [显微镜](examples/microscope.inside.json) | 齿轮带动载物台升降，未模拟成像和镜片折射。 | The pinion drives stage height. Image formation and refraction are omitted. |
+| [小恐龙](examples/dino.inside.json) | 玩具通过尾杆驱动上颚，省略了弹簧上端的小滑动。 | The toy’s tail drives the upper jaw. A small sliding contact at the spring is omitted. |
+| [圆规](examples/compass.inside.json) | 固定两脚间距，轨迹由两段半圆依次显出，省略调距操作。 | The span is fixed and two semicircles reveal the path in sequence. |
+| [沙摆](examples/sandtrace.inside.json) | 用固定椭圆表示近似轨迹，微调绳长使摆尖贴住沙面。 | A fixed ellipse approximates the path. The cord length adjusts to keep the point down. |
+| [望远镜](examples/telescope.inside.json) | 以套筒伸缩演示调焦，省略光路和镜片组细节。 | The drawtube illustrates focusing without ray tracing or multi-element lenses. |
+| [水母](examples/jellyfish.inside.json) | 触手数量和管道经过简化，蓝点示意排水，浮沉幅度采用预设值。 | Canals and tentacle count are simplified. The blue dots mark water flow and vertical travel is scripted. |
+| [放映机](examples/projector.inside.json) | 卷径固定，绕片路线为示意，不模拟间歇抓片和光学投影。 | Fixed radii and schematic film path. Intermittent advance and optical projection are omitted. |
+| [双镜潜望镜](examples/periscope.inside.json) | 用放慢的光点标出一条中心光线，不模拟完整成像。 | One slow marker represents the central ray. Image formation is omitted. |
+| [台虎钳](examples/vise.inside.json) | 丝杠按固定导程移动，螺母内牙、夹紧变形和底座转动省略。 | The screw follows a constant lead. Internal threads, clamping deformation and base rotation are omitted. |
+| [海豹](examples/seal.inside.json) | 玩具用伸缩杆顶球，接球时刻与球的旋转经过编排。 | A sliding rod lifts the head. The catch and ball spin are scripted. |
+| [琴键](examples/piano.inside.json) | 单键击弦动作示意，部分传动件省略，未模拟弦振动和音高。 | One action with simplified linkages. String vibration and pitch are not modelled. |
+| [棱镜分光台](examples/prism.inside.json) | 将连续光谱简化为七色，偏折角放大。 | The continuous spectrum is drawn as seven rays with exaggerated separation. |
+| [风电机组](examples/windturbine.inside.json) | 单级齿轮示意增速，叶片为薄板，未模拟气流和发电。 | Flat blades and one gear pair show the speed increase. Airflow and electricity are omitted. |
+| [孔雀](examples/peacock.inside.json) | 用扇骨表现孔雀开屏，省略羽片驱动和真实羽毛的结构色。 | Pivoting vanes stand in for plumage. Actuation and structural colour are omitted. |
+| [铅笔](examples/pencil.inside.json) | 放大行程及夹爪张合，每轮结束将铅芯复位。 | Travel and jaw motion are enlarged. The lead resets at the end. |
+| [小风洞](examples/airfoil.inside.json) | 表针没有量纲，示意小角度趋势，不做气流计算。 | The uncalibrated dial illustrates a trend at small angles. No flow simulation is used. |
+| [发电机](examples/dynamo.inside.json) | 黄线按理想匀速旋转的电压峰值显示，未模拟灯丝和电路。 | Rays indicate voltage peaks for ideal steady rotation. Filament and circuit dynamics are omitted. |
+| [小乌龟](examples/turtle.inside.json) | 玩具用预设的错时滑块，省略内部驱动。真龟缩头时的颈椎形变没有模拟。 | The toy uses timed sliders. Their drive and the anatomy of a real neck are omitted. |
+| [算盘](examples/abacus.inside.json) | 采用一上四下的七档布局，仅中间一档按固定顺序拨动。 | Seven rods with one upper and four lower beads. Only the middle rod moves in this sequence. |
+| [动滑轮](examples/pulley.inside.json) | 按绳长约束演示行程，轮槽内的绕绳省略。 | Travel follows fixed rope length. Cord bends inside grooves are hidden. |
+| [等臂天平](examples/balance.inside.json) | 预设倾角演示不平衡，吊盘保持水平，未提供称量读数。 | A preset angle shows imbalance with level pans and no calibrated reading. |
+| [螃蟹](examples/crab.inside.json) | 步足分成左右两组示意横移，省略各个关节的细小动作。 | The legs move in two groups. Individual joint motions are simplified. |
+| [活页夹](examples/holebinder.inside.json) | 底板的翻转直接按开合角度示意，省略弹片形变和穿纸过程。 | The plates follow the opening angle. Spring flex and paper threading are omitted. |
+| [波动演示架](examples/wave.inside.json) | 按正弦波安排相位，忽略端部反射。 | Preset sine motion omits reflection at the ends. |
+| [船锚绞盘](examples/winch.inside.json) | 链环沿预设切线和圆弧移动，省略舱内堆叠及锚的摆动。 | Links follow tangents and a semicircle. The locker pile and anchor swing are omitted. |
+| [蝴蝶](examples/butterfly.inside.json) | 刚性翼片按转轴摆动，真实蝴蝶翅面的弯曲和飞行气流省略。 | Rigid toy wings pivot on hinges. Real wing flex and airflow are omitted. |
+| [搅拌机](examples/blender.inside.json) | 用旋转曲面示意液面，果块按预设路线运动，不模拟切碎效果。 | An animated surface and fixed fruit paths illustrate flow without chopping the pieces. |
+| [虹吸管](examples/siphon.inside.json) | 演示一次放水，末端手动停住，不计算瞬时流量。 | The slider stops a demonstration flow. It does not model flow rate. |
+| [三辊闸机](examples/turnstile.inside.json) | 按斜轴与三处定位缺口演示换杆，未模拟控制电路。 | The inclined rotor and three notches show indexing. Controls are omitted. |
+| [蜗牛](examples/snail.inside.json) | 套管只示意长度变化，实际的内翻结构和腹足运动没有模拟。 | Sliding tubes show the change in length. The actual inversion and crawling motion are omitted. |
+| [折叠椅](examples/foldchair.inside.json) | 交叉杆和两半座布保持原长，靠背布的褶皱与限位结构省略。 | Legs and seat panels keep their length. Backrest folds and travel stops are omitted. |
+| [硬币分选盒](examples/bottlebank.inside.json) | 只画一种直径，落下后自动回到起点。 | One coin size follows a preset path and resets after the drop. |
+| [潜水艇](examples/propeller.inside.json) | 舱内水量与艇体升降按预设曲线变化，未计算流体力和配平。 | Tank level and depth are preset. Fluid dynamics and trim are omitted. |
+| [啄木鸟](examples/woodpecker.inside.json) | 分段下滑和鸟身摆动用关键帧示意，结束后自动回到顶端。 | Stepped motion and pecking are keyframed. The sleeve automatically resets. |
+| [台灯](examples/lamp.inside.json) | 两段摆臂由一条滑杆控制，仅示意拉簧作用，不计算静力平衡。 | One control moves both arms. The spring illustrates tension without solving static equilibrium. |
+| [起伏小海怪](examples/camtoy.inside.json) | 滑杆穿孔省略，按圆盘最高点计算杆的位置。 | Guide holes are omitted. Each rod follows the highest point on its disc. |
+| [搅拌车](examples/cement.inside.json) | 用双螺旋轮廓示意叶片，省略混合料与液压系统。 | Twin spirals indicate the flights. Mix and hydraulics are omitted. |
+| [单杠猴](examples/monkey.inside.json) | 翻身与收腿按预设角度演示，省去驱动髋轴的机构。 | The flip and tuck are scripted. The drive for the hip joint is omitted. |
+| [熨斗](examples/ironer.inside.json) | 仅演示按泵和出汽的关系，不模拟加热或实际温度。 | Only pumping and steam release are shown. Heat and temperature are not modelled. |
+| [拱桥合龙](examples/arch.inside.json) | 简化为十一块拱石，不作承重计算。 | Eleven blocks illustrate the arch without a load calculation. |
+| [螺旋提水器](examples/screw.inside.json) | 水团和叶片都简化绘制，水量不作计算。 | Simplified flights and water pockets illustrate travel without modelling flow rate. |
+| [浮球水位尺](examples/buoy.inside.json) | 浮球保持固定浸入深度，刻度为示意。 | The float has a fixed draft. The dial is illustrative. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

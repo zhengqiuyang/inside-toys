@@ -1,0 +1,575 @@
+{
+  "version": 1,
+  "id": "siphon",
+  "name": "虹吸管",
+  "intro": "水先沿管子向上走，越过最高点后才落到右杯里。",
+  "motion": "slide",
+  "action": "放水",
+  "seconds": 3.06,
+  "stages": [
+    "灌满",
+    "流动",
+    "停住"
+  ],
+  "span": 9.55,
+  "expandedSpan": 14.6115,
+  "view": [
+    0.228,
+    0.235,
+    1
+  ],
+  "parts": [
+    {
+      "id": "stand",
+      "name": "高低台",
+      "note": "两个杯子大小一样，右边放得低一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.63,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.886,
+            0
+          ],
+          "size": [
+            7.37,
+            0.38,
+            3.11
+          ],
+          "round": 0.13,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -3.046,
+            0
+          ],
+          "size": [
+            7.13,
+            0.22,
+            2.87
+          ],
+          "round": 0.11,
+          "color": "#47232a",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.95,
+            -1.595,
+            0
+          ],
+          "size": [
+            3.12,
+            2.32,
+            2.97
+          ],
+          "round": 0.118,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.95,
+            -0.76,
+            1.492
+          ],
+          "size": [
+            1.926,
+            0.068,
+            0.069
+          ],
+          "round": 0.034,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.95,
+            -1.197,
+            1.492
+          ],
+          "size": [
+            1.926,
+            0.068,
+            0.069
+          ],
+          "round": 0.034,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.95,
+            -1.634,
+            1.492
+          ],
+          "size": [
+            1.926,
+            0.068,
+            0.069
+          ],
+          "round": 0.034,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.95,
+            -2.071,
+            1.492
+          ],
+          "size": [
+            1.926,
+            0.068,
+            0.069
+          ],
+          "round": 0.034,
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "name": "高杯",
+      "note": "进水端要浸在水面以下。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.61,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            -1.95,
+            1.003,
+            0
+          ],
+          "radius": 1.388,
+          "inner": 1.285,
+          "height": 2.78,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.21
+        },
+        {
+          "type": "torus",
+          "at": [
+            -1.95,
+            2.393,
+            0
+          ],
+          "radius": 1.35,
+          "wire": 0.065,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.95,
+            -0.387,
+            0
+          ],
+          "radius": 1.39,
+          "height": 0.1,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "name": "上游水面",
+      "note": "上杯流走多少，下杯就接到多少。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.57
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.95,
+            0.753,
+            0
+          ],
+          "radius": 1.256,
+          "height": 2.24,
+          "color": "#32add6",
+          "material": "plastic",
+          "opacity": 0.64
+        }
+      ],
+      "pivot": [
+        -1.95,
+        -0.367,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            0.215,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "name": "低杯",
+      "note": "出水端要低于左杯水面。",
+      "evidence": "illustrative",
+      "explode": [
+        1.61,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            1.95,
+            -1.25,
+            0
+          ],
+          "radius": 1.388,
+          "inner": 1.285,
+          "height": 2.78,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.21
+        },
+        {
+          "type": "torus",
+          "at": [
+            1.95,
+            0.14,
+            0
+          ],
+          "radius": 1.35,
+          "wire": 0.065,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.95,
+            -2.64,
+            0
+          ],
+          "radius": 1.39,
+          "height": 0.1,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "fill",
+      "name": "下游水面",
+      "note": "上杯流走多少，下杯就接到多少。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.57
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            1.95,
+            -1.5,
+            0
+          ],
+          "radius": 1.256,
+          "height": 2.24,
+          "color": "#32add6",
+          "material": "plastic",
+          "opacity": 0.64
+        }
+      ],
+      "pivot": [
+        1.95,
+        -2.62,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            0.09,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            0.875,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pipe",
+      "name": "弯管",
+      "note": "先把管内灌满水，整段水柱才能连在一起。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.81,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.95,
+            1.4985,
+            0
+          ],
+          "radius": 0.142,
+          "height": 2.823,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.95,
+            0.087,
+            0
+          ],
+          "radius": 0.145,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.84,
+            3.02,
+            0
+          ],
+          "radius": 0.142,
+          "height": 0.311127,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -45
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.95,
+            2.91,
+            0
+          ],
+          "radius": 0.145,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            3.13,
+            0
+          ],
+          "radius": 0.142,
+          "height": 3.46,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.73,
+            3.13,
+            0
+          ],
+          "radius": 0.145,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.84,
+            3.02,
+            0
+          ],
+          "radius": 0.142,
+          "height": 0.311127,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -135
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.73,
+            3.13,
+            0
+          ],
+          "radius": 0.145,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.95,
+            0.87,
+            0
+          ],
+          "radius": 0.142,
+          "height": 4.08,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.95,
+            2.91,
+            0
+          ],
+          "radius": 0.145,
+          "color": "#188bac",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "mark",
+      "name": "水流标记",
+      "note": "黄色标记沿着管道走，能看出水流的方向。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        2.31
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.192,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            -1.95,
+            0.087,
+            0
+          ]
+        },
+        {
+          "t": 0.247,
+          "move": [
+            -1.95,
+            2.91,
+            0
+          ]
+        },
+        {
+          "t": 0.275,
+          "move": [
+            -1.73,
+            3.13,
+            0
+          ]
+        },
+        {
+          "t": 0.575,
+          "move": [
+            1.73,
+            3.13,
+            0
+          ]
+        },
+        {
+          "t": 0.603,
+          "move": [
+            1.95,
+            2.91,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            1.95,
+            -1.17,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

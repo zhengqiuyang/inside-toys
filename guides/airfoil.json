@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Wind tunnel",
+    "intro": "Move the slider to raise the leading edge. Watch the pointer on the right.",
+    "action": "Tilt wing",
+    "stages": [
+      "Level",
+      "Tilt",
+      "Lift"
+    ],
+    "parts": {
+      "duct": [
+        "Tunnel",
+        "Air runs left to right inside the clear tunnel."
+      ],
+      "flow": [
+        "Flow arrows",
+        "The arrows show which end the air enters."
+      ],
+      "wing": [
+        "Wing section",
+        "The rounded nose faces the flow. The sharp trailing edge is downstream."
+      ],
+      "gauge": [
+        "Gauge",
+        "The dial indicates relative lift over a small range of angles."
+      ],
+      "needle": [
+        "Needle",
+        "With the same flow speed, turning the wing changes the force on it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "小风洞",
+      "Wind tunnel"
+    ],
+    "hint": [
+      "调迎角",
+      "Tilt wing"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "这段小角度里，机翼让更多空气向下偏转，气流对机翼向上的作用也会增大。再继续抬头，情况可能改变。",
+      "In this small range, a larger angle deflects more air downwards and raises lift. The trend need not continue at larger angles."
+    ],
+    "steps": [
+      [
+        "duct",
+        "把风道固定在蓝底座上。",
+        "Fit the tunnel to its blue base."
+      ],
+      [
+        "flow",
+        "箭头指向右边。",
+        "Point the arrows to the right."
+      ],
+      [
+        "wing",
+        "圆头向左，把机翼装到轴上。",
+        "Fit the wing on the pivot, nose left."
+      ],
+      [
+        "gauge",
+        "刻度盘放在风道的右端。",
+        "Mount the gauge on the right."
+      ],
+      [
+        "needle",
+        "把指针压到表盘中心。",
+        "Press the needle onto the spindle."
+      ]
+    ]
+  },
+  "keywords": "飞机 机翼 升力 风洞 翼型 lift airfoil wind tunnel",
+  "scope": [
+    "表针没有量纲，示意小角度趋势，不做气流计算。",
+    "The uncalibrated dial illustrates a trend at small angles. No flow simulation is used."
+  ],
+  "poster": 0.79
+}

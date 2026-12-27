@@ -66,6 +66,19 @@ function sources() {
       'Unknown catalogue entry'
     );
   }
+  const covered = new Set();
+  for (const { name, items } of catalog.topics) {
+    assert(
+      name.length === 2 && name.every((s) => typeof s === 'string' && s.trim()),
+      'Missing topic label'
+    );
+    assert(items.length > 0 && new Set(items).size === items.length, 'Empty or repeated topic item');
+    for (const id of items) {
+      assert(order.includes(id), 'Unknown topic member ' + id);
+      covered.add(id);
+    }
+  }
+  for (const id of order) assert(covered.has(id), 'No topic for ' + id);
   const sample = json('skills/inside-explainer/assets/example.inside.json');
   validate(sample);
   const scope = { InsideSwitch: sample };

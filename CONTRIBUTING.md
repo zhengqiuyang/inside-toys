@@ -41,7 +41,7 @@ Keep the model deterministic. Build once, then update the same meshes using abso
 
 1. [examples/zipper.inside.json](examples/zipper.inside.json) 存放几何、关键帧和中文部件说明。
 2. [guides/zipper.json](guides/zipper.json) 存放中英简称、配色、关键词、译文、拆装步骤和模型省略了什么。可用 `poster` 选择 0 到 1 的展示姿态。
-3. 在 [guides/catalog.json](guides/catalog.json) 的 `order` 中插入 ID。最近一批加入 `fresh`。原有 12 个快捷键由 `shortcuts` 指定。
+3. 在 [guides/catalog.json](guides/catalog.json) 的 `order` 中插入 ID。在 `topics` 中选至少一个合适的主题，放进对应的 `items`。最近一批加入 `fresh`。原有 12 个快捷键由 `shortcuts` 指定。
 
 运行 `node tools/sync-model.cjs` 生成图鉴、离线模型和两份 README 的直达链接。运行 `node tools/gallery.cjs --only=zipper` 生成这件的两张图和全书预览。多个 ID 用英文逗号连接。发布前核对中英标题、底栏、图鉴和折页，并更新 [SOURCES.md](SOURCES.md)。在线版按需读取每件的模型和说明。离线版自带所有内容。
 
@@ -51,7 +51,7 @@ Keep the model deterministic. Build once, then update the same meshes using abso
 
 For each built-in toy, explain the mechanism and group the parts in assembly order. Include each part ID exactly once. Describe where each group fits in both languages. Try dragging the parts into place, repeat with the button, then select **Try it** to check the motion.
 
-Add a model in `examples/<id>.inside.json` and its bilingual guide in `guides/<id>.json`. See the [zipper guide](guides/zipper.json) for an example. Add the ID to [the shared catalogue](guides/catalog.json). Run `node tools/sync-model.cjs` and `node tools/gallery.cjs --only=zipper`, replacing `zipper` with the ID. Add a source and scope note to [SOURCES.md](SOURCES.md). Open `#play-zipper` and `#inspect-zipper` in both languages. The public shelf and offline copy use the same registry.
+Add a model in `examples/<id>.inside.json` and its bilingual guide in `guides/<id>.json`. Register the ID in the catalogue order and at least one topic’s items. See the [zipper guide](guides/zipper.json) for an example. Add the ID to [the shared catalogue](guides/catalog.json). Run `node tools/sync-model.cjs` and `node tools/gallery.cjs --only=zipper`, replacing `zipper` with the ID. Add a source and scope note to [SOURCES.md](SOURCES.md). Open `#play-zipper` and `#inspect-zipper` in both languages. The public shelf and offline copy use the same registry.
 
 每个物件都要有可以辨认的造型和动作。配色、材质、文字、尺寸或单独更换装饰件的版本放在同一件下面。构建会检查几何是否重复，人工复核还要比较操作方式、传动关系和实际用途。
 
@@ -89,8 +89,8 @@ node --test tests/browser.cjs
 
 ## 重建图片与视频 · Media
 
-- `node tools/standalone.cjs Inside.html` 把 100 件玩具、组装说明、字体和纸样放入一个离线页面，只需 Node.js。
-- `node tools/gallery.cjs` 更新说明页截图以及 100 件玩具的静态图和图鉴缩略图。需要 Playwright。
+- `node tools/standalone.cjs Inside.html` 把 150 件玩具、组装说明、字体和纸样放入一个离线页面，只需 Node.js。
+- `node tools/gallery.cjs` 更新说明页截图以及 150 件玩具的静态图和图鉴缩略图。需要 Playwright。
 - `node tools/film.cjs frames --proof` 预览关键帧。把 `frames` 换成空文件夹路径。
 - `node tools/film.cjs preview.mp4` 渲染 36 秒、1920 × 1080、每秒 30 帧的无声短片。需要 Playwright 和能编码 H.264 的 FFmpeg。请指定新文件。
 - 字体变动请查看[子集构建说明](fonts/README.md)。

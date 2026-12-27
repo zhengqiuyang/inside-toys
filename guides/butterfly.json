@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Flapping butterfly",
+    "intro": "Look from the front and then from the side. Compare the tips with the wing roots.",
+    "action": "Flutter",
+    "stages": [
+      "Spread",
+      "Lift",
+      "Fold",
+      "Lower",
+      "Spread"
+    ],
+    "parts": {
+      "body": [
+        "Thorax and abdomen",
+        "All four wings meet at the thorax. Use the rings on the lower abdomen to judge wing angle."
+      ],
+      "pins": [
+        "Wing hinges",
+        "Two upright hinges flank the body. Each hindwing folds a little later than its forewing."
+      ],
+      "l-front": [
+        "Left forewing",
+        "Dark veins divide the blue into panels. Only a few main veins are drawn."
+      ],
+      "l-rear": [
+        "Left hindwing",
+        "The rounder hindwing tucks behind the front wing. Watch the overlap in slow motion."
+      ],
+      "r-front": [
+        "Right forewing",
+        "Turn the butterfly sideways. The outermost pale spot traces the longest arc."
+      ],
+      "r-rear": [
+        "Right hindwing",
+        "The gold ring seems narrower as the wing folds. Its shape stays the same."
+      ],
+      "post": [
+        "Flower stand",
+        "The stem sits behind the body. Remove the wings to see the little rest beneath the thorax."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "蝴蝶",
+      "Butterfly"
+    ],
+    "hint": [
+      "从正面看一遍，再从侧面看一遍。翅尖走了多远，翅根又动了多少？",
+      "Look from the front and then from the side. Compare the tips with the wing roots."
+    ],
+    "paper": "#e5efec"
+  },
+  "notes": {
+    "why": [
+      "翅根离转轴近，翅尖离转轴远。同一片翅膀转过相同的角度，翅尖划过的弧线就长得多。玩具给后翅留了一点延迟，能看清两片翅膀怎样搭在一起。",
+      "A wingtip is farther from the hinge than the root, so the same turn sweeps it through a longer arc. The toy delays its hindwings slightly to show how the two pairs overlap."
+    ],
+    "steps": [
+      [
+        "post pins",
+        "把左右转轴安在花茎顶端的托座里。",
+        "Seat both hinges on top of the stem."
+      ],
+      [
+        "l-rear r-rear",
+        "先装圆一些的后翅，金色眼斑朝前。",
+        "Fit the round hindwings with the gold markings facing forward."
+      ],
+      [
+        "l-front r-front",
+        "让两片前翅的下沿搭在后翅上方。",
+        "Overlap the hindwings with the lower edges of the forewings."
+      ],
+      [
+        "body",
+        "把身体合在两根转轴中间。",
+        "Fit the body between the hinges."
+      ]
+    ]
+  },
+  "keywords": "蝴蝶 扑翼 翅膀 翅脉 butterfly wings flutter",
+  "scope": [
+    "刚性翼片按转轴摆动，真实蝴蝶翅面的弯曲和飞行气流省略。",
+    "Rigid toy wings pivot on hinges. Real wing flex and airflow are omitted."
+  ],
+  "poster": 0.33
+}

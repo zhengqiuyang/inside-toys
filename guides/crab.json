@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Sideways crab",
+    "intro": "Watch the crab sidestep right and bring its pincers together.",
+    "action": "Pinch",
+    "stages": [
+      "Open",
+      "Right",
+      "Pinch",
+      "Left",
+      "Open"
+    ],
+    "parts": {
+      "shell": [
+        "Carapace",
+        "The crab travels right while both eyes still face forward."
+      ],
+      "l": [
+        "Left legs",
+        "Trailing legs push against the ground as the leading feet change position."
+      ],
+      "ll": [
+        "Left claw base",
+        "One tip is part of the palm. Its moving partner closes against it."
+      ],
+      "lf": [
+        "Left finger",
+        "The two moving fingers turn in opposite directions but close together."
+      ],
+      "r": [
+        "Right legs",
+        "The leading legs reach out and draw the body towards them."
+      ],
+      "rr": [
+        "Right claw base",
+        "The moving finger pivots around a brass pin. The palm travels with the body."
+      ],
+      "rf": [
+        "Right finger",
+        "The tip travels farther than the region beside the pivot."
+      ],
+      "beach": [
+        "Sand base",
+        "The shells along the front stay still. Count how many the crab passes."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "螃蟹",
+      "Crab"
+    ],
+    "hint": [
+      "按一下，等小螃蟹走到右边，看看钳尖还留多少空隙。",
+      "Watch the crab sidestep right and bring its pincers together."
+    ],
+    "paper": "#f4e6d7"
+  },
+  "notes": {
+    "why": [
+      "螃蟹的步足从身体两侧伸出，关节弯曲和伸展让它容易横着移动。钳子有一边固定，另一边绕关节转，两个尖端就能夹拢。",
+      "The legs extend out to the sides. Bending and extending those joints allows a sideways gait. Each pincer has a fixed tip and a moving finger that pivots to close the gap."
+    ],
+    "steps": [
+      [
+        "beach l r",
+        "在沙滩座上排好左右两组步足。",
+        "Arrange both sets of legs on the sand."
+      ],
+      [
+        "shell",
+        "把蟹壳搭在步足上，眼睛朝前。",
+        "Fit the shell with the eyes forward."
+      ],
+      [
+        "ll rr",
+        "装好两个钳座，铜销露在前面。",
+        "Fit the palms with both pins exposed."
+      ],
+      [
+        "lf rf",
+        "让两只活动指各套住一枚铜销。",
+        "Seat each moving finger on its own pin."
+      ]
+    ]
+  },
+  "keywords": "螃蟹 横着走 钳子 蟹钳 crab pincer sidestep",
+  "scope": [
+    "步足分成左右两组示意横移，省略各个关节的细小动作。",
+    "The legs move in two groups. Individual joint motions are simplified."
+  ],
+  "poster": 0.177
+}

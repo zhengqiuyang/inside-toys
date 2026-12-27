@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Microscope focus stage",
+    "action": "Focus",
+    "stages": [
+      "Low",
+      "Rising",
+      "Midway",
+      "Closer",
+      "High"
+    ],
+    "intro": "Raise the slide and watch the gap below the silver objective.",
+    "parts": {
+      "knob": [
+        "Focus knob",
+        "The ridged edge gives a grip. Use the orange dot to track the wheel angle."
+      ],
+      "pinion": [
+        "Pinion",
+        "The gear turns with the knob. Its left edge drives the rack upwards."
+      ],
+      "rack": [
+        "Rack",
+        "Fixed to the right end of the stage, the rack slides along the post without turning."
+      ],
+      "stage": [
+        "Stage",
+        "Light passes through the opening below the objective. Spring clips hold the two ends of the slide."
+      ],
+      "slide": [
+        "Slide",
+        "The red spot marks the viewing position directly above the opening."
+      ],
+      "lens": [
+        "Objective turret",
+        "Three objectives share a turret. The one facing the slide stays still during focusing."
+      ],
+      "eyepiece": [
+        "Eyepiece",
+        "The inclined tube points toward the viewer. Look into its end to see the blue glass."
+      ],
+      "arm": [
+        "Stand",
+        "The stand holds the optics over the base. Cut it away to expose the pinion."
+      ],
+      "base": [
+        "Base and lamp",
+        "The lamp and objective stay aligned while the slide between them moves."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "显微镜",
+      "Microscope"
+    ],
+    "hint": [
+      "转动调焦旋钮，玻片跟着载物台升降。",
+      "Turn the focus knob to raise and lower the slide."
+    ],
+    "paper": "#dee8e7"
+  },
+  "keywords": "显微镜 透镜 调焦 齿条 玻片 放大 microscope rack focus slide optics",
+  "poster": 0.469,
+  "scope": [
+    "齿轮带动载物台升降，未模拟成像和镜片折射。",
+    "The pinion drives stage height. Image formation and refraction are omitted."
+  ],
+  "notes": {
+    "why": [
+      "大手轮带动同轴的小齿轮。齿轮推着竖齿条，连在齿条上的载物台就会升降。物镜保持不动，玻片和物镜之间的距离随之改变。",
+      "The large knob turns a smaller pinion on the same shaft. It drives the rack and stage vertically, changing the distance between the slide and the fixed objective."
+    ],
+    "steps": [
+      [
+        "base arm",
+        "把镜臂固定在底座后方。",
+        "Seat the stand on the base."
+      ],
+      [
+        "eyepiece lens",
+        "把镜筒接到镜臂，物镜朝下。",
+        "Fit the tube and turret with the objective facing down."
+      ],
+      [
+        "rack stage",
+        "把齿条接在台面右端，台孔对着灯。",
+        "Join the stage to the rack over the lamp."
+      ],
+      [
+        "pinion knob",
+        "把手轮和小齿轮装在同一根轴上。",
+        "Fit both knob and pinion on one shaft."
+      ],
+      [
+        "slide",
+        "把玻片夹好，红点对准通光孔。",
+        "Centre the red spot over the opening."
+      ]
+    ]
+  }
+}

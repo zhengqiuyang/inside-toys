@@ -1,0 +1,101 @@
+{
+  "english": {
+    "name": "Moving pulley",
+    "intro": "Watch the red handle. The weight rises half as far as the handle descends.",
+    "action": "Pull down",
+    "stages": [
+      "Ready",
+      "Pull",
+      "Lift"
+    ],
+    "parts": {
+      "beam": [
+        "Support",
+        "One end is tied off. The top pulley redirects the pull."
+      ],
+      "top": [
+        "Fixed pulley",
+        "The axle is fixed. A downward pull spins the wheel clockwise."
+      ],
+      "mobile": [
+        "Moving pulley",
+        "The load moves with the lower wheel, supported by two runs of rope."
+      ],
+      "load": [
+        "Weight",
+        "The weight hangs from the axle without spinning with the wheel."
+      ],
+      "rope0": [
+        "Cord 1",
+        "All three runs belong to the same rope. The bends sit inside the grooves."
+      ],
+      "rope1": [
+        "Cord 2",
+        "All three runs belong to the same rope. The bends sit inside the grooves."
+      ],
+      "rope2": [
+        "Cord 3",
+        "All three runs belong to the same rope. The bends sit inside the grooves."
+      ],
+      "grip": [
+        "Grip",
+        "Pull down by two units. Both supporting runs shorten by one."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "动滑轮",
+      "Moving pulley"
+    ],
+    "hint": [
+      "往下拉",
+      "Pull down"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "两段绳一起托着下轮。忽略摩擦和滑轮自重，只需要一半的力，手却要多拉一倍的距离。",
+      "Two rope segments support the moving pulley. With no friction or pulley weight, half the force takes twice the travel."
+    ],
+    "steps": [
+      [
+        "beam",
+        "把挂钩和固定轴安到梁下。",
+        "Fit the anchor and fixed axle to the beam."
+      ],
+      [
+        "top",
+        "上面的滑轮套进固定轴。",
+        "Slide the top wheel onto its axle."
+      ],
+      [
+        "mobile",
+        "把下轮挂在左边的绳弯里。",
+        "Place the lower wheel inside the left loop."
+      ],
+      [
+        "load",
+        "把砝码连到下轮的轴心。",
+        "Attach the weight to the moving axle."
+      ],
+      [
+        "rope0 rope1 rope2",
+        "绳子绕过一低一高两个轮子，末端留在右侧。",
+        "Thread under the low wheel and over the high one, leaving the end on the right."
+      ],
+      [
+        "grip",
+        "把红把手套在最右端。",
+        "Fit the red grip to the free end."
+      ]
+    ]
+  },
+  "keywords": "滑轮组 定滑轮 绳子 省力 pulley mechanical advantage block tackle",
+  "scope": [
+    "按绳长约束演示行程，轮槽内的绕绳省略。",
+    "Travel follows fixed rope length. Cord bends inside grooves are hidden."
+  ],
+  "poster": 0.45
+}

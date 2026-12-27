@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Equal-arm balance",
+    "action": "Weigh",
+    "stages": [
+      "Level",
+      "Loading",
+      "Right low",
+      "Lifting",
+      "Level"
+    ],
+    "intro": "Set the mass on the right pan. Watch the other end and the pointer.",
+    "parts": {
+      "beam": [
+        "Beam",
+        "The suspension points are equally far from the pivot. One rises as far as the other falls."
+      ],
+      "pointer": [
+        "Pointer",
+        "The long pointer moves with the beam, making a small tilt easier to read."
+      ],
+      "left": [
+        "Left pan",
+        "Three cords keep the dish level as the beam tilts."
+      ],
+      "right": [
+        "Right pan",
+        "The mass sits at the centre. Both dishes follow the arcs of the suspension points."
+      ],
+      "mass": [
+        "Test weight",
+        "The mass lifts off independently. Once free, the beam returns to level."
+      ],
+      "scale": [
+        "Index scale",
+        "The red middle mark shows level. Tick marks show the direction of tilt."
+      ],
+      "post": [
+        "Column and base",
+        "The central column carries the pivot. Three feet support the base."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "等臂天平",
+      "Balance"
+    ],
+    "hint": [
+      "按住添一枚砝码，松手看横梁回平。",
+      "Hold to add a weight. Release to level the beam."
+    ],
+    "paper": "#e8e1d5"
+  },
+  "keywords": "天平 砝码 称重 平衡 杠杆 scale balance lever mass",
+  "poster": 0.493,
+  "scope": [
+    "预设倾角演示不平衡，吊盘保持水平，未提供称量读数。",
+    "A preset angle shows imbalance with level pans and no calibrated reading."
+  ],
+  "notes": {
+    "why": [
+      "托住横梁的点在正中间，两只盘离它一样远。右盘多了一枚砝码，右边向下转的力矩更大。两边重新一样重时，图里的指针回到中线。",
+      "Both pans sit the same distance from the middle pivot. The extra mass increases the turning effect on the right. With equal loads the pointer returns to the centre."
+    ],
+    "steps": [
+      [
+        "post scale",
+        "竖起立柱，刻度放在指针后面。",
+        "Fit the scale in front of the column."
+      ],
+      [
+        "beam pointer",
+        "把长针和横梁接在同一个支点上。",
+        "Fit the beam and pointer to the same pivot."
+      ],
+      [
+        "left right",
+        "让两只秤盘分别挂在横梁两端。",
+        "Hang one dish at each end."
+      ],
+      [
+        "mass",
+        "把砝码对准右边的盘心。",
+        "Centre the weight above the right dish."
+      ]
+    ]
+  }
+}

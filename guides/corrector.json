@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Correction tape",
+    "action": "Cover",
+    "stages": [
+      "Touch",
+      "Feed",
+      "Cover",
+      "Rewind",
+      "Stop"
+    ],
+    "intro": "Slide slowly to see the reels guide film around the tip.",
+    "parts": {
+      "takeup": [
+        "Take-up reel",
+        "The smaller reel turns faster and collects the clear backing."
+      ],
+      "paper": [
+        "Practice sheet",
+        "Watch where the white strip covers the dark marks above the blue rule."
+      ],
+      "case": [
+        "Clear case",
+        "Two axles sit inside the clear cover. The case narrows towards the tip."
+      ],
+      "supply": [
+        "Supply reel",
+        "The large reel feeds coated film and drives its neighbour through the teeth at the side."
+      ],
+      "shoe": [
+        "Applicator",
+        "The backing bends sharply at the tip. The coating stays on paper as the film returns to the small reel."
+      ],
+      "film": [
+        "Cover strip",
+        "The coating covers the marks without removing them."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "修正带",
+      "Corrector"
+    ],
+    "hint": [
+      "慢慢拉，让两只齿轮带着底带绕过尖端。",
+      "Slide slowly to see the reels guide film around the tip."
+    ],
+    "paper": "#e7ede6",
+    "start": 0.54
+  },
+  "notes": {
+    "why": [
+      "带子分成两层。白色涂层留在纸上，透明底带折回小轮。两只齿轮反向转，放出一段就收走一段。",
+      "The white coating transfers to the paper. The backing doubles back onto the small reel. The gears turn in opposite directions to feed and collect film."
+    ],
+    "steps": [
+      [
+        "paper",
+        "纸面朝上放平。",
+        "Lay out the writing side face up."
+      ],
+      [
+        "case",
+        "尖端朝左，后壳托住两根轴。",
+        "Set the back shell with its nose to the left."
+      ],
+      [
+        "supply",
+        "大卷装在右边的长轴上。",
+        "Fit the full reel on the right."
+      ],
+      [
+        "takeup",
+        "对齐小齿轮，让它咬住大齿轮。",
+        "Mesh the small gear with the larger one."
+      ],
+      [
+        "shoe",
+        "沿出带嘴折回，底带绕到收带轮。",
+        "Fold the backing over the tip and back to the small reel."
+      ],
+      [
+        "film",
+        "把白膜起点贴在笔尖下面。",
+        "Place the strip below the tip."
+      ]
+    ]
+  },
+  "keywords": "修正带 改错带 覆盖 文具 学习 双轮 correction tape applicator school",
+  "scope": [
+    "用移动的纸面示意相对运动，卷径保持不变，省略打滑调节。",
+    "The paper moves to show relative motion. Reel radii are fixed and the slip clutch is omitted."
+  ],
+  "poster": 0.48
+}

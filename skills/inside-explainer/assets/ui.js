@@ -188,29 +188,37 @@
       build: (T) => scope.InsideSpec.create(T, raw),
     };
   }
+  let navItems;
   function renderNav() {
     const nav = $('nav'),
       wasFocused = nav.contains(document.activeElement);
-    nav.replaceChildren();
-    for (const o of items) {
-      const a = document.createElement('a');
-      a.href = o.id === 'local' ? '#local' : '#inspect-' + o.id;
-      if (desk && o.id !== 'local') {
-        const thumb = new Image();
-        thumb.alt = '';
-        thumb.loading = 'lazy';
-        thumb.src = resource(
-          (scope.InsideAsset ? 'images/' : 'images/thumb/') + (o.toy ? 'play-' : '') + o.id + '.webp'
-        );
-        a.append(thumb);
-      } else a.innerHTML = icon(o.id, 18);
-      a.append(make('span', o.short));
-      a.title = o.name;
-      if (o === item) a.setAttribute('aria-current', 'page');
-      nav.append(a);
+    if (navItems !== items) {
+      navItems = items;
+      nav.replaceChildren();
+      for (const o of items) {
+        const a = document.createElement('a');
+        a.href = o.id === 'local' ? '#local' : '#inspect-' + o.id;
+        if (desk && o.id !== 'local') {
+          const thumb = new Image();
+          thumb.alt = '';
+          thumb.loading = 'lazy';
+          thumb.src = resource(
+            (scope.InsideAsset ? 'images/' : 'images/thumb/') +
+              (o.toy ? 'play-' : '') +
+              o.id +
+              '.webp'
+          );
+          a.append(thumb);
+        } else a.innerHTML = icon(o.id, 18);
+        a.append(make('span', o.short));
+        a.title = o.name;
+        nav.append(a);
+      }
     }
     if (single) nav.hidden = true;
-    const active = nav.querySelector('[aria-current]');
+    nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    const active = nav.children[items.indexOf(item)];
+    active?.setAttribute('aria-current', 'page');
     if (active && wasFocused) active.focus({ preventScroll: true });
     if (active)
       nav.scrollLeft = Math.max(0, active.offsetLeft + active.offsetWidth / 2 - nav.clientWidth / 2);

@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Pulsing jelly",
+    "intro": "Look up under the bell. Blue beads trace the water as the rim draws in.",
+    "action": "Pulse",
+    "stages": [
+      "Open",
+      "Pulse",
+      "Rise",
+      "Refill",
+      "Return"
+    ],
+    "parts": {
+      "bell": [
+        "Bell",
+        "As the translucent bell contracts, the space beneath it shrinks and pushes water out."
+      ],
+      "radial": [
+        "Radial canals",
+        "Follow a pink line from the centre towards the rim. Eight enlarged lines represent the radiating canals."
+      ],
+      "mouth": [
+        "Oral arms",
+        "Four thick ribbons surround the mouth. These oral arms are distinct from the thin outer tentacles."
+      ],
+      "tentacle-1": [
+        "Right tentacles",
+        "Watch the beads at the tips of these three tentacles. They draw towards the middle as the rim contracts."
+      ],
+      "tentacle-2": [
+        "Far tentacles",
+        "From the back you can see the gap between these fine threads at the rim and the thicker arms inside."
+      ],
+      "tentacle-3": [
+        "Left tentacles",
+        "The beads are visual markers. Trace a strand up to see how its root spreads with the edge of the bell."
+      ],
+      "flow": [
+        "Water markers",
+        "The blue dots move down as the jelly rises. The open bell can refill. The dots only show flow direction."
+      ],
+      "pool": [
+        "Seabed",
+        "The pebbles stay on the tray. Use them as fixed references for the upward pulse."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "水母",
+      "Jelly"
+    ],
+    "hint": [
+      "看伞缘合拢时，蓝点往哪边走。",
+      "Watch the blue dots when the bell contracts."
+    ],
+    "paper": "#e7ecf7"
+  },
+  "notes": {
+    "why": [
+      "伞下有一腔水。伞体收缩，把水向下挤出去，水母就受到一个向上的反作用力。接着伞体放松，弹性的组织让伞缘重新张开，为下一次收缩补水。",
+      "The bell contains water. Squeezing it downwards gives the jelly an upward push. Elastic tissue helps the bell reopen and refill for the next pulse."
+    ],
+    "steps": [
+      [
+        "pool flow",
+        "摆好海底托盘，让水流标记对着中央。",
+        "Set the seabed under the blue flow markers."
+      ],
+      [
+        "mouth radial",
+        "把四条口腕放到放射管下方。",
+        "Seat the four oral arms below the canals."
+      ],
+      [
+        "tentacle-1 tentacle-2 tentacle-3",
+        "将三组细触手围在口腕外面。",
+        "Arrange the three groups of tentacles around the oral arms."
+      ],
+      [
+        "bell",
+        "对齐伞缘和触手根部，罩上圆顶。",
+        "Align the bell rim with the roots of the tentacles."
+      ]
+    ]
+  },
+  "keywords": "水母 海洋 伞体 触手 反冲 jellyfish medusa pulse",
+  "scope": [
+    "触手数量和管道经过简化，蓝点示意排水，浮沉幅度采用预设值。",
+    "Canals and tentacle count are simplified. The blue dots mark water flow and vertical travel is scripted."
+  ],
+  "poster": 0.517
+}

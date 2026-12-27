@@ -38,6 +38,15 @@
     'skate',
     'pinball',
     'soda',
+    'frog',
+    'dino',
+    'magnet',
+    'piano',
+    'pencil',
+    'seal',
+    'turtle',
+    'woodpecker',
+    'monkey',
   ]);
   scope.InsideRounds = function ({ $, t, icon, stopLoop }) {
     let panel, timer, game, state, start, taps;

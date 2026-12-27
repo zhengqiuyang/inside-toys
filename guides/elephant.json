@@ -1,0 +1,114 @@
+{
+  "english": {
+    "name": "Splash elephant",
+    "intro": "Press the yellow button. Follow the spray into the pool. Release to let the bulb refill.",
+    "action": "Spray",
+    "stages": [
+      "Full",
+      "Press",
+      "Spray",
+      "Refill",
+      "Ready"
+    ],
+    "parts": {
+      "trunk": [
+        "Trunk",
+        "The trunk forms a bent pipe. Water enters at the head, rounds the low bend and leaves through the raised tip."
+      ],
+      "head": [
+        "Head",
+        "A short feed tube hides behind the fan-shaped ears. Remove the head to see where it joins the bulb."
+      ],
+      "shell": [
+        "Body",
+        "The back button reaches through the body. The four feet stand in shallow water and a pickup tube reaches down between them."
+      ],
+      "button": [
+        "Plunger",
+        "The yellow button flattens the soft bulb through a pressure plate. The rising bulb lifts the button back up."
+      ],
+      "bulb": [
+        "Bulb",
+        "Pressing reduces the bulb volume and pushes water towards the trunk. As it springs back, water enters from below."
+      ],
+      "valves": [
+        "Pickup and valves",
+        "The lower blue valve lets water in. The red one on the right lets it out. The colours mark positions rather than moving membranes."
+      ],
+      "jet": [
+        "Droplets",
+        "Each droplet rises and falls after leaving the nozzle. The stream is split into short groups so you can follow it slowly."
+      ],
+      "drop-1": [
+        "Droplets 2",
+        "The second group leaves as the first clears the tip."
+      ],
+      "drop-2": [
+        "Droplets 3",
+        "This group flies farther towards the rim."
+      ],
+      "drop-3": [
+        "Droplets 4",
+        "At the crest the droplets still move to the right."
+      ],
+      "drop-4": [
+        "Droplets 5",
+        "The last drops return to the pool as the bulb begins refilling."
+      ],
+      "pool": [
+        "Water tray",
+        "The pickup rests under the water. Above the surface it would draw air instead."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "喷水象",
+      "Elephant"
+    ],
+    "hint": [
+      "压下黄钮喷水，松手让小象吸满水。",
+      "Press to spray, release to refill."
+    ],
+    "paper": "#e4ecee"
+  },
+  "notes": {
+    "why": [
+      "按下去，水囊里的压力升高，进水阀关闭，出水阀打开。放开手，水囊回弹，水又从底部吸进来。两只阀门让水沿同一个方向走。",
+      "Pressing the bulb closes the inlet and opens the outlet. Release it and water flows in from the tray as the bulb expands. The two valves keep the flow going one way."
+    ],
+    "steps": [
+      [
+        "pool shell",
+        "把小象的四只脚放在浅水盘里。",
+        "Stand the elephant in the tray."
+      ],
+      [
+        "valves bulb",
+        "接好水囊和两只阀门，吸水管朝下。",
+        "Connect the bulb and valves with the pickup down."
+      ],
+      [
+        "button",
+        "把压钮下的圆盘放在水囊顶端。",
+        "Seat the pressure plate on the bulb."
+      ],
+      [
+        "head trunk",
+        "装好头壳，接上翘起的鼻子。",
+        "Fit the head and the upturned trunk."
+      ],
+      [
+        "jet drop-1 drop-2 drop-3 drop-4",
+        "对好喷口，沿着水珠看看落点。",
+        "Align the jet and trace the drops to the tray."
+      ]
+    ]
+  },
+  "keywords": "大象 玩水 喷水 吸水 泵 阀门 elephant trunk pump water squirt",
+  "scope": [
+    "水滴轨迹已编排，阀膜开合与管道内的流动省略。",
+    "Droplets follow set paths. Valve flex and flow inside the tubes are omitted."
+  ],
+  "poster": 0.382
+}

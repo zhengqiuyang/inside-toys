@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Bench vise",
+    "action": "Tighten",
+    "stages": [
+      "Open",
+      "One turn",
+      "Two turns",
+      "Three turns",
+      "Closed"
+    ],
+    "intro": "Follow the sliding bar around. How far does the right jaw travel per turn?",
+    "parts": {
+      "bar": [
+        "Tommy bar",
+        "The bar passes through the screw head. The knobs keep it captive. It stays centred here."
+      ],
+      "screw": [
+        "Lead screw",
+        "Look where the screw meets the fixed nut. As the screw turns its head also moves to the left."
+      ],
+      "nut": [
+        "Fixed nut",
+        "The brass nut stays in its pocket while the screw advances through it."
+      ],
+      "slide": [
+        "Square slide",
+        "The rectangular guide lets the slide move in a straight line while keeping it from rotating."
+      ],
+      "moving": [
+        "Moving jaw",
+        "A collar on the shaft carries the moving jaw. The top is wider than the slide."
+      ],
+      "body": [
+        "Fixed body",
+        "The left jaw and body form one casting. The rectangular bore supports the slide."
+      ],
+      "base": [
+        "Swivel base",
+        "Four mounting holes surround the swivel. The base stays fixed during this motion."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "台虎钳",
+      "Vise"
+    ],
+    "hint": [
+      "转动横柄，看两片带齿的钳口逐渐靠拢。",
+      "Turn the bar to bring the two jaw plates together."
+    ],
+    "paper": "#e6e8eb"
+  },
+  "keywords": "老虎钳 虎钳 螺杆 夹具 丝杠 bench vise vice screw clamp",
+  "poster": 0.156,
+  "scope": [
+    "丝杠按固定导程移动，螺母内牙、夹紧变形和底座转动省略。",
+    "The screw follows a constant lead. Internal threads, clamping deformation and base rotation are omitted."
+  ],
+  "notes": {
+    "why": [
+      "螺母留在钳身里，丝杠每转一圈就沿轴线移动一段。轴头带着活动钳口走，方形滑座阻止钳口跟着转，所以两块夹板一直平行。",
+      "Each turn of the screw advances it through a stationary nut. Its collar moves the jaw while the rectangular slide resists rotation, keeping the jaw faces parallel."
+    ],
+    "steps": [
+      [
+        "base body",
+        "把固定钳身放在蓝色转盘上。",
+        "Seat the fixed casting on the blue base."
+      ],
+      [
+        "nut",
+        "将铜螺母对准钳身内的槽。",
+        "Place the brass nut in its pocket."
+      ],
+      [
+        "slide moving",
+        "把方滑座和右钳口接在一起。",
+        "Join the slide and moving jaw."
+      ],
+      [
+        "screw",
+        "把长丝杠穿进固定螺母。",
+        "Thread the shaft through the fixed nut."
+      ],
+      [
+        "bar",
+        "把横柄穿过右端的圆孔。",
+        "Pass the bar through the screw head."
+      ]
+    ]
+  }
+}

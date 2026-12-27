@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Mechanical pencil",
+    "action": "Advance",
+    "stages": [
+      "Grip",
+      "Push",
+      "Open",
+      "Regrip",
+      "Reset"
+    ],
+    "intro": "Press the end button. In Cutaway watch the three jaws release.",
+    "parts": {
+      "button": [
+        "Button and tube",
+        "The button pushes the tube and clutch forwards. The spring returns them when released."
+      ],
+      "tube": [
+        "Barrel",
+        "Grooves improve the grip. Cutaway reveals the spring and lead tube."
+      ],
+      "tip": [
+        "Nose and grip ring",
+        "A soft ring keeps the lead in place while the clutch opens and retracts."
+      ],
+      "collar": [
+        "Clutch collar",
+        "The collar squeezes the jaws until it meets its stop. The jaws then move through and spread."
+      ],
+      "jaws": [
+        "Split clutch",
+        "Three jaws move forward together, spread near the nose, then close on a new section of lead."
+      ],
+      "lead": [
+        "Lead",
+        "The exposed tip stays longer after release and resets just before the next cycle."
+      ],
+      "spring": [
+        "Return spring",
+        "A shoulder supports the right end of the spring. The button compresses it from the left."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "铅笔",
+      "Pencil"
+    ],
+    "hint": [
+      "按尾钮，切到剖面看三片夹爪什么时候松开。",
+      "Press the end button. In Cutaway watch the three jaws release."
+    ],
+    "paper": "#e6ecdf",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "夹爪闭合时，笔芯跟它一起向前。束环被挡住后，夹爪张开，笔尖里的软圈接手，铅芯就不会被拉回去。",
+      "Closed jaws advance the lead. When the collar stops, the jaws open and the grip ring holds the lead while the jaws return."
+    ],
+    "steps": [
+      [
+        "tube",
+        "笔管横放，握位在右。",
+        "Place the barrel with the grip to the right."
+      ],
+      [
+        "tip",
+        "将笔尖装到握位前端。",
+        "Seat the nose at the front of the grip."
+      ],
+      [
+        "collar",
+        "把束环套在三片夹爪外面。",
+        "Slip the collar over all three jaws."
+      ],
+      [
+        "jaws",
+        "让三瓣夹爪包住铅芯。",
+        "Centre the jaws around the lead."
+      ],
+      [
+        "button spring",
+        "储芯管前端对准夹爪。",
+        "Fit the tube behind the clutch."
+      ],
+      [
+        "lead",
+        "把铅芯缓缓送进细孔。",
+        "Guide the lead through the bore."
+      ]
+    ]
+  },
+  "keywords": "铅笔 自动笔 活动铅笔 笔芯 夹爪 pencil clutch lead button",
+  "scope": [
+    "放大行程及夹爪张合，每轮结束将铅芯复位。",
+    "Travel and jaw motion are enlarged. The lead resets at the end."
+  ],
+  "poster": 0.365
+}

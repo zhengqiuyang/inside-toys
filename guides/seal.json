@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Seal bounce",
+    "intro": "Follow the blue dot. It keeps moving round the ball after the seal sends it up.",
+    "action": "Toss",
+    "stages": [
+      "Ready",
+      "Lift",
+      "Airborne",
+      "Catch",
+      "Settle"
+    ],
+    "parts": {
+      "ball": [
+        "Striped ball",
+        "The nose dips, then lifts sharply. The dot circles the centre twice before the ball settles back on the nose."
+      ],
+      "muzzle": [
+        "Snout and whiskers",
+        "The ball lands on the black nose. Watch the three whiskers on each side for the dip as the seal catches it."
+      ],
+      "head": [
+        "Head",
+        "Follow the eyes. The seal lowers its head while the ball is still near the top of its flight."
+      ],
+      "neck": [
+        "Sliding neck",
+        "A brass rod slides inside a guide in the body. The drive that moves the rod is omitted."
+      ],
+      "guide": [
+        "Guide",
+        "The fixed sleeve is slightly wider than the neck rod. Lift off the coat to see it slide inside."
+      ],
+      "coat": [
+        "Seal body",
+        "A pale belly and paired rear flippers flank the body. It stays centred while the head catches the ball."
+      ],
+      "left": [
+        "Left flipper",
+        "The flipper sweeps out at launch. Slow it down and compare the tip with the nose."
+      ],
+      "right": [
+        "Right flipper",
+        "A round shoulder pin carries the flipper. The two tips follow mirrored arcs."
+      ],
+      "podium": [
+        "Podium",
+        "Red and white blocks circle the stand. Use it as a fixed point to judge how the ball slows on the way up."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "海豹",
+      "Seal"
+    ],
+    "hint": [
+      "盯着蓝点，数一数球转了几圈。",
+      "Follow the dot and count the spins."
+    ],
+    "paper": "#e3edf1"
+  },
+  "notes": {
+    "why": [
+      "鼻尖向上推球，球带着向上的速度离开。飞行中重力让它先慢下来，再加速落回。接球时鼻尖顺势往下走，球有更长的时间停稳，冲击就小了。",
+      "The nose pushes the ball upwards. Gravity slows its climb and speeds its fall. By moving down during the catch, the nose gives the ball more time to stop and reduces the impact."
+    ],
+    "steps": [
+      [
+        "podium coat",
+        "把海豹竖在台上，浅色肚子朝前。",
+        "Seat the seal with its pale belly facing forward."
+      ],
+      [
+        "guide neck",
+        "把颈杆穿过导向套，宽头朝上。",
+        "Slide the rod into the guide, wide end up."
+      ],
+      [
+        "left right",
+        "左右两片前鳍各扣住一边的肩轴。",
+        "Fit a flipper to each shoulder pivot."
+      ],
+      [
+        "head muzzle",
+        "安好脑袋，让胡须分在鼻尖两边。",
+        "Fit the head with the whiskers on either side."
+      ],
+      [
+        "ball",
+        "把球放到黑鼻尖正上方。",
+        "Centre the ball over the nose."
+      ]
+    ]
+  },
+  "keywords": "海豹 顶球 杂技 接球 力 冲量 seal bounce ball circus",
+  "scope": [
+    "玩具用伸缩杆顶球，接球时刻与球的旋转经过编排。",
+    "A sliding rod lifts the head. The catch and ball spin are scripted."
+  ],
+  "poster": 0.324
+}

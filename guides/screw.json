@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Water screw",
+    "intro": "Track a blue pocket at the lower end. Each turn advances it uphill by one pitch.",
+    "action": "Turn screw",
+    "stages": [
+      "Rotate",
+      "Climb",
+      "Advance"
+    ],
+    "parts": {
+      "stand": [
+        "Stand",
+        "The low end dips into the source. The raised end reaches the receiving trough."
+      ],
+      "tube": [
+        "Barrel",
+        "The barrel encloses the spiral, keeping separate pockets of water."
+      ],
+      "rotor": [
+        "Screw",
+        "The yellow helix winds along the central shaft."
+      ],
+      "grip": [
+        "Handle",
+        "The red grip turns the screw along its inclined axis."
+      ],
+      "water0": [
+        "Pocket 1",
+        "Water stays low inside the rotating spiral and progresses along its length."
+      ],
+      "water1": [
+        "Pocket 2",
+        "Water stays low inside the rotating spiral and progresses along its length."
+      ],
+      "water2": [
+        "Pocket 3",
+        "Water stays low inside the rotating spiral and progresses along its length."
+      ],
+      "water3": [
+        "Pocket 4",
+        "Water stays low inside the rotating spiral and progresses along its length."
+      ],
+      "water4": [
+        "Pocket 5",
+        "Water stays low inside the rotating spiral and progresses along its length."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "螺旋提水器",
+      "Water screw"
+    ],
+    "hint": [
+      "转一圈",
+      "Turn screw"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "斜放的螺旋和筒壁围出一格格低洼处。转动螺旋，低洼处沿轴向上移动，把水带到高处。",
+      "The inclined spiral and barrel trap water in pockets. Turning the screw advances those pockets uphill."
+    ],
+    "steps": [
+      [
+        "stand",
+        "把支柱安到长台右边。",
+        "Set the upright on the right."
+      ],
+      [
+        "tube",
+        "透明筒斜着搭在支架上。",
+        "Rest the barrel on the slope."
+      ],
+      [
+        "rotor",
+        "把螺旋轴送进透明外筒。",
+        "Slide the rotor into the barrel."
+      ],
+      [
+        "grip",
+        "摇柄装在轴的高端。",
+        "Attach the crank to the uphill end."
+      ],
+      [
+        "water0 water1 water2 water3 water4",
+        "从低端引水，看看相邻叶片之间的空间。",
+        "Dip the inlet so water fills the spaces between turns."
+      ]
+    ]
+  },
+  "keywords": "阿基米德 螺旋泵 提水器 water screw Archimedes pump",
+  "scope": [
+    "水团和叶片都简化绘制，水量不作计算。",
+    "Simplified flights and water pockets illustrate travel without modelling flow rate."
+  ],
+  "poster": 0.52
+}

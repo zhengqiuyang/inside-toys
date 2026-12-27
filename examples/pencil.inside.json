@@ -1,0 +1,1197 @@
+{
+  "version": 1,
+  "id": "pencil",
+  "name": "自动铅笔",
+  "intro": "按尾钮，切到剖面看三片夹爪什么时候松开。",
+  "motion": "press",
+  "action": "出芯",
+  "seconds": 1.169,
+  "stages": [
+    "夹紧",
+    "前推",
+    "张开",
+    "夹回",
+    "复位"
+  ],
+  "view": [
+    0.839,
+    0.637,
+    1
+  ],
+  "span": 8.12,
+  "expandedSpan": 12.211,
+  "parts": [
+    {
+      "id": "button",
+      "name": "尾钮和储芯管",
+      "note": "尾钮推动储芯管和夹爪一起前进。松手后，弹簧把这一套零件推回。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.736,
+        -0.953,
+        0.227
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.139,
+          "inner": 0.082,
+          "height": 4.493,
+          "at": [
+            -0.524,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.301,
+          "height": 0.839,
+          "at": [
+            -2.774,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#e9432a",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.291,
+          "wire": 0.017,
+          "at": [
+            -3.112,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.291,
+          "wire": 0.017,
+          "at": [
+            -3.045,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.291,
+          "wire": 0.017,
+          "at": [
+            -2.978,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.291,
+          "wire": 0.017,
+          "at": [
+            -2.911,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.267,
+          "height": 0.089,
+          "at": [
+            -3.201,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.175,
+          "move": [
+            0.120744,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.432,
+          "move": [
+            0.387,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0.387,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.682,
+          "move": [
+            0.135063,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.816,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tube",
+      "name": "金属笔管",
+      "note": "握位上的细槽能增加摩擦。剖面里隐藏笔管，露出弹簧和储芯管。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.222,
+        0.974,
+        -1.291
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.442,
+          "inner": 0.336,
+          "height": 3.342,
+          "at": [
+            -0.677,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#087671",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 0.458,
+          "inner": 0.319,
+          "height": 1.726,
+          "at": [
+            1.857,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.183,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.303,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.423,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.543,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.663,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.783,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            1.903,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            2.023,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            2.143,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            2.263,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            2.383,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.45,
+          "wire": 0.022,
+          "at": [
+            2.503,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.437,
+          "wire": 0.021,
+          "at": [
+            -1.167,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.437,
+          "wire": 0.021,
+          "at": [
+            1.167,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            1.152,
+            0.386,
+            0.088
+          ],
+          "round": 0.03608,
+          "at": [
+            -0.216,
+            0,
+            0.434
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.129024,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            -0.516672,
+            0,
+            0.493
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.129024,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            -0.316224,
+            0,
+            0.493
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.129024,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            -0.115776,
+            0,
+            0.493
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.129024,
+            0.166,
+            0.028
+          ],
+          "round": 0.014,
+          "at": [
+            0.084672,
+            0,
+            0.493
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            1.524,
+            0.108,
+            0.234
+          ],
+          "round": 0.04428,
+          "at": [
+            -1.693,
+            0.536,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.164,
+            0.294,
+            0.206
+          ],
+          "round": 0.06724,
+          "at": [
+            -2.31,
+            0.42,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        },
+        {
+          "type": "torus",
+          "radius": 0.43,
+          "wire": 0.011,
+          "at": [
+            -2.251,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.43,
+          "wire": 0.011,
+          "at": [
+            -2.083,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "tip",
+      "name": "笔尖和阻尼圈",
+      "note": "出芯孔里的软圈轻轻夹住铅芯。夹爪张开回退时，这道圈让笔芯停在原处。",
+      "evidence": "illustrative",
+      "explode": [
+        1.311,
+        0.314,
+        0.313
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.471,
+          "height": 0.527,
+          "at": [
+            2.936,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "topRadius": 0.134
+        },
+        {
+          "type": "tube",
+          "radius": 0.106,
+          "inner": 0.061,
+          "height": 0.318,
+          "at": [
+            3.313,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.119,
+          "wire": 0.036,
+          "at": [
+            3.105,
+            0,
+            0
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.448,
+          "wire": 0.033,
+          "at": [
+            2.684,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collar",
+      "name": "束环",
+      "note": "束环压住夹爪。向前碰到限位后，束环停住，夹爪继续走，就能从环里露出来。",
+      "evidence": "illustrative",
+      "explode": [
+        0.883,
+        -0.702,
+        0.549
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.28,
+          "inner": 0.189,
+          "height": 0.181,
+          "at": [
+            2.021,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.175,
+          "move": [
+            0.121,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.269,
+          "move": [
+            0.22,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.57,
+          "move": [
+            0.22,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.681,
+          "move": [
+            0.124,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.816,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jaws",
+      "name": "三瓣夹爪",
+      "note": "按下时三瓣一起前进。快到笔尖时张开，退到原处再夹住下一段铅芯。",
+      "evidence": "illustrative",
+      "explode": [
+        1.133,
+        0.975,
+        -0.321
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.453,
+            0.123,
+            0.118
+          ],
+          "round": 0.037,
+          "at": [
+            1.929,
+            0.111,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.453,
+            0.123,
+            0.118
+          ],
+          "round": 0.037,
+          "at": [
+            1.929,
+            -0.0555,
+            0.0961288
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            120,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.453,
+            0.123,
+            0.118
+          ],
+          "round": 0.037,
+          "at": [
+            1.929,
+            -0.0555,
+            -0.0961288
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            240,
+            0,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.174,
+          "move": [
+            0.119,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.277,
+          "move": [
+            0.229,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.437,
+          "move": [
+            0.382,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1.68,
+            1.68
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0.387,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1.68,
+            1.68
+          ]
+        },
+        {
+          "t": 0.691,
+          "move": [
+            0.128,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1.07,
+            1.07
+          ]
+        },
+        {
+          "t": 0.816,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "铅芯",
+      "note": "看伸出笔尖的一小段。松开尾钮，新增的长度留下来，下一轮开始时才复位。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.157,
+        -1.852,
+        0.831
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.048,
+          "height": 6.101,
+          "at": [
+            0.651,
+            0,
+            0
+          ],
+          "material": "rubber",
+          "color": "#383a45",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.175,
+          "move": [
+            0.121,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.274,
+          "move": [
+            0.223,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.877,
+          "move": [
+            0.223,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "name": "回位弹簧",
+      "note": "弹簧右端抵着笔管里的台阶。按尾钮时，左端向右缩短。",
+      "evidence": "illustrative",
+      "explode": [
+        0.036,
+        0.248,
+        1.31
+      ],
+      "shapes": [
+        {
+          "type": "spring",
+          "radius": 0.218,
+          "height": 0.986,
+          "wire": 0.036,
+          "turns": 6,
+          "at": [
+            -1.696,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "pivot": [
+        -1.203,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.175,
+          "scale": [
+            1,
+            0.8775416,
+            1
+          ]
+        },
+        {
+          "t": 0.432,
+          "scale": [
+            1,
+            0.6075051,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            1,
+            0.6075051,
+            1
+          ]
+        },
+        {
+          "t": 0.682,
+          "scale": [
+            1,
+            0.8630193,
+            1
+          ]
+        },
+        {
+          "t": 0.816,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}
