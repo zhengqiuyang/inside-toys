@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Whack-a-mole",
+    "intro": "Follow the red hammer across the holes. Lift off the panel to see three offset discs under the moles.",
+    "action": "Whack",
+    "stages": [
+      "Red",
+      "Yellow",
+      "Blue",
+      "Red"
+    ],
+    "parts": {
+      "hammer": [
+        "Soft mallet",
+        "The red mallet pivots on the pin at the back. It lifts before each sideways move and comes down when a mole peaks."
+      ],
+      "truck": [
+        "Slider",
+        "The slider runs along a rear rail. A pin at the top carries the handle. The linkage that drives the slider is left out."
+      ],
+      "rail": [
+        "Gantry",
+        "Two uprights support the rail. The brass stops mark the ends of the slider travel."
+      ],
+      "meadow": [
+        "Meadow panel",
+        "Each opening clears a pair of ears. The panel is shown in halves meeting across the hole centres so the rods are easier to see."
+      ],
+      "mole-1": [
+        "Red nose",
+        "Red comes up first. Trace the rod down to a wide shoe resting on the high point of the cam."
+      ],
+      "mole-2": [
+        "Yellow nose",
+        "A third of a turn after red, the yellow nose comes up and shows two front teeth."
+      ],
+      "mole-3": [
+        "Blue nose",
+        "Blue reaches the top after the other two start down. The mallet is now at the right end."
+      ],
+      "cams": [
+        "Three cams",
+        "The three round discs share a shaft, with their centres spaced a third of a turn apart. As one rises to its peak, the others sit lower."
+      ],
+      "guides": [
+        "Rod guides",
+        "Each flat shoe runs between a pair of rails. The grooves that keep the rods from twisting are omitted."
+      ],
+      "box": [
+        "Cabinet",
+        "The three stars match the noses. Remove the front panel to find three discs in the same colours."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "打地鼠",
+      "Moles"
+    ],
+    "hint": [
+      "按一下，跟着锤头找红、黄、蓝三只鼻子。",
+      "Tap to follow the hammer from red to yellow to blue."
+    ],
+    "paper": "#e2ede0"
+  },
+  "notes": {
+    "why": [
+      "三片偏心轮装在同一根轴上，最高点依次错开三分之一圈。圆轮顶起脚板，地鼠就冒出头。轮子继续转，脚板跟着落下，下一只正好升起。",
+      "Three offset discs share one shaft. Their high points are a third of a turn apart. Each cam raises a flat shoe and its mole, then lowers it as the next one comes up."
+    ],
+    "steps": [
+      [
+        "box",
+        "先安放机壳，三颗星星朝前。",
+        "Set down the cabinet with its stars facing forward."
+      ],
+      [
+        "cams guides",
+        "把轮轴放进两侧的轴套，导栏分列在轮旁。",
+        "Seat the shaft in its bearings with guides beside the cams."
+      ],
+      [
+        "mole-1 mole-2 mole-3",
+        "按鼻子的颜色把三块脚板落在对应的圆轮上。",
+        "Match each nose to its cam and seat the three shoes."
+      ],
+      [
+        "meadow",
+        "盖好草地面板，地鼠从圆孔里探出来。",
+        "Fit the meadow with a mole in each hole."
+      ],
+      [
+        "rail truck",
+        "把滑块装到后面的横杆上。",
+        "Fit the carriage on the rear rail."
+      ],
+      [
+        "hammer",
+        "锤柄套住横销，软锤头朝下。",
+        "Fit the handle on the pin with the soft face down."
+      ]
+    ]
+  },
+  "keywords": "地鼠 锤子 街机 偏心轮 打地鼠 mole whack hammer arcade",
+  "scope": [
+    "锤头按预定次序敲三次。滑块和锤柄的连杆省略，地鼠的升降按偏心轮高度计算。",
+    "The hammer follows three timed strokes. Its drive links are omitted. Cam height sets each mole’s lift."
+  ],
+  "poster": 0.32
+}

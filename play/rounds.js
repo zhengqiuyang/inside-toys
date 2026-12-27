@@ -17,6 +17,15 @@
     'toaster',
     'jack',
     'seesaw',
+    'popcorn',
+    'doorstop',
+    'whack',
+    'typewriter',
+    'stapler',
+    'chatter',
+    'pump',
+    'ufo',
+    'bunny',
   ]);
   scope.InsideRounds = function ({ $, t, icon, stopLoop }) {
     let panel, timer, game, state, start, taps;
@@ -163,4 +172,5 @@
       },
     };
   };
+  scope.InsideRounds.supports = (id) => buttons.has(id);
 })(window);

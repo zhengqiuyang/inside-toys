@@ -1,0 +1,98 @@
+{
+  "keywords": "铃铛 hotel",
+  "notes": {
+    "why": [
+      "按钮往下，内锤的另一头就往上挑，敲到钟罩内壁。钟罩只在顶上夹紧，悬空的下沿能自由振动。图里把敲到的那一刻停住了，方便看清落点。",
+      "As the button goes down, the other end of the hammer swings up and strikes the dome. Only the top is clamped, leaving the rim free to vibrate. The model holds the instant of contact for inspection."
+    ],
+    "steps": [
+      [
+        "base stand",
+        "把支架立在底座中央，横轴在右边。",
+        "Centre the stand on the base with the pivot on the right."
+      ],
+      [
+        "hammer",
+        "内锤套上横轴，小圆销朝着推杆。",
+        "Fit the hammer to the pivot, small pin towards the plunger."
+      ],
+      [
+        "spring sleeve",
+        "对齐弹簧和导向套，给推杆留一条直路。",
+        "Line up the spring and guide to give the plunger a straight path."
+      ],
+      [
+        "plunger",
+        "把推杆下端的横槽套在小圆销上。",
+        "Engage the slot at the foot of the plunger with the pin."
+      ],
+      [
+        "rim",
+        "对准敲击环，锤头会碰到它的右侧。",
+        "Position the strike ring so the hammer meets its right side."
+      ],
+      [
+        "bell",
+        "合上钟罩，罩口与底座之间留一条缝。",
+        "Fit the dome with a narrow gap above the base."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "前台铃",
+      "Bell"
+    ],
+    "hint": [
+      "按一下铃顶。想听铃声，点右上角的小喇叭。",
+      "Tap the plunger. Turn on sound to hear the bell."
+    ],
+    "paper": "#e4e9e0"
+  },
+  "english": {
+    "name": "Desk bell",
+    "action": "Press",
+    "stages": [
+      "Rest",
+      "Down",
+      "Strike",
+      "Return",
+      "Rest"
+    ],
+    "intro": "Hold the button and choose Cutaway. Look for the hammer on the right. Release to draw it back.",
+    "parts": {
+      "plunger": [
+        "Plunger",
+        "A slot travels down with the button. A pin slides sideways in the slot as the hammer swings."
+      ],
+      "hammer": [
+        "Hammer",
+        "The slot pushes the pin down on the left. On the right the hammer swings out. Hold to see where it hits."
+      ],
+      "spring": [
+        "Return spring",
+        "The coil sits on the frame. On release it lifts the button and the lower edge of the slot brings back the pin."
+      ],
+      "bell": [
+        "Bell shell",
+        "Only the crown is fixed. A small gap separates the rim from the base. The sound is synthesized."
+      ],
+      "rim": [
+        "Strike ring",
+        "The hammer hits a ridge inside the rim. This ring stays visible in the cutaway to mark the point of contact."
+      ],
+      "sleeve": [
+        "Guide sleeve",
+        "The hole in the top guides the plunger. A collar holds the bell against the frame."
+      ],
+      "stand": [
+        "Frame",
+        "The taller post holds the sleeve and the spring. The shorter one carries the hammer pin."
+      ],
+      "base": [
+        "Base",
+        "A rubber foot grips the table. The base extends a little past the rim of the bell."
+      ]
+    }
+  }
+}

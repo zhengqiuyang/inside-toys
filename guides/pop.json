@@ -1,0 +1,158 @@
+{
+  "keywords": "泡泡 pop it",
+  "notes": {
+    "why": [
+      "按到一半，薄膜先变平，再突然朝另一面鼓起。孔沿把四周固定住，中间这片就能在两面来回翻。整板可以一次成型，图里拆成几层来看。",
+      "Press slowly. Each dome flattens, then snaps through to the other side. The rim holds the edge still while the centre flips. The board can be moulded in one piece. Here it separates into layers."
+    ],
+    "steps": [
+      [
+        "border",
+        "先摆好护边，四个圆角围出板面。",
+        "Set down the border with its four rounded corners."
+      ],
+      [
+        "upper lower",
+        "把两半板拼在一起，数一数十六个通孔。",
+        "Join the two halves. Count sixteen open holes."
+      ],
+      [
+        "lip-01 pop-01 pop-02 pop-03 pop-04",
+        "对准顶排四个孔，嵌入红色圆泡。",
+        "Fit the red domes into the four holes at the top."
+      ],
+      [
+        "lip-02 pop-05 pop-06 pop-07 pop-08",
+        "放好黄泡，让薄膜的边缘贴住孔沿。",
+        "Seat the yellow domes with their edges against the rims."
+      ],
+      [
+        "lip-03 pop-09 pop-10 pop-11 pop-12",
+        "接上绿泡，背面留空，薄膜才能翻过去。",
+        "Fit the green domes. Leave space behind them to flip."
+      ],
+      [
+        "lip-04 pop-13 pop-14 pop-15 pop-16",
+        "把蓝泡排在最下面，两端刚好挨着圆角。",
+        "Set the blue row between the two bottom corners."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "按泡板",
+      "Bubbles"
+    ],
+    "hint": [
+      "顺着一排划过去。再划回来，圆泡就弹回原位。",
+      "Swipe across a row. Swipe back to pop it out again."
+    ],
+    "paper": "#e4e9e7"
+  },
+  "english": {
+    "name": "Bubble board",
+    "intro": "Pop a few bubbles and turn the board over. You can press the same ones back from this side.",
+    "action": "Pop",
+    "stages": [
+      "Up",
+      "Flat",
+      "Inverted",
+      "Flat",
+      "Up"
+    ],
+    "parts": {
+      "pop-01": [
+        "Coral 1",
+        "The top is rounded. Turn the board over and the same skin makes a hollow for a fingertip."
+      ],
+      "pop-02": [
+        "Coral 2",
+        "The edge stays in its seat. Only the middle of the dome turns through the hole."
+      ],
+      "pop-03": [
+        "Coral 3",
+        "Halfway through a press, the dome is lower but the opening is still the same width."
+      ],
+      "pop-04": [
+        "Coral 4",
+        "Look along the edge. The crown stands above the rim."
+      ],
+      "lip-01": [
+        "Coral lips",
+        "Each lip narrows at the middle to meet the edge of a dome. Pull the row out to see all four openings."
+      ],
+      "pop-05": [
+        "Apricot 1",
+        "Sight across the rows. The apricot dome and the coral one behind it are the same height."
+      ],
+      "pop-06": [
+        "Apricot 2",
+        "The centre travels furthest under your finger. The edge barely moves."
+      ],
+      "pop-07": [
+        "Apricot 3",
+        "A short bridge of thicker material separates this bubble from the next opening."
+      ],
+      "pop-08": [
+        "Apricot 4",
+        "Once the dome turns inside out, you can follow the inner curve to the bottom of the hollow."
+      ],
+      "lip-02": [
+        "Apricot lips",
+        "Both sides have a rounded lip so you can press from either face."
+      ],
+      "pop-09": [
+        "Mint 1",
+        "There is no backing plate. A finger on this side can push the bubble back again."
+      ],
+      "pop-10": [
+        "Mint 2",
+        "A real popper can stay inverted after you lift your finger."
+      ],
+      "pop-11": [
+        "Mint 3",
+        "In this model the skin flattens and flips. It leaves out the little folds in real silicone."
+      ],
+      "pop-12": [
+        "Mint 4",
+        "Look from the side after pressing. A darker band runs just inside the lip."
+      ],
+      "lip-03": [
+        "Mint lips",
+        "There is an open hole behind each lip. Nothing blocks the dome from turning through it."
+      ],
+      "pop-13": [
+        "Lake blue 1",
+        "The blue row has the same curved section as the three rows above it."
+      ],
+      "pop-14": [
+        "Lake blue 2",
+        "The skin bends as the dome passes through the board. Two arcs here trace its inside and outside surfaces."
+      ],
+      "pop-15": [
+        "Lake blue 3",
+        "Turn the board around its upright axis. The blue row stays at the bottom, but left and right swap places."
+      ],
+      "pop-16": [
+        "Lake blue 4",
+        "The frame curves around the last bubble. Its dome is the same size as the ones in the middle."
+      ],
+      "lip-04": [
+        "Lake blue lips",
+        "Each ring sits against the wall of a hole, joining the thin skin to the thicker board."
+      ],
+      "upper": [
+        "Upper plate",
+        "Each of the sixteen holes goes right through the plate, leaving room for a dome to spring out on the other side."
+      ],
+      "lower": [
+        "Lower plate",
+        "A real board can be moulded in one piece. The model splits it in two to show the holes."
+      ],
+      "border": [
+        "Rolled edge",
+        "The rim is thicker than the flat plate. Grip it with one hand and press with the other."
+      ]
+    }
+  }
+}

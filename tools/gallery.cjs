@@ -22,36 +22,48 @@ async function gallery() {
     await p.evaluate(() => document.fonts.ready);
     await p.waitForSelector('#model:visible', { timeout: 10000 });
     await p.waitForTimeout(250);
-    const onlyDesk = process.argv.includes('--play');
+    // Render just new or updated models, avoiding a re-encode of old WebP plates.
+    const only = process.argv
+      .find((x) => x.startsWith('--only='))
+      ?.slice(7)
+      .split(',');
+    if (only)
+      for (const id of only)
+        if (!Object.hasOwn(require('../play/tray.js'), id)) throw Error('Unknown ID: ' + id);
+    const onlyDesk = !!only || process.argv.includes('--play');
     if (!onlyDesk) await p.screenshot({ path: resolve(out, 'inside.png') });
     await p.evaluate(() => InsideLoader.prepare('bird', false));
-    const result = await p.evaluate((onlyDesk) => {
-      const plate = document.createElement('canvas');
-      plate.style = 'position:absolute;width:1220px;height:910px;left:-2000px;top:0';
-      document.body.append(plate);
-      const view = InsideStage(plate, () => {});
-      const models = [...InsideLibrary(false), InsideExample(false), InsideRockerData(false)];
-      const pictures = {};
-      if (!onlyDesk)
-        for (const o of models) {
-          view.mount({ ...o, builtin: true });
-          view.draw({ phase: o.start || 0, spread: 0, cut: o.cut || 0 });
-          pictures[o.id] = plate.toDataURL('image/webp', 0.935).split(',')[1];
+    const result = await p.evaluate(
+      ({ onlyDesk, only }) => {
+        const plate = document.createElement('canvas');
+        plate.style = 'position:absolute;width:1220px;height:910px;left:-2000px;top:0';
+        document.body.append(plate);
+        const view = InsideStage(plate, () => {});
+        const models = [...InsideLibrary(false), InsideExample(false), InsideRockerData(false)];
+        const pictures = {};
+        if (!onlyDesk)
+          for (const o of models) {
+            view.mount({ ...o, builtin: true });
+            view.draw({ phase: o.start || 0, spread: 0, cut: o.cut || 0 });
+            pictures[o.id] = plate.toDataURL('image/webp', 0.935).split(',')[1];
+          }
+        plate.style.width = '900px';
+        plate.style.height = '900px';
+        for (const [key, entry] of Object.entries(InsideTray)) {
+          if (only && !only.includes(key)) continue;
+          const raw = key === 'clothespin' ? InsideClip : InsideToys[key];
+          const o = InsideSpec.validate(raw);
+          view.mount({ ...o, build: (T) => InsideSpec.create(T, raw) });
+          // Posters may show an action pose while play starts at rest.
+          view.draw({ phase: InsideManifest[key].poster ?? entry.start ?? 0, spread: 0, cut: 0 });
+          pictures['play-' + key] = plate.toDataURL('image/webp', 0.935).split(',')[1];
         }
-      plate.style.width = '900px';
-      plate.style.height = '900px';
-      for (const [key, entry] of Object.entries(InsideTray)) {
-        const raw = key === 'clothespin' ? InsideClip : InsideToys[key];
-        const o = InsideSpec.validate(raw);
-        view.mount({ ...o, build: (T) => InsideSpec.create(T, raw) });
-        // Show the bear on the shelf. The lid starts closed during play.
-        view.draw({ phase: key === 'jack' ? 0.5 : entry.start || 0, spread: 0, cut: 0 });
-        pictures['play-' + key] = plate.toDataURL('image/webp', 0.935).split(',')[1];
-      }
-      view.destroy();
-      plate.remove();
-      return pictures;
-    }, onlyDesk);
+        view.destroy();
+        plate.remove();
+        return pictures;
+      },
+      { onlyDesk, only }
+    );
     for (const [id, b64] of Object.entries(result)) {
       const data = Buffer.from(b64, 'base64');
       if (data.length < 1000 || data.toString('ascii', 8, 12) !== 'WEBP')
@@ -63,14 +75,16 @@ async function gallery() {
     const thumbs = resolve(out, 'thumb');
     mkdirSync(thumbs, { recursive: true });
     const originals = {};
-    for (const id of [
-      'pen',
-      'gears',
-      'iris',
-      'switch',
-      'rocker',
-      ...Object.keys(require('../play/tray.js')).map((k) => 'play-' + k),
-    ])
+    for (const id of only
+      ? Object.keys(result)
+      : [
+          'pen',
+          'gears',
+          'iris',
+          'switch',
+          'rocker',
+          ...Object.keys(require('../play/tray.js')).map((k) => 'play-' + k),
+        ])
       originals[id] = readFileSync(resolve(out, id + '.webp')).toString('base64');
     const preview = await p.evaluate(async (originals) => {
       const canvas = document.createElement('canvas'),

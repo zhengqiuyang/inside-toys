@@ -1,0 +1,81 @@
+{
+  "keywords": "剪纸 剪子",
+  "notes": {
+    "why": [
+      "慢慢合拢指环，两条刃口的交点会从螺钉移向剪尖。纸夹在交点处，从两面受力，一小段一小段地剪开。图里只画了螺钉的头和轴。",
+      "Close the handles slowly. The point where the edges cross travels from the screw to the tips. The blades shear paper from opposite sides, a little at a time. The screw threads are omitted."
+    ],
+    "steps": [
+      [
+        "lower-blade",
+        "先放后刃，把轴孔留在正中。",
+        "Lay down the rear blade with its pivot hole at the centre."
+      ],
+      [
+        "lower-grip",
+        "接上橙指环，沿刀背找到它带动的剪尖。",
+        "Fit the orange loop. Trace the spine to the tip it moves."
+      ],
+      [
+        "upper-blade",
+        "叠上前刃，让两片的轴孔重合。",
+        "Lay the front blade across the rear one. Match the holes."
+      ],
+      [
+        "upper-grip",
+        "把绿指环接在前刃的另一头。",
+        "Fit the green loop to the tail of the front blade."
+      ],
+      [
+        "pivot",
+        "穿入中心螺钉，两片刀身共用这根轴。",
+        "Pass the screw through both blades to form the pivot."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "剪刀",
+      "Scissors"
+    ],
+    "hint": [
+      "捏拢两个指环，看看两条刃口从哪里开始相交。",
+      "Squeeze the handles. Where do the cutting edges meet first?"
+    ],
+    "paper": "#e5ebe8"
+  },
+  "english": {
+    "name": "Blunt scissors",
+    "intro": "Squeeze the handles. Where do the cutting edges meet first?",
+    "action": "Snip",
+    "stages": [
+      "Open",
+      "Squeeze",
+      "Closed",
+      "Release",
+      "Open"
+    ],
+    "parts": {
+      "upper-blade": [
+        "Front blade",
+        "The thick spine narrows towards the edge. The blades slide past each other."
+      ],
+      "upper-grip": [
+        "Green grip",
+        "Lift this loop and the front tip on the other side swings down."
+      ],
+      "lower-blade": [
+        "Back blade",
+        "The bright edges meet near the pivot first. Watch the crossing point travel towards the tips."
+      ],
+      "lower-grip": [
+        "Orange grip",
+        "Follow the brass rivet towards the tip. Handle and blade turn together."
+      ],
+      "pivot": [
+        "Pivot screw",
+        "The screw holds the blade pair together. Its thread is omitted."
+      ]
+    }
+  }
+}

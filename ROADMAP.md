@@ -2,9 +2,18 @@
 
 [在线试玩](https://zhengqiuyang.github.io/inside-toys/) · [怎么贡献](CONTRIBUTING.md) · [模型格式](skills/inside-explainer/references/format.md) · [English](#english)
 
-图鉴里有 **40 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
+图鉴里有 **60 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
 
 ## 已经可以玩
+
+### v0.8.0 · 逐件装配
+
+新来的几件里，[拉链](https://zhengqiuyang.github.io/inside-toys/#play-zipper)适合慢慢拉，[门挡](https://zhengqiuyang.github.io/inside-toys/#play-doorstop)可以按住再松手。把[打字机](https://zhengqiuyang.github.io/inside-toys/#inspect-typewriter)调到四分之一速，能看清字锤和色带谁先动。
+
+- 模型和说明按件加载。往下翻图鉴时，搜索框留在上面。从「小游戏」可以直达支持计时玩法的玩具。
+- 同一种模型的配色和装饰共用一个入口。构建时忽略颜色和材质，检查是否重复用了相同的几何。动作和原理仍需人工对照。
+- 长期目标是收录 1,000 件不同的物品。[真实清单](guides/catalog.json)与压力测试使用的模拟条目分开维护。
+
 
 ### v0.7.0 · 装回去
 
@@ -50,12 +59,8 @@ node tools/review-model.cjs examples/pinwheel.inside.json
 
 | 物件 | 试试这个动作 | 拆开看哪里 | 怎么验收 |
 | --- | --- | --- | --- |
-| 拉链 | 拉到一半，再往回拉 | 拉头里的 Y 形通道让两排链牙分开或咬合 | 在同一处来回拉，合上的齿数应相同 |
 | 棘轮扳手 | 来回扳几下，再拨换向钮 | 棘爪沿齿背滑过，反向时抵住齿面 | 回程不带动螺母，换向后驱动方向相反 |
-| 手摇卷笔刀 | 插入铅笔，慢慢摇柄 | 螺旋滚刀绕铅笔转，同时沿内齿圈自转 | 摇一整圈，检查滚刀转数与齿数比是否相符 |
-| 翻页钟 | 拨过 09:59，再慢慢倒回去 | 挡片依次放开数字页，带动小时进位 | 10:00 时上下半页对齐，倒拨不丢页 |
 | 剪式千斤顶 | 转动丝杆，升起小平台 | 两侧螺母座靠拢，四根连杆撑开 | 全程检查铰点相接、杆长不变、平台保持水平 |
-| 弹簧门挡 | 把橡胶头拨向一侧再放手 | 弹簧根部固定，末端左右摆动 | 轻拨和重拨的初始振幅不同，最后都停在中线上 |
 
 ## 接下来要改进的地方
 
@@ -79,7 +84,9 @@ node tools/review-model.cjs examples/pinwheel.inside.json
 <a id="english"></a>
 ## English
 
-**v0.7.0** puts all 40 toys in the same order on the shelf, in the play tray and in the inspection view. Previous shortcuts still work. Choose **Explode** on the [desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) to find out why pushing down lifts the hammer. Choose **Assemble** to drag each group of parts into place or fit it with a button. Select **Try it** to ring the bell again.
+**v0.8.0** loads one model and guide at a time. Try the zipper, typewriter or spring doorstop. Search stays available on long shelves. Changes of color or material are kept with the original. The goal is 1,000 distinct objects. Test data never counts towards the total.
+
+**v0.7.0** put all 40 toys in the same order on the shelf, in the play tray and in the inspection view. Previous shortcuts still work. Choose **Explode** on the [desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) to find out why pushing down lifts the hammer. Choose **Assemble** to drag each group of parts into place or fit it with a button. Select **Try it** to ring the bell again.
 
 Version 0.6 added fourteen toys, including the [wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo). Click repeatedly or tap Space. Try the [camera](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) in slow motion, or follow the swinging balls in [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle).
 

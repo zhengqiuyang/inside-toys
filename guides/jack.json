@@ -1,0 +1,99 @@
+{
+  "keywords": "弹跳盒 惊喜盒 小熊 星星 魔术箱 玩偶 jack in the box bear surprise pop up",
+  "notes": {
+    "why": [
+      "弹簧先被压在盒子里，锁扣一松，就能把小熊顶起来。模型让盖子先打开，给熊耳朵让路。松手时小熊自动收回，省去了重新压簧和扣锁的动作。",
+      "A compressed spring lifts the bear once the latch lets go. The lid swings clear of the ears first. On release the bear retracts automatically, skipping the manual reset and relatching."
+    ],
+    "steps": [
+      [
+        "base",
+        "底板平放，弹簧座朝上。",
+        "Set down the base with its spring seat facing up."
+      ],
+      [
+        "spring",
+        "把弹簧下端放进正中的圆座。",
+        "Centre the bottom turn on the metal seat."
+      ],
+      [
+        "seat bear",
+        "熊座接在弹簧顶端，小熊面朝前。",
+        "Fit the platform and bear on top, facing forward."
+      ],
+      [
+        "walls button",
+        "围好盒壁，把星星放进前面的金圈。",
+        "Fit the walls and place the star inside the front ring."
+      ],
+      [
+        "hinge",
+        "后沿装好长销，两头各有一个小座。",
+        "Fit the pin along the back with a bracket at each end."
+      ],
+      [
+        "lid",
+        "把翻盖的两只套筒对准长销。",
+        "Align the two lid sleeves with the long pin."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "小熊盒",
+      "Bear box"
+    ],
+    "hint": [
+      "点一下金星，等小熊弹出来。",
+      "Tap the gold star to pop up the bear."
+    ],
+    "paper": "#ebe5d7"
+  },
+  "english": {
+    "name": "Pop-up bear",
+    "intro": "Press the star to pop up the bear. Let go and watch it duck back inside before the lid closes.",
+    "action": "Pop up",
+    "stages": [
+      "Shut",
+      "Open",
+      "Peek",
+      "Tuck in",
+      "Shut"
+    ],
+    "parts": {
+      "button": [
+        "Star button",
+        "Push the gold star. The red button slides in and the lid starts to lift. The latch linkage is omitted."
+      ],
+      "lid": [
+        "Hinged lid",
+        "A star marks the outside of the lid. The rear hinge carries it a little past a right angle behind the bear."
+      ],
+      "hinge": [
+        "Rear hinge",
+        "Two brackets support the long pin. The lid sleeves turn about it, carrying the front edge along a broad arc."
+      ],
+      "bear": [
+        "Toy bear",
+        "Follow the round ears. The lid swings down only after both tips clear the rim. The bear moves as one piece, with its fur omitted."
+      ],
+      "seat": [
+        "Bear platform",
+        "A small disc joins the bear to the top coil. Hold the star and the disc comes up past the rim."
+      ],
+      "spring": [
+        "Pop-up spring",
+        "The spring sits compressed under the closed lid. Once the lid clears, the turns spread out and push up the disc. The reset mechanism is omitted."
+      ],
+      "walls": [
+        "Box walls",
+        "Four walls surround the spring. The button sits at the front and the hinge at the back. Use the cutaway to see where the bear hides."
+      ],
+      "base": [
+        "Red base",
+        "A metal seat on the red base locates the bottom of the spring. Turn the box over to see its four feet."
+      ]
+    }
+  },
+  "poster": 0.5
+}

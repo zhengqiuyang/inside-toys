@@ -1,0 +1,107 @@
+{
+  "english": {
+    "name": "UFO cow lift",
+    "intro": "Hold the switch to lift the cow. Remove the beam and look for the line attached to its back.",
+    "action": "Lift",
+    "stages": [
+      "Pasture",
+      "Up",
+      "Hover",
+      "Down",
+      "Land"
+    ],
+    "parts": {
+      "calf": [
+        "Cow",
+        "Spot the brass loop on the cow’s back. It stays directly below the line as the hooves leave the grass."
+      ],
+      "line": [
+        "Lifting line",
+        "A fine line hangs through the opening in the saucer and attaches to the loop. The exposed length is shortest at full lift."
+      ],
+      "winch": [
+        "Winch",
+        "Each turn of the red spool takes up about one circumference of line. The model ignores the thickness of successive layers."
+      ],
+      "beam": [
+        "Beam",
+        "Blue light reaches the grass before the cow starts up. The beam is a stage effect. A line does the lifting."
+      ],
+      "saucer": [
+        "Saucer",
+        "A blue ring surrounds the opening below the saucer. Pop off the shell to find the red spool inside."
+      ],
+      "pilot": [
+        "Pilot",
+        "Look for a red bead at the tip of each antenna. The pilot stays level with the saucer throughout the lift."
+      ],
+      "canopy": [
+        "Cockpit dome",
+        "A clear dome fits inside the brass rim. Both antenna tips sit just beneath it."
+      ],
+      "post": [
+        "Support",
+        "Turn to the side. A dark blue bracket rises from the base and supports the back edge of the saucer."
+      ],
+      "field": [
+        "Pasture",
+        "The cow lands in the middle of the field. Use the fence and flowers as fixed height markers when the line winds in."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "飞碟",
+      "UFO"
+    ],
+    "hint": [
+      "按住让小牛升空，松手送它回草地。",
+      "Hold to lift the cow. Release to land."
+    ],
+    "paper": "#e4ebf3"
+  },
+  "notes": {
+    "why": [
+      "舞台上的飞行效果可以用吊线做。轮芯每转一圈，吊线就收短一圈，小牛随之升高。拿掉蓝色光柱再试一次，能看到牛背上的小环一直跟着线头走。",
+      "A stage lift can use a nearly invisible wire. Each turn of the spool shortens the hanging line by one circumference. Remove the blue beam and follow the loop on the cow’s back."
+    ],
+    "steps": [
+      [
+        "field post",
+        "把支架立在围栏后面，弯头朝向草地。",
+        "Fit the bracket behind the fence with its bend towards the field."
+      ],
+      [
+        "winch line",
+        "吊线从卷线轮右边垂下。",
+        "Let the line hang down the right side of the spool."
+      ],
+      [
+        "calf",
+        "把线头接到奶牛背上的金环。",
+        "Attach the line to the loop on the cow’s back."
+      ],
+      [
+        "saucer beam",
+        "合好飞碟外壳，让吊线穿过光圈中央。",
+        "Seat the saucer so the line passes through the centre of the light."
+      ],
+      [
+        "pilot",
+        "把驾驶员放进金色圆圈里。",
+        "Seat the pilot inside the gold ring."
+      ],
+      [
+        "canopy",
+        "罩上透明舱盖，给两根天线留出空隙。",
+        "Fit the dome, leaving room above both antenna tips."
+      ]
+    ]
+  },
+  "keywords": "飞碟 奶牛 太空 牛 吊线 UFO alien saucer beam cow lift",
+  "scope": [
+    "这是带吊线的舞台玩具，光柱用半透明几何体表现，升力来自卷线机构。",
+    "A stage toy lifted by a reel and line. The translucent beam is a visual effect."
+  ],
+  "poster": 0.36
+}

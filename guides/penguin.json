@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Penguin slide",
+    "intro": "Hold to slide down, then release. Turn the hill around to see how the penguin gets back up.",
+    "action": "Slide",
+    "stages": [
+      "Ready",
+      "Slide",
+      "Landing",
+      "Ride up",
+      "Ready"
+    ],
+    "parts": {
+      "bird": [
+        "Penguin",
+        "The penguin tips with its sled on the slope. At the bottom it turns in its red scarf and crosses to the rear platform."
+      ],
+      "sled": [
+        "Sled",
+        "The nose curls up. Follow the edge of the red board as it tilts to match the slope."
+      ],
+      "ice": [
+        "Curved slide",
+        "The slide is nearly flat at both ends and steepest near the middle. Look from the side to trace the curve."
+      ],
+      "lift": [
+        "Return carriage",
+        "An empty carriage descends the rear rails as the bird slides down. It carries the penguin back up the same rails, staying level."
+      ],
+      "rails": [
+        "Inclined rails",
+        "The little wheels under the platform follow two parallel rails. Unlike the curved slide in front, these rails form a straight incline."
+      ],
+      "pulley": [
+        "Return drum",
+        "Follow the gold dot behind the summit. The drum pays out line for the empty carriage and winds it in for the return. The motor is omitted."
+      ],
+      "cable": [
+        "Pull cord",
+        "Trace the thin cord to the carriage. The exposed length is greatest at the bottom of the hill."
+      ],
+      "supports": [
+        "Ice pillars",
+        "Tall pillars at the left and short ones at the right set the slope. Two more support the middle. Cut away the slide to see the carriage pass behind."
+      ],
+      "hill": [
+        "Snow base",
+        "A blue waterline runs along the snowy base. At the finish, the sled stays above the water as the rear carriage arrives."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "企鹅滑梯",
+      "Penguin"
+    ],
+    "hint": [
+      "按住滑到底，松手看看小企鹅怎么回去。",
+      "Hold to slide. Release to watch the ride back."
+    ],
+    "paper": "#deedf2"
+  },
+  "notes": {
+    "why": [
+      "下坡时，重力使小企鹅加速。坡面越陡，重力沿坡向下的分量越大。回到高处就需要额外的能量，背面的卷轮收紧牵引绳，把托盘和企鹅拉上去。",
+      "Gravity speeds the penguin downhill. The steeper the slope, the larger the component of gravity along it. Getting back up takes energy. A drum behind the hill winds in a cord to haul the platform up."
+    ],
+    "steps": [
+      [
+        "hill supports",
+        "冰柱立在雪地上，左边高，右边低。",
+        "Seat the pillars in the snow, tall ones at the left."
+      ],
+      [
+        "rails pulley cable",
+        "装好后面的斜轨，牵引绳从高处放下。",
+        "Fit the rear rails and pay out the cord from the summit."
+      ],
+      [
+        "lift",
+        "把回程托盘安在斜轨上，接好牵引绳。",
+        "Set the carriage on its rails and attach the cord."
+      ],
+      [
+        "ice",
+        "弯滑道架在前排支柱上，两头对着托盘。",
+        "Fit the curved slide in front, level with both carriage stops."
+      ],
+      [
+        "sled bird",
+        "小企鹅站在红滑板上，尖嘴朝下坡方向。",
+        "Set the penguin on the sled with its beak pointing downhill."
+      ]
+    ]
+  },
+  "keywords": "企鹅 冰雪 滑梯 滑道 卷轮 斜面 penguin sled slide slope",
+  "scope": [
+    "滑板按曲面切线转动，速度经过编排。两端换轨的推杆和卷轮电机省略。",
+    "The sled follows the slope with scripted timing. Transfer arms and the drum motor are omitted."
+  ],
+  "poster": 0.25
+}

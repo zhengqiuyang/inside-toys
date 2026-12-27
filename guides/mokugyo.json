@@ -1,0 +1,90 @@
+{
+  "keywords": "解压 木鱼 敲敲 打击 连敲 空格 功德 木槌 wooden fish percussion temple block fidget",
+  "notes": {
+    "why": [
+      "敲一下鱼背，薄薄的木壳会振动，腹腔里的空气也跟着振动。实物常用整块木头挖空，图里把鱼背和鱼腹分开，方便看清音缝。",
+      "A tap makes the wooden shell vibrate, setting the air inside in motion. Many wooden fish are carved from one block. The model splits the shell in two to show the slit."
+    ],
+    "steps": [
+      [
+        "cushion",
+        "铺平绣垫，给木鱼留个软座。",
+        "Lay out the cushion for a soft seat."
+      ],
+      [
+        "belly",
+        "把鱼腹底下的平面放在垫子正中。",
+        "Set the flat underside in the middle of the cushion."
+      ],
+      [
+        "body",
+        "合上鱼背，前沿留一道细缝。",
+        "Fit the upper shell, leaving a slit across the front."
+      ],
+      [
+        "slot",
+        "补上缝里的阴影，两头的圆孔就好认了。",
+        "Add the shadow inside the slit to outline the two round openings."
+      ],
+      [
+        "handle",
+        "把提梁接到背面，两端贴住外壳。",
+        "Fit both ends of the handle against the back."
+      ],
+      [
+        "mallet",
+        "把槌头悬在鱼背上方，留出落槌的距离。",
+        "Set the mallet above the shell with room to swing."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "木鱼",
+      "Wooden fish"
+    ],
+    "hint": [
+      "点木鱼，或敲空格键。",
+      "Tap the fish or press Space."
+    ],
+    "paper": "#eee7da"
+  },
+  "english": {
+    "name": "Wooden fish",
+    "intro": "Tap the dome, then look from the front. A slot between two round holes opens into the hollow body.",
+    "action": "Knock",
+    "stages": [
+      "Lift",
+      "Drop",
+      "Tap",
+      "Bounce",
+      "Lift"
+    ],
+    "parts": {
+      "mallet": [
+        "Mallet",
+        "The rounded tip rebounds just after contact. Narrow grooves help the fingers grip the handle."
+      ],
+      "body": [
+        "Dome",
+        "The mallet strikes the curved wooden shell. Hide the dome to see the hollow space underneath."
+      ],
+      "belly": [
+        "Belly",
+        "A small flat area under the belly rests on the centre of the cushion."
+      ],
+      "slot": [
+        "Sound slit",
+        "The lips of the opening are joined at the back. A dark inset represents the shadow inside the slot."
+      ],
+      "handle": [
+        "Handle",
+        "Look behind the dome to see the gap under the handle. The curved ends join the two sides of the body."
+      ],
+      "cushion": [
+        "Cushion",
+        "The cushion compresses under the blow. The movement is exaggerated so it is visible from the side."
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "keywords": "锁头 开锁 解锁 padlock",
+  "notes": {
+    "why": [
+      "锁梁合上时，左腿压住弹簧，滑闩卡进右腿的凹槽。按下红钮，滑闩先退，弹簧才把锁梁顶起。图里用按钮演示这一步，省去了锁芯。",
+      "The left leg compresses a spring while a latch catches the notch in the right leg. Press the red button and the latch slides clear before the spring lifts the shackle. The button stands in for a key cylinder."
+    ],
+    "steps": [
+      [
+        "back",
+        "立起后盖，让底板托住内部零件。",
+        "Stand the back upright with the support plate at the bottom."
+      ],
+      [
+        "spring",
+        "把弹簧放到左边，底端抵住底板。",
+        "Seat the spring on the left end of the bottom plate."
+      ],
+      [
+        "latch button",
+        "对准按钮杆和滑闩，留出左移的行程。",
+        "Line up the button and latch with room to slide left."
+      ],
+      [
+        "guides",
+        "摆齐两个导圈，左圈正对弹簧。",
+        "Align the guides with the left ring above the spring."
+      ],
+      [
+        "shackle",
+        "长腿压住弹簧，短腿的凹槽对准滑闩。",
+        "Rest the long leg on the spring and align the notch with the latch."
+      ],
+      [
+        "case",
+        "合上黄铜外壳，侧面露出红色按钮。",
+        "Fit the brass case with the red button showing at the side."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "挂锁",
+      "Padlock"
+    ],
+    "hint": [
+      "按住侧边按钮，看锁梁右端弹出。松手让它合上。",
+      "Hold the side button to pop the shackle up. Release to close."
+    ],
+    "paper": "#e8e8db"
+  },
+  "english": {
+    "name": "Spring padlock",
+    "intro": "Hold the side button to pop the shackle up. Release to close.",
+    "action": "Unlock",
+    "stages": [
+      "Latched",
+      "Release",
+      "Up",
+      "Lower",
+      "Latch"
+    ],
+    "parts": {
+      "shackle": [
+        "Shackle",
+        "The long leg stays in the left guide. The short leg lifts clear of the body."
+      ],
+      "button": [
+        "Release button",
+        "Press the red button. It pushes the slider to the left in this cutaway demonstrator."
+      ],
+      "spring": [
+        "Spring",
+        "The lower end rests on the plate. The top lifts the long leg. The return stroke stands in for a hand pushing down."
+      ],
+      "latch": [
+        "Latch",
+        "The tip sits in a groove in the right leg. It moves aside before the shackle rises."
+      ],
+      "guides": [
+        "Guides",
+        "The rings guide both legs. The collar at the end of the long leg stops below the left guide."
+      ],
+      "back": [
+        "Back plate",
+        "The side bushing supports the button rod. The spring rests on the brass floor."
+      ],
+      "case": [
+        "Brass case",
+        "The front badge shows the outline of a keyhole. The key and cylinder are omitted."
+      ]
+    }
+  }
+}

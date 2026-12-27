@@ -1,0 +1,72 @@
+{
+  "keywords": "熊猫 tumbler panda wobble",
+  "notes": {
+    "why": [
+      "熊猫一歪，圆底沿盘面滚动，藏在底部的铁块跟着升高。松手后，重力让重心回到低处。图里预先设好了每次回摆的角度。",
+      "As the panda tips, its curved base rolls and lifts the iron weight. Gravity pulls its centre of mass back down. The model follows a preset swing."
+    ],
+    "steps": [
+      [
+        "stand",
+        "放平木托盘，留出左右滚动的地方。",
+        "Level the tray and leave room on both sides."
+      ],
+      [
+        "shell",
+        "把圆底放在盘心，开口朝上。",
+        "Centre the rounded shell on the tray, open side up."
+      ],
+      [
+        "weight",
+        "把铁块沉到壳底，尽量压低重心。",
+        "Seat the weight deep in the shell to keep the centre of mass low."
+      ],
+      [
+        "head",
+        "合上熊猫脑袋，两只耳朵一样高。",
+        "Fit the head with both ears level."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "不倒翁",
+      "Tumbler"
+    ],
+    "hint": [
+      "按住小熊猫，等它歪过来再松手。",
+      "Hold the panda until it leans over, then let go."
+    ],
+    "paper": "#eee7da"
+  },
+  "english": {
+    "name": "Panda tumbler",
+    "intro": "Hold the panda until it leans over, then let go.",
+    "action": "Push",
+    "stages": [
+      "Still",
+      "Tilt",
+      "Release",
+      "Swing",
+      "Still"
+    ],
+    "parts": {
+      "head": [
+        "Panda head",
+        "Hold the panda to one side. The ears and the patches round its eyes tilt with the head."
+      ],
+      "shell": [
+        "Round shell",
+        "As the body leans left, its point of contact rolls left along the desk."
+      ],
+      "weight": [
+        "Ballast",
+        "Leaning raises the heavy insert. Gravity brings it back down. Keyframes approximate the fading swings."
+      ],
+      "stand": [
+        "Wooden tray",
+        "The tray stays still as the rounded shell rolls along the top."
+      ]
+    }
+  }
+}

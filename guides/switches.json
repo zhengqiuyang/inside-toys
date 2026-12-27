@@ -1,0 +1,126 @@
+{
+  "keywords": "switch bank",
+  "notes": {
+    "why": [
+      "把绿帽往下拨，销轴另一头的触珠就往上走。碰到上方铜片时，第三盏灯亮，旁边三盏照旧。图里用灯罩变色表示通电，省去了接线。",
+      "Push the green lever down. The contact on the other side of the pivot rises to the upper strip, lighting only the third lamp. A colour change stands in for the lamp circuit. The wiring is omitted."
+    ],
+    "steps": [
+      [
+        "tray",
+        "底壳脚垫朝下，托住整排开关。",
+        "Place the housing feet down to support the row of switches."
+      ],
+      [
+        "board contacts",
+        "放好底板，四对铜片各占一列。",
+        "Seat the board with one pair of copper strips in each column."
+      ],
+      [
+        "pins",
+        "装好支架，四根销轴排成一行。",
+        "Fit the brackets with all four pivots in line."
+      ],
+      [
+        "lever-1 lever-2 lever-3 lever-4",
+        "排好四根拨杆，让触珠落在两片铜之间。",
+        "Fit each lever with its contact between the copper strips."
+      ],
+      [
+        "lamp-1 lamp-2 lamp-3 lamp-4",
+        "每根拨杆上方安一盏指示灯。",
+        "Place one indicator above each lever."
+      ],
+      [
+        "body panel collars",
+        "合上边框和面板，大圈套拨杆，小圈套灯。",
+        "Fit the frame and panel. Large rings surround the levers, small ones the lamps."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "开关排",
+      "Levers"
+    ],
+    "hint": [
+      "拨动彩色开关，看看哪盏灯亮了。",
+      "Flip a lever to light the lamp above it."
+    ],
+    "paper": "#e0e9e5"
+  },
+  "english": {
+    "name": "Toggle bank",
+    "intro": "Flip a lever down and check the lamp above it. Remove the panel to see the contact at the other end meet a metal tab.",
+    "action": "Flip",
+    "stages": [
+      "Up",
+      "Centre",
+      "Down",
+      "Centre",
+      "Up"
+    ],
+    "parts": {
+      "lever-1": [
+        "Red lever",
+        "Push the wide end down. The red cap swings in a short arc around the cross pin."
+      ],
+      "lever-2": [
+        "Orange lever",
+        "Three ribs run across the cap. They give your finger a grip as you push the lever past the centre."
+      ],
+      "lever-3": [
+        "Green lever",
+        "Follow the copper contact inside the case. The green cap goes down while the contact on the other side of the pin goes up."
+      ],
+      "lever-4": [
+        "Blue lever",
+        "The blue cap stays where you leave it. Two fixed angles stand in for the detent. Its spring is omitted."
+      ],
+      "lamp-1": [
+        "First lamp",
+        "When the lever reaches the lower stop, the contact touches the upper tab and the first lamp lights."
+      ],
+      "lamp-2": [
+        "Second lamp",
+        "Flip the second switch back. Its contact leaves the upper tab and the second lamp goes dark."
+      ],
+      "lamp-3": [
+        "Third lamp",
+        "Each lamp follows just one lever. With the green cap down, the third lamp stays on while its neighbours change."
+      ],
+      "lamp-4": [
+        "Fourth lamp",
+        "Two colours indicate the state of the lamp. The wiring is omitted and the model does not cast light."
+      ],
+      "collars": [
+        "Trim rings",
+        "The large rings surround the hinges. The small ones protect the lamps. Look inside a large ring to find the two supports for a pin."
+      ],
+      "pins": [
+        "Pins and supports",
+        "A pin passes through two supports and the barrel in each lever. A little clearance inside the bores lets the barrel turn."
+      ],
+      "contacts": [
+        "Fixed contacts",
+        "Each short arm can reach two brass tabs. Halfway through the stroke the contact has left one tab but has yet to meet the other."
+      ],
+      "board": [
+        "Contact board",
+        "The four sets of supports and tabs share this board. The short copper tracks show the routes to the lamps."
+      ],
+      "panel": [
+        "Ivory panel",
+        "Each round opening lines up with a lever. The dark strip groups the lamps in a row. Two short dashes mark each position."
+      ],
+      "body": [
+        "Side rails",
+        "The dark rails stand proud of the panel. Each opening clears the hinge so the whole faceplate can lift off."
+      ],
+      "tray": [
+        "Base and feet",
+        "Turn the box over. The soft feet keep the screws clear of the table. The four coloured bars match the lever caps."
+      ]
+    }
+  }
+}

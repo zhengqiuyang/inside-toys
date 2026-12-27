@@ -1,0 +1,116 @@
+{
+  "english": {
+    "name": "Folding umbrella",
+    "action": "Fold / open",
+    "stages": [
+      "Closed",
+      "Push",
+      "Halfway",
+      "Spread",
+      "Open"
+    ],
+    "intro": "Slide left to fold and right to open. In Cutaway, watch the sleeve on the shaft push all eight stretchers outwards.",
+    "parts": {
+      "runner": [
+        "Runner",
+        "Push the green sleeve up the shaft to lift the lower ends of all eight stretchers. The hub at the top stays in place."
+      ],
+      "spokes": [
+        "Stretchers",
+        "Each stretcher pivots at both ends. As the runner rises the stretchers lie flatter, pushing the ribs out."
+      ],
+      "pins": [
+        "Hinge pins",
+        "A small pin connects each stretcher to a rib. The ends of both rods meet at the pin as the angle between them changes."
+      ],
+      "ribs": [
+        "Inner ribs",
+        "Eight ribs radiate from the crown. Each stretcher pushes a joint outward and turns its rib about the hub."
+      ],
+      "outer": [
+        "Middle ribs",
+        "These sections join the inner ribs to the tips. Straight segments approximate the curve of flexible ribs."
+      ],
+      "tails": [
+        "Tip sections",
+        "A small bead at each tip holds the fabric out at the end of its rib."
+      ],
+      "crown": [
+        "Top panel",
+        "The centre of the canopy sits under the ferrule. The cloth lies flattest here when the umbrella is open."
+      ],
+      "slope": [
+        "Middle panel",
+        "Eight pieces of fabric meet along the ribs. The illustration divides the canopy into three bands to show how its slope changes."
+      ],
+      "edge": [
+        "Scalloped hem",
+        "The fabric is attached at each rib tip. Follow the shallow curves drawn in between them."
+      ],
+      "shaft": [
+        "Shaft and hook",
+        "The shaft guides the runner and supports the top hub. The handle does not telescope in this model."
+      ],
+      "tip": [
+        "Ferrule",
+        "This cap covers the opening at the top. All eight seams meet beneath it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "雨伞",
+      "Umbrella"
+    ],
+    "hint": [
+      "往左收伞，往右推开。翻到伞底看看八根短撑。",
+      "Slide left to close and right to open. Look underneath for the eight stretchers."
+    ],
+    "paper": "#e1eaee",
+    "start": 1
+  },
+  "notes": {
+    "why": [
+      "从伞底看，短撑、伞骨和伞杆围成了三角形。向上推套筒，沿伞杆的那条边变短，短撑的外端就向两边张开，把伞面撑起来。",
+      "Look up under the canopy. A stretcher, a rib and the shaft form a triangle. Raising the runner shortens the side along the shaft, spreading the ribs and opening the fabric."
+    ],
+    "steps": [
+      [
+        "shaft runner",
+        "让绿色套筒沿伞杆滑动，弯柄朝下。",
+        "Slide the green runner onto the shaft with the hook below."
+      ],
+      [
+        "ribs",
+        "八根内伞骨接在伞杆顶端，均匀排开。",
+        "Space the eight inner ribs around the hub."
+      ],
+      [
+        "spokes pins",
+        "短撑下接套筒，上端用小销钉连到伞骨。",
+        "Join the stretchers to the runner and pin their upper ends to the ribs."
+      ],
+      [
+        "outer tails",
+        "接长每根伞骨，末端的小珠朝外。",
+        "Extend the ribs with the little beads facing out."
+      ],
+      [
+        "crown slope",
+        "铺好上面两段伞布，拼缝对准伞骨。",
+        "Lay the upper panels over the ribs, aligning the seams."
+      ],
+      [
+        "edge tip",
+        "把波浪边牵到骨尖，盖好顶端的伞帽。",
+        "Draw the hem to the rib tips and cap the crown."
+      ]
+    ]
+  },
+  "keywords": "雨伞 折叠伞 打伞 下雨 雨具 套筒 连杆 收伞 开伞 umbrella canopy fold ribs rain parasol",
+  "scope": [
+    "用三段直骨近似弯曲的伞骨，布面跟随伞骨收放，未模拟布褶、伸缩伞杆和卡扣。",
+    "Three straight sections approximate each curved rib. The fabric follows the ribs without simulating folds, telescoping or a latch."
+  ],
+  "poster": 1
+}

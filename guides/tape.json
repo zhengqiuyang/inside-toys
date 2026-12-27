@@ -1,0 +1,90 @@
+{
+  "keywords": "尺子 拉一拉 卷簧 retract",
+  "notes": {
+    "why": [
+      "把尺钩往右拉，卷盘上的红线就逆时针转。实物放出的尺带越多，剩下的卷越细，同样拉出一段，卷盘就得多转一点。图里按固定半径演示。",
+      "Pull right and the red mark turns anticlockwise. On a real reel the coil gets smaller as the tape unwinds, so the same pull turns it farther. Here the radius stays fixed."
+    ],
+    "steps": [
+      [
+        "axle",
+        "先找准轴芯的位置，卷盘要绕它转。",
+        "Position the spindle at the centre of the reel."
+      ],
+      [
+        "reel",
+        "把卷盘套到轴芯上，红线朝前。",
+        "Slide the reel onto the spindle, red mark facing out."
+      ],
+      [
+        "web ticks numbers",
+        "从卷盘下方引出尺带，刻线朝上。",
+        "Run the tape out below the reel with the scale facing up."
+      ],
+      [
+        "hook",
+        "接上尺钩，弯头向下才能勾住桌沿。",
+        "Fit the hook with its lip down to catch a table edge."
+      ],
+      [
+        "shell",
+        "合上尺盒，把尺钩留在出口外面。",
+        "Close the case with the hook outside the opening."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "卷尺",
+      "Tape"
+    ],
+    "hint": [
+      "向右拉出尺带，看看红色短线转到哪里。",
+      "Pull the tape to the right and follow the red mark on the reel."
+    ],
+    "paper": "#e0e9e7",
+    "start": 0.75
+  },
+  "english": {
+    "name": "Tape measure",
+    "intro": "Pull the tape to the right and follow the red mark on the reel.",
+    "action": "Extend",
+    "stages": [
+      "Home",
+      "Extend",
+      "Half",
+      "More",
+      "Full"
+    ],
+    "parts": {
+      "hook": [
+        "End hook",
+        "The bent end catches the edge of a table. Two rivets secure the tab to the tape."
+      ],
+      "shell": [
+        "Case",
+        "Rubber protects the corners. Remove the front shell to see the roll around the axle."
+      ],
+      "reel": [
+        "Reel",
+        "The reel turns anticlockwise as the tape moves right. Its effective radius stays fixed in this illustration."
+      ],
+      "axle": [
+        "Axle",
+        "The centre post stays fixed to the case. The red line on the dial turns with the tape."
+      ],
+      "web": [
+        "Steel ribbon",
+        "The ticks travel with the end hook. A straight strip joins the roll. The scale is illustrative."
+      ],
+      "ticks": [
+        "Graduations",
+        "The ticks stay equally spaced. In cutaway view the concealed markings are shown laid out flat."
+      ],
+      "numbers": [
+        "Scale labels",
+        "The labels run back from the hook, with five small divisions per step."
+      ]
+    }
+  }
+}

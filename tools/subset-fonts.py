@@ -12,7 +12,7 @@ if len(argv) != 2:
 IN = Path(argv[1])
 OUT.mkdir(exist_ok=True)
 
-ROOTS = [ROOT, ROOT / "play", ROOT / "skills" / "inside-explainer" / "assets"]
+ROOTS = [ROOT, ROOT / "play", ROOT / "guides", ROOT / "skills" / "inside-explainer" / "assets"]
 texts = "\n".join(p.read_text(encoding="utf-8") for folder in ROOTS
                   for ext in ("*.js", "*.html", "*.json") for p in sorted(folder.glob(ext)))
 texts += (ROOT / "tools" / "film.cjs").read_text(encoding="utf-8")

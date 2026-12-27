@@ -1,9 +1,10 @@
-/* Fetch only registered v1 files. Imports are never used to build URLs. */
+/* The web shelf loads one guide and one model at a time. Imports never build URLs. */
 (function (scope) {
   'use strict';
   const scripts = new Map(),
-    jobs = new Map();
-  const models = new Map();
+    jobs = new Map(),
+    models = new Map(),
+    guides = new Map();
   function script(path) {
     if (!scripts.has(path)) {
       const job = new Promise((resolve, reject) => {
@@ -21,57 +22,80 @@
     }
     return scripts.get(path);
   }
-  function registered(id) {
-    return Object.hasOwn(scope.InsideTray, id);
-  }
+  const registered = (id) => Object.hasOwn(scope.InsideTray, id);
+  const known = (id) => Object.hasOwn(scope.InsideManifest, id);
   function model(id) {
-    if (!registered(id)) return undefined;
-    if (models.has(id)) return models.get(id);
-    return scope.InsideToys?.[id] || (id === 'clothespin' ? scope.InsideClip : null);
+    if (!registered(id)) return;
+    return (
+      models.get(id) || scope.InsideToys?.[id] || (id === 'clothespin' ? scope.InsideClip : null)
+    );
   }
-  async function fetchToy(id) {
-    if (!registered(id) || model(id)) return;
-    if (location.protocol === 'file:') {
-      await script('play/models.js?v=070');
-      return;
-    }
-    if (!jobs.has(id)) {
-      const job = fetch('examples/' + id + '.inside.json', { credentials: 'omit' })
+  function guide(id) {
+    if (known(id)) return guides.get(id) || scope.InsideGuides?.[id];
+  }
+  function get(path) {
+    if (!jobs.has(path)) {
+      const request = fetch(path, { credentials: 'omit' })
         .then((r) => {
-          if (!r.ok) throw Error('Model unavailable');
+          if (!r.ok) throw Error('Toy unavailable');
           return r.json();
         })
-        .then((raw) => {
+        .finally(() => jobs.delete(path));
+      jobs.set(path, request);
+    }
+    return jobs.get(path);
+  }
+  async function fetchToy(id) {
+    if (!known(id)) return;
+    if (location.protocol === 'file:' && !scope.InsideGuides) {
+      await script('play/models.js?v=080');
+      return;
+    }
+    const requests = [];
+    if (registered(id) && !model(id)) {
+      requests.push(
+        get('examples/' + id + '.inside.json').then((raw) => {
           const spec = scope.InsideSpec.validate(raw);
           if (spec.id !== (scope.InsideTray[id].modelId || id)) throw Error('Unexpected model');
           models.set(id, raw);
         })
-        .finally(() => jobs.delete(id));
-      jobs.set(id, job);
+      );
     }
-    return jobs.get(id);
+    if (!guide(id)) {
+      requests.push(
+        get('guides/' + id + '.json').then((copy) => {
+          if (!copy?.notes?.steps?.length || (registered(id) && !copy.english))
+            throw Error('Missing guide');
+          guides.set(id, copy);
+        })
+      );
+    }
+    await Promise.all(requests);
   }
   async function engine() {
     if (!scope.THREE) await script('vendor/three.min.js');
-    if (!scope.InsideStage) await script('skills/inside-explainer/assets/stage.js?v=070');
+    if (!scope.InsideStage) await script('skills/inside-explainer/assets/stage.js?v=080');
   }
   function ready(id, en) {
     return (
-      !!scope.InsideStage && (!registered(id) || (!!model(id) && (!en || !!scope.InsideToyEnglish)))
+      !!scope.InsideStage &&
+      (!known(id) || !!guide(id)) &&
+      (!registered(id) || (!!model(id) && (!en || !!scope.InsideToyEnglish)))
     );
   }
   async function prepare(id, en) {
     await Promise.all([
       engine(),
       fetchToy(id),
-      en && registered(id) && !scope.InsideToyEnglish ? script('play/english.js?v=070') : null,
+      en && registered(id) && !scope.InsideToyEnglish ? script('play/english.js?v=080') : null,
     ]);
     if (!ready(id, en)) throw Error('Missing model assets');
   }
   scope.InsideLoader = {
     model,
+    guide,
     ready,
     prepare,
-    player: () => (scope.InsidePlayer ? Promise.resolve() : script('play/player.js?v=070')),
+    player: () => (scope.InsidePlayer ? Promise.resolve() : script('play/player.js?v=080')),
   };
 })(globalThis);

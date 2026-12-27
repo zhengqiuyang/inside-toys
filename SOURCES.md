@@ -117,6 +117,31 @@ These original illustrations use authored motion and group parts for clarity. As
 | [小火箭](examples/rocket.inside.json) | 用预设的套筒行程展示升降。 | The sliding sleeve uses a preset travel. |
 | [跷跷板](examples/seesaw.inside.json) | 两端绕同一轴转动，未模拟配重。 | The beam uses one pivot. Counterweights are not simulated. |
 
+### v0.8 · 原创模型和示意范围 · Model notes
+
+| 模型 · Model | 画法与省略 | Scope |
+| --- | --- | --- |
+| [金属拉链](examples/zipper.inside.json) | 布带用短段近似弯曲，齿头和凹口用平面轮廓表示，省略防滑锁。 | Short segments approximate the bending tapes. Flat tooth profiles stand in for the interlock. The slider lock is omitted. |
+| [爆米花](examples/popcorn.inside.json) | 锅里的七朵米花按预设轨迹跳起，省略加热时间，落下后会换一锅。 | Seven flakes follow preset arcs. Heating time is omitted and the pan refills after each batch. |
+| [打字机](examples/typewriter.inside.json) | 用扇齿和小齿轮演示一个字键，省略送带和字车步进机构，演示结束时信纸和新印迹复位。 | A toothed sector drives one key in this illustration. Ribbon feed and carriage escapement are omitted. The page and new impression reset at the end. |
+| [弹簧门挡](examples/doorstop.inside.json) | 连续钢丝按圈分段，弯曲和衰减由预设角度表示。 | One wire is drawn turn by turn, with a preset bend and decaying swing. |
+| [打地鼠](examples/whack.inside.json) | 锤头按预定次序敲三次。滑块和锤柄的连杆省略，地鼠的升降按偏心轮高度计算。 | The hammer follows three timed strokes. Its drive links are omitted. Cam height sets each mole’s lift. |
+| [翻页钟](examples/flipclock.inside.json) | 演示只翻动分钟个位，四张牌循环，省略计时和脱扣机构。 | Four cards cycle in the last minute position. Timing and release hardware are omitted. |
+| [开瓶器](examples/cork.inside.json) | 只画瓶颈和双翼机构，放大了齿形，省略软木压缩与齿隙。 | Only the neck and wing mechanism are shown. The teeth are enlarged and cork compression and backlash are omitted. |
+| [飞碟](examples/ufo.inside.json) | 这是带吊线的舞台玩具，光柱用半透明几何体表现，升力来自卷线机构。 | A stage toy lifted by a reel and line. The translucent beam is a visual effect. |
+| [发条牙齿](examples/chatter.inside.json) | 偏心轮每转一圈，牙床开合一次。卷簧用圆环表示，省略中间的传动齿轮。 | Each cam turn produces one chomp. Rings represent the spring windings and the gear train is omitted. |
+| [打气筒](examples/pump.inside.json) | 气路允许双向流动，气球随行程缩放，表针示意行程，未模拟气压。 | The pump allows two-way flow. Balloon size and pointer follow the stroke without simulating pressure. |
+| [双臂雨刷](examples/windshield.inside.json) | 按平面连杆几何采样运动，胶刃保持刚直，省略电路和雨水。 | Motion samples a planar linkage. Blades stay rigid. Electrics and rain are omitted. |
+| [雨伞](examples/umbrella.inside.json) | 用三段直骨近似弯曲的伞骨，布面跟随伞骨收放，未模拟布褶、伸缩伞杆和卡扣。 | Three straight sections approximate each curved rib. The fabric follows the ribs without simulating folds, telescoping or a latch. |
+| [魔术兔](examples/bunny.inside.json) | 撑杆按固定长度转动，底层滑块的驱动省略，魔杖只当作演示开关。 | The links keep a fixed length. The slider drive is omitted and the wand acts as a switch. |
+| [溜溜球](examples/yoyo.inside.json) | 示意经典固定轴溜溜球。线的厚度和手腕提拉省略，一轮结束后线头重置。 | A fixed-axle yo-yo. The line thickness and wrist pull are omitted, and the line resets between throws. |
+| [订书机](examples/stapler.inside.json) | 用分段转动演示钉脚弯折，省略钢丝形变、穿纸过程与连续送钉，演示后将纸和订书钉复位。 | Rotating segments illustrate the bend. Wire deformation, paper piercing and continuous feeding are omitted. The staple and paper reset after each cycle. |
+| [卷扬吊车](examples/crane.inside.json) | 固定卷绕半径，以垂直绳段的长度表示收放，省略吊物摆动。 | A fixed winding radius controls the hanging span. The suspended load does not swing. |
+| [企鹅滑梯](examples/penguin.inside.json) | 滑板按曲面切线转动，速度经过编排。两端换轨的推杆和卷轮电机省略。 | The sled follows the slope with scripted timing. Transfer arms and the drum motor are omitted. |
+| [臂板信号机](examples/semaphore.inside.json) | 演示臂板与滤片联动，以色块代替光路，不对应具体铁路信号规程。 | The model shows the arm and lens linkage. Colours stand in for light and do not represent a specific signalling code. |
+| [磨豆机](examples/coffeemill.inside.json) | 木箱正面留出观察口，磨环分成两半，单颗豆和两拨落粉用来示意研磨路径，不计算实际出粉量。 | A window and split ring reveal the burrs. One bean and two streams of grounds illustrate the path, without estimating output. |
+| [削笔器](examples/pencilsharpener.inside.json) | 滚刀绕笔杆公转并按三十齿内圈与十齿小轮的比值自转，进退笔和卷屑按一轮动作示意，未计算木材切除。 | The cutter rolls around the pencil using a 30-to-10 tooth ratio. Feed, retraction and shavings illustrate one cycle without modelling wood removal. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

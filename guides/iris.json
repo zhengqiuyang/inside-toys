@@ -1,0 +1,32 @@
+{
+  "keywords": "光圈叶片 aperture diaphragm",
+  "notes": {
+    "why": [
+      "每片叶片一头绕固定支点转，另一枚小销钉沿拨环的槽滑动。轻拨红柄，九片叶片一起转。图里每收小一整档，开口面积就减半。",
+      "Each blade turns about a fixed pivot while a second pin slides in a slot. The red tab moves all nine blades together. Closing by one full stop halves the opening area in this model."
+    ],
+    "steps": [
+      [
+        "base",
+        "放好底座，中央的通光孔留空。",
+        "Set the base down with the opening clear."
+      ],
+      [
+        "pivots leaves",
+        "对齐九个支点，让叶片一片搭着一片。",
+        "Seat the overlapping blades on their nine pivots."
+      ],
+      [
+        "ring",
+        "让九枚活动销钉分别落进拨环的槽里。",
+        "Fit one moving pin into each slot in the drive ring."
+      ],
+      [
+        "face",
+        "合上面盖，让中央孔露出叶片边缘。",
+        "Fit the cover so the blade edges show through the opening."
+      ]
+    ]
+  },
+  "paper": "#e7e6ed"
+}

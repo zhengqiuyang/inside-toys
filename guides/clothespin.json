@@ -1,0 +1,77 @@
+{
+  "keywords": "",
+  "notes": {
+    "why": [
+      "捏合右边的夹柄，两片木臂绕线圈反向转动，扭簧存下能量。松手时两只簧脚把左边的夹口压紧。图里省去了线圈本身细微的变形。",
+      "Squeeze the handles on the right. The arms turn in opposite directions and the spring stores energy. On release its legs press the jaws together on the left. The slight flex of the coil is omitted."
+    ],
+    "steps": [
+      [
+        "lower-jaw",
+        "放好下夹臂，夹绳子的弧形槽朝上。",
+        "Lay down the lower arm with the curved rope groove facing up."
+      ],
+      [
+        "coil",
+        "让扭簧线圈落在木臂中间的凹处。",
+        "Seat the coil in the recess midway along the arm."
+      ],
+      [
+        "upper-jaw",
+        "合上夹臂，两道弧形槽正好相对。",
+        "Fit the upper arm so the two rope grooves face each other."
+      ],
+      [
+        "lower-leg upper-leg",
+        "两只簧脚各扣住一片木臂的外槽。",
+        "Hook each spring leg into the outer groove of its arm."
+      ]
+    ]
+  },
+  "tray": {
+    "modelId": "wooden-clothespin",
+    "label": [
+      "晾衣夹",
+      "Clip"
+    ],
+    "hint": [
+      "捏住右边，左边就松开了。",
+      "Squeeze on the right to open the jaws."
+    ],
+    "paper": "#f3e8dc"
+  },
+  "english": {
+    "name": "Clothespin",
+    "action": "Squeeze",
+    "stages": [
+      "Closed",
+      "Squeeze",
+      "Open",
+      "Let go",
+      "Closed"
+    ],
+    "intro": "Squeeze the handles on the right. Release and the wire spring closes the jaws on the left.",
+    "parts": {
+      "upper-jaw": [
+        "Upper jaw",
+        "Press down on the right. The top jaw pivots around the coil and lifts on the left."
+      ],
+      "lower-jaw": [
+        "Lower jaw",
+        "The lower arm turns the other way. The two grooves make room for a clothesline."
+      ],
+      "coil": [
+        "Spring coil",
+        "Squeezing winds up the spring. The two ends pull the jaws shut. Small changes in coil shape are omitted."
+      ],
+      "upper-leg": [
+        "Upper leg",
+        "The wire runs from the back of the coil to a groove across the top jaw. The bend is simplified."
+      ],
+      "lower-leg": [
+        "Lower leg",
+        "A hook under the lower arm pushes it up. The coil and both legs are one continuous piece of wire."
+      ]
+    }
+  }
+}

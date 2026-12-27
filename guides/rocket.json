@@ -1,0 +1,110 @@
+{
+  "keywords": "火箭 航天 飞船 太空 发射台 升空 气压 弹射 rocket space ship launch button piston",
+  "notes": {
+    "why": [
+      "红钮下的活塞把空气压进蓝管，另一头的套筒伸长，托起火箭。仔细看尾翼，三只金脚同时离地。这里预设了各节的行程，没计算气压。",
+      "The red button pushes air down the blue pipe. The telescoping lift extends and all three feet rise together. This model uses preset travel for each section without calculating pressure."
+    ],
+    "steps": [
+      [
+        "base",
+        "放平底板，把四只黑脚朝下。",
+        "Rest the plate on its four black feet."
+      ],
+      [
+        "pump",
+        "摆好气筒，让蓝管通到左边的升降筒。",
+        "Seat the pump with the blue pipe running to the left."
+      ],
+      [
+        "tube-1 tube-2 platform",
+        "从粗到细套好各节，托盘朝上。",
+        "Nest the sleeves from widest to narrowest with the lift head on top."
+      ],
+      [
+        "deck button",
+        "盖上台面，红钮下的活塞对准右边的气筒。",
+        "Fit the deck and align the piston with the pump on the right."
+      ],
+      [
+        "fins body",
+        "把箭身放上托盘，三只金脚落在圆台内。",
+        "Fit the hull and fins, with all three feet on the landing pad."
+      ],
+      [
+        "window cone",
+        "装上舷窗，让锥帽的金边对齐箭身。",
+        "Fit the window and line up the gold rim of the nose with the hull."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "小火箭",
+      "Rocket"
+    ],
+    "hint": [
+      "按住红钮升空，松手让小火箭落回台面。",
+      "Hold to lift off. Release to land on the pad."
+    ],
+    "paper": "#e0edf4"
+  },
+  "english": {
+    "name": "Toy rocket launcher",
+    "action": "Launch",
+    "stages": [
+      "Ready",
+      "Rising",
+      "At the top",
+      "Landing",
+      "Ready"
+    ],
+    "intro": "Hold the red button. Look underneath and follow the blue pipe to the lift beneath the rocket.",
+    "parts": {
+      "body": [
+        "Ivory hull",
+        "Watch the star below the window. It points straight up throughout the ride."
+      ],
+      "cone": [
+        "Red nose",
+        "The bead tops the red cap. Look underneath to find the lip matching the hull."
+      ],
+      "window": [
+        "Porthole",
+        "Eight rivets ring the glass. The white spots are painted reflections."
+      ],
+      "fins": [
+        "Tail fins",
+        "The three fins sit at equal intervals. All three golden feet meet the pad together."
+      ],
+      "platform": [
+        "Lift head",
+        "A blue head supports the rocket. Use the cutaway to follow the telescoping lift."
+      ],
+      "tube-1": [
+        "Lower sleeve",
+        "A short section of the wide sleeve stays below the pad at full height."
+      ],
+      "tube-2": [
+        "Upper sleeve",
+        "The middle sleeve runs in the wide sleeve. The brass rod extends from its centre."
+      ],
+      "button": [
+        "Launch button",
+        "A piston under the red button pushes air into the blue pipe when pressed."
+      ],
+      "pump": [
+        "Pump and pipe",
+        "The blue pipe joins the pump to the lift. Seals and the return mechanism are omitted."
+      ],
+      "deck": [
+        "Launch deck",
+        "Inside the striped border, the three landing points form a triangle."
+      ],
+      "base": [
+        "Base plate",
+        "Four black feet support the deck and pump."
+      ]
+    }
+  }
+}

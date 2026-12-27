@@ -1,0 +1,98 @@
+{
+  "keywords": "木鸟 小鸟",
+  "notes": {
+    "why": [
+      "看轮子上的金点，它标的是圆心。轴偏在一旁，轮子每转一圈，就把推杆顶起一次。鸟尾跟着抬高，鸟嘴便啄下去。图里的黄铜配重帮尾巴落回去。",
+      "The gold dot marks the centre of the wheel. Its axle sits off centre, so each turn lifts the rod once. Up goes the tail and down goes the beak. A brass weight helps the tail settle back."
+    ],
+    "steps": [
+      [
+        "plinth",
+        "摆好榉木底座，给两排立柱找好位置。",
+        "Set down the beech base for the two rows of posts."
+      ],
+      [
+        "support",
+        "立起轴架，上轴托鸟，下轴装轮。",
+        "Fit the frame with the bird pivot above the wheel shaft."
+      ],
+      [
+        "eccentric handle",
+        "接好偏心轮和摇柄，留意金点和轴心的距离。",
+        "Fit the wheel and crank. Note the gap between the dot and the axle."
+      ],
+      [
+        "follower",
+        "推杆穿过铜套，平板落在轮缘上。",
+        "Slide the rod through the brass guide, flat foot on the rim."
+      ],
+      [
+        "bird cap",
+        "把鸟尾搭在滚子上，蘑菇放在鸟嘴下方。",
+        "Rest the tail on the roller. Set the mushroom beneath the beak."
+      ],
+      [
+        "guard",
+        "合上前护板，从护圈里还能看见轮子。",
+        "Fit the front guard. The wheel is still visible through the ring."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "点头鸟",
+      "Bird"
+    ],
+    "hint": [
+      "转一圈，鸟嘴就啄一下蘑菇。",
+      "One turn, one tap on the mushroom."
+    ],
+    "paper": "#efe8da"
+  },
+  "english": {
+    "name": "Pecking bird",
+    "action": "Turn",
+    "stages": [
+      "Up",
+      "Dipping",
+      "Peck",
+      "Rising",
+      "Up"
+    ],
+    "intro": "Turn the handle. When the rod reaches the top, the beak taps the mushroom.",
+    "parts": {
+      "eccentric": [
+        "Eccentric wheel",
+        "The brass dot marks the centre of the wheel. Turn the shaft and the dot traces a circle around it."
+      ],
+      "follower": [
+        "Pushrod",
+        "The foot rests on the rim. As the wheel lifts the foot, a roller at the top pushes up under the tail."
+      ],
+      "bird": [
+        "Wooden bird",
+        "The bird pivots at the wing. A brass weight in the tail brings it back down as the wheel turns."
+      ],
+      "cap": [
+        "Mushroom",
+        "Look for the little brass stud. The beak taps it once for each turn of the handle."
+      ],
+      "handle": [
+        "Crank",
+        "The short lever turns a shaft. The wheel is fixed to the same shaft."
+      ],
+      "support": [
+        "Frame",
+        "The upper pin carries the bird. Below it, a brass sleeve keeps the rod upright above the wheel."
+      ],
+      "guard": [
+        "Front cover",
+        "Remove the cover to see the foot riding on the rim. The guard and post are shown as one part."
+      ],
+      "plinth": [
+        "Beech base",
+        "The base holds the posts in line. It keeps the mushroom in the same spot under the beak."
+      ]
+    }
+  }
+}

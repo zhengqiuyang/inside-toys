@@ -1,0 +1,111 @@
+{
+  "english": {
+    "name": "Hand winch crane",
+    "action": "Hoist",
+    "stages": [
+      "Down",
+      "Winding",
+      "Up",
+      "Unwinding",
+      "Down"
+    ],
+    "intro": "Hold to hoist the crate. Count the turns of the red mark at the boom tip.",
+    "parts": {
+      "handle": [
+        "Winding handle",
+        "The red grip travels around the drum axis. A full stroke gives one whole turn."
+      ],
+      "drum": [
+        "Winch drum",
+        "Dark turns wrap around the drum. The winding radius stays fixed in this model even as it takes up rope."
+      ],
+      "rope": [
+        "Boom cable",
+        "The cable leaves the drum tangentially and follows the boom. At the top it bends over the sheave and turns down."
+      ],
+      "wheel": [
+        "Fixed pulley",
+        "This wheel redirects the cable. Track the red spot. A point on the rim travels as far as the crate rises."
+      ],
+      "drop": [
+        "Hanging cable",
+        "The line hangs from the right edge of the pulley. Every bit wound in shortens this span by the same amount."
+      ],
+      "hook": [
+        "Red hook",
+        "A black ferrule holds the line. The hook passes through the brass eye. The load does not swing sideways in this model."
+      ],
+      "box": [
+        "Wooden crate",
+        "Six planks and a diagonal brace make the front. The brass eye sits above the centre of the box."
+      ],
+      "boom": [
+        "Lattice boom",
+        "Diagonal braces form a row of triangles. The boom stays still and carries the pulley axle."
+      ],
+      "cab": [
+        "Winch housing",
+        "A shaft behind the green panel passes through the foot of the boom. Use cutaway to expose it."
+      ],
+      "base": [
+        "Crane base",
+        "The turntable supports the crane. It stays locked for this hoisting demonstration."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "卷扬吊车",
+      "Crane"
+    ],
+    "hint": [
+      "按住把木箱吊起来，松手慢慢放下去。",
+      "Hold to hoist the crate. Release to lower it."
+    ],
+    "paper": "#f0ebe1"
+  },
+  "keywords": "吊车 吊机 码头 木箱 吊钩 滑轮 卷扬机 绞盘 crane freight crate hoist winch pulley",
+  "scope": [
+    "固定卷绕半径，以垂直绳段的长度表示收放，省略吊物摆动。",
+    "A fixed winding radius controls the hanging span. The suspended load does not swing."
+  ],
+  "notes": {
+    "why": [
+      "卷筒转一圈，就收进一圈绳。吊臂顶端的定滑轮把绳子折向下方，木箱升高的距离正好等于收进的绳长。这里两只轮子的绕绳半径相同。",
+      "One drum turn winds in one circumference of rope. The fixed pulley turns the line downward, so the crate rises by the length taken up. Both wheels use the same winding radius here."
+    ],
+    "steps": [
+      [
+        "base cab",
+        "把绿色机座放到圆台上。",
+        "Set the green housing on the turntable."
+      ],
+      [
+        "boom",
+        "把吊臂根部套在机座的横轴上。",
+        "Seat the foot of the boom on the shaft."
+      ],
+      [
+        "drum handle",
+        "装好卷筒，红把手放在外侧。",
+        "Fit the drum with the red handle facing out."
+      ],
+      [
+        "wheel rope",
+        "装上顶轮，绳子沿着吊臂绕过轮缘。",
+        "Seat the upper pulley and run the line over its rim."
+      ],
+      [
+        "drop hook",
+        "从右边垂下吊绳，接上红钩。",
+        "Hang the line from the right and fit the hook."
+      ],
+      [
+        "box",
+        "让吊钩穿过箱顶的铜环。",
+        "Slip the hook through the eye on the crate."
+      ]
+    ]
+  },
+  "poster": 0.21
+}

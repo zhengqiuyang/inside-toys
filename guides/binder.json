@@ -1,0 +1,89 @@
+{
+  "keywords": "文件夹",
+  "notes": {
+    "why": [
+      "捏住钢丝柄，钢丝以夹背的折角为支点，把下方的卷边往外撬。松手后整片钢板回弹。图里把一整片钢板分开画，方便看清两道折角。",
+      "Squeeze the handles. Each wire levers against a corner of the spine and pries a rolled edge outwards. Release and the steel springs back. The single sheet is split here to show the two bends."
+    ],
+    "steps": [
+      [
+        "spine",
+        "先放夹背，两道折角分别托住一根钢丝。",
+        "Place the spine. Each corner will support one wire handle."
+      ],
+      [
+        "back-jaw back-curl",
+        "接好后夹片，卷边沿着夹口排开。",
+        "Fit the rear jaw with its rolled edge along the opening."
+      ],
+      [
+        "front-jaw front-curl",
+        "合上前夹片，让两侧卷边相对。",
+        "Bring in the front jaw so the rolled edges face each other."
+      ],
+      [
+        "back-wire",
+        "后柄的两端从外侧穿进后卷边。",
+        "Seat both tips of the rear handle in the rear curls from the outside."
+      ],
+      [
+        "front-wire",
+        "装好前柄，看看钢丝在哪里碰到夹背。",
+        "Fit the front handle. Find where the wire meets the spine."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "长尾夹",
+      "Binder"
+    ],
+    "hint": [
+      "捏住两根钢丝，看看夹口能张多大。",
+      "Squeeze the wire handles to open the jaws."
+    ],
+    "paper": "#e2e9ed"
+  },
+  "english": {
+    "name": "Binder clip",
+    "action": "Squeeze",
+    "stages": [
+      "Closed",
+      "Squeeze",
+      "Open",
+      "Let go",
+      "Closed"
+    ],
+    "intro": "Turn the clip sideways. Squeeze the wire handles together and watch the jaws move apart.",
+    "parts": {
+      "front-wire": [
+        "Front handle",
+        "The wire rests on the front fold. Press the loop in and the short ends below the fold pry the rolled edge out."
+      ],
+      "front-jaw": [
+        "Front jaw",
+        "Follow the sloping sheet from the mouth to the spine. The model approximates bending by rotating the jaw about the fold."
+      ],
+      "front-curl": [
+        "Front curls",
+        "The sheet curls into a socket at each end. Choose Cutaway to see the wire ends inside."
+      ],
+      "back-wire": [
+        "Rear handle",
+        "Each handle rocks on its own fold. From the side, compare the distance travelled by the loop and the jaws."
+      ],
+      "back-jaw": [
+        "Rear jaw",
+        "When you let go, the spring steel closes the jaws. In a real clip the two jaws and spine form a single sheet."
+      ],
+      "back-curl": [
+        "Rear curls",
+        "The pins enter the curls from the sides. A little extra clearance makes the two materials easier to see."
+      ],
+      "spine": [
+        "Spine",
+        "The wire handles rest on these two rounded folds. The flat strip between them sets the depth of the stack the clip can hold."
+      ]
+    }
+  }
+}

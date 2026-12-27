@@ -1,0 +1,98 @@
+{
+  "keywords": "小马 木马 摇摇马 跷跷板 独角兽 马戏团 杠杆 seesaw rocking pony unicorn circus lever",
+  "notes": {
+    "why": [
+      "摇板绕横轴转，两匹马离轴一样远。盯着木板两头看，红马这边降多少，蓝马那边就升多少。动画预设了摆角，松手后会自己回摆。",
+      "The ponies sit equally far from the axle. Watch the ends of the plank. One rises exactly as far as the other falls. The swing angle and return are preset."
+    ],
+    "steps": [
+      [
+        "base",
+        "在底座两头找出一对黑色软垫。",
+        "Set the base down and find the two dark pads."
+      ],
+      [
+        "rear",
+        "立好后支架，弧顶的圆孔朝前。",
+        "Stand the back support up with the pivot facing forward."
+      ],
+      [
+        "plank bearing",
+        "把铜套放进摇板中央，对准后支架。",
+        "Align the sleeve in the plank with the rear support."
+      ],
+      [
+        "front axle",
+        "装好前支架，让横轴穿过中间的铜套。",
+        "Fit the front support and slide the axle through the sleeve."
+      ],
+      [
+        "pony",
+        "把红马固定在左边，马头朝里。",
+        "Set the red pony on the left facing inwards."
+      ],
+      [
+        "unicorn",
+        "让独角兽站在右边，和红马面对面。",
+        "Seat the unicorn on the right facing the red pony."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "木马跷跷板",
+      "Seesaw"
+    ],
+    "hint": [
+      "按住红马这头，松手换蓝马下来。",
+      "Hold to lower the red pony. Release to lower the blue one."
+    ],
+    "paper": "#f4e9d8"
+  },
+  "english": {
+    "name": "Pony seesaw",
+    "action": "Rock",
+    "stages": [
+      "Red up",
+      "Level",
+      "Blue up",
+      "Level",
+      "Red up"
+    ],
+    "intro": "Hold to lower the red pony. Follow the tip of the blue unicorn’s horn as it rises.",
+    "parts": {
+      "pony": [
+        "Red pony",
+        "All four hooves are fixed to the plank. The star on the saddle marks the pony’s position."
+      ],
+      "unicorn": [
+        "Blue unicorn",
+        "The horn is farther from the axle than the front hoof. Its tip sweeps a longer arc as the plank tilts."
+      ],
+      "plank": [
+        "Rocking plank",
+        "Both ponies stand equally far from the centre. Each end rises as far as the other one falls."
+      ],
+      "bearing": [
+        "Axle sleeve",
+        "The brass sleeve turns with the plank. Remove the front support and watch the red mark on the rim."
+      ],
+      "axle": [
+        "Axle",
+        "Both ends of the axle rest in the supports. The centre stays put as the sleeve turns."
+      ],
+      "rear": [
+        "Rear support",
+        "From behind you can see the axle end below the rounded crown. Both supports hold the axle at the same height."
+      ],
+      "front": [
+        "Front support",
+        "The cutaway hides this support to reveal the brass sleeve in the centre of the plank."
+      ],
+      "base": [
+        "Beech base",
+        "Pads at both ends meet the plank at the limits of its swing."
+      ]
+    }
+  }
+}

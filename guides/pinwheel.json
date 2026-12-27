@@ -1,0 +1,102 @@
+{
+  "keywords": "风扇 windmill",
+  "notes": {
+    "why": [
+      "风迎面吹来，弯起的纸叶把气流引向一侧，纸叶也受到反向的推力。四片都朝同一边折，推力就能一起带动纸托。模型里用手拨动纸叶。",
+      "The curved blades deflect the breeze sideways. Air pushes back on each blade. All four folds face the same way, so the pushes turn the hub together. Here you give it a flick by hand."
+    ],
+    "steps": [
+      [
+        "stick",
+        "竖起木杆，横孔在上端。",
+        "Stand the stick upright with the cross hole at the top."
+      ],
+      [
+        "axle spacer",
+        "装上细轴和隔珠，给纸叶让出空隙。",
+        "Fit the axle and spacer to keep the blades clear of the stick."
+      ],
+      [
+        "rotor",
+        "套上纸托，中间的孔比轴稍宽。",
+        "Slide on the hub. Its bore is slightly wider than the axle."
+      ],
+      [
+        "blade-4 blade-3",
+        "把蓝、绿两片的尖角折回纸托。",
+        "Bring the blue and green tips back to the hub."
+      ],
+      [
+        "blade-2 blade-1",
+        "黄、红两片也朝同一边弯。",
+        "Curve the yellow and red blades the same way."
+      ],
+      [
+        "cap",
+        "扣好铆钉帽，帽沿别压紧纸托。",
+        "Fit the rivet head with a little clearance above the hub."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "纸风车",
+      "Pinwheel"
+    ],
+    "hint": [
+      "沿着纸叶拨一圈，按住铆钉就停。",
+      "Flick the paper blades. Tap the rivet to stop."
+    ],
+    "paper": "#e7ecdf"
+  },
+  "english": {
+    "name": "Pinwheel",
+    "intro": "Give a blade a flick. As the colours go round, see which pieces in the centre stay still.",
+    "action": "Flick",
+    "stages": [
+      "Start",
+      "¼ turn",
+      "Half turn",
+      "¾ turn",
+      "Full turn"
+    ],
+    "parts": {
+      "blade-1": [
+        "Vermilion blade",
+        "Follow the long edge of the red sheet. Its corner folds back and tucks under the round washer."
+      ],
+      "blade-2": [
+        "Marigold blade",
+        "Look from the side to see the curve. There is a pocket of air between the two layers of paper."
+      ],
+      "blade-3": [
+        "Jade blade",
+        "All four sheets curl the same way. Air from the front pushes each curve in the same direction around the pin."
+      ],
+      "blade-4": [
+        "Indigo blade",
+        "This wheel uses four separate sheets. Another way to make one at home is to cut in from the corners of a single square."
+      ],
+      "rotor": [
+        "Hub",
+        "The inner corners of the sheets sit between two round washers. Both washers turn with the centre sleeve."
+      ],
+      "cap": [
+        "Pin head",
+        "The head is wider than the hub opening. It holds the hub on the pin with a little space to spin."
+      ],
+      "axle": [
+        "Pin",
+        "The pin stays fixed to the handle. A little clearance inside the hub lets it turn."
+      ],
+      "spacer": [
+        "Bead",
+        "The bead spaces the wheel away from the stick. Watch the lowermost tip sweep past the wood."
+      ],
+      "stick": [
+        "Handle",
+        "The pin passes through a hole across the top of the stick. Hold the green end and turn the paper towards the breeze."
+      ]
+    }
+  }
+}

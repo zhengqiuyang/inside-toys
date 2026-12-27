@@ -1,0 +1,111 @@
+{
+  "english": {
+    "name": "Stapler",
+    "action": "Staple",
+    "stages": [
+      "Ready",
+      "Clamp",
+      "Bend",
+      "Draw out",
+      "Reset"
+    ],
+    "intro": "Look towards the nose in Cutaway. Press slowly and watch both staple legs turn inwards as they meet the anvil.",
+    "parts": {
+      "lever": [
+        "Red lever",
+        "The handle swings on a shaft at the left. Press the far end and the steel driver underneath follows a short arc."
+      ],
+      "driver": [
+        "Driver blade",
+        "The thin blade lines up with the first staple. Press farther and the blade pushes it out of the strip."
+      ],
+      "staple": [
+        "Crown and shoulders",
+        "The staple begins as an upside-down U. Its crown rests on the paper, with a short straight length on either side passing through the sheets."
+      ],
+      "front-leg": [
+        "Near leg",
+        "The tip meets the anvil and follows the groove towards the back. A rotating segment stands in for the bending wire."
+      ],
+      "rear-leg": [
+        "Far leg",
+        "This leg turns towards the front along the other groove. Folded against the back of the sheets, the legs keep them together."
+      ],
+      "anvil": [
+        "Anvil",
+        "Two grooves guide the legs inward. Look at the outer edges that catch the tips and the lower surface where the legs lie flat."
+      ],
+      "magazine": [
+        "Magazine",
+        "The handle first brings the magazine down against the paper. Only then does the driver push the first staple through."
+      ],
+      "spring": [
+        "Lift spring",
+        "The spring on the base raises the magazine on release. A gap opens between the nose and the paper."
+      ],
+      "paper": [
+        "Sheets",
+        "The magazine holds both sheets still. On release, the sheets move a little to the right to reveal the crown."
+      ],
+      "base": [
+        "Base and pivots",
+        "Each side has two bearings. The upper pin supports the handle, the lower pin the magazine, so the two can lift separately."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "订书机",
+      "Stapler"
+    ],
+    "hint": [
+      "按住压柄再松手。纸往右一滑，钉子就露出来了。",
+      "Hold and release. The paper slides right to reveal the staple."
+    ],
+    "paper": "#ece8e1"
+  },
+  "notes": {
+    "why": [
+      "为什么订书钉穿过纸就会拐弯？底座上的砧板开了两道浅槽，推钉片继续往下压，钉脚沿着槽向内折，刚好贴住纸背。",
+      "What bends the ends of a staple? Once they hit the two shallow grooves in the anvil, the driver keeps pushing. Each tip turns inward until it lies against the back of the paper."
+    ],
+    "steps": [
+      [
+        "base anvil",
+        "让弯钉砧板落在底座前端，两道槽朝上。",
+        "Seat the anvil at the nose with the two grooves facing up."
+      ],
+      [
+        "spring magazine",
+        "把顶簧放在底座上，钉槽套入下轴。",
+        "Fit the spring on the base and the magazine on the lower pivot."
+      ],
+      [
+        "staple front-leg rear-leg",
+        "钉冠朝上，两只钉脚对准砧板。",
+        "Set the crown on top with both legs over the anvil."
+      ],
+      [
+        "driver",
+        "把薄钢片对准钉排最前面一枚。",
+        "Line up the blade with the first staple."
+      ],
+      [
+        "lever",
+        "红色压柄装到上轴，盖住钉槽。",
+        "Fit the handle over the magazine on the upper pivot."
+      ],
+      [
+        "paper",
+        "纸张插到钉槽和砧板之间。",
+        "Slip the paper between the magazine and the anvil."
+      ]
+    ]
+  },
+  "keywords": "文具 订书机 装订 订书钉 弯钉 钉脚 纸夹 办公 stapler staple anvil paper office clip",
+  "scope": [
+    "用分段转动演示钉脚弯折，省略钢丝形变、穿纸过程与连续送钉，演示后将纸和订书钉复位。",
+    "Rotating segments illustrate the bend. Wire deformation, paper piercing and continuous feeding are omitted. The staple and paper reset after each cycle."
+  ],
+  "poster": 0.35
+}

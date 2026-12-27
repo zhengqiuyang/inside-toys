@@ -1,0 +1,111 @@
+{
+  "english": {
+    "name": "Balloon pump",
+    "action": "Pump",
+    "stages": [
+      "Up",
+      "Pumping",
+      "Full",
+      "Return",
+      "Up"
+    ],
+    "intro": "Press the left handle. As the balloon swells, watch the red needle on the gauge.",
+    "parts": {
+      "handle": [
+        "T-handle",
+        "Ridges circle each black grip. The centre rod runs through the lid to the piston."
+      ],
+      "piston": [
+        "Piston cup",
+        "The black seal hugs the bore. The descending piston sends the air below it into the hose."
+      ],
+      "lid": [
+        "Rod guide",
+        "The small brass collar keeps the rod straight. Look for a narrow gap around the shaft."
+      ],
+      "barrel": [
+        "Pump barrel",
+        "A gilt band marks the rim. Cut the barrel away to see how close the cup comes to the floor."
+      ],
+      "foot": [
+        "Foot plate",
+        "A wide foot steadies the barrel. The air outlet lies below the end of the stroke."
+      ],
+      "hose": [
+        "Connecting hose",
+        "The hose connects the bottom outlet to the balloon. Air travels both ways so the balloon can shrink on release."
+      ],
+      "gauge": [
+        "Gauge",
+        "Follow the tick marks as you press. They indicate the stroke and carry no pressure units."
+      ],
+      "needle": [
+        "Stroke pointer",
+        "The pointer reaches the rightmost mark at full stroke. The drive behind the face is omitted."
+      ],
+      "balloon": [
+        "Smiling balloon",
+        "The neck stays fixed to the green fitting while the body expands, making the smile grow."
+      ],
+      "cuff": [
+        "Rolled neck",
+        "The rolled lip fits around the connector. It stays at the same height throughout the stroke."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "打气筒",
+      "Pump"
+    ],
+    "hint": [
+      "按住让气球鼓起来，松手让空气流回筒里。",
+      "Hold to puff up the balloon. Release to send air back."
+    ],
+    "paper": "#e6efe7"
+  },
+  "keywords": "气球 打气 打气筒 空气 压力表 活塞 pump air balloon piston inflater pressure gauge",
+  "scope": [
+    "气路允许双向流动，气球随行程缩放，表针示意行程，未模拟气压。",
+    "The pump allows two-way flow. Balloon size and pointer follow the stroke without simulating pressure."
+  ],
+  "notes": {
+    "why": [
+      "活塞下压，把空气从筒底送进气球。松手时，鼓起的橡胶往回收，空气沿原路回到筒里。这只演示泵刻意保留了双向通路。",
+      "The piston drives air into the balloon. Release it and the stretched rubber contracts, pushing air back along the hose. This demonstration pump deliberately allows flow both ways."
+    ],
+    "steps": [
+      [
+        "foot",
+        "放平踏板，左边的圆座托住气筒。",
+        "Set the foot plate down with its barrel seat on the left."
+      ],
+      [
+        "hose",
+        "接好软管，绿接头竖在右边。",
+        "Fit the hose with its green connector upright on the right."
+      ],
+      [
+        "gauge needle",
+        "让红针的转轴落在表盘正中。",
+        "Set the red pointer on the centre of the dial."
+      ],
+      [
+        "barrel",
+        "把气筒安到左边的圆座上。",
+        "Fit the barrel on the left seat."
+      ],
+      [
+        "piston handle lid",
+        "装入活塞，把推杆穿过导向盖。",
+        "Fit the piston and pass the rod through the lid."
+      ],
+      [
+        "cuff balloon",
+        "把气球嘴套上绿接头，卷边压在下方。",
+        "Fit the balloon over the connector with its rolled lip below."
+      ]
+    ]
+  },
+  "poster": 0.5
+}

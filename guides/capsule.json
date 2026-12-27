@@ -1,0 +1,102 @@
+{
+  "keywords": "扭蛋机 糖果机 盲盒 gacha gumball",
+  "notes": {
+    "why": [
+      "白把手和分球轮共用一根轴。轮上两根短柱之间只容得下一颗扭蛋。转到下方，黄球靠自重落上滑道，仓里其余的球在演示中保持不动。",
+      "The handle and wheel share a shaft. Just one capsule fits between the pegs. At the bottom, gravity drops it onto the chute. The other balls stay still in this model."
+    ],
+    "steps": [
+      [
+        "housing",
+        "摆正红色机身，接球的小碗朝前。",
+        "Set the red housing down with the cup facing forward."
+      ],
+      [
+        "chute rotor",
+        "把分球轮装在滑道高的一端上方。",
+        "Seat the wheel above the high end of the chute."
+      ],
+      [
+        "face crank",
+        "对准刻度圈中心，把手轴接上分球轮。",
+        "Pass the handle shaft through the dial to the wheel."
+      ],
+      [
+        "dome",
+        "让球仓底下的窄口对准分球轮。",
+        "Line up the narrow hopper outlet with the wheel."
+      ],
+      [
+        "stock prize",
+        "放入扭蛋，黄球先落在两根短柱之间。",
+        "Load the capsules with the yellow one between the pegs."
+      ],
+      [
+        "lid",
+        "盖上红盖，让小金帽对准仓顶中心。",
+        "Centre the gold knob as you fit the red lid."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "扭蛋机",
+      "Capsules"
+    ],
+    "hint": [
+      "转动把手，等黄球滚出来。",
+      "Turn the grip to roll a capsule into the cup."
+    ],
+    "paper": "#f4e5d9"
+  },
+  "english": {
+    "name": "Capsule machine",
+    "intro": "Turn the white handle and watch the cup. Pull the machine apart to trace the yellow capsule back to the drum.",
+    "action": "Turn",
+    "stages": [
+      "Ready",
+      "Catch",
+      "Drop",
+      "In the cup",
+      "Next"
+    ],
+    "parts": {
+      "dome": [
+        "Globe",
+        "The neck of the globe narrows above the drum. The capsules queue up at the opening."
+      ],
+      "lid": [
+        "Lid",
+        "The brass nut holds down the red lid. Lift the lid to refill the globe."
+      ],
+      "stock": [
+        "Capsules",
+        "The seam marks the join between two halves. The upper capsules stay still in this model so the exit is easy to follow."
+      ],
+      "housing": [
+        "Body",
+        "The red shell holds the globe over the drum. A shallow cup catches the capsule at the foot of the machine."
+      ],
+      "crank": [
+        "Handle and shaft",
+        "The grip drives the drum through the short steel shaft. Both make one full turn."
+      ],
+      "face": [
+        "Bezel",
+        "The ring stays fixed while the handle spins. The orange mark at the top gives you a reference point."
+      ],
+      "rotor": [
+        "Drum",
+        "The two pins leave room for one capsule. As the pocket turns downwards, the capsule drops into the chute."
+      ],
+      "chute": [
+        "Chute",
+        "The back of the chute sits higher than the front. The capsule rolls down the ramp into the cup."
+      ],
+      "prize": [
+        "Yellow capsule",
+        "Pause halfway to see the capsule leave the drum. The model replaces it after each turn."
+      ]
+    }
+  }
+}

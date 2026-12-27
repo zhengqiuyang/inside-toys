@@ -1,0 +1,89 @@
+{
+  "keywords": "碰撞 小球 牛顿摆 牛顿球 balance balls",
+  "notes": {
+    "why": [
+      "左端钢球撞上来，中间几颗球只发生极小的形变，推力却传到了右端。图里两端摆得一样高，实物每次碰撞都会损失一点能量。",
+      "The middle balls deform very slightly on impact, passing a push to the far end. Both ends swing equally high here. A real cradle loses a little energy with each collision."
+    ],
+    "steps": [
+      [
+        "base",
+        "放平底座，给两端钢球留出摆动空间。",
+        "Level the base and leave space for the end balls to swing."
+      ],
+      [
+        "frame",
+        "竖起支架，让前后两根横梁一样高。",
+        "Stand the frame upright with the two rails level."
+      ],
+      [
+        "ball-3",
+        "先挂中间的球，两根线分挂前后横梁。",
+        "Hang the centre ball with one thread on each rail."
+      ],
+      [
+        "ball-2 ball-4",
+        "挂好旁边两颗，让球面刚好相碰。",
+        "Hang its neighbours so their surfaces just touch."
+      ],
+      [
+        "ball-1 ball-5",
+        "补上两端的球，五颗球心排成一线。",
+        "Add the end balls and line up all five centres."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "牛顿摆",
+      "Cradle"
+    ],
+    "hint": [
+      "点一下左边的球。哪一颗先从右边摆出去？",
+      "Tap the left ball and watch the far end swing out."
+    ],
+    "paper": "#e4eae6"
+  },
+  "english": {
+    "name": "Newton’s cradle",
+    "intro": "Tap the left ball and watch the far end swing out.",
+    "action": "Swing",
+    "stages": [
+      "Left",
+      "Impact",
+      "Right",
+      "Impact",
+      "Left"
+    ],
+    "parts": {
+      "ball-1": [
+        "Left ball",
+        "The right end waits until the left ball hits its neighbour."
+      ],
+      "ball-2": [
+        "Second ball",
+        "Two angled strings meet at the brass cap. They keep each swing in one plane."
+      ],
+      "ball-3": [
+        "Centre ball",
+        "Its neighbours touch both sides. The tiny compression at impact is omitted here."
+      ],
+      "ball-4": [
+        "Fourth ball",
+        "During impact, force passes through the middle balls to the one at the end."
+      ],
+      "ball-5": [
+        "Right ball",
+        "The right ball swings up, then comes back to start the next pass. The idealised swings keep the same height."
+      ],
+      "frame": [
+        "Brass frame",
+        "Each rail holds five strings. The two strings for a ball hang from opposite rails."
+      ],
+      "base": [
+        "Base",
+        "Look from one side to see how much room there is under the row of balls."
+      ]
+    }
+  }
+}

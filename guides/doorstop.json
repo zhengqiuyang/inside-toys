@@ -1,0 +1,123 @@
+{
+  "english": {
+    "name": "Spring doorstop",
+    "action": "Flick",
+    "stages": [
+      "Rest",
+      "Bending",
+      "Release",
+      "Wobble",
+      "Rest"
+    ],
+    "intro": "Hold the orange tip to bend the spring. Let go and count the swings.",
+    "parts": {
+      "cap": [
+        "Rubber bumper",
+        "The tip projects beyond the steel coil, so the door first meets soft rubber."
+      ],
+      "plug": [
+        "End plug",
+        "The plug fits inside the last coil. A shoulder locates the rubber tip."
+      ],
+      "coil-1": [
+        "Spring turn 1",
+        "The first turn grips the socket, keeping the spring rooted to the wall."
+      ],
+      "coil-2": [
+        "Spring turn 2",
+        "On the inside of the bend the gap to the next turn narrows."
+      ],
+      "coil-3": [
+        "Spring turn 3",
+        "Look across the bend. The turns spread apart on the outside."
+      ],
+      "coil-4": [
+        "Spring turn 4",
+        "The wire winds in the same direction throughout. The exploded drawing splits it into turns."
+      ],
+      "coil-5": [
+        "Spring turn 5",
+        "At full deflection these middle turns trace an arc."
+      ],
+      "coil-6": [
+        "Spring turn 6",
+        "The real spring is a single wire. The model bends it a turn at a time."
+      ],
+      "coil-7": [
+        "Spring turn 7",
+        "On release this turn sweeps past its starting position and bends the other way."
+      ],
+      "coil-8": [
+        "Spring turn 8",
+        "The last few turns still show a small wobble as the spring settles."
+      ],
+      "coil-9": [
+        "Spring turn 9",
+        "The last turn carries the plug. It swings farther than the turns near the wall."
+      ],
+      "socket": [
+        "Brass socket",
+        "The short post seats inside the spring. Three screws around the rim hold the mount against the wood."
+      ],
+      "wall": [
+        "Oak skirting",
+        "The mount rests against this board. Its upright grain gives a fixed reference for the tip’s motion."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "弹簧门挡",
+      "Doorstop"
+    ],
+    "hint": [
+      "按住再松开。盯着笑脸，看它晃到什么时候。",
+      "Bend and release. Watch the smile wobble to a stop."
+    ],
+    "paper": "#e7e6dd"
+  },
+  "keywords": "弹簧 门挡 门吸 震荡 摆动 笑脸 弹性 spring doorstop boing wobble elastic",
+  "scope": [
+    "连续钢丝按圈分段，弯曲和衰减由预设角度表示。",
+    "One wire is drawn turn by turn, with a preset bend and decaying swing."
+  ],
+  "notes": {
+    "why": [
+      "把橙色圆头拨弯，线圈内侧的间隙变小，外侧的间隙变大。松手后弹簧越过原位来回晃动。振动中有能量损失，每一摆都比上一摆小。",
+      "Bending the tip squeezes turns together on the inside and spreads them on the outside. On release the spring overshoots. Each swing loses a little energy, so the wobble dies away."
+    ],
+    "steps": [
+      [
+        "wall",
+        "竖起木板，让木纹朝前。",
+        "Stand the board up with the grain facing forward."
+      ],
+      [
+        "socket",
+        "贴好黄铜底盘，短柱朝外。",
+        "Set the mount against the wood with its post pointing out."
+      ],
+      [
+        "coil-1 coil-2 coil-3",
+        "先把靠墙的几圈套在短柱外。",
+        "Fit the first turns around the post."
+      ],
+      [
+        "coil-4 coil-5 coil-6",
+        "接上中间三圈，顺着原来的绕向。",
+        "Continue the winding with the three middle turns."
+      ],
+      [
+        "coil-7 coil-8 coil-9",
+        "合上外端三圈，留出中间的空心。",
+        "Join the outer turns around the hollow centre."
+      ],
+      [
+        "plug cap",
+        "塞好内塞，套上橙色碰头。",
+        "Seat the plug and slip the orange tip over it."
+      ]
+    ]
+  },
+  "poster": 0.08
+}

@@ -103,6 +103,70 @@
       source.start(time);
       source.stop(time + duration);
     }
+    // A contact follows the moving parts. A fast drag can cross several
+    // thresholds between frames. Cap it at one impact per sample of motion.
+    const contacts = {
+      zipper: [11, 2550, 0.17, 0.024],
+      flipclock: [4, 1230, 0.24, 0.042],
+      chatter: [3, 1640, 0.24, 0.04],
+      whack: [[0.113, 0.449, 0.772], 470, 0.37, 0.049],
+      typewriter: [[0.46, 0.83], 1920, 0.28, 0.036],
+      popcorn: [[0.1, 0.18, 0.28, 0.36, 0.465, 0.61, 0.69, 0.81], 820, 0.22, 0.04],
+      cork: [[0.17, 0.32, 0.49, 0.95], 515, 0.2, 0.044],
+      umbrella: [[0.16, 0.92], 2050, 0.21, 0.043],
+      pump: [[0.13, 0.48, 0.89], 790, 0.14, 0.055],
+      windshield: [[0.22, 0.71], 920, 0.15, 0.062],
+      semaphore: [[0.48, 0.9], 1170, 0.2, 0.038],
+      stapler: [[0.45, 0.69], 2160, 0.33, 0.033],
+      pencilsharpener: [8, 1680, 0.14, 0.036],
+      coffeemill: [9, 555, 0.18, 0.053],
+      crane: [12, 1930, 0.13, 0.034],
+      yoyo: [[0.49, 0.95], 516, 0.16, 0.033],
+      penguin: [[0.16, 0.8], 710, 0.21, 0.051],
+      bunny: [[0.33, 0.87], 1090, 0.17, 0.046],
+      ufo: [[0.18, 0.45, 0.86], 661, 0.15, 0.05],
+    };
+    let lastContact = -1;
+    function move(id, from, to) {
+      if (
+        !active ||
+        document.hidden ||
+        !Object.hasOwn(contacts, id) ||
+        from === to ||
+        context.state === 'closed'
+      )
+        return;
+      const [stops, hz, gain, decay] = contacts[id];
+      const lo = Math.min(from, to),
+        hi = Math.max(from, to);
+      const crossed = Array.isArray(stops)
+        ? stops.some((s) => lo < s && s <= hi)
+        : Math.floor(lo * stops) !== Math.floor(hi * stops);
+      const now = context.currentTime;
+      if (!crossed || now - lastContact < 0.028) return;
+      lastContact = now;
+      const f = hz * (0.95 + Math.random() * 0.1);
+      if (id === 'popcorn') {
+        glide(now, 394 + Math.random() * 145, 121, 0.062, 0.044);
+      } else if (id === 'flipclock' || id === 'chatter' || id === 'typewriter') {
+        impact(now + 0.012, f * 0.38, 3, gain * 0.74, 0.047);
+      } else if (id === 'whack') {
+        glide(now, 286, 123, 0.095, 0.052);
+      }
+      impact(now, f, id === 'pump' || id === 'windshield' ? 0.72 : 2.65, gain, decay);
+    }
+    function glide(time, hz, end, duration, level) {
+      const oscillator = context.createOscillator(),
+        gain = context.createGain();
+      oscillator.frequency.setValueAtTime(hz, time);
+      oscillator.frequency.exponentialRampToValueAtTime(end, time + duration);
+      gain.gain.setValueAtTime(0.0001, time);
+      gain.gain.exponentialRampToValueAtTime(level, time + 0.003);
+      gain.gain.exponentialRampToValueAtTime(0.0001, time + duration);
+      oscillator.connect(gain).connect(output);
+      oscillator.start(time);
+      oscillator.stop(time + duration);
+    }
     function play(kind, material, tone = 0) {
       if (!active || document.hidden || context.state === 'closed') return;
       // Schedule even while resume() is pending, otherwise the very first tap gets lost.
@@ -121,6 +185,19 @@
         impact(t, 475, 5, 0.5, 0.07);
         impact(t, 2415, 3.2, 0.33, 0.032);
         impact(t + 0.039, 840, 4, 0.18, 0.052);
+        return;
+      }
+      if (material === 'doorstop') {
+        if (kind === 'up') {
+          glide(t, 263, 122, 0.49, 0.058);
+          glide(t, 530, 244, 0.29, 0.026);
+        }
+        impact(t, kind === 'up' ? 940 : 520, 3, 0.18, 0.037);
+        return;
+      }
+      if (Object.hasOwn(contacts, material)) {
+        if (kind === 'turn' || kind === 'up') return;
+        impact(t, material === 'typewriter' ? 2120 : 760, 2.4, 0.15, 0.032);
         return;
       }
       // The same single strike excites several inharmonic modes of the bell.
@@ -228,6 +305,7 @@
     return {
       set,
       play,
+      move,
       get active() {
         return active;
       },

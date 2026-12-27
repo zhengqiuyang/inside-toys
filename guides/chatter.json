@@ -1,0 +1,113 @@
+{
+  "english": {
+    "name": "Chattering teeth",
+    "intro": "Tap once for three chomps. Turn to the side. Which teeth open the widest?",
+    "action": "Chomp",
+    "stages": [
+      "Shut",
+      "Open",
+      "Shut",
+      "Open",
+      "Shut",
+      "Open",
+      "Shut"
+    ],
+    "parts": {
+      "upper": [
+        "Upper teeth",
+        "All ten upper teeth share one jaw. The two at the front travel farthest because they are farthest from the rear hinge."
+      ],
+      "jaw": [
+        "Upper jaw",
+        "The jaw pivots at the back. A short lift at its middle opens a wider gap at the front. The hinge bores stay on the rear axle."
+      ],
+      "eyes": [
+        "Eyes",
+        "Red rings hold the eyes. When the jaw tips back, both eyes look up with it."
+      ],
+      "axle": [
+        "Rear hinge",
+        "The pin passes through the rear hinge ears. Compare the short travel of the nearest teeth with that of the incisors."
+      ],
+      "lower": [
+        "Lower teeth",
+        "The lower teeth form a fixed arc. The flat faces meet in pairs as the mouth closes."
+      ],
+      "case": [
+        "Lower jaw",
+        "This red shell stands on fixed feet and covers the spring drive. Open it to see a rotating disc make the jaws chatter."
+      ],
+      "key": [
+        "Winding key",
+        "The two loops give your fingers a grip for winding the spring. Here the key slowly unwinds with the spindle."
+      ],
+      "spring": [
+        "Mainspring barrel",
+        "The spindle winds a strip of spring steel. As it uncoils, the spring drives the barrel. Brass rings stand in for its layers."
+      ],
+      "cam": [
+        "Eccentric cam",
+        "The gold centre mark circles an offset axle three times for three chomps. The gear train between spring and axle is omitted."
+      ],
+      "rod": [
+        "Pushrod",
+        "A flat foot rides on the cam. As it rises, the little roller at the top lifts the jaw. The jaw follows it back down."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "发条牙齿",
+      "Teeth"
+    ],
+    "hint": [
+      "按一次，看看门牙开合了几回。",
+      "Tap once and count the chomps."
+    ],
+    "paper": "#f5e6df"
+  },
+  "notes": {
+    "why": [
+      "发条松开时带着偏心轮转。轮子每转一圈，顶杆就把牙床抬起一次。前牙离后轴远，张嘴时前牙之间的缝比后牙之间大。",
+      "A winding spring turns an eccentric cam. Once per revolution a rod lifts the upper jaw. The front teeth are farther from the hinge, so the gap opens widest there."
+    ],
+    "steps": [
+      [
+        "case",
+        "把下牙床放稳，底脚朝下。",
+        "Set the lower shell on its feet."
+      ],
+      [
+        "spring key",
+        "钥匙接上卷轴，两个圆孔留在壳外。",
+        "Join the key to the spindle, leaving its loops outside."
+      ],
+      [
+        "cam rod",
+        "把顶杆的平脚贴在偏心轮上。",
+        "Rest the flat foot of the rod on the cam."
+      ],
+      [
+        "lower axle",
+        "固定下排牙齿，把横轴放到后面。",
+        "Fit the lower teeth and seat the pin at the back."
+      ],
+      [
+        "jaw upper",
+        "上牙床套上后轴，上下两排牙齿对齐。",
+        "Fit the jaw over the hinge and line up both rows of teeth."
+      ],
+      [
+        "eyes",
+        "让两只眼睛坐在上牙床的圆座里。",
+        "Set the eyes into their round seats on top."
+      ]
+    ]
+  },
+  "keywords": "牙齿 发条 嘴巴 张嘴 咬合 windup chattering teeth denture toy",
+  "scope": [
+    "偏心轮每转一圈，牙床开合一次。卷簧用圆环表示，省略中间的传动齿轮。",
+    "Each cam turn produces one chomp. Rings represent the spring windings and the gear train is omitted."
+  ],
+  "poster": 0.5
+}

@@ -1,0 +1,81 @@
+{
+  "keywords": "太阳系 行星 地球 月亮 solar system moon",
+  "notes": {
+    "why": [
+      "长臂带着地球绕太阳走，短臂的支点也跟着走。对照底座上的红点，长臂转一圈，短臂转四圈。这是模型为方便观察选的速度。",
+      "The long arm carries Earth around the Sun, taking the Moon’s pivot with it. Against the red marks on the base, the short arm turns four times per orbit. That speed is for demonstration."
+    ],
+    "steps": [
+      [
+        "base",
+        "放平刻度盘，让中心的铜轴朝上。",
+        "Lay the dial flat with the brass spindle pointing up."
+      ],
+      [
+        "arm",
+        "把长臂套上中心轴，配重球在短头。",
+        "Seat the long arm on the spindle, counterweight on the short end."
+      ],
+      [
+        "sun",
+        "把太阳安在铜轴顶端，给长臂留空。",
+        "Fit the Sun on top of the spindle, clear of the long arm."
+      ],
+      [
+        "earth",
+        "把地球的短轴接到长臂末端。",
+        "Seat Earth’s short axle at the end of the long arm."
+      ],
+      [
+        "moon",
+        "让月球的短臂绕着地球下方的轴转。",
+        "Fit the Moon’s arm to the pivot under Earth."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "日地月仪",
+      "Orrery"
+    ],
+    "hint": [
+      "盯住蓝色地球旁边的小月球。地球走一圈，月球绕它几圈？",
+      "Watch the little moon beside Earth. How many laps does it make in one trip around the Sun?"
+    ],
+    "paper": "#e8ebe5"
+  },
+  "english": {
+    "name": "Orrery",
+    "intro": "Watch the little moon beside Earth. How many laps does it make in one trip around the Sun?",
+    "action": "Orbit",
+    "stages": [
+      "Start",
+      "Quarter",
+      "Half",
+      "Three quarters",
+      "Orbit"
+    ],
+    "parts": {
+      "base": [
+        "Orbit scale",
+        "Every third dot on the stationary brass ring is red. Use them to follow Earth round the Sun."
+      ],
+      "sun": [
+        "Sun",
+        "The Sun sits on the fixed central post. Sizes and distances are adjusted to make all three bodies visible."
+      ],
+      "arm": [
+        "Long arm",
+        "Look underneath. The longer end carries Earth while the brass ball counterbalances the arm."
+      ],
+      "earth": [
+        "Earth",
+        "The two arms meet on the short post below Earth. The green patches are simple orientation marks."
+      ],
+      "moon": [
+        "Moon and short arm",
+        "The short arm makes four turns relative to the base in one year on this model. The ratio is illustrative and its drive gears are omitted."
+      ]
+    }
+  }
+}

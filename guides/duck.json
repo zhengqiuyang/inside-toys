@@ -1,0 +1,98 @@
+{
+  "keywords": "鸭子 小黄鸭 弹簧 摇头 回弹 黄色 rubber duck bounce bobble bath",
+  "notes": {
+    "why": [
+      "钢丝绕成的弹簧受压时会储存能量。松手后，小鸭冲过原来的高度，又落回来。每次摆动都会损失一点能量，图里用逐次减小的摆幅表现这个过程。",
+      "A compressed coil stores energy. Released, the duck shoots past its resting height and falls back. The gradually smaller bounces stand in for the energy lost on each swing."
+    ],
+    "steps": [
+      [
+        "pond",
+        "放好水纹底座，圆台朝上。",
+        "Place the ripple base with the little boss facing up."
+      ],
+      [
+        "spring",
+        "把弹簧下端套在圆台上。",
+        "Fit the bottom turn over the boss."
+      ],
+      [
+        "plate",
+        "圆托坐在弹簧上，短柱伸进线圈。",
+        "Rest the plate on the coil with its short pin inside."
+      ],
+      [
+        "body wings",
+        "鸭肚贴着圆托，两只翅膀向尾巴收拢。",
+        "Seat the belly on the plate. Fit both wings facing the tail."
+      ],
+      [
+        "joint",
+        "把球头放进鸭脖下方的座圈。",
+        "Seat the ball in the ring beneath the neck."
+      ],
+      [
+        "head beak",
+        "把鸭头扣在球头上，鸭嘴朝前。",
+        "Set the head on the joint with the beak pointing forward."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "小黄鸭",
+      "Duck"
+    ],
+    "hint": [
+      "按下小鸭，松手看看它点几次头。",
+      "Press the duck, then count the nods as it bounces."
+    ],
+    "paper": "#dff0ed"
+  },
+  "english": {
+    "name": "Spring duck",
+    "intro": "Press the duck and let go. The beak keeps nodding after the first bounce.",
+    "action": "Bounce",
+    "stages": [
+      "Up",
+      "Down",
+      "Compressed",
+      "Rebound",
+      "Up"
+    ],
+    "parts": {
+      "head": [
+        "Head",
+        "Follow the two black eyes. The head turns slightly on the way down and swings back on the rebound. The wobble follows a set of keyframes."
+      ],
+      "beak": [
+        "Beak",
+        "Two nostrils sit on the upper bill. The tip is farther from the neck joint than the ring, so its swing is easier to see."
+      ],
+      "joint": [
+        "Neck joint",
+        "The ball supports the head as its socket rides with the body. Only the ball and seat are shown. The travel stops are omitted."
+      ],
+      "body": [
+        "Body and tail",
+        "The belly sits on the spring plate. The tail follows it up and down while the neck can turn independently."
+      ],
+      "wings": [
+        "Wings",
+        "The longer ends of the wings point towards the tail. All three raised feathers ride with each wing."
+      ],
+      "plate": [
+        "Spring plate",
+        "The plate under the belly passes the load to the coil. A short boss sits inside the upper turns."
+      ],
+      "spring": [
+        "Support spring",
+        "The six turns close up under pressure. On release the spring pushes the duck up before it drops again. Only the spacing of the turns changes here."
+      ],
+      "pond": [
+        "Ripple base",
+        "The lower coil sits over the central boss. Use the two fixed ripples to gauge the bounce."
+      ]
+    }
+  }
+}

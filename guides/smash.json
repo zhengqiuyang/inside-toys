@@ -1,0 +1,94 @@
+{
+  "keywords": "街机 红色 大按钮 按压 回弹 弹簧 闪电 按键 解压 arcade red push button spring switch smash",
+  "notes": {
+    "why": [
+      "试着慢慢按下去。小铜盘同时碰到两片触点，电路才接通。松手后，两侧的弹簧把它托离触点。这里用一对弹簧演示回弹，省去了接线。",
+      "Watch the copper disc. The circuit closes only when the disc touches both pads. Two springs lift it away again. The model leaves out the wiring."
+    ],
+    "steps": [
+      [
+        "foot",
+        "把底盘放平，橡胶脚朝下。",
+        "Set the base down on its rubber feet."
+      ],
+      [
+        "contact",
+        "把两片触点放在底盘中心，留一道缝。",
+        "Set the two pads in the middle with a gap between them."
+      ],
+      [
+        "spring",
+        "两根弹簧分别坐进左右两只圆环。",
+        "Seat a spring inside each metal ring."
+      ],
+      [
+        "plunger",
+        "横梁搭在弹簧上，铜盘对准触点。",
+        "Rest the bar on the springs with the disc over the contacts."
+      ],
+      [
+        "barrel cap",
+        "套上条纹面板，把红帽扣到压杆上。",
+        "Fit the striped housing and set the red cap on the stem."
+      ],
+      [
+        "bezel",
+        "套上透明护圈，让键帽下沿留在圈内。",
+        "Slide the bezel over the cap, trapping the lip underneath."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "大按钮",
+      "Button"
+    ],
+    "hint": [
+      "按到底再松开，红帽会轻轻跳一下。",
+      "Press all the way down. Let go and watch the cap bounce."
+    ],
+    "paper": "#ece5db"
+  },
+  "english": {
+    "name": "Arcade button",
+    "action": "Press",
+    "stages": [
+      "Rest",
+      "Down",
+      "Contact",
+      "Rebound",
+      "Rest"
+    ],
+    "intro": "Press the red button in Cutaway. Watch for the moment when the copper disc touches both contacts.",
+    "parts": {
+      "cap": [
+        "Lightning cap",
+        "The lip at the bottom is wider than the opening. It catches under the bezel so the cap stays in place when released."
+      ],
+      "bezel": [
+        "Clear bezel",
+        "The black inner ring guides the red cap. A narrow gap lets the cap slide up and down."
+      ],
+      "plunger": [
+        "Plunger",
+        "The crossbar rests on the two springs. A copper disc under the stem bridges the two contacts when pressed."
+      ],
+      "spring": [
+        "Return springs",
+        "The two springs sit on the base under the crossbar. Watch the gaps between coils close as you press and open again on release."
+      ],
+      "contact": [
+        "Fixed contacts",
+        "The copper disc lands on these two pads to close the circuit. The gap between them is exaggerated."
+      ],
+      "barrel": [
+        "Housing",
+        "The bezel sits on the ledge. In Cutaway, the cap and housing disappear to reveal the copper disc."
+      ],
+      "foot": [
+        "Base",
+        "The base holds the contact board in the centre. Look underneath to find the rubber feet."
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "english": {
+    "name": "Hand coffee mill",
+    "action": "Grind",
+    "stages": [
+      "Feed",
+      "Catch",
+      "Grind",
+      "Drop",
+      "Feed"
+    ],
+    "intro": "Turn the wooden grip and watch the opening above the drawer. In Cutaway, follow the bright ridge on the cone.",
+    "parts": {
+      "crank": [
+        "Brass crank",
+        "The wooden grip sits far from the shaft. A push along its arc turns the burr inside."
+      ],
+      "spindle": [
+        "Spindle",
+        "The shaft passes through the centre bush. The square top connects to the crank and the flat end below drives the cone."
+      ],
+      "burr": [
+        "Conical burr",
+        "The cone widens towards the bottom. Slanting ridges draw beans into a narrowing gap. Follow the bright ridge for one turn."
+      ],
+      "stator": [
+        "Outer burr",
+        "The ring is fixed to the case. Large pieces remain between the teeth while finer grounds fall through the gap at the bottom."
+      ],
+      "lip": [
+        "Front half of the ring",
+        "The outer burr forms a full circle. The model splits it into two halves so Cutaway can reveal the teeth on the cone."
+      ],
+      "hopper": [
+        "Copper hopper",
+        "The curved wall guides beans towards the centre. The opening at the bottom leads to the gap between the burrs."
+      ],
+      "bean": [
+        "Sample bean",
+        "Watch one bean roll down beside the shaft. Below the burrs, small particles represent the ground coffee."
+      ],
+      "grounds": [
+        "Grounds",
+        "Pale and dark particles drop from the lower edge of the burrs. They are enlarged so you can follow individual pieces at low speed."
+      ],
+      "box": [
+        "Case and bearing",
+        "Two posts hold a bridge above the hopper. It steadies the shaft while the outer burr stays fixed inside the case."
+      ],
+      "drawer": [
+        "Drawer",
+        "Grounds collect in this open drawer. A window in the front of the case reveals where they fall."
+      ],
+      "stand": [
+        "Stepped base",
+        "Four short feet lift the case off the table. The drawer rests on two runners."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "磨豆机",
+      "Mill"
+    ],
+    "hint": [
+      "摇一圈木柄，留意小抽屉上方落下的咖啡粉。",
+      "Turn the grip and watch the grounds fall into the drawer."
+    ],
+    "paper": "#eee5d8"
+  },
+  "notes": {
+    "why": [
+      "外磨环固定，里面的锥形磨芯跟着摇柄转。磨芯越往下越宽，留下的缝越窄。豆子被磨齿一层层咬碎，够小的颗粒才落进抽屉。",
+      "The ring stays still while the cone turns with the crank. The cone widens towards the bottom, leaving a smaller gap. The teeth break the beans into pieces fine enough to drop into the drawer."
+    ],
+    "steps": [
+      [
+        "stand box",
+        "木箱坐到底座上，开口朝前。",
+        "Seat the case on its base with the opening at the front."
+      ],
+      [
+        "drawer grounds",
+        "把接粉屉沿两条滑道推到出粉口下方。",
+        "Slide the drawer under the outlet on both runners."
+      ],
+      [
+        "stator lip",
+        "合拢磨环的两半，让齿朝向圆心。",
+        "Join both halves of the ring with the teeth facing in."
+      ],
+      [
+        "burr spindle",
+        "磨芯细端朝上，中心轴穿过铜套。",
+        "Fit the cone narrow end up and pass the shaft through the bush."
+      ],
+      [
+        "hopper bean",
+        "把豆斗对准磨环，放入咖啡豆。",
+        "Centre the hopper over the burrs and add the beans."
+      ],
+      [
+        "crank",
+        "摇柄对准方头，木把手留在外侧。",
+        "Fit the crank on the square end with the grip on the outside."
+      ]
+    ]
+  },
+  "keywords": "咖啡 研磨 磨豆 手摇咖啡机 研磨机 豆子 铜器 复古 coffee mill grinder burr hand crank beans hopper drawer",
+  "scope": [
+    "木箱正面留出观察口，磨环分成两半，单颗豆和两拨落粉用来示意研磨路径，不计算实际出粉量。",
+    "A window and split ring reveal the burrs. One bean and two streams of grounds illustrate the path, without estimating output."
+  ]
+}

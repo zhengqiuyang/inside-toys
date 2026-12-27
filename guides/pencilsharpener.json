@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Pencil sharpener",
+    "action": "Crank",
+    "stages": [
+      "Feed",
+      "Turn",
+      "Cut",
+      "Shavings",
+      "Return"
+    ],
+    "intro": "Turn the crank once. In Cutaway follow the gold cutting edge. How many times does it turn?",
+    "parts": {
+      "crank": [
+        "Crank",
+        "The red grip takes the two support plates around once per turn. The grip can turn on its pin under your hand."
+      ],
+      "pencil": [
+        "Hexagonal pencil",
+        "Watch the gap between the eraser and the case. The pencil slides into the guide without turning with the cutter."
+      ],
+      "carrier": [
+        "Carrier",
+        "Two plates support the cutter. The hole on the left sits farther from the centre, tilting the cutter in towards the pencil point."
+      ],
+      "pinion": [
+        "Ten-tooth pinion",
+        "Watch the little gold wheel roll inside the fixed ring. Seen from the case, it turns twice backwards for each orbit."
+      ],
+      "blade": [
+        "Helical cutter",
+        "One end of the shaft runs closer to the centre. Watch the helical edges spin about the shaft as the cutter orbits the pencil."
+      ],
+      "ring": [
+        "Fixed ring gear",
+        "Thirty inward-facing teeth remain fixed to the case. As the carrier turns, the teeth drive the pinion the other way."
+      ],
+      "guide": [
+        "Pencil guide",
+        "A metal ring supports the pencil at the entrance. The hole lines up with the centre of the carrier."
+      ],
+      "cover": [
+        "Barrel",
+        "Cutaway removes the barrel and rear cover. Look underneath for the opening that lets the shavings drop into the drawer."
+      ],
+      "chips": [
+        "Shavings",
+        "Thin wood shavings curl as the blade cuts them. One cluster shows their path, then returns to the blade before the next cycle."
+      ],
+      "tray": [
+        "Drawer",
+        "The drawer catches the shavings and slides out at the front. The curls in the corner are enlarged."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "削笔器",
+      "Sharpener"
+    ],
+    "hint": [
+      "转动右边的小摇柄，留意铅笔尾端的橡皮。",
+      "Crank the red handle. Watch the eraser as the pencil feeds in."
+    ],
+    "paper": "#eeebde"
+  },
+  "notes": {
+    "why": [
+      "刀架绕笔杆转一圈，滚刀为什么会转好几圈？内齿圈有三十齿，小轮只有十齿。相对刀架，小轮反转三圈。站在机壳旁看，它反转两圈。",
+      "The ring has thirty teeth and the pinion has ten. During one orbit the pinion makes three reverse turns relative to the carrier. Add the forward turn of the carrier and you see two reverse turns from the case."
+    ],
+    "steps": [
+      [
+        "tray chips",
+        "放好集屑盒，让卷屑对准盒口。",
+        "Set down the drawer and line up the curls above it."
+      ],
+      [
+        "carrier blade",
+        "把滚刀斜放在两块支板之间。",
+        "Seat the inclined cutter between the two plates."
+      ],
+      [
+        "pinion ring",
+        "小轮接在滚刀左端，齿面咬住内齿圈。",
+        "Fit the pinion on the left end and mesh it with the ring."
+      ],
+      [
+        "cover crank",
+        "圆筒开口向下，右端接上摇柄。",
+        "Fit the barrel with the opening below and crank on the right."
+      ],
+      [
+        "guide",
+        "将金属进笔口对准刀架中间的孔。",
+        "Line up the guide with the centre of the carrier."
+      ],
+      [
+        "pencil",
+        "把铅笔尖放进左侧导孔。",
+        "Slide the point into the guide on the left."
+      ]
+    ]
+  },
+  "keywords": "削铅笔 卷笔刀 转笔刀 削笔刀 手摇 滚刀 进笔 木屑 铅笔 sharpener pencil shaving helical cutter gears crank",
+  "scope": [
+    "滚刀绕笔杆公转并按三十齿内圈与十齿小轮的比值自转，进退笔和卷屑按一轮动作示意，未计算木材切除。",
+    "The cutter rolls around the pencil using a 30-to-10 tooth ratio. Feed, retraction and shavings illustrate one cycle without modelling wood removal."
+  ]
+}

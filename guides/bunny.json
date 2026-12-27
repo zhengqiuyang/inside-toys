@@ -1,0 +1,131 @@
+{
+  "english": {
+    "name": "Rabbit trick",
+    "intro": "A pair of ears sticks out of the hat. Hold the wand and count the crossed links under the rabbit.",
+    "action": "Reveal",
+    "stages": [
+      "Ears",
+      "Peek",
+      "Reveal",
+      "Hide",
+      "Ears"
+    ],
+    "parts": {
+      "wand": [
+        "Magic wand",
+        "The wand pivots towards the brim on a brass button. Here it works as a switch. The links inside do the lifting."
+      ],
+      "rabbit": [
+        "Rabbit",
+        "The paws sit just below the cheeks. Pause partway up and see when they clear the brim."
+      ],
+      "ears": [
+        "Long ears",
+        "The ears extend above the crown of the head. Even when the links fold almost flat, the pink tips still show."
+      ],
+      "platform": [
+        "Lift platform",
+        "The platform has a horizontal slot on each side. As the links stand up, their end pins slide inwards and the platform rises."
+      ],
+      "link-1": [
+        "Lower left link",
+        "One end sits in the lower guide. The other joins an upper link. The distance between holes stays fixed as it tilts."
+      ],
+      "link-2": [
+        "Lower right link",
+        "This link crosses its partner. A central pin lets the pair open and close like scissors."
+      ],
+      "link-3": [
+        "Upper right link",
+        "Trace the right joint upwards. This link tilts inwards and adds a second stage of lift."
+      ],
+      "link-4": [
+        "Upper left link",
+        "Both side joints move inward together. The upper tips stay level and support the round platform."
+      ],
+      "joints": [
+        "Right pin",
+        "Watch the space between the round heads. It shrinks as the rabbit rises."
+      ],
+      "left-pin": [
+        "Left pin",
+        "This short pin joins the tips of the upper and lower links, letting each turn independently."
+      ],
+      "pivot-1": [
+        "Lower pivot",
+        "The lower pin passes through both midpoints. The symmetrical links keep it on a vertical path."
+      ],
+      "pivot-2": [
+        "Upper pivot",
+        "This pivot travels with the upper pair. Watch the changing distance between the two centre pins."
+      ],
+      "rail": [
+        "Bottom guides",
+        "The two bottom pins slide along the tracks. Here they travel inwards together to open both stages."
+      ],
+      "brim": [
+        "Brim and band",
+        "Gold piping follows the brim. A star marks the front of the band. Both rabbit and platform fit through the central opening."
+      ],
+      "hat": [
+        "Hat barrel",
+        "Look at the back of the hat. The barrel widens slightly towards the brim and hides the links when folded."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "魔术兔",
+      "Rabbit"
+    ],
+    "hint": [
+      "按住魔杖，让兔子伸出两只小爪子。",
+      "Hold the wand until the rabbit shows both paws."
+    ],
+    "paper": "#ece3ed"
+  },
+  "notes": {
+    "why": [
+      "这顶礼帽里装了两层剪式升降架。每对撑杆中间都有一根轴。底脚往里滑，撑杆立起来，两层升起的高度加在一起，就把兔子送出了帽口。",
+      "Two pairs of crossed links hide inside the hat. Each pair pivots at the middle. Slide the feet towards one another and the links stand up. Both stages add height to lift the rabbit over the rim."
+    ],
+    "steps": [
+      [
+        "hat rail",
+        "把滑槽放到帽筒底部，槽口朝上。",
+        "Set the guides inside the bottom of the hat."
+      ],
+      [
+        "link-1 link-2 pivot-1",
+        "交叉两根下撑杆，用短销穿过中点。",
+        "Cross the lower links and pin their midpoints."
+      ],
+      [
+        "link-3 link-4 pivot-2",
+        "把上层的两根撑杆也在中间铰接。",
+        "Join the upper links at their midpoints too."
+      ],
+      [
+        "left-pin joints",
+        "把左右两枚销钉装在两层接头上。",
+        "Join the two stages with the left and right pins."
+      ],
+      [
+        "platform rabbit ears",
+        "托盘搭在顶端，白兔坐在正中。",
+        "Rest the platform on top and centre the rabbit."
+      ],
+      [
+        "brim wand",
+        "合上帽檐，把魔杖接到右边的金色圆头上。",
+        "Seat the brim and mount the wand on the right button."
+      ]
+    ]
+  },
+  "keywords": "兔子 礼帽 魔术 剪式升降机 魔杖 magic bunny rabbit top hat scissor lift",
+  "scope": [
+    "撑杆按固定长度转动，底层滑块的驱动省略，魔杖只当作演示开关。",
+    "The links keep a fixed length. The slider drive is omitted and the wand acts as a switch."
+  ],
+  "poster": 0.5
+}

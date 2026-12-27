@@ -1,0 +1,42 @@
+{
+  "keywords": "笔芯 自动笔 按压笔 ballpoint biro",
+  "notes": {
+    "why": [
+      "连按两下，笔尖都伸到差不多远，松手才看出区别。按帽的斜齿让橙色凸轮每次换一道槽。浅槽挡住笔芯，深槽让弹簧把笔芯推回去。",
+      "The tip reaches about as far on both presses. The difference comes on release. Ramps index the orange cam by one slot. A shallow slot holds the tip out. A deep slot lets the spring retract it."
+    ],
+    "steps": [
+      [
+        "refill",
+        "摆正笔芯，细的一端朝向金属笔头。",
+        "Point the narrow end of the refill towards the nose cone."
+      ],
+      [
+        "spring nose",
+        "让弹簧夹在笔芯挡圈和笔头台阶之间。",
+        "Seat the spring between the refill collar and the ledge in the nose cone."
+      ],
+      [
+        "rotor",
+        "把橙色凸轮抵在笔芯尾端。",
+        "Rest the orange cam against the back of the refill."
+      ],
+      [
+        "guide",
+        "套上导套，让凸棱对准内壁的槽。",
+        "Fit the sleeve with the cam lugs in its grooves."
+      ],
+      [
+        "plunger",
+        "插入按帽，让斜齿贴住凸轮。",
+        "Slide in the plunger until its ramps meet the cam."
+      ],
+      [
+        "barrel clip",
+        "合上外筒，把笔夹固定在笔尾。",
+        "Close the barrel and seat the clip at the back."
+      ]
+    ]
+  },
+  "paper": "#e6ebea"
+}

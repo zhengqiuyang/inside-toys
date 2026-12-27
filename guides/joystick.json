@@ -1,0 +1,114 @@
+{
+  "keywords": "街机游戏机 手柄 摇杆 joystick arcade",
+  "notes": {
+    "why": [
+      "支点把摇杆分成长短两截。红球往右，杆尾就往左压。转到斜角时，杆尾能同时碰到相邻的两枚触头，四只开关就能分出八个方向。",
+      "The stick pivots, so pushing the ball right moves the tip below it to the left. On a diagonal it presses two neighbours at once. Four switches can register eight directions."
+    ],
+    "steps": [
+      [
+        "base",
+        "放稳底盘，防滑垫贴着桌面。",
+        "Set the base down with its grip pad underneath."
+      ],
+      [
+        "micro-1 contact-1 micro-2 contact-2",
+        "装好右边和前面的开关，白色触头朝里。",
+        "Fit the right and front switches with their white plungers facing in."
+      ],
+      [
+        "micro-3 contact-3 micro-4 contact-4",
+        "补上左边和后面的开关，给杆尾留空。",
+        "Add the left and rear switches, leaving room for the stick."
+      ],
+      [
+        "rim",
+        "围上圆筒侧壁，把开关收在里面。",
+        "Fit the round wall around the switches."
+      ],
+      [
+        "plate",
+        "盖上盘面，四枚箭头对准四只开关。",
+        "Line up the four arrows on the plate with the switches."
+      ],
+      [
+        "stick",
+        "让短杆穿过圆孔，伸进四枚触头之间。",
+        "Slide the short end through the hole between the four plungers."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "摇杆",
+      "Joystick"
+    ],
+    "hint": [
+      "转一圈摇杆，拆开底座看哪一边先被压下。",
+      "Turn the stick. Open the base to see which switch moves first."
+    ],
+    "paper": "#eee3d7"
+  },
+  "english": {
+    "name": "Arcade stick",
+    "intro": "Turn the stick. Open the base to see which switch moves first.",
+    "action": "Circle",
+    "stages": [
+      "Right",
+      "Front",
+      "Left",
+      "Back",
+      "Right"
+    ],
+    "parts": {
+      "stick": [
+        "Ball top",
+        "Move the red ball right and the short arm below the pivot swings left."
+      ],
+      "contact-1": [
+        "Right plunger",
+        "The white actuator slides into its housing when the short arm touches it."
+      ],
+      "micro-1": [
+        "Switch 1",
+        "Each switch faces the centre. Brass dots mark the mounting points."
+      ],
+      "contact-2": [
+        "Front plunger",
+        "At a diagonal two adjacent plungers move together."
+      ],
+      "micro-2": [
+        "Switch 2",
+        "Each switch faces the centre. Brass dots mark the mounting points."
+      ],
+      "contact-3": [
+        "Left plunger",
+        "Push the ball to the right to move this left plunger."
+      ],
+      "micro-3": [
+        "Switch 3",
+        "Each switch faces the centre. Brass dots mark the mounting points."
+      ],
+      "contact-4": [
+        "Back plunger",
+        "The plunger returns along a straight path. The leaf spring inside is omitted."
+      ],
+      "micro-4": [
+        "Switch 4",
+        "Each switch faces the centre. Brass dots mark the mounting points."
+      ],
+      "plate": [
+        "Direction plate",
+        "Each arrow lines up with a switch. The shaft passes through the middle."
+      ],
+      "rim": [
+        "Side wall",
+        "Switch to Cutaway to watch the bottom of the lever describe a circle."
+      ],
+      "base": [
+        "Base",
+        "The base supports four switches and rests on a rubber ring."
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "keywords": "打洞 打孔机 hole punch",
+  "notes": {
+    "why": [
+      "手柄右端是支点，手指按的地方比冲头离支点远，压起来就省力。冲头和底孔的边缘一起剪出圆片。图里把冲头的刃口画平了。",
+      "The handle pivots on the right. Your finger travels farther than the punch, so less force is needed. The punch and the rim of the hole shear out a disc. The cutting edge is drawn flat here."
+    ],
+    "steps": [
+      [
+        "base",
+        "放好底座，找到纸屑要穿过的圆孔。",
+        "Set down the base. Find the hole the paper disc will fall through."
+      ],
+      [
+        "guide",
+        "把导套的中心对准底孔。",
+        "Centre the guide directly over the hole."
+      ],
+      [
+        "spring",
+        "把压簧立在导套上，留出中间的通道。",
+        "Seat the spring on the guide, leaving the centre clear."
+      ],
+      [
+        "piston",
+        "冲头穿过弹簧和导套，滚轮留在上面。",
+        "Slide the punch through the spring and guide, roller up."
+      ],
+      [
+        "handle",
+        "接好右端的销轴，让长柄压在滚轮上。",
+        "Fit the handle to the right pivot and rest it on the roller."
+      ],
+      [
+        "sheet dot",
+        "送入便签纸，小圆片这时还在纸上。",
+        "Slide in the note. The little disc is still part of the paper."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "打孔机",
+      "Punch"
+    ],
+    "hint": [
+      "压下手柄，看看圆纸屑从哪里落下。",
+      "Squeeze the handle and watch the paper dot fall."
+    ],
+    "paper": "#e6e8e1"
+  },
+  "english": {
+    "name": "Hole punch",
+    "intro": "Squeeze the handle and watch the paper dot fall.",
+    "action": "Punch",
+    "stages": [
+      "Ready",
+      "Press",
+      "Punch",
+      "Lift",
+      "Rest"
+    ],
+    "parts": {
+      "handle": [
+        "Lever",
+        "The handle pivots on the right. Its underside bears down on the roller at the left."
+      ],
+      "piston": [
+        "Punch pin",
+        "A guided punch drives a paper disc through the die. Its cutting edge is shown flat."
+      ],
+      "base": [
+        "Base",
+        "The die hole below the pin is slightly wider than the cutter, leaving room for the paper dot to drop."
+      ],
+      "guide": [
+        "Guide sleeve",
+        "The sleeve keeps the punch vertical. Its support leaves a slot for the sheet."
+      ],
+      "spring": [
+        "Return spring",
+        "A spring between the collar and sleeve returns the pin when the handle is released."
+      ],
+      "sheet": [
+        "Sheet",
+        "The sheet slides in from the front. When the pin lifts you can see the die below through the hole."
+      ],
+      "dot": [
+        "Offcut",
+        "The dot separates near the bottom of the stroke. Its fall is illustrative. Each cycle starts with a fresh sheet."
+      ]
+    }
+  }
+}

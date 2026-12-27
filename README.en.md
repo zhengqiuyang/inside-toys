@@ -4,22 +4,26 @@
 
 Tap the [wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo) with your mouse, finger or space bar. Tap **Warm** to cycle through Deep and Bright. The first knock makes a sound unless you mute it with the speaker button.
 
-[![Choose from 40 objects](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en)
+[![Choose from 60 objects](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en)
 
-## 40 toys
+## 60 toys
 
 The shelf and the play tray use the same order. Pick a toy, then choose **Explode** to see how it works. Read the explanation beside the model or select a part for a closer look. **Play** takes you back to the same toy.
 
 | No. | Open a toy |
 | --- | --- |
-| 01–05 | [Wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo) · [Spring duck](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-duck) · [Capsule machine](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-capsule) · [Lucky cat](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lucky) · [Rangefinder](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) |
-| 06–10 | [Tabletop drum](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-drum) · [Planetary gears](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-gears) · [Toy rocket launcher](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-rocket) · [Panda tumbler](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-roly) · [Arcade stick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-joystick) |
-| 11–15 | [Arcade button](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-smash) · [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle) · [Key switch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switch) · [Hourglass](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-hourglass) · [Click pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pen) |
-| 16–20 | [Pop-up bear](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-jack) · [Self-inking stamp](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-stamp) · [Orrery](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-planet) · [Lens iris](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-iris) · [Ballerina music box](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dancer) |
-| 21–25 | [Padlock](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lock) · [Rocker switch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-rocker) · [Pop-up toaster](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-toaster) · [Lipstick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lipstick) · [Scissors](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-scissors) |
-| 26–30 | [Tape measure](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-tape) · [Hole punch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-punch) · [Pony seesaw](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-seesaw) · [Rotary dial](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dial) · [Paper pinwheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pinwheel) |
-| 31–35 | [Toggle bank](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switches) · [Bubble board](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pop) · [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Tally counter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-counter) · [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) |
-| 36–40 | [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin) |
+| 01–05 | [Wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo) · [Metal zip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-zipper) · [Spring duck](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-duck) · [Capsule machine](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-capsule) · [Popcorn cart](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-popcorn) |
+| 06–10 | [Lucky cat](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lucky) · [Rangefinder](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) · [Typewriter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-typewriter) · [Tabletop drum](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-drum) · [Planetary gears](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-gears) |
+| 11–15 | [Spring doorstop](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-doorstop) · [Toy rocket launcher](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-rocket) · [Panda tumbler](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-roly) · [Whack-a-mole](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-whack) · [Arcade stick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-joystick) |
+| 16–20 | [Arcade button](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-smash) · [Flip clock](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-flipclock) · [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle) · [Key switch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switch) · [Wing corkscrew](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cork) |
+| 21–25 | [Brass hourglass](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-hourglass) · [Click pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pen) · [UFO cow lift](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-ufo) · [Pop-up bear](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-jack) · [Self-inking stamp](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-stamp) |
+| 26–30 | [Chattering teeth](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-chatter) · [Orrery](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-planet) · [Lens iris](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-iris) · [Balloon pump](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pump) · [Ballerina music box](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dancer) |
+| 31–35 | [Spring padlock](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lock) · [Twin wipers](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-windshield) · [Rocker switch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-rocker) · [Pop-up toaster](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-toaster) · [Folding umbrella](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-umbrella) |
+| 36–40 | [Twist lipstick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lipstick) · [Blunt scissors](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-scissors) · [Rabbit trick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bunny) · [Tape measure](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-tape) · [Hole punch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-punch) |
+| 41–45 | [Yo-yo](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-yoyo) · [Pony seesaw](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-seesaw) · [Rotary dial](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dial) · [Stapler](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-stapler) · [Pinwheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pinwheel) |
+| 46–50 | [Toggle bank](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switches) · [Hand winch crane](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-crane) · [Bubble board](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pop) · [Pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Penguin slide](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-penguin) |
+| 51–55 | [Tally counter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-counter) · [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) · [Railway semaphore](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-semaphore) · [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) |
+| 56–60 | [Hand coffee mill](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-coffeemill) · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder) · [Pencil sharpener](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pencilsharpener) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin) |
 
 Tap **All** beside the tray to clear filters and jump straight to any toy. On the wooden fish, red button or drum, **Play a round** offers a reaction test, a three-second timing game and a five-second tapping sprint. Only your own taps count.
 
@@ -29,7 +33,7 @@ Tap **All** beside the tray to clear filters and jump straight to any toy. On th
 
 Open the [desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#inspect-bell) in **Cutaway**. Press the orange button down. Why does the hammer on the right swing up? Watch the pin on its short arm.
 
-Choose **Assemble** and drag each group of parts into place, or use the button to fit one group at a time. Select **Try it** to ring the bell again. All 40 toys have their own steps. The parts are grouped to explain the mechanism. Real products may go together in a different order.
+Choose **Assemble** and drag each group of parts into place, or use the button to fit one group at a time. Select **Try it** to ring the bell again. All 60 toys have their own steps. The parts are grouped to explain the mechanism. Real products may go together in a different order.
 
 | Inspect | What to look for |
 | --- | --- |
@@ -47,7 +51,7 @@ Select **Explode** to pull a single part out of the assembly. Let go to return i
 
 ## Run locally
 
-Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All 40 models work offline.
+Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. Every model works offline.
 
 To work from source, open `index.html` in the extracted repository or clone it first.
 
@@ -115,7 +119,7 @@ Pick a new output filename. A standalone model also offers its JSON file under S
 
 - Focus the canvas with Tab. Use arrow keys to orbit, Shift + arrows to pull the selected part in Explode, and Space to operate.
 - Use + and − to zoom. R resets the view. F toggles Focus. Esc leaves Focus or closes a dialog.
-- 3D inspection and assembly need WebGL. Without WebGL, all 40 exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
+- 3D inspection and assembly need WebGL. Without WebGL, all 60 exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
 
 ## Fold a paper copy
 

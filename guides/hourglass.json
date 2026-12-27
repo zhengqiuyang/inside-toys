@@ -1,0 +1,89 @@
+{
+  "keywords": "时间 计时器 沙子 sand timer",
+  "notes": {
+    "why": [
+      "玻璃腰间收得很窄，沙子只能排成一股往下漏。下方沙堆越高，空中那截沙线就越短。图里用两个锥形沙堆的大小表示沙量。",
+      "The narrow neck funnels the sand into a thin stream. Watch the falling stream shorten as the pile rises. The model changes the size of two cones to show how much sand has moved."
+    ],
+    "steps": [
+      [
+        "foot",
+        "放好下方的木盘，圆心对准细颈。",
+        "Centre the lower wooden disc beneath the neck."
+      ],
+      [
+        "glass",
+        "把玻璃瓶立在盘心，上下两端对齐。",
+        "Stand the glass upright at the centre of the disc."
+      ],
+      [
+        "sand-a sand-b stream",
+        "把沙堆放回瓶内，沙线对准细颈。",
+        "Return the sand to the glass and align the stream with the neck."
+      ],
+      [
+        "columns",
+        "立起三根铜柱，和玻璃之间留点空隙。",
+        "Stand the three brass posts clear of the glass."
+      ],
+      [
+        "lid",
+        "合上木盖，让三根铜柱顶住上盘。",
+        "Seat the top disc on the three posts."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "沙漏",
+      "Hourglass"
+    ],
+    "hint": [
+      "翻转沙漏，等最后一缕沙落下。点循环，看它来回翻。",
+      "Turn the glass over. Follow the last trickle of sand, or loop it to keep it flowing."
+    ],
+    "paper": "#e8e7de"
+  },
+  "english": {
+    "name": "Brass hourglass",
+    "intro": "Turn the glass over. Follow the last trickle of sand, or loop it to keep it flowing.",
+    "action": "Flip",
+    "stages": [
+      "Ready",
+      "Flow",
+      "Turn",
+      "Flow",
+      "Return"
+    ],
+    "parts": {
+      "lid": [
+        "Upper plate",
+        "Three columns fasten to the plate. Turn the glass over and it becomes the base."
+      ],
+      "foot": [
+        "Lower plate",
+        "The two wooden plates are the same size so the glass stands on either end."
+      ],
+      "columns": [
+        "Columns",
+        "The three brass columns stand clear of the round bulbs. Look from the side to see the gap."
+      ],
+      "glass": [
+        "Glass neck",
+        "Both bulbs narrow to one opening. The sand has to pass through the neck."
+      ],
+      "sand-a": [
+        "First pile",
+        "The rising pile is drawn as a cone. Its changing volume approximates the transfer of sand."
+      ],
+      "sand-b": [
+        "Second pile",
+        "Turn the glass over and the piles swap roles. Individual grains are omitted."
+      ],
+      "stream": [
+        "Sand stream",
+        "The stream gets shorter as the lower pile builds up."
+      ]
+    }
+  }
+}

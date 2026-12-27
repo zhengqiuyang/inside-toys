@@ -1,0 +1,103 @@
+{
+  "english": {
+    "name": "Wing corkscrew",
+    "action": "Uncork",
+    "stages": [
+      "Line up",
+      "Twist",
+      "Wings up",
+      "Press",
+      "Lift"
+    ],
+    "intro": "Slide halfway to raise both wings. Keep going to lower the handles and lift the cork.",
+    "parts": {
+      "worm": [
+        "Worm and ring",
+        "The ring turns the helix. Each full turn moves it forward by one pitch. As the wings come down, the worm rises with the cork."
+      ],
+      "rack": [
+        "Double rack",
+        "The shaft turns inside this sleeve. The teeth on each side move straight up or down to turn the gears."
+      ],
+      "left": [
+        "Left wing",
+        "The rack touches the right edge of this gear. As the rack descends, the gears turn in opposite directions and both handles rise."
+      ],
+      "right": [
+        "Right wing",
+        "The hand is farther from the pivot than the teeth are. For the same angle, the grip travels farther than the rack."
+      ],
+      "pivot": [
+        "Bridge and pins",
+        "The two fixed pins let each wing pivot. The bridge transfers the load to the rim of the bottle."
+      ],
+      "cup": [
+        "Locating collar",
+        "The lower lip sits on the rim, centring the worm over the cork. In Cutaway, follow the cork through the gap above."
+      ],
+      "stopper": [
+        "Cork",
+        "After the worm enters the stopper, lifting the shaft pulls up the cork around the coils."
+      ],
+      "neck": [
+        "Bottle neck",
+        "The lip supports the collar. The inside of the neck holds the cork snugly. Only the upper part of the bottle is shown."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "开瓶器",
+      "Corkscrew"
+    ],
+    "hint": [
+      "慢慢往右拖。双翼抬到最高，再落下，瓶塞就出来了。",
+      "Drag slowly to the right. The wings rise, then drop to lift the cork."
+    ],
+    "paper": "#efe5dd"
+  },
+  "notes": {
+    "why": [
+      "两只齿轮夹住一根齿条。旋入螺旋锥，齿条下降，两翼升起。再按下长柄，齿轮推着齿条往上走，塞子也跟着出来。",
+      "Two gears sit on either side of a rack. Turning the worm lowers the rack and raises the wings. Push down on the long handles and the gears lift the rack, bringing the cork with it."
+    ],
+    "steps": [
+      [
+        "neck stopper",
+        "让软木塞上沿与瓶口齐平。",
+        "Set the cork flush with the lip."
+      ],
+      [
+        "cup",
+        "把定位套扣在瓶唇上，开窗朝前。",
+        "Seat the collar on the lip with the opening facing you."
+      ],
+      [
+        "pivot",
+        "支架放在套筒上端，两个销轴等高。",
+        "Stand the bridge on the collar with both pins level."
+      ],
+      [
+        "rack",
+        "将齿条放在支架中间，齿面朝左右。",
+        "Centre the rack with teeth facing left and right."
+      ],
+      [
+        "left right",
+        "两只压臂套上销轴，齿轮对着齿条。",
+        "Fit both wings on the pins so the gears mesh with the rack."
+      ],
+      [
+        "worm",
+        "对齐中心的转轴，锥尖落在瓶塞上方。",
+        "Line up the shaft with the tip above the cork."
+      ]
+    ]
+  },
+  "keywords": "双翼 软木塞 红酒 葡萄酒 瓶盖 开瓶器 起子 螺旋 齿条 翅膀 corkscrew wine cork opener wings rack",
+  "scope": [
+    "只画瓶颈和双翼机构，放大了齿形，省略软木压缩与齿隙。",
+    "Only the neck and wing mechanism are shown. The teeth are enlarged and cork compression and backlash are omitted."
+  ],
+  "poster": 0.48
+}

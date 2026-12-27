@@ -1,0 +1,37 @@
+{
+  "keywords": "红轴 机械轴 keyboard switch",
+  "notes": {
+    "why": [
+      "红色轴心还没到底，两枚金色触点已经碰上了。松手时，弹簧托起轴心，侧面的斜坡再把簧片推开。图里放大了斜坡，方便看清接触的瞬间。",
+      "The gold contacts meet before the stem bottoms out. As the spring lifts the stem, a ramp pushes the leaf away again. The model enlarges that ramp to show when contact breaks."
+    ],
+    "steps": [
+      [
+        "base",
+        "放好底座，让中间的导向筒朝上。",
+        "Set the base down with its guide tube facing up."
+      ],
+      [
+        "contact leaf",
+        "让动簧片上的圆点正对静触点。",
+        "Line up the dot on the moving leaf with the fixed contact."
+      ],
+      [
+        "spring",
+        "把回位弹簧套在导向筒外面。",
+        "Slip the return spring around the guide tube."
+      ],
+      [
+        "stem",
+        "放入红色轴心，斜坡贴着动簧片。",
+        "Lower the red stem with its ramp against the moving leaf."
+      ],
+      [
+        "cover",
+        "从方孔露出十字柱，扣住上盖两边。",
+        "Pass the cross through the square opening and seat the cover."
+      ]
+    ]
+  },
+  "paper": "#f3e5de"
+}

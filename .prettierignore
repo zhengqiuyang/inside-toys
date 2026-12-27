@@ -6,3 +6,6 @@ play/models.js
 type.css
 index.html
 print/
+play/tray.js
+play/manifest.js
+guides/

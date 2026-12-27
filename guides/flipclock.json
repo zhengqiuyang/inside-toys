@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Flip clock",
+    "action": "Flip",
+    "stages": [
+      "12:00",
+      "12:01",
+      "12:02",
+      "12:03",
+      "12:00"
+    ],
+    "intro": "Turn the side knob and watch the last digit. Half the next number is on the back of the old card.",
+    "parts": {
+      "flap-0": [
+        "Flap 0",
+        "Half a zero faces you. As it falls the bar on the back completes the one above."
+      ],
+      "flap-1": [
+        "Flap 1",
+        "This card starts behind the zero. Its single stroke appears as the first card falls."
+      ],
+      "flap-2": [
+        "Flap 2",
+        "Look at the middle bar of the two. Its two halves meet across a fine seam."
+      ],
+      "flap-3": [
+        "Flap 3",
+        "The back carries the lower half of zero. Four cards make one demonstration cycle."
+      ],
+      "roller": [
+        "Flap spindle",
+        "The knob turns this spindle. Real flaps slip past a stop. The model uses timed rotation to show the drop."
+      ],
+      "knob": [
+        "Setting knob",
+        "Follow the pale index line. Each quarter turn drops one card at the far right."
+      ],
+      "fixed": [
+        "Fixed digits",
+        "The first three places stay at 12 and 0. Only the final minute digit flips."
+      ],
+      "rail": [
+        "Display frame",
+        "Small bushings carry the axle ends. Upright bars separate the digits."
+      ],
+      "case": [
+        "Orange bezel",
+        "The top and bottom lips hide the edges of the flap stack, leaving four digits in view."
+      ],
+      "feet": [
+        "Rubber feet",
+        "Four feet lift the bottom edge off the table. Look behind to see the gap between the two pairs."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "翻页钟",
+      "Flip clock"
+    ],
+    "hint": [
+      "拖慢一点，看两张翻牌怎样拼成一个数字。",
+      "Go slowly and see how two cards make one digit."
+    ],
+    "paper": "#f4e5cf"
+  },
+  "keywords": "时间 时钟 翻页 机械钟 闹钟 数字 翻牌 clock flap flip cards counter split flap",
+  "scope": [
+    "演示只翻动分钟个位，四张牌循环，省略计时和脱扣机构。",
+    "Four cards cycle in the last minute position. Timing and release hardware are omitted."
+  ],
+  "notes": {
+    "why": [
+      "上下两半数字印在相邻的两张牌上。前一张牌翻落，背面露出新数字的下半截，后面那张牌补上上半截。这里只有分钟个位在翻动。",
+      "Two neighbouring cards share each digit. As the front card drops, its back supplies the new lower half. The card behind it reveals the upper half. Only the last digit moves here."
+    ],
+    "steps": [
+      [
+        "feet",
+        "摆好两对脚垫，给钟身留出宽度。",
+        "Set the two pairs of feet apart."
+      ],
+      [
+        "rail fixed",
+        "让固定数字落在框架左边三格。",
+        "Seat the fixed digits in the first three openings."
+      ],
+      [
+        "roller",
+        "把横轴安在最右边的两只轴套之间。",
+        "Fit the spindle between the rightmost supports."
+      ],
+      [
+        "flap-0 flap-1",
+        "把零和一的翻牌装在横轴上。",
+        "Fit the zero and one cards on the spindle."
+      ],
+      [
+        "flap-2 flap-3",
+        "补上二和三，留出翻落的空间。",
+        "Add the two and three cards with room to fall."
+      ],
+      [
+        "case knob",
+        "合拢外框，把旋钮接到轴的右端。",
+        "Fit the case and join the knob to the right end."
+      ]
+    ]
+  }
+}

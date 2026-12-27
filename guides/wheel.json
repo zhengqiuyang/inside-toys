@@ -1,0 +1,126 @@
+{
+  "keywords": "ferris",
+  "notes": {
+    "why": [
+      "慢慢摇半圈，一号舱从顶上走到底下，座椅一直朝上。吊舱能绕挂销转，重心在挂销下面，重力会把它摆正。图里省去了起停时的晃动。",
+      "Turn the wheel halfway. Cabin 1 travels from top to bottom with its seat upright. Each cabin pivots above its centre of mass, so gravity rights it. The model leaves out the sway at starts and stops."
+    ],
+    "steps": [
+      [
+        "base rear",
+        "后支架立在底座上，蓝色双腿向两侧分开。",
+        "Fit the rear stand to the base with the blue legs spread apart."
+      ],
+      [
+        "axle rim",
+        "穿好主轴，后轮架的八根挂销朝前。",
+        "Fit the main shaft and rear wheel with all eight pins facing forward."
+      ],
+      [
+        "cabin-1 cabin-2 cabin-3 cabin-4",
+        "从顶上开始，沿右边依次挂好前四舱。",
+        "Hang cabins 1 to 4 from the top down the right side."
+      ],
+      [
+        "cabin-5 cabin-6 cabin-7 cabin-8",
+        "从底下接着挂，五号舱正对一号舱。",
+        "Continue from the bottom with cabin 5 opposite cabin 1."
+      ],
+      [
+        "front-rim stand",
+        "让挂销插进前轮圈，前支架托住主轴。",
+        "Fit the front rim over the pins and seat the shaft in the front stand."
+      ],
+      [
+        "crank",
+        "接上摇柄，把红把手留在支架外侧。",
+        "Attach the crank with its red grip outside the stand."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "摩天轮",
+      "Wheel"
+    ],
+    "hint": [
+      "摇慢一点，看看红色吊舱的椅背。",
+      "Crank slowly. Watch the seat in the red cabin."
+    ],
+    "paper": "#e3ecec"
+  },
+  "english": {
+    "name": "Ferris wheel",
+    "action": "Turn",
+    "stages": [
+      "Top",
+      "Left",
+      "Bottom",
+      "Right",
+      "Top"
+    ],
+    "intro": "Follow the red cabin from the top to the bottom. Watch the seat inside as the wheel turns.",
+    "parts": {
+      "crank": [
+        "Crank",
+        "One turn of the handle turns the axle once. The cabins travel in a wider circle."
+      ],
+      "cabin-1": [
+        "Cabin 1",
+        "Compare the floor of the cabin with the base. The weight hangs below the pin. We leave out any swinging here."
+      ],
+      "rim": [
+        "Spokes",
+        "The spokes divide the wheel into eight equal segments. Turn it an eighth of a turn to bring up the next cabin."
+      ],
+      "stand": [
+        "Front frame",
+        "The two legs spread out below the axle. Watch the rivets at their feet as the wheel turns."
+      ],
+      "front-rim": [
+        "Front rim",
+        "A pin connects the two rims above each cabin. The pin is supported at both ends."
+      ],
+      "axle": [
+        "Axle",
+        "The handle and wheel share an axle. It turns inside two fixed brass sleeves."
+      ],
+      "rear": [
+        "Rear frame",
+        "Look from the side. There is room between the frames for a cabin and its pin to pass."
+      ],
+      "base": [
+        "Base",
+        "The crank sticks out past the base. Two rows of feet keep the frame steady as you turn it."
+      ],
+      "cabin-2": [
+        "Cabin 2",
+        "Compare the two pins above cabins 1 and 2. The gap between them holds steady."
+      ],
+      "cabin-3": [
+        "Cabin 3",
+        "On the right, cabin 3 is about to rise. Half a turn later it will be on the left, moving down."
+      ],
+      "cabin-4": [
+        "Cabin 4",
+        "Watch the narrow gaps on either side as the cabin passes between the frames."
+      ],
+      "cabin-5": [
+        "Cabin 5",
+        "Draw a line between this pin and the pin on cabin 1. It runs through the axle."
+      ],
+      "cabin-6": [
+        "Cabin 6",
+        "Reverse the crank a little. The sleeve on the roof can turn in either direction."
+      ],
+      "cabin-7": [
+        "Cabin 7",
+        "Cabins 3 and 7 sit on opposite sides. If they weigh the same they balance each other."
+      ],
+      "cabin-8": [
+        "Cabin 8",
+        "When cabin 8 reaches the top, cabin 1 is only an eighth of a turn away."
+      ]
+    }
+  }
+}

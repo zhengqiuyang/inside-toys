@@ -1,0 +1,90 @@
+{
+  "keywords": "吐司 面包机 烤面包 早饭 早餐 弹簧 跳起 厨房 烤箱 多士炉 toast toaster bread breakfast pop-up lever",
+  "notes": {
+    "why": [
+      "托架升到顶就停了，吐司靠惯性还能往上跳一小段。实物用锁扣把托架暂时留在下方。这里省去加热等待和锁扣，松手就弹。",
+      "The carriage stops at the top, but inertia carries the slice a little higher. A real toaster holds the carriage down with a latch. This model skips the latch and the wait for heat."
+    ],
+    "steps": [
+      [
+        "frame",
+        "放好底盘，右侧导柱朝上。",
+        "Set the base down with the post upright on the right."
+      ],
+      [
+        "heater",
+        "立起背板，让发热丝朝向面包槽。",
+        "Stand the back panel with the wire facing the slot."
+      ],
+      [
+        "spring",
+        "将弹簧套在右侧导柱外。",
+        "Slip the spring over the right post."
+      ],
+      [
+        "lift",
+        "滑套对准导柱，托盘压在弹簧上。",
+        "Align the sleeve with the post and rest the tray on the spring."
+      ],
+      [
+        "case",
+        "合上前壳，把红把手留在竖槽外。",
+        "Fit the cover with the red handle outside the slot."
+      ],
+      [
+        "bread",
+        "吐司插进长槽，底边落在托盘上。",
+        "Lower the slice through the slot onto the tray."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "吐司机",
+      "Toaster"
+    ],
+    "hint": [
+      "按住滑杆，松手让吐司跳出来。",
+      "Hold the lever down. Release to pop the toast up."
+    ],
+    "paper": "#f2e6d9"
+  },
+  "english": {
+    "name": "Pop-up toaster",
+    "action": "Press lever",
+    "stages": [
+      "Up",
+      "Lower",
+      "Hold",
+      "Pop",
+      "Land"
+    ],
+    "intro": "Let go of the lever on the right. The carriage stops first. The toast keeps going up.",
+    "parts": {
+      "bread": [
+        "Thick slice",
+        "Slow down the action. Watch the gap open between the toast and the tray as the carriage stops at the top."
+      ],
+      "lift": [
+        "Lever and carriage",
+        "The right handle is attached to the metal tray. Slide it down the post to lower the bread."
+      ],
+      "spring": [
+        "Lift spring",
+        "The spring surrounds the post on the right. Press to compress it. Let go and it pushes the carriage back up."
+      ],
+      "heater": [
+        "Back and heater",
+        "The heating wire runs back and forth on an insulating panel. Only the rear heater is shown so you can see the carriage."
+      ],
+      "case": [
+        "Enamel cover",
+        "A gap separates the case from the heater. Follow the lever arm down the vertical slot at the right end."
+      ],
+      "frame": [
+        "Base and post",
+        "The sleeve runs along the upright post on the right, helping to keep the tray level."
+      ]
+    }
+  }
+}

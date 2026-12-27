@@ -1,0 +1,90 @@
+{
+  "keywords": "鼓 小鼓 鼓槌 毛毡 鼓皮 敲击 打击乐 震动 反弹 drum percussion mallet drumhead beat tap",
+  "notes": {
+    "why": [
+      "槌头一离开，绷紧的鼓皮还会来回振动，带着周围的空气一起动。鼓皮绷得越紧，音调通常越高。图里只演示了鼓心的起伏。",
+      "After the mallet lifts off, the stretched skin keeps vibrating and moves the air around it. A tighter head usually gives a higher pitch. The model shows only the rise and fall of the centre."
+    ],
+    "steps": [
+      [
+        "base",
+        "让底圈稳稳落在三只鼓脚上。",
+        "Stand the lower hoop on its three feet."
+      ],
+      [
+        "shell",
+        "把红色筒身放进底圈，空腔朝上。",
+        "Seat the red shell in the bottom hoop, open side up."
+      ],
+      [
+        "skin",
+        "将鼓皮铺在筒口，四周留边一样宽。",
+        "Centre the skin across the opening."
+      ],
+      [
+        "rim",
+        "用蓝色鼓圈压住鼓皮边缘。",
+        "Clamp the edge of the skin with the blue hoop."
+      ],
+      [
+        "rods",
+        "对齐上下两圈的小耳，穿上八根拉杆。",
+        "Align the lugs on both hoops and fit the eight rods."
+      ],
+      [
+        "beater",
+        "把毛毡槌悬在鼓心正上方。",
+        "Hold the felt tip above the centre."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "小鼓",
+      "Drum"
+    ],
+    "hint": [
+      "敲一下，看看槌头弹开后鼓皮怎么动。",
+      "Strike the drum. Watch the skin after the mallet bounces clear."
+    ],
+    "paper": "#e5e9e3"
+  },
+  "english": {
+    "name": "Tabletop drum",
+    "action": "Strike",
+    "stages": [
+      "Up",
+      "Down",
+      "Strike",
+      "Vibration",
+      "Up"
+    ],
+    "intro": "Lower the view to the edge of the drum. After the mallet lifts off, the skin keeps moving.",
+    "parts": {
+      "beater": [
+        "Felt mallet",
+        "The ball touches the head, then pushes the skin down a little. It bounces clear while the skin is still moving."
+      ],
+      "skin": [
+        "Drumhead",
+        "The edge stays fixed under the hoop. The centre moves up and down. The dip is enlarged so you can see it from the side."
+      ],
+      "rim": [
+        "Top hoop",
+        "The hoop holds the edge of the skin. Count the eight lugs around its blue rim, one for each rod."
+      ],
+      "shell": [
+        "Red shell",
+        "The head sets the air inside the drum in motion. Choose Cutaway to look into the hollow shell."
+      ],
+      "rods": [
+        "Tension rods",
+        "Eight rods pull the hoops together. On a real drum the top nuts let you adjust the tension of the head."
+      ],
+      "base": [
+        "Bottom hoop and feet",
+        "The bottom hoop supports the open shell. Three small feet leave a gap between the drum and the table."
+      ]
+    }
+  }
+}

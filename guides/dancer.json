@@ -1,0 +1,98 @@
+{
+  "keywords": "八音盒 舞者 音乐盒 舞偶 芭蕾 钥匙 旋转 clockwork ballet dancer music box gear",
+  "notes": {
+    "why": [
+      "拧动金钥匙，绿色齿轮推着旁边的铜轮倒着转。两边齿数一样，钥匙转一圈，舞偶也转一圈。模型只展示转台，省去了发条和发声部分。",
+      "The key turns the green wheel, which pushes the brass one the other way. Equal tooth counts give one turn each. Only the turntable is shown here, without a spring or sound mechanism."
+    ],
+    "steps": [
+      [
+        "base",
+        "放稳底盘，让两只轴座朝上。",
+        "Set the base down with both sockets facing up."
+      ],
+      [
+        "driven driver",
+        "对齐两只轴座，轮齿交错咬合。",
+        "Line up the gears over the sockets and mesh the teeth."
+      ],
+      [
+        "case",
+        "合上绿盒，金星围在齿轮外面。",
+        "Fit the green drum around the gears."
+      ],
+      [
+        "key",
+        "把双环钥匙接到绿色齿轮上。",
+        "Connect the twin-loop key to the green gear."
+      ],
+      [
+        "stage",
+        "把转台的铜轴穿进左边的齿轮。",
+        "Slide the turntable shaft through the left gear."
+      ],
+      [
+        "figure tutu",
+        "把舞裙套到腰间，让鞋尖站在盘心。",
+        "Set the skirt at the waist and the toe on the centre of the disc."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "舞偶八音盒",
+      "Ballerina"
+    ],
+    "hint": [
+      "拧一圈金钥匙，舞偶跟着反转一圈。",
+      "Turn the key once. The dancer spins once the other way."
+    ],
+    "paper": "#f3e7e1"
+  },
+  "english": {
+    "name": "Ballerina music box",
+    "action": "Turn",
+    "stages": [
+      "Start",
+      "Profile",
+      "Back",
+      "Profile",
+      "Start"
+    ],
+    "intro": "Turn the gold key. Which way does the little disc under the toe spin? This model shows the movement only.",
+    "parts": {
+      "figure": [
+        "Porcelain dancer",
+        "One toe stays on the disc. The skirt and free foot sweep around it."
+      ],
+      "tutu": [
+        "Petal skirt",
+        "Twelve petals flare out from the waist, alternating two shades of pink."
+      ],
+      "stage": [
+        "Turntable",
+        "The platform shares its axle with the gear below. Follow the red dot to count turns."
+      ],
+      "driven": [
+        "Dancer gear",
+        "Six dots mark the rotation. Each wheel has twelve teeth."
+      ],
+      "driver": [
+        "Key gear",
+        "Each tooth nudges the next wheel along. The teeth have straight sides in this illustration."
+      ],
+      "key": [
+        "Twin-loop key",
+        "The key shares its shaft with the green gear. The wind-up spring and sound mechanism are omitted."
+      ],
+      "case": [
+        "Teal drum",
+        "The gilt stars stay in place as the dancer turns. Cut away the drum to see the gears."
+      ],
+      "base": [
+        "Gilt base",
+        "The distance between the two sockets sets the spacing of the gears."
+      ]
+    }
+  }
+}

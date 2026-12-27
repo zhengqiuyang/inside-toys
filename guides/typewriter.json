@@ -1,0 +1,106 @@
+{
+  "english": {
+    "name": "Typewriter",
+    "action": "Type a star",
+    "stages": [
+      "Ready",
+      "Lift",
+      "Print",
+      "Advance",
+      "Reset"
+    ],
+    "intro": "Press the red key. The ribbon drops away first, then the carriage moves one space to the left.",
+    "parts": {
+      "key": [
+        "Star key",
+        "The red key pivots on a cross shaft. Its front goes down, turning the small gear at the back."
+      ],
+      "hammer": [
+        "Typebar",
+        "The typebar swings about a fixed shaft. At the top of its arc the raised star presses the ribbon against the paper."
+      ],
+      "ribbon": [
+        "Two-colour ribbon",
+        "The guide lifts the black edge of the ribbon into the path of the type just before impact. It drops to reveal the impression."
+      ],
+      "mark": [
+        "Fresh impression",
+        "The star appears when the type strikes the ribbon. The new mark clears before the next cycle so you can type again."
+      ],
+      "page": [
+        "Paper",
+        "The paper curves over the platen. Watch the printed lines and stars travel left by one space with the carriage."
+      ],
+      "roller": [
+        "Platen",
+        "A rubber roller supports the paper behind the type. Watch the knob on the right move sideways with the carriage to make room for the next character."
+      ],
+      "reels": [
+        "Ribbon reels",
+        "The ribbon runs between two reels. A real typewriter also feeds fresh ribbon after each stroke. This one only raises and lowers it."
+      ],
+      "keyboard": [
+        "Keyboard",
+        "A lever sits under each round key. Only the central red key moves here. The remaining keys and the space bar stay put."
+      ],
+      "body": [
+        "Enamel body",
+        "The side panels support the carriage. The front lip holds the space bar. Use Cutaway to see the two cross shafts."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "打字机",
+      "Typewriter"
+    ],
+    "hint": [
+      "按红键打一颗星，看看纸往哪边走。",
+      "Press the red key to print a star. Which way does the paper go?"
+    ],
+    "paper": "#f2e9da"
+  },
+  "notes": {
+    "why": [
+      "字键往下，字锤为什么往上？模型里，键杆末端的扇齿带动小齿轮反向转动。字锤隔着色带在纸上压出一颗星，字车随后左移一格。",
+      "Why does the typebar rise when the key goes down? In this model a toothed sector turns the little gear the other way. The typebar presses a star through the ribbon and the carriage steps left."
+    ],
+    "steps": [
+      [
+        "body",
+        "摆正机壳，给键盘留出前面的空位。",
+        "Set the frame down with its keyboard opening at the front."
+      ],
+      [
+        "reels",
+        "将两根横轴和左右带盘安到机壳上。",
+        "Seat the two cross shafts and both ribbon reels."
+      ],
+      [
+        "key hammer",
+        "装上红键和字锤，让两组齿咬合。",
+        "Fit the key and typebar with their teeth in mesh."
+      ],
+      [
+        "keyboard ribbon",
+        "放好键盘，色带从两只带盘之间穿过。",
+        "Fit the other keys and guide the ribbon between its reels."
+      ],
+      [
+        "roller",
+        "把滚筒两端落在后面的字车上。",
+        "Rest both ends of the platen in the carriage."
+      ],
+      [
+        "page mark",
+        "把纸贴着胶辊弯好，星号朝前。",
+        "Wrap the sheet over the platen with the stars facing you."
+      ]
+    ]
+  },
+  "keywords": "打字机 复古 机械键盘 字锤 墨带 色带 打印 星星 typewriter keys letter ribbon carriage print",
+  "scope": [
+    "用扇齿和小齿轮演示一个字键，省略送带和字车步进机构，演示结束时信纸和新印迹复位。",
+    "A toothed sector drives one key in this illustration. Ribbon feed and carriage escapement are omitted. The page and new impression reset at the end."
+  ]
+}

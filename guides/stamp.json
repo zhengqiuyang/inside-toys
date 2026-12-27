@@ -1,0 +1,94 @@
+{
+  "keywords": "盖章 星星 印章 stamp",
+  "notes": {
+    "why": [
+      "星星平时朝上，贴着墨垫。压柄下移时，印板一边下降一边翻半圈，正好把墨印到纸上。松开后弹簧把它送回去，再蘸一次墨。",
+      "The star rests face up against the ink pad. Pressing the handle turns the die through half a turn on its way down to the paper. The springs lift it back up for fresh ink."
+    ],
+    "steps": [
+      [
+        "paper mark",
+        "铺好便笺，让纸面正对印板。",
+        "Lay the paper flat under the die."
+      ],
+      [
+        "frame",
+        "立好白色导架，给印板留出翻面的宽度。",
+        "Stand the frame over the paper with room for the die to flip."
+      ],
+      [
+        "pad",
+        "把墨垫贴在横梁下，墨面朝下。",
+        "Fit the pad under the crossbar, ink side down."
+      ],
+      [
+        "die",
+        "放入印板，星星朝上贴住墨垫。",
+        "Set the die against the pad with the star facing up."
+      ],
+      [
+        "springs",
+        "把两根回位弹簧分放在导架两侧。",
+        "Set one return spring on each side of the frame."
+      ],
+      [
+        "handle",
+        "装上压柄，两臂的圆销对准印板转轴。",
+        "Align the pins on the handle arms with the pivot of the die."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "印章",
+      "Stamp"
+    ],
+    "hint": [
+      "按住红顶，看星星翻面。松手，看看纸上。",
+      "Hold down the red top. Let go to see the star on the paper."
+    ],
+    "paper": "#e5ebe6"
+  },
+  "english": {
+    "name": "Self-inking stamp",
+    "intro": "Hold down the red top. Let go to see the star on the paper.",
+    "action": "Stamp",
+    "stages": [
+      "Ink",
+      "Flip",
+      "Print",
+      "Lift",
+      "Ink"
+    ],
+    "parts": {
+      "handle": [
+        "Handle",
+        "The red handle pulls both side arms down. The pins at their ends carry the die."
+      ],
+      "die": [
+        "Turning die",
+        "At rest the die faces the ink pad. The pins carry it through half a turn. The curved guide slots are omitted."
+      ],
+      "pad": [
+        "Ink pad",
+        "The raised star touches the ink pad every time the die returns."
+      ],
+      "frame": [
+        "Guide frame",
+        "The bridge holds the ink pad. Slots between the uprights leave room for the pins."
+      ],
+      "springs": [
+        "Return springs",
+        "Two springs compress under the handle. When released they lift the die back to the pad."
+      ],
+      "paper": [
+        "Paper",
+        "The star just meets the paper. The ink colour stays the same at every pressure."
+      ],
+      "mark": [
+        "Imprint",
+        "The rubber face leaves a star on the paper. The next cycle starts with a fresh sheet."
+      ]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "keywords": "猫咪 小猫 好运 招手 猫爪 福 lucky cat beckoning maneki neko",
+  "notes": {
+    "why": [
+      "按下猫爪，肩轴上的扭簧就会拧紧。松手后，扭簧把爪子拉回去。仔细看，爪尖会稍稍越过起点再停住。这里用手按，省去了电动玩具的驱动机构。",
+      "The paw pivots at the shoulder. Press to wind the spring. Release and the paw swings just past its starting point before settling. Your hand replaces a motor in this model."
+    ],
+    "steps": [
+      [
+        "cushion",
+        "先放坐垫，金边沿着长边铺开。",
+        "Lay down the cushion with the piping level."
+      ],
+      [
+        "body",
+        "把猫身放在坐垫正中，肩座朝外。",
+        "Centre the body on the cushion, shoulder boss facing out."
+      ],
+      [
+        "shaft coil",
+        "把扭簧套在金轴上，一头抵住肩座。",
+        "Slip the spring over the axle with one end against the shoulder."
+      ],
+      [
+        "paw",
+        "接上招手爪，粉色肉垫朝前。",
+        "Fit the waving paw with the pink pads facing forward."
+      ],
+      [
+        "coin bell",
+        "金币靠在肚子前面，铃铛挂在上方。",
+        "Rest the coin against the belly and hang the bell above it."
+      ],
+      [
+        "head",
+        "安好猫头，胡须刚好在铃铛上方。",
+        "Seat the head with the whiskers above the bell."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "招财猫",
+      "Lucky cat"
+    ],
+    "hint": [
+      "按住举起的爪子，松手看它招回来。",
+      "Hold the raised paw, then let go to wave."
+    ],
+    "paper": "#f4e8dc"
+  },
+  "english": {
+    "name": "Lucky cat",
+    "intro": "Hold the raised paw and follow the pink pads as they turn.",
+    "action": "Wave",
+    "stages": [
+      "Raised",
+      "Bending",
+      "Beckon",
+      "Return",
+      "Raised"
+    ],
+    "parts": {
+      "paw": [
+        "Waving paw",
+        "From the side, the pink pads trace an arc about the shoulder. The toe tips travel farthest from the axle."
+      ],
+      "shaft": [
+        "Shoulder axle",
+        "The short axle projects from the shoulder. Press the paw and watch the centre stay level."
+      ],
+      "coil": [
+        "Torsion spring",
+        "One end bears on the shoulder and the other on the paw. The slight twist of the coil is omitted."
+      ],
+      "head": [
+        "Cat head",
+        "Follow the whiskers up to the orange and charcoal ears. The head stays put when the paw moves."
+      ],
+      "bell": [
+        "Bell collar",
+        "The bell hangs at the centre of the collar. Look for the sound slit below its rim. The clapper is omitted."
+      ],
+      "body": [
+        "Seated body",
+        "A round boss on the side carries the axle. Cut away the body to see the spring behind the paw."
+      ],
+      "coin": [
+        "Square-hole coin",
+        "Four straight edges form the square hole inside the round rim. The coin rests against the belly, clear of the moving paw."
+      ],
+      "cushion": [
+        "Scarlet cushion",
+        "Turn the cushion over to follow the gold piping. Its oval footprint extends beyond both feet on the raised side."
+      ]
+    }
+  }
+}

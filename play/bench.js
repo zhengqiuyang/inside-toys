@@ -44,7 +44,7 @@
     }
     function show(o, play, flat) {
       item = o;
-      notes = play ? null : scope.InsideBenchNotes?.[o.id];
+      notes = play ? null : scope.InsideLoader.guide(o.id)?.notes;
       $('#assemble').hidden = flat || !notes;
       if (!notes) return;
       $('#intro').textContent = t(...notes.why);

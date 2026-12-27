@@ -37,9 +37,13 @@ Keep the model deterministic. Build once, then update the same meshes using abso
 
 投稿前先用 `node tools/review-model.cjs examples/dial.inside.json` 检查一件模型。自检可以发现超限和取景问题。还需要自己操作一遍，检查动作接触点、文字和说明来源。详见[模型自检](docs/review-model.md)。
 
-[图鉴](play/picker.js)从[目录](play/manifest.js)读取名字和动作。在线点开玩具后，[加载器](play/load.js)只向本站请求已登记的模型，直接打开本地文件则使用内置副本。
+一件新玩具需要三处源数据。以拉链为例。
 
-修改示例后，运行 `node tools/sync-model.cjs` 更新 [switch.js](switch.js)、[play/models.js](play/models.js) 和 [play/manifest.js](play/manifest.js)。这样双击打开页面也能读到所有数据。在 [tray.js](play/tray.js) 里登记新玩具的 ID、简称、提示和底色。保留原有顺序，前十二项对应固定快捷键。图鉴、试玩底栏和结构页的显示顺序在 [picker.js](play/picker.js) 的 `order` 中设置。把英文介绍和按零件 ID 对应的译文写在 [english.js](play/english.js)。编辑图注时要核对 [print-notes.js](print-notes.js) 和小刊生成效果。
+1. [examples/zipper.inside.json](examples/zipper.inside.json) 存放几何、关键帧和中文部件说明。
+2. [guides/zipper.json](guides/zipper.json) 存放中英简称、配色、关键词、译文、拆装步骤和模型省略了什么。可用 `poster` 选择 0 到 1 的展示姿态。
+3. 在 [guides/catalog.json](guides/catalog.json) 的 `order` 中插入 ID。最近一批加入 `fresh`。原有 12 个快捷键由 `shortcuts` 指定。
+
+运行 `node tools/sync-model.cjs` 生成图鉴、离线模型和两份 README 的直达链接。运行 `node tools/gallery.cjs --only=zipper` 生成这件的两张图和全书预览。多个 ID 用英文逗号连接。发布前核对中英标题、底栏、图鉴和折页，并更新 [SOURCES.md](SOURCES.md)。在线版按需读取每件的模型和说明。离线版自带所有内容。
 
 [色卡扇](examples/fan.inside.json)、[指尖陀螺](examples/spinner.inside.json)和[长尾夹](examples/binder.inside.json)均使用 v1 格式。铆杆、轴承、折角的采样检查分别见 [fan.cjs](tests/fan.cjs)、[spinner.cjs](tests/spinner.cjs) 和 [binder.cjs](tests/binder.cjs)。这些示例在播放器里按模型 ID 和动作类型匹配手感。新 ID 仍用标准的滑动、旋转或按压。
 
@@ -47,11 +51,11 @@ Keep the model deterministic. Build once, then update the same meshes using abso
 
 For each built-in toy, explain the mechanism and group the parts in assembly order. Include each part ID exactly once. Describe where each group fits in both languages. Try dragging the parts into place, repeat with the button, then select **Try it** to check the motion.
 
-新增玩具后，请在 [README.md](README.md) 和 [README.en.md](README.en.md) 各加一条试玩链接。中文用 `/#play-camera`，英文用 `/?lang=en#play-camera`，把 `camera` 换成你的模型 ID。分享结构页用 `#inspect-camera`。旧链接 `#pen`、`#gears`、`#iris`、`#switch` 和 `#rocker` 会直接打开试玩。运行 `node --test tests/desk.cjs` 检查链接、图片和双语词条。[相机、摇杆、剪刀和挂锁的测试](tests/arcade.cjs)分别演示了镜头遮挡、两处联动、共轴和动作时序的检查方法。
+Add a model in `examples/<id>.inside.json` and its bilingual guide in `guides/<id>.json`. See the [zipper guide](guides/zipper.json) for an example. Add the ID to [the shared catalogue](guides/catalog.json). Run `node tools/sync-model.cjs` and `node tools/gallery.cjs --only=zipper`, replacing `zipper` with the ID. Add a source and scope note to [SOURCES.md](SOURCES.md). Open `#play-zipper` and `#inspect-zipper` in both languages. The public shelf and offline copy use the same registry.
 
-Add a direct play link to both READMEs. Use `/#play-camera` for Chinese and `/?lang=en#play-camera` for English, replacing `camera` with your ID. Link to the inspection view with `#inspect-camera`. Older links such as `#gears` open in Play. Run `node --test tests/desk.cjs` to check links, artwork and translations. See [the camera and joystick tests](tests/arcade.cjs) for examples of optical and mechanical checks.
+每个物件都要有可以辨认的造型和动作。配色、材质、文字、尺寸或单独更换装饰件的版本放在同一件下面。构建会检查几何是否重复，人工复核还要比较操作方式、传动关系和实际用途。
 
-Add the model to `examples/`, register it in [tray.js](play/tray.js) and supply the translation in [english.js](play/english.js). The first twelve entries in `tray.js` keep their original shortcuts. Use `order` in [picker.js](play/picker.js) for the shelf, play tray and inspection view. Run `node tools/sync-model.cjs` and [review your model](docs/review-model.md). Regenerate the gallery with `node tools/gallery.cjs --play`.
+Recolors and cosmetic changes belong with the original. The build checks repeated geometry. During review, compare the silhouette, the action and what the mechanism does.
 
 修改技能播放器或样式后，用 `node tools/player.cjs` 更新 [play/player.js](play/player.js)，再试一次「配色 → 另存为 → 单件网页」。生成器把播放器压缩后内嵌，模型到导出时才填入。Chrome 需要支持 DecompressionStream 才能直接生成网页。若浏览器不支持，仍可保存 JSON 后用技能脚本打包。
 
@@ -85,8 +89,8 @@ node --test tests/browser.cjs
 
 ## 重建图片与视频 · Media
 
-- `node tools/standalone.cjs Inside.html` 把 40 件玩具、组装说明、字体和纸样放入一个离线页面，只需 Node.js。
-- `node tools/gallery.cjs` 更新说明页截图以及 40 件玩具的静态图和图鉴缩略图。需要 Playwright。
+- `node tools/standalone.cjs Inside.html` 把 60 件玩具、组装说明、字体和纸样放入一个离线页面，只需 Node.js。
+- `node tools/gallery.cjs` 更新说明页截图以及 60 件玩具的静态图和图鉴缩略图。需要 Playwright。
 - `node tools/film.cjs frames --proof` 预览关键帧。把 `frames` 换成空文件夹路径。
 - `node tools/film.cjs preview.mp4` 渲染 36 秒、1920 × 1080、每秒 30 帧的无声短片。需要 Playwright 和能编码 H.264 的 FFmpeg。请指定新文件。
 - 字体变动请查看[子集构建说明](fonts/README.md)。

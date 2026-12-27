@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Railway semaphore",
+    "action": "Lower",
+    "stages": [
+      "Level",
+      "Lowering",
+      "Down",
+      "Rising",
+      "Level"
+    ],
+    "intro": "Lower the yellow lever. Which coloured lens passes in front of the lamp to the left of the striped arm?",
+    "parts": {
+      "blade": [
+        "Striped arm",
+        "The white stripe stands upright at rest. Press the yellow ball and watch the tip travel farther than the stripe."
+      ],
+      "carrier": [
+        "Spectacle frame",
+        "Both rims ride on a sector plate. As the blade moves, each rim in turn reaches the same spot."
+      ],
+      "red": [
+        "Red lens",
+        "The red lens returns in front of the lamp on release. Look from the side to see the fixed housing."
+      ],
+      "green": [
+        "Green lens",
+        "At full stroke this lens takes the place of the red one. Colour suggests transmitted light."
+      ],
+      "lamp": [
+        "Fixed lamp",
+        "A short bracket holds the lamp next to the post. Neither turns as the lenses trade places."
+      ],
+      "rod": [
+        "Vertical link",
+        "Matching crank arms carry the two pins. The link moves between them without tilting."
+      ],
+      "arms": [
+        "Upper crank arm",
+        "Both arms point left. As the ball goes down, their left ends carry the link up."
+      ],
+      "lever": [
+        "Lever",
+        "The handle is longer than the arm behind the pivot, so it traces a longer arc. Its brass pin rises as the handle drops."
+      ],
+      "post": [
+        "Mast and ladder",
+        "The distance between the two shafts matches the hole spacing in the link. A ladder runs up the rear."
+      ],
+      "base": [
+        "Track base",
+        "Two rails rest on six sleepers. The mast and track share a dark green base."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "臂板信号机",
+      "Semaphore"
+    ],
+    "hint": [
+      "按住黄球，看红白臂板和滤色片一起换位。",
+      "Hold the yellow grip. Watch the striped arm shift the lenses."
+    ],
+    "paper": "#e8e7df"
+  },
+  "keywords": "铁路 信号灯 铁道 信号臂 扳手 车站 拉杆 train railway signal semaphore arm lever",
+  "scope": [
+    "演示臂板与滤片联动，以色块代替光路，不对应具体铁路信号规程。",
+    "The model shows the arm and lens linkage. Colours stand in for light and do not represent a specific signalling code."
+  ],
+  "notes": {
+    "why": [
+      "手柄右端压低，左端的销轴就抬起。竖杆把这个动作传到柱顶，臂板和圆框一起转。红、绿两片玻璃轮流经过同一盏灯，灯座始终没动。",
+      "Lower the right handle and the pin on the left rises. A link carries this motion up the mast. The arm and lens frame turn together, passing red and green glass in front of one fixed lamp."
+    ],
+    "steps": [
+      [
+        "base",
+        "放好底板，让铁轨朝前。",
+        "Set the base down with the rails at the front."
+      ],
+      [
+        "post lamp",
+        "立起信号柱，把固定灯座接到左边。",
+        "Stand the mast upright with the lamp on the left."
+      ],
+      [
+        "lever arms",
+        "把手柄和上方的短臂装到两根横轴上。",
+        "Seat the lever and upper arm on their shafts."
+      ],
+      [
+        "rod",
+        "把竖杆两头套在左侧的销轴上。",
+        "Fit the link to the two pins on the left."
+      ],
+      [
+        "carrier red green",
+        "装好两枚圆片，红片对着灯座。",
+        "Fit the frame and lenses, red over the lamp."
+      ],
+      [
+        "blade",
+        "把红白臂板连到顶端的转轴上。",
+        "Fit the striped arm to the upper shaft."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "keywords": "数字 tally",
+  "notes": {
+    "why": [
+      "按下红帽，拨爪推过一齿。松手时爪尖先让开，数字就不会倒着走。右轮从 9 回到 0，左轮才进一格。图里省去了两轮间的进位齿。",
+      "A press advances one tooth. The pawl steps aside on the way back so the count holds. The left drum advances only when the right goes from 9 to 0. The carry tooth is omitted here."
+    ],
+    "steps": [
+      [
+        "case",
+        "放好机壳，找到两侧托轴的小支座。",
+        "Set down the case and find the shaft supports on both sides."
+      ],
+      [
+        "axle",
+        "把横轴两头架在支座上。",
+        "Seat both ends of the shaft on the supports."
+      ],
+      [
+        "tens ones",
+        "十位轮放左边，个位轮的铜齿朝右。",
+        "Fit tens on the left and units with the brass teeth on the right."
+      ],
+      [
+        "pawl spring",
+        "装好回位簧，让拨爪尖端靠着铜齿。",
+        "Fit the return spring and rest the pawl against a tooth."
+      ],
+      [
+        "plunger",
+        "红帽下的横杆压在拨爪上方。",
+        "Rest the bar under the red button on top of the pawl."
+      ],
+      [
+        "reset panel",
+        "归零钮放右边，面框对准两排数字。",
+        "Fit the reset knob on the right and frame the two digits."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "计数器",
+      "Counter"
+    ],
+    "hint": [
+      "按一下红帽记一次。按到 09，再看左边的数字。",
+      "Press the red button. At 09, watch the left drum."
+    ],
+    "paper": "#ece7dc"
+  },
+  "english": {
+    "name": "Tally counter",
+    "intro": "Press the red button to count one. Stop at 09 and watch both drums on the next press.",
+    "action": "Count",
+    "stages": [
+      "Ready",
+      "Press",
+      "Advance",
+      "Release",
+      "Return"
+    ],
+    "parts": {
+      "plunger": [
+        "Count button",
+        "A crossbar sits below the red button. Press down and its right end pushes the pawl."
+      ],
+      "ones": [
+        "Ones drum",
+        "Ten faces run round the drum. One tooth on the ratchet brings the next number into the window."
+      ],
+      "tens": [
+        "Tens drum",
+        "Watch 09 turn into 10. The tens drum steps once as the ones drum passes from 9 to 0. The carry gears are omitted."
+      ],
+      "pawl": [
+        "Pawl",
+        "The ratchet has ten teeth. As the button rises the tip steps out of the way, then slips behind the next tooth."
+      ],
+      "spring": [
+        "Return spring",
+        "The lower end rests on a bracket. Watch the gaps between turns narrow as the crossbar descends."
+      ],
+      "axle": [
+        "Axle",
+        "Both drums turn on this axle, but neither is fixed to the other. The side bearings support the ends."
+      ],
+      "reset": [
+        "Reset knob",
+        "The side knob returns both drums to 00. The cams and linkage behind it are left out of this model."
+      ],
+      "case": [
+        "Housing",
+        "The two sides hold the axle level. The pawl slides down through a guide on the right."
+      ],
+      "panel": [
+        "Faceplate",
+        "Only one number on each drum fits in the window. Try the cutaway to see which number comes next."
+      ]
+    }
+  }
+}

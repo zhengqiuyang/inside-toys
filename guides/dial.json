@@ -1,0 +1,114 @@
+{
+  "keywords": "电话 复古 phone",
+  "notes": {
+    "why": [
+      "老电话在拨盘回转时发信号。凸轮每顶开一次触点，线路就短暂断开一次。拨 1 断一次，拨 0 断十次。图里省去了控制回转速度的调速器。",
+      "A rotary phone sends pulses on the return trip. Each time the cam opens the contacts, it briefly breaks the circuit. Dial 1 for one break or 0 for ten. The speed governor is omitted."
+    ],
+    "steps": [
+      [
+        "body",
+        "放好盘座，找到中央的圆形凹槽。",
+        "Set down the base and locate the round recess in the middle."
+      ],
+      [
+        "spring shaft",
+        "把卷簧放进凹槽，内端连在转轴上。",
+        "Seat the spring in the recess and join its inner end to the shaft."
+      ],
+      [
+        "cam pins contact roller",
+        "套上凸轮，让触片上的滚轮挨着凸齿。",
+        "Fit the cam with the contact roller beside its teeth."
+      ],
+      [
+        "plate digits",
+        "安好号码底板，数字留在盘座上。",
+        "Fit the number plate. Its digits stay fixed to the base."
+      ],
+      [
+        "finger badge",
+        "扣上指孔盘和中心盖，让十个孔各露出一个数。",
+        "Fit the dial and centre badge. A digit should show through each hole."
+      ],
+      [
+        "stop",
+        "挡指片固定在盘座上，盘面能从它下方转过。",
+        "Fix the finger stop to the base so the dial can pass beneath it."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "拨号盘",
+      "Dial"
+    ],
+    "hint": [
+      "指尖放进圆孔，顺时针拨到底再松手。",
+      "Drag a hole clockwise to the stop and let go."
+    ],
+    "paper": "#eee8dc"
+  },
+  "english": {
+    "name": "Rotary dial",
+    "intro": "Pick a number, turn the dial clockwise to the stop and let go. Compare how long 1 and 0 take to return.",
+    "action": "Dial",
+    "stages": [
+      "Ready",
+      "Turn",
+      "Stop",
+      "Return",
+      "Rest"
+    ],
+    "parts": {
+      "finger": [
+        "Finger wheel",
+        "The holes are 30 degrees apart. A finger in hole 1 moves one pitch before it reaches the stop. In hole 0 it travels ten pitches."
+      ],
+      "stop": [
+        "Finger stop",
+        "This metal strip is fixed to the housing. It catches your finger. Once you lift it, the wheel turns freely under the strip."
+      ],
+      "plate": [
+        "Number plate",
+        "The plate is fixed. As the finger wheel turns, its rim briefly covers the numbers underneath."
+      ],
+      "digits": [
+        "Raised numerals",
+        "Zero comes after nine. On a pulse dial, each digit is sent as a series of brief interruptions. Zero calls for ten."
+      ],
+      "badge": [
+        "Centre cap",
+        "The brass bezel holds the paper label. Follow the little handset to see how quickly the wheel returns."
+      ],
+      "body": [
+        "Bakelite housing",
+        "The rim supports the number plate. A rubber ring grips the table, and the recess in the middle leaves room for the spring and cam."
+      ],
+      "shaft": [
+        "Spindle",
+        "The wheel and cam turn on the same axis. The spindle passes through the centre of the spring into a bearing in the housing."
+      ],
+      "spring": [
+        "Return spring",
+        "The outer end catches on the housing and the inner end on the spindle. Turning the dial winds the spring. The illustration keeps its resting outline and omits the speed governor."
+      ],
+      "cam": [
+        "Pulse cam",
+        "On the way back, each 30-degree step lifts the contact spring once. The evenly spaced lobes illustrate the pulse spacing."
+      ],
+      "contact": [
+        "Moving contact",
+        "Pulses occur on the return stroke. Scrub the second half of the timeline to count the breaks. The leaf slides sideways to illustrate flexing."
+      ],
+      "roller": [
+        "Follower",
+        "Each returning lobe pushes the roller and opens the contacts. On the outward stroke this model lifts the roller clear in place of a one-way clutch."
+      ],
+      "pins": [
+        "Contact supports",
+        "Insulators hold the two leaves at their roots. Their tips move apart and back together during the return. The wiring below is omitted."
+      ]
+    }
+  }
+}

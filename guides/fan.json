@@ -1,0 +1,122 @@
+{
+  "keywords": "卡片 pantone",
+  "notes": {
+    "why": [
+      "看同一张卡上的耳签和纸尖。它们绕铆杆转过一样的角度，纸尖离轴远，走过的弧线就长。实物能单张翻动，图里让十二张一起展开。",
+      "Watch a tab and the tip of the same card. Both turn through the same angle, but the tip travels farther because it is farther from the pin. Real cards turn individually. Here all twelve fan out together."
+    ],
+    "steps": [
+      [
+        "pin",
+        "摆好铆杆，宽边在背面托住纸张。",
+        "Position the pin with its broad flange behind the cards."
+      ],
+      [
+        "leaf-12 leaf-11 leaf-10 leaf-09",
+        "从胭脂红的末页开始，依次套到橘黄。",
+        "Start with the crimson back card and stack through to orange."
+      ],
+      [
+        "leaf-08 leaf-07 leaf-06 leaf-05",
+        "叠上中间四张，颜色从黄过渡到绿。",
+        "Stack the middle four cards, moving from yellow to green."
+      ],
+      [
+        "leaf-04 leaf-03 leaf-02 leaf-01",
+        "装好四张蓝色卡，靛蓝的 01 在最上面。",
+        "Add the four blue cards with indigo 01 on top."
+      ],
+      [
+        "washer cap",
+        "垫圈贴着首页，铆帽盖在垫圈上。",
+        "Set the washer against the first card and fit the cap over it."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "色卡扇",
+      "Swatches"
+    ],
+    "hint": [
+      "按住纸片往右拨开，往左收拢。",
+      "Slide the cards right to spread them, left to close."
+    ],
+    "paper": "#f1ebe2",
+    "start": 0.75
+  },
+  "english": {
+    "name": "Swatch fan",
+    "action": "One step",
+    "stages": [
+      "Closed",
+      "¼ open",
+      "Half open",
+      "¾ open",
+      "Open"
+    ],
+    "intro": "Slide right to fan out the cards or left to close them. A real deck lets you turn one card at a time. Here all twelve move together.",
+    "parts": {
+      "leaf-01": [
+        "Indigo",
+        "The cross in the top left is a registration mark. Printers use it to line up the inks. The indigo gets lighter towards the rivet."
+      ],
+      "cap": [
+        "Brass cap",
+        "The cap is wider than the hole, so the top card stays on the pin. Cutaway hides both the cap and the washer to reveal the pin."
+      ],
+      "leaf-12": [
+        "Carmine",
+        "Turn the deck over. All twelve colours form a wheel on the back. Four lines below leave room to jot down the swatch numbers."
+      ],
+      "pin": [
+        "Rivet pin",
+        "All twelve cards turn around this pin. Each hole is a little wider than the pin. The flange at the back supports the last card."
+      ],
+      "leaf-02": [
+        "Ultramarine",
+        "Close the deck. The first tab on the left reads 02. Open it again and see which card covers that tab."
+      ],
+      "leaf-03": [
+        "Lake blue",
+        "At the halfway point, a thin white line separates lake blue from ultramarine."
+      ],
+      "leaf-04": [
+        "Peacock blue",
+        "Look along the edge between 03 and 04. Peacock blue has a little more green in it than lake blue."
+      ],
+      "leaf-05": [
+        "Pine green",
+        "Pine green is darker than its neighbours. Turn the deck over and look for the dark green tab."
+      ],
+      "leaf-06": [
+        "Grass green",
+        "Pull the card out to see all four shades of green. The lightest one sits closest to the rivet."
+      ],
+      "leaf-07": [
+        "Yellow-green",
+        "Cards 07, 08 and 09 use dark ink for their numbers. It stands out against these lighter colours."
+      ],
+      "leaf-08": [
+        "Gamboge",
+        "Compare the cards on either side of this yellow. One leans towards green and the other towards orange."
+      ],
+      "leaf-09": [
+        "Tangerine",
+        "Close the fan a little. The number at the tip travels much farther than the tab near the pin."
+      ],
+      "leaf-10": [
+        "Red-orange",
+        "The numbers switch back to light ink at 10. Pull the card out to see how pink the palest shade looks."
+      ],
+      "leaf-11": [
+        "Vermilion",
+        "Vermilion has more orange in it than carmine. Choose Explode to open a gap between the last two cards."
+      ],
+      "washer": [
+        "Washer",
+        "The washer sits between the cap and the indigo card. Small gaps between the cards make the layers easier to count from the side."
+      ]
+    }
+  }
+}

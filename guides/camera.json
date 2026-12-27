@@ -1,0 +1,118 @@
+{
+  "keywords": "复古相机 快门 camera shutter",
+  "notes": {
+    "why": [
+      "镜间快门靠几片薄叶挡光。按住红钮，六片叶片退向镜筒边缘，露出后面的蓝色镜片。这里放慢了开合，省去了驱动叶片的环。",
+      "A leaf shutter blocks light with thin blades. Hold the red button to see six blades retreat and reveal the blue lens. The model slows the action and leaves out the drive ring."
+    ],
+    "steps": [
+      [
+        "body",
+        "摆正机身，让带竖纹的握把朝外。",
+        "Set the camera body in place with the ribbed grip facing out."
+      ],
+      [
+        "glass",
+        "把蓝色后镜片放在镜筒轴线上。",
+        "Centre the blue rear element on the lens axis."
+      ],
+      [
+        "blade-1 blade-2 blade-3 blade-4 blade-5 blade-6",
+        "让六片叶片前后错开，尖端在中央合拢。",
+        "Stagger the six blades so their tips meet in the middle."
+      ],
+      [
+        "barrel",
+        "套上镜筒，给叶片留出退开的空间。",
+        "Fit the barrel with clearance for the open blades."
+      ],
+      [
+        "cover finder",
+        "合上金属顶盖，取景窗偏在镜头一旁。",
+        "Fit the top plate with the finder to one side of the lens."
+      ],
+      [
+        "release spring",
+        "让按钮下的短杆穿进回位簧。",
+        "Slip the short button stem into the return spring."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "相机",
+      "Camera"
+    ],
+    "hint": [
+      "按住红色快门，看镜头深处的六片叶片。",
+      "Press the red button and watch the six shutter blades."
+    ],
+    "paper": "#e9e7df"
+  },
+  "english": {
+    "name": "Rangefinder",
+    "intro": "Press the red button and watch the six shutter blades.",
+    "action": "Shoot",
+    "stages": [
+      "Ready",
+      "Press",
+      "Open",
+      "Close",
+      "Reset"
+    ],
+    "parts": {
+      "release": [
+        "Release",
+        "A short stem sits below the red cap. The spring lifts the button when you let go."
+      ],
+      "barrel": [
+        "Lens barrel",
+        "Fine ribs give the barrel grip. Lift it away to see how the blades overlap."
+      ],
+      "finder": [
+        "Finder",
+        "This window is offset from the lens. At close range the two views differ."
+      ],
+      "blade-1": [
+        "Shutter blade 1",
+        "The opening admits light. Sliding and scaling stand in for pivoting leaves and their drive."
+      ],
+      "blade-2": [
+        "Shutter blade 2",
+        "A slight offset between adjacent leaves lets their tips meet at the centre."
+      ],
+      "blade-3": [
+        "Shutter blade 3",
+        "Hold the release to see this leaf withdraw behind the rim."
+      ],
+      "blade-4": [
+        "Shutter blade 4",
+        "Look past the tip to see the blue glass behind the shutter."
+      ],
+      "blade-5": [
+        "Shutter blade 5",
+        "The leaves slide towards the centre when you release the button."
+      ],
+      "blade-6": [
+        "Shutter blade 6",
+        "Six leaves move together. The cycle is slowed down and the drive ring is omitted."
+      ],
+      "glass": [
+        "Rear element",
+        "The two pale marks suggest reflections. Refraction is omitted."
+      ],
+      "spring": [
+        "Return spring",
+        "The lower coil is fixed to the top plate. The upper coil follows the release."
+      ],
+      "cover": [
+        "Top plate",
+        "The top plate holds the finder and the winding knob. A knurled rim gives your fingers a purchase."
+      ],
+      "body": [
+        "Camera body",
+        "The ribbed grip places your index finger near the shutter button."
+      ]
+    }
+  }
+}

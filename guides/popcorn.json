@@ -1,0 +1,131 @@
+{
+  "english": {
+    "name": "Popcorn cart",
+    "intro": "Press the button. Watch the first yellow kernel leap out, then follow the others over the rim.",
+    "action": "Pop",
+    "stages": [
+      "Kernels",
+      "Pop",
+      "Leap",
+      "Land",
+      "Refill"
+    ],
+    "parts": {
+      "pop": [
+        "First pop",
+        "Look near the front of the pan. The small yellow kernel opens into several lobes with a brown fleck at the centre."
+      ],
+      "pot": [
+        "Popping pan",
+        "Heat reaches the kernels through the metal floor. A flared lip lets the popped corn spill out onto the tray."
+      ],
+      "heater": [
+        "Hot plate",
+        "A ring under the copper pan marks the heating area. The centre bore leaves room for the stirrer shaft."
+      ],
+      "paddle": [
+        "Stirrer",
+        "The paddles sweep just above the hot floor, spreading kernels across it. Their flights follow set paths in this model."
+      ],
+      "kernels": [
+        "Kernels",
+        "The tough outer hull holds in steam as the water inside heats up. When it breaks, the softened starch expands."
+      ],
+      "golden": [
+        "Front right flake",
+        "Seen from above, it flies towards the near right post."
+      ],
+      "front": [
+        "Front flake",
+        "This flake drops by the front pane and bounces once on the tray."
+      ],
+      "left": [
+        "Left flake",
+        "In a side view, this one opens before it clears the left rim."
+      ],
+      "rear": [
+        "Rear flake",
+        "Look from behind to trace its arc from the centre to the back pane."
+      ],
+      "right": [
+        "Right flake",
+        "This flake jumps higher than the one at the front of the tray."
+      ],
+      "last": [
+        "Last pop",
+        "This one leaves the pan as the earlier flakes fall. The tray clears between batches."
+      ],
+      "button": [
+        "Red switch",
+        "The red button starts the paddle. The model skips the time a real machine takes to warm up."
+      ],
+      "base": [
+        "Cart and tray",
+        "A shallow tray catches the flakes outside the pan. Front wheels and back feet keep the tray level."
+      ],
+      "window": [
+        "Windows",
+        "Clear panes surround the tray. Look between the gold posts to see the flakes pass the side windows."
+      ],
+      "roof": [
+        "Striped roof",
+        "A row of scallops hangs from the canopy. Each corner sits on a post."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "爆米花",
+      "Popcorn"
+    ],
+    "hint": [
+      "点一下，数数有几朵米花跳出锅。",
+      "Tap once. Count the flakes that clear the pan."
+    ],
+    "paper": "#f2e6d6"
+  },
+  "notes": {
+    "why": [
+      "玉米粒里的水受热变成蒸汽，硬壳把蒸汽困在里面。外壳一裂，热淀粉迅速膨胀，冷下来就定成了蓬松的米花。模型把几次起跳错开，方便看清。",
+      "Steam builds up inside the tough hull of a heated kernel. When the hull splits, hot starch expands and sets as it cools. The model staggers the launches so you can follow each one."
+    ],
+    "steps": [
+      [
+        "base button",
+        "摆平推车，把红钮按进正面的金圈。",
+        "Set the cart level. Seat the red switch inside the front ring."
+      ],
+      [
+        "heater paddle",
+        "发热盘对准接盘中央，轴从圆孔穿过。",
+        "Centre the hot plate and thread the stirrer through its bore."
+      ],
+      [
+        "pot kernels",
+        "把铜锅放在盘上，短桨贴近锅底。",
+        "Set the pan over the plate, with the paddles close to the floor."
+      ],
+      [
+        "pop golden front left rear right last",
+        "添上七颗会跳起来的玉米粒。",
+        "Add the seven kernels that will pop."
+      ],
+      [
+        "window",
+        "把四块玻璃沿着接盘竖起来。",
+        "Stand the four panes along the edges of the tray."
+      ],
+      [
+        "roof",
+        "把顶棚四角落在金色立柱上。",
+        "Rest the four canopy corners on the posts."
+      ]
+    ]
+  },
+  "keywords": "玉米 爆米花 小推车 影院 零食 popping popcorn corn snack cart",
+  "scope": [
+    "锅里的七朵米花按预设轨迹跳起，省略加热时间，落下后会换一锅。",
+    "Seven flakes follow preset arcs. Heating time is omitted and the pan refills after each batch."
+  ],
+  "poster": 0.5
+}

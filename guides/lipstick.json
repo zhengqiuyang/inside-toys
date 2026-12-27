@@ -1,0 +1,91 @@
+{
+  "keywords": "口红 唇膏",
+  "notes": {
+    "why": [
+      "拧底座时，直槽拦住托杯，不让它跟着转。杯边的短销只好沿螺旋槽往上爬。图里的细线画出了这条路，直槽的两壁省略了。",
+      "A straight slot keeps the cup from turning with the base. As the spiral groove turns, the pin on the cup has to climb. The fine line traces the groove. The straight slot walls are left out."
+    ],
+    "steps": [
+      [
+        "base",
+        "放好底座，找找边上的金色短线。",
+        "Set down the base. Find the gold mark on its edge."
+      ],
+      [
+        "helix",
+        "把螺旋导轨接到底座上，两者一起转。",
+        "Fit the spiral guide to the base so they turn together."
+      ],
+      [
+        "carrier",
+        "让托杯侧面的小销落进螺旋槽。",
+        "Seat the pin on the side of the cup in the groove."
+      ],
+      [
+        "wax",
+        "把膏体的平底嵌进托杯。",
+        "Seat the flat end of the stick in the cup."
+      ],
+      [
+        "sleeve",
+        "套回金管，管口和膏体之间留一道缝。",
+        "Slide on the gold sleeve, leaving a gap around the stick."
+      ],
+      [
+        "lid",
+        "外盖先放在一旁，给膏体留出上升的地方。",
+        "Stand the cap alongside so the stick has room to rise."
+      ]
+    ]
+  },
+  "tray": {
+    "label": [
+      "唇膏",
+      "Lipstick"
+    ],
+    "hint": [
+      "拧一下底座，看金管里的膏体慢慢升起。",
+      "Twist the base and watch the colour rise above the brass sleeve."
+    ],
+    "paper": "#f1e6df",
+    "start": 0.5
+  },
+  "english": {
+    "name": "Twist lipstick",
+    "intro": "Twist the base and watch the colour rise above the brass sleeve.",
+    "action": "Twist",
+    "stages": [
+      "Closed",
+      "Lift",
+      "Half",
+      "Turn",
+      "Open"
+    ],
+    "parts": {
+      "base": [
+        "Twist base",
+        "The fluted edge is easy to grip. The gold stripe marks the turning angle."
+      ],
+      "wax": [
+        "Lip colour",
+        "The bottom of the colour stick sits in the carrier. Both move together. The tip has a rounded taper."
+      ],
+      "sleeve": [
+        "Sleeve",
+        "The brass sleeve hides the lower section of the stick. A small gap keeps the colour clear of the rim."
+      ],
+      "carrier": [
+        "Carrier",
+        "The side pin follows a spiral track. A straight slot prevents the cup rotating. The slot walls are omitted here."
+      ],
+      "helix": [
+        "Spiral guide",
+        "One turn raises the cup by one pitch. The fine wire traces the centre of the helical groove."
+      ],
+      "lid": [
+        "Cap",
+        "The cap stands beside the tube. Retract the colour before replacing it."
+      ]
+    }
+  }
+}

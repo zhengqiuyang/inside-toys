@@ -10,7 +10,7 @@ const { frame, unpack } = require('../tools/player.cjs');
 const file = (name) => path.resolve(__dirname, '..', name);
 
 test('English copy keeps the same parts, geometry, travel and stages', () => {
-  const scope = {};
+  const scope = { InsideLoader: { guide: (id) => require(file('guides/' + id + '.json')) } };
   vm.runInNewContext(fs.readFileSync(file('play/english.js'), 'utf8'), scope);
   for (const id of Object.keys(require('../play/tray.js'))) {
     const raw = JSON.parse(fs.readFileSync(file('examples/' + id + '.inside.json'), 'utf8'));

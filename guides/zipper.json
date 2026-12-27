@@ -1,0 +1,183 @@
+{
+  "english": {
+    "name": "Metal zip",
+    "action": "Slide",
+    "stages": [
+      "Open",
+      "First teeth",
+      "Halfway",
+      "Almost shut",
+      "Closed"
+    ],
+    "intro": "Slide the red tab to the right. In cutaway, find the first pair of teeth that interlock.",
+    "parts": {
+      "tab": [
+        "Pull tab",
+        "Hold the tab by the large opening. Its crossbar sits under the small bridge on the slider."
+      ],
+      "bridge": [
+        "Tab bridge",
+        "The bridge traps the crossbar. Pulling the bar carries the top plate along with it."
+      ],
+      "roof": [
+        "Top plate",
+        "The edges funnel the teeth together. Fabric slips through narrow gaps along the sides."
+      ],
+      "wedge": [
+        "Separator",
+        "On the way back the pointed end slips between the two rows and parts them."
+      ],
+      "floor": [
+        "Bottom plate",
+        "From behind, the narrow exit is just wide enough for the joined chain."
+      ],
+      "top-1": [
+        "Top tooth 1",
+        "The first tooth stays engaged by the bottom stop."
+      ],
+      "top-2": [
+        "Top tooth 2",
+        "The root grips the thick edge of the tape."
+      ],
+      "top-3": [
+        "Top tooth 3",
+        "The notch receives a head from the other row."
+      ],
+      "top-4": [
+        "Top tooth 4",
+        "This row sits half a pitch ahead of the opposite one."
+      ],
+      "top-5": [
+        "Top tooth 5",
+        "The side flanges press the tape inward as the slider passes."
+      ],
+      "top-6": [
+        "Top tooth 6",
+        "Pause halfway and look at the gap beside this head."
+      ],
+      "top-7": [
+        "Top tooth 7",
+        "On the return this tooth passes beside the separator."
+      ],
+      "top-8": [
+        "Top tooth 8",
+        "The tape bends as the slider approaches, bringing the tooth inward."
+      ],
+      "top-9": [
+        "Top tooth 9",
+        "The open end reveals the spaces between the teeth."
+      ],
+      "top-10": [
+        "Top tooth 10",
+        "The teeth nearest the top stop enter the slider last."
+      ],
+      "top-11": [
+        "Upper stop",
+        "This wider top stop keeps the slider on the tape."
+      ],
+      "bottom-1": [
+        "Bottom tooth 1",
+        "The bottom stop joins the two tapes at their starting ends."
+      ],
+      "bottom-2": [
+        "Bottom tooth 2",
+        "The light dashes mark the seam along the tape."
+      ],
+      "bottom-3": [
+        "Bottom tooth 3",
+        "This tooth lines up with a gap in the upper row."
+      ],
+      "bottom-4": [
+        "Bottom tooth 4",
+        "From the side the brass teeth stand proud of the fabric."
+      ],
+      "bottom-5": [
+        "Bottom tooth 5",
+        "When closed, this head fits into the notch opposite."
+      ],
+      "bottom-6": [
+        "Bottom tooth 6",
+        "The side gap admits the fabric and holds the thicker teeth in the channel."
+      ],
+      "bottom-7": [
+        "Bottom tooth 7",
+        "The tooth turns with the sewn edge. Short sections approximate the bend."
+      ],
+      "bottom-8": [
+        "Bottom tooth 8",
+        "At the narrow exit the two rows form one chain."
+      ],
+      "bottom-9": [
+        "Bottom tooth 9",
+        "The heads in the joined chain alternate up and down."
+      ],
+      "bottom-10": [
+        "Bottom tooth 10",
+        "Pull back halfway. The wide opening feeds out two separate rows."
+      ],
+      "bottom-11": [
+        "Lower stop",
+        "A second top stop keeps this side of the tape inside the slider."
+      ],
+      "stop": [
+        "Bottom stop",
+        "The metal crimp straddles the two rows and marks the end of the return stroke."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "金属拉链",
+      "Zip"
+    ],
+    "hint": [
+      "来回拉几次，留意拉头宽口里的两排齿。",
+      "Slide back and forth. Watch both rows enter the wide end."
+    ],
+    "paper": "#e8e4d9"
+  },
+  "keywords": "拉链 外套 拉锁 拉片 拉头 zipper zip fastener slide teeth fabric",
+  "scope": [
+    "布带用短段近似弯曲，齿头和凹口用平面轮廓表示，省略防滑锁。",
+    "Short segments approximate the bending tapes. Flat tooth profiles stand in for the interlock. The slider lock is omitted."
+  ],
+  "notes": {
+    "why": [
+      "把拉头往右拉，宽口里的两排链齿逐渐靠拢。上下两排错开半个齿距，凸头正好落进对面的空档。往回拉，分齿柱把两排齿逐个分开。",
+      "Pull right and the wide entrance funnels two rows together. The teeth are offset by half a pitch, so each head fits a gap opposite. On the return, the wedge separates them one by one."
+    ],
+    "steps": [
+      [
+        "bottom-1 bottom-2 bottom-3 bottom-4 bottom-5 bottom-6 bottom-7 bottom-8 bottom-9 bottom-10 bottom-11",
+        "铺好下边的布带，让链齿朝上。",
+        "Lay the lower tape with its teeth facing up."
+      ],
+      [
+        "top-1 top-2 top-3 top-4 top-5 top-6 top-7 top-8 top-9 top-10 top-11",
+        "对准下排的空档，放好上边的布带。",
+        "Match the upper teeth to the gaps in the lower row."
+      ],
+      [
+        "stop",
+        "用下止夹住两条布带的左端。",
+        "Join the left ends with the bottom stop."
+      ],
+      [
+        "floor wedge",
+        "垫上底板，分齿柱的尖头朝左。",
+        "Fit the bottom plate with the wedge pointing left."
+      ],
+      [
+        "roof",
+        "盖好上板，让布带穿出两侧的窄缝。",
+        "Seat the cover with the fabric in the side gaps."
+      ],
+      [
+        "tab bridge",
+        "把拉片的横杆扣在小拱桥下。",
+        "Trap the crossbar under the bridge."
+      ]
+    ]
+  },
+  "poster": 0.5
+}

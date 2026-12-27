@@ -1,0 +1,42 @@
+{
+  "keywords": "电源按钮 rocker switch",
+  "notes": {
+    "why": [
+      "按低翘板右端，底下的铜片反倒翘起了右端。球头顶杆沿铜片滑过支点，弹簧把它往另一边推，铜片就翻过去，左端落在触点上。",
+      "Press the right end and the copper blade below lifts on that side. As the round tip slides past the pivot, the spring pushes it across. The blade snaps over onto the left contact."
+    ],
+    "steps": [
+      [
+        "housing",
+        "摆好外壳，让两侧的轴孔齐平。",
+        "Set the case down with its pivot holes level."
+      ],
+      [
+        "common contacts",
+        "把公共支点放在左右两个静触点之间。",
+        "Seat the centre post between the two fixed contacts."
+      ],
+      [
+        "bridge",
+        "把铜片架在支点上，两端对准触点。",
+        "Balance the blade on the post with its ends over the contacts."
+      ],
+      [
+        "plunger spring",
+        "让压簧顶住球头顶杆，圆头贴着铜片。",
+        "Seat the spring against the plunger with its round tip on the blade."
+      ],
+      [
+        "rocker",
+        "装好翘板，让顶杆收进下方的套筒。",
+        "Fit the rocker over the plunger so it slides into the sleeve."
+      ],
+      [
+        "pivot",
+        "穿入转轴，把翘板架在外壳两侧。",
+        "Pass the pivot through the case to support the rocker."
+      ]
+    ]
+  },
+  "paper": "#eee8dc"
+}

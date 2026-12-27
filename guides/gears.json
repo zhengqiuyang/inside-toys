@@ -1,0 +1,32 @@
+{
+  "keywords": "星星齿轮 齿轮箱 变速器 gear train",
+  "notes": {
+    "why": [
+      "外圈固定，三只金色小轮沿内齿滚动，带着行星架绕中心转。这组外圈有 54 齿，太阳轮有 18 齿。红轴转四圈，支架恰好转一圈。",
+      "Three gold gears roll along the fixed ring and carry the black frame around. With 54 teeth on the ring and 18 on the sun, four turns of the red shaft give one turn of the carrier."
+    ],
+    "steps": [
+      [
+        "output planet",
+        "把输出盘的三根销轴插进行星轮中心。",
+        "Slide the three pins on the output plate through the planet gears."
+      ],
+      [
+        "ring",
+        "套上固定齿圈，让内齿咬住三只小轮。",
+        "Mesh the fixed ring with all three planets."
+      ],
+      [
+        "sun",
+        "从正中放入太阳轮，让三边同时啮合。",
+        "Seat the sun gear in the middle so all three planets mesh with it."
+      ],
+      [
+        "carrier",
+        "对齐三根销轴，扣上前面的行星架。",
+        "Fit the front carrier over the three pins."
+      ]
+    ]
+  },
+  "paper": "#e2e7ed"
+}

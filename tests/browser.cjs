@@ -356,6 +356,7 @@ test('Without WebGL, every exhibit still has an accessible image and parts', asy
 });
 
 const toys = Object.keys(require('../play/tray.js'));
+const catalog = require('../guides/catalog.json');
 async function getDownload(p, selector) {
   await p.waitForSelector(selector, { state: 'visible', timeout: 20000 });
   const [file] = await Promise.all([p.waitForEvent('download'), p.click(selector)]);
@@ -403,7 +404,8 @@ test('Release the bell from half travel and switch toys without a stuck press', 
   assert.equal(await p.getAttribute('#auto', 'aria-pressed'), 'false');
   await p.focus('#deskSwitch a[aria-current]');
   await p.keyboard.press('ArrowRight');
-  await p.waitForSelector('#deskSwitch a[href="#play-bell"][aria-current]:focus');
+  const next = catalog.order[(catalog.order.indexOf('wheel') + 1) % catalog.order.length];
+  await p.waitForSelector(`#deskSwitch a[href="#play-${next}"][aria-current]:focus`);
   await p.keyboard.press('Escape');
   await p.waitForSelector('#pickGrid a');
 });
@@ -796,7 +798,7 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
   assert.equal(await p.locator(tile).count(), toys.length + ids.length);
   assert.equal(await p.evaluate(() => !!window.THREE), false);
   await p.tap('[data-group="new"]');
-  assert.equal(await p.locator(tile).count(), 9);
+  assert.equal(await p.locator(tile).count(), catalog.fresh.length);
   await p.tap('[data-group="all"]');
   for (const [i, target] of (await p.locator(tile).all()).entries()) {
     if (i >= 12) await target.scrollIntoViewIfNeeded();
@@ -900,12 +902,12 @@ test('A thousand catalogue records are searchable without constructing a thousan
     const count = () => document.querySelectorAll('#pickGrid a').length;
     const shown = count();
     $('#pickNext').click();
-    const next = $('#pickGrid a').dataset.id;
+    const next = $('#pickGrid').children[shown].querySelector('a').dataset.id;
     $('#pickSearch').value = '件999';
     $('#pickSearch').dispatchEvent(new Event('input'));
     return { shown, next, results: count(), id: $('#pickGrid a').dataset.id, engine: !!window.THREE };
   });
-  assert.deepEqual(stats, { shown: 40, next: 'part40', results: 1, id: 'part999', engine: false });
+  assert.deepEqual(stats, { shown: 80, next: 'part80', results: 1, id: 'part999', engine: false });
 });
 test('Remote mode requests only chosen models. An old response cannot replace a newer choice', async (t) => {
   const p = await browser.newPage({ offline: true });
@@ -936,7 +938,14 @@ test('Remote mode requests only chosen models. An old response cannot replace a 
   });
   await p.goto('https://inside.test/');
   await p.waitForSelector('#pickGrid a');
-  assert(!urls.some((s) => s.startsWith('examples/') || /three.min|models.js|player.js/.test(s)));
+  assert(
+    !urls.some(
+      (s) =>
+        s.startsWith('guides/') ||
+        s.startsWith('examples/') ||
+        /three.min|models.js|player.js/.test(s)
+    )
+  );
   const loading = p.waitForRequest('**/examples/dial.inside.json');
   await p.click('.tile[data-id=dial]');
   await loading;
@@ -1092,10 +1101,10 @@ test('Local player records persist. Auto, viewing and reset do not add plays.', 
   await back();
   await stats(4, 2, 3);
 });
-test('All 40 share the shelf, tray, inspection links and local totals, including old deep links', async (t) => {
+test('All entries share the shelf, tray, inspection links and local totals, including old deep links', async (t) => {
   const p = await opened(t, pageUrl);
   const cards = await p.locator('.tile').evaluateAll((tiles) => tiles.map((a) => a.hash));
-  assert.equal(new Set(cards).size, 40);
+  assert.equal(new Set(cards).size, catalog.order.length);
   assert(cards.every((h) => h.startsWith('#play-')));
   await p.click('.tile[data-id=pen]');
   await p.waitForSelector('.playing #act[data-model="pen"]');
@@ -1107,7 +1116,7 @@ test('All 40 share the shelf, tray, inspection links and local totals, including
     await p.goto(pageUrl + '#' + id);
     await p.waitForSelector('.playing #act[data-model="' + id + '"]');
     assert.equal(await p.getAttribute('#deskSwitch [aria-current]', 'href'), '#play-' + id);
-    assert.match(await p.innerText('#number'), /\/ 40$/);
+    assert.equal((await p.innerText('#number')).split(' / ')[1], String(catalog.order.length));
     assert(
       await p.locator('#deskSwitch [aria-current] img').evaluate(async (img) => {
         await img.decode();
@@ -1157,7 +1166,7 @@ test('The all-toys shortcut clears a filter. Direct hits drive all three rounds'
   await p.tap('#trayAll');
   await p.waitForSelector('.tile[data-id=clothespin]');
   assert.equal(await p.inputValue('#pickSearch'), '');
-  const last = await p.locator('.tile').last().boundingBox();
+  const last = await p.locator('.tile').nth(39).boundingBox();
   assert(last.y + last.height <= 844);
   await p.tap('.tile[data-id=clothespin]');
   await p.waitForSelector('.playing #act[data-model=clothespin]');
@@ -1208,14 +1217,14 @@ test('A guided assembly seats each part, allows undo and returns to the same toy
 test('Every assembly guide covers the real parts exactly once in both languages', async (t) => {
   const p = await opened(t, pageUrl, { reducedMotion: 'reduce' });
   const result = await p.evaluate(async () => {
-    const notes = window.InsideBenchNotes;
     const data = [...InsideLibrary(false), InsideExample(false), InsideRockerData(false)];
+    for (const o of data) await InsideLoader.prepare(o.id, false);
     for (const id of Object.keys(InsideTray)) {
       await InsideLoader.prepare(id, true);
       data.push({ ...InsideLoader.model(id), id });
     }
     return data.map(({ id, parts }) => {
-      const guide = notes[id];
+      const guide = InsideLoader.guide(id).notes;
       return {
         id,
         actual: parts.map((p) => p.id).sort(),
@@ -1224,7 +1233,7 @@ test('Every assembly guide covers the real parts exactly once in both languages'
       };
     });
   });
-  assert.equal(result.length, 40);
+  assert.equal(result.length, catalog.order.length);
   for (const { id, actual, groups, text } of result) {
     assert.deepEqual(groups, actual, id);
     assert.ok(text.length >= 4, id);

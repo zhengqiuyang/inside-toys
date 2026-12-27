@@ -693,6 +693,7 @@
     if (bench?.active()) goalGap = bench.done ? 0 : 1;
     const previous = motion.phase;
     motion.tick(dt, pref.matches);
+    clicks.move(item.originalId || item.id, previous, motion.phase);
     if (tactile && previous < 0.5 && motion.phase >= 0.5) tactile.next();
     const settling = tactile?.tick(dt, pref.matches);
     if (item.mallet && $('#toyClear b').textContent !== String(hits)) {
@@ -929,6 +930,8 @@
           )
         )
       );
+    const scopeNote = scope.InsideLoader?.guide(item.id)?.scope;
+    if (scopeNote) c.append(make('p', t(...scopeNote)));
     const meaning = {
       observed: t('实物可见', 'Observed'),
       documented: t('有资料可查', 'Documented'),
@@ -1313,7 +1316,7 @@
       hit &&
       !op &&
       (item.mallet ||
-        (playing && item.builtin) ||
+        (playing && (item.builtin || (item.motion === 'press' && !tactile))) ||
         (item.builtin
           ? ['plunger', 'rocker', 'stem'].includes(hit)
           : !!item.parts.find((p) => p.id === hit)?.frames?.length));
@@ -1416,13 +1419,16 @@
           : -arc;
       const v = angle / (2 * Math.PI * (item.turns || 1));
       sampleSpin(d, v, e.timeStamp);
+      const prev = motion.phase;
       motion.scrub((motion.phase + v + 1) % 1);
+      clicks.move(item.originalId || item.id, prev, motion.phase);
       if (Math.abs(angle) > 0.036) clicks.play('turn', item.id);
     } else if (d.op) {
       const fan = (item.originalId || item.id) === 'fan';
       const travel = fan ? Math.min(viewer.width, viewer.height) * 0.55 : viewer.width * 0.56;
       const prev = motion.phase;
       motion.scrub(clamp(prev + (dx - dy * (fan ? 0 : 0.35)) / travel));
+      clicks.move(item.originalId || item.id, prev, motion.phase);
       if (fan && Math.floor(prev * 12) !== Math.floor(motion.phase * 12)) clicks.play('turn', 'fan');
     } else if (!d.press) viewer.orbit(dx, dy);
     d.x = x;

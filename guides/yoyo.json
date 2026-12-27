@@ -1,0 +1,111 @@
+{
+  "english": {
+    "name": "Yo-yo",
+    "intro": "Hold to let the yo-yo roll down. Release to wind it back up. Does the gold arrow change direction on the return?",
+    "action": "Drop",
+    "stages": [
+      "Wound",
+      "Descend",
+      "Cross",
+      "Rewind",
+      "Caught"
+    ],
+    "parts": {
+      "sun": [
+        "Sun cap",
+        "Find the gold arrow at twelve. The yo-yo keeps turning the same way as it comes up, winding the line on the opposite side."
+      ],
+      "front": [
+        "Front half",
+        "The curved inner face leaves a gap for the line to reach the axle. Both halves stay the same distance apart."
+      ],
+      "rim-a": [
+        "Front rim",
+        "Putting mass farther from the axle increases rotational inertia. The same torque then changes the spin more slowly."
+      ],
+      "back": [
+        "Rear half",
+        "From the side the two halves mirror each other, with equally thick rims."
+      ],
+      "rim-b": [
+        "Rear rim",
+        "Follow the orange stripe around the rear rim. Both rings stay parallel as they spin."
+      ],
+      "backcap": [
+        "Rear cap",
+        "A dot marks the axle on the back cap. Turn it around to watch six ticks circle this point."
+      ],
+      "axle": [
+        "Axle",
+        "A full turn pays out about one axle circumference. The model keeps the radius fixed, ignoring the stacked layers of line."
+      ],
+      "string": [
+        "Cotton line",
+        "The top end stays fixed. At the bottom, watch the lower end pass over the axle from one side to the other."
+      ],
+      "loop": [
+        "Finger loop",
+        "A knot joins the cord to the loop. The crossbar holds it still so you can compare the length of line at each height."
+      ],
+      "stand": [
+        "Display stand",
+        "The stand holds the loop above the base. Use the ticks on the post to see how the yo-yo gains speed on its way down."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "溜溜球",
+      "Yo-yo"
+    ],
+    "hint": [
+      "盯着金箭头，球回升时往哪边转？",
+      "Watch the gold arrow on the way back up."
+    ],
+    "paper": "#f2e9dd"
+  },
+  "notes": {
+    "why": [
+      "棉线绕在细轴上。下落时，线的拉力让球越转越快。放到尽头，球还在转，线就从轴的另一侧绕回去，把球带回上方。模型省去了手腕提拉的动作。",
+      "As the yo-yo falls, tension in the cord spins it up. At full extension it keeps turning and winds the line onto the opposite side, lifting the yo-yo again. The model omits the tug of the wrist."
+    ],
+    "steps": [
+      [
+        "stand loop",
+        "把指环挂到架子顶端的短横杆上。",
+        "Hang the loop from the short pin on the stand."
+      ],
+      [
+        "backcap rim-b back",
+        "把后配重圈嵌在后半球的外缘，合上后盖。",
+        "Seat the rear rim on the rear half and fit its cap."
+      ],
+      [
+        "axle",
+        "把细轴装进后半球的中心孔。",
+        "Fit the axle into the centre of the rear half."
+      ],
+      [
+        "string",
+        "把指环下的线绕到细轴中间。",
+        "Guide the line from the loop to the middle of the axle."
+      ],
+      [
+        "front rim-a",
+        "接上前半球和配重圈，中间留出线缝。",
+        "Fit the front half and rim, leaving a gap for the line."
+      ],
+      [
+        "sun",
+        "扣上面盖，找到十二点方向的金箭头。",
+        "Fit the cap and find the gold arrow at twelve."
+      ]
+    ]
+  },
+  "keywords": "悠悠球 溜溜球 线轴 放线 绳子 转动惯量 yo yo yoyo string winding",
+  "scope": [
+    "示意经典固定轴溜溜球。线的厚度和手腕提拉省略，一轮结束后线头重置。",
+    "A fixed-axle yo-yo. The line thickness and wrist pull are omitted, and the line resets between throws."
+  ],
+  "poster": 0.34
+}

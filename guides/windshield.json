@@ -1,0 +1,115 @@
+{
+  "english": {
+    "name": "Twin wipers",
+    "action": "Sweep",
+    "stages": [
+      "Park",
+      "Up",
+      "Reverse",
+      "Down",
+      "Park"
+    ],
+    "intro": "Make a sweep. Cut away the front and follow the long bar linking the two wipers.",
+    "parts": {
+      "left": [
+        "Left wiper",
+        "The left crank arm shares the wiper shaft. Both sweep through the same angle."
+      ],
+      "right": [
+        "Right wiper",
+        "The right blade follows the left one in the same direction. The two stay parallel."
+      ],
+      "rocker": [
+        "Drive arm",
+        "The diagonal link pushes and pulls this short arm. It rocks back and forth through part of a turn."
+      ],
+      "follower": [
+        "Follower arm",
+        "The tie rod pushes this arm. Equal arm lengths keep the two angular strokes alike."
+      ],
+      "tie": [
+        "Tie rod",
+        "A pin at each end carries the bar. Watch it move up, down and sideways while staying level."
+      ],
+      "link": [
+        "Driving link",
+        "One end goes around the motor in a circle. The other follows a short arc on the drive arm."
+      ],
+      "crank": [
+        "Crank",
+        "The pin sits off centre. One turn pushes the driving link out and pulls it back."
+      ],
+      "drive": [
+        "Motor mount",
+        "The shaft of the dark blue motor turns the crank. Its windings are omitted."
+      ],
+      "glass": [
+        "Windscreen",
+        "The rubber edges sweep the blue screen. Two fixed streaks on the glass represent reflections."
+      ],
+      "body": [
+        "Bus frame",
+        "The frame holds the shafts parallel, with the motor below the two pivot points."
+      ],
+      "front": [
+        "Front panel",
+        "The grille between the headlamps hides the sliding linkage. Choose cutaway to see it move."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "双臂雨刷",
+      "Wipers"
+    ],
+    "hint": [
+      "看左边的曲柄转满一圈，两支雨刷往返一次。",
+      "One turn of the crank sweeps both blades up and back."
+    ],
+    "paper": "#e0e7e6"
+  },
+  "keywords": "小巴士 大巴 公交车 挡风玻璃 雨刷器 刮水器 曲柄 摇杆 连杆 bus windshield wiper linkage crank",
+  "scope": [
+    "按平面连杆几何采样运动，胶刃保持刚直，省略电路和雨水。",
+    "Motion samples a planar linkage. Blades stay rigid. Electrics and rain are omitted."
+  ],
+  "notes": {
+    "why": [
+      "电机让偏心销绕圈，短连杆把这圈运动变成左摇臂的来回摆动。两只摇臂一样长，横杆把它们连成一个平行四边形，雨刷就能同步摆动。",
+      "The motor spins an offset pin. A short link turns its circular path into a rocking motion. Equal arms and a tie rod form a parallelogram, keeping the blades in step."
+    ],
+    "steps": [
+      [
+        "body",
+        "立起车头，轮胎在下，车顶灯在上。",
+        "Stand the frame on its tyres with the marker lights above."
+      ],
+      [
+        "drive crank",
+        "把橙色曲柄装在电机轴上。",
+        "Seat the orange crank on the motor shaft."
+      ],
+      [
+        "rocker follower",
+        "把两只等长摇臂分别安在左右支点上。",
+        "Mount the matching arms on the two pivots."
+      ],
+      [
+        "tie link",
+        "横杆接两端，短连杆接偏心销。",
+        "Connect the tie rod and fit the short link to the crank pin."
+      ],
+      [
+        "front glass",
+        "合上车鼻和挡风玻璃，露出两根短轴。",
+        "Fit the front and glass with the two stubs showing."
+      ],
+      [
+        "left right",
+        "两条胶刃平行，贴着玻璃下沿。",
+        "Align both blades along the bottom of the glass."
+      ]
+    ]
+  },
+  "poster": 0.23
+}
