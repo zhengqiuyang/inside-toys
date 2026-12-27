@@ -25,7 +25,10 @@
   function read(key) {
     try {
       const value = JSON.parse(localStorage.getItem('inside.' + key));
-      if (Array.isArray(value)) return value.filter((v) => typeof v === 'string').slice(0, 128);
+      if (Array.isArray(value))
+        return value
+          .filter((v) => typeof v === 'string')
+          .slice(0, key === 'stars' ? order.length : 12);
     } catch {}
     return [];
   }
@@ -39,7 +42,8 @@
     const batch = 80;
     let limit = batch,
       more,
-      index = new Map();
+      index = new Map(),
+      names = new Map();
     let mode = 'all',
       query = '',
       all = [],
@@ -176,6 +180,16 @@
             (mode === 'recent' && recent.includes(o.id))
           );
         });
+        if (normalized) {
+          const score = ({ id }) => {
+            const terms = names.get(id);
+            if (normalize(id) === normalized) return 0;
+            if (terms.includes(normalized)) return 1;
+            if (terms.some((s) => s.startsWith(normalized))) return 2;
+            return terms.some((s) => s.includes(normalized)) ? 3 : 4;
+          };
+          cards.sort((a, b) => score(a) - score(b));
+        }
         if (mode === 'recent') cards.sort((a, b) => recent.indexOf(a.id) - recent.indexOf(b.id));
         for (const btn of $('#pickTabs').children)
           btn.setAttribute('aria-pressed', String(btn.dataset.group === mode));
@@ -253,9 +267,16 @@
       app.classList.add('browsing');
       document.title = t('拆开看 · 选玩具', 'Inside · Pick a toy');
       all = items.filter((o) => o.id !== 'local');
+      names.clear();
       index = new Map(
         all.map((o) => {
           const info = scope.InsideManifest[o.id];
+          names.set(
+            o.id,
+            [o.id, o.name, o.short, ...(info?.name || []), ...(scope.InsideTray[o.id]?.label || [])]
+              .filter(Boolean)
+              .map(normalize)
+          );
           return [
             o.id,
             normalize(
@@ -317,7 +338,13 @@
         const list = Array.from($('#pickGrid').querySelectorAll('.tile'));
         const cols = getComputedStyle($('#pickGrid')).gridTemplateColumns.split(' ').length;
         const offset = { ArrowLeft: -1, ArrowRight: 1, ArrowDown: cols, ArrowUp: -cols }[e.key];
-        const next = list[list.indexOf(e.target) + offset];
+        const target = list.indexOf(e.target) + offset;
+        if (target >= limit && target < cards.length) {
+          const start = limit;
+          limit += batch;
+          draw(start);
+        }
+        const next = $('#pickGrid').children[target]?.querySelector('.tile');
         if (next) {
           e.preventDefault();
           next.focus();

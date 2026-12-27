@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Soda machine",
+    "action": "Vend",
+    "stages": [
+      "Ready",
+      "Hold",
+      "Dispense",
+      "Reload",
+      "Reset"
+    ],
+    "intro": "Press the red button. Look from the side in Cutaway to see which gate moves first.",
+    "parts": {
+      "button": [
+        "Vend button",
+        "A short press starts one release. No coin is required in this model."
+      ],
+      "can": [
+        "Released can",
+        "The lowest can falls straight down before rolling forward on the ramp. Watch its white lightning bolt turn."
+      ],
+      "stack": [
+        "Waiting cans",
+        "The next two cans move down together. The yellow one settles onto the lower gate after the first can reaches the opening."
+      ],
+      "lower": [
+        "Lower gate",
+        "This gate supports the red can. It slides back only after the upper gate is in place."
+      ],
+      "upper": [
+        "Upper gate",
+        "This gate slides between the red and yellow cans. It releases the next can once the lower gate returns."
+      ],
+      "ramp": [
+        "Ramp and catch",
+        "The ramp slopes down towards you. The blue lip catches the rolling can in the delivery slot."
+      ],
+      "guides": [
+        "Can rails",
+        "The side rails line up the cans. Two thin bars keep them from rolling out of the front."
+      ],
+      "case": [
+        "Cabinet",
+        "The window shows the stack above the delivery slot. Cutaway hides the case so you can see the handoff from the side."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "汽水机",
+      "Soda"
+    ],
+    "hint": [
+      "按红钮放出一罐。松开后，看看黄罐停在哪里。",
+      "Press to vend. Release and watch where the yellow can stops."
+    ],
+    "paper": "#e6ebed"
+  },
+  "notes": {
+    "why": [
+      "两片挡板轮流托住汽水罐。上面先挡住第二罐，下面才能放走第一罐。等下面重新伸出来，上面再退回去，一次就只掉一罐。",
+      "The gates take turns supporting the stack. The upper gate holds the second can before the lower gate releases the first. The lower gate returns before the upper one retracts."
+    ],
+    "steps": [
+      [
+        "case guides",
+        "把直轨装在前窗后面，留出圆罐的宽度。",
+        "Fit the rails behind the window, one can width apart."
+      ],
+      [
+        "lower upper",
+        "下挡片先伸出，上挡片先退到后面。",
+        "Extend the lower gate and retract the upper one."
+      ],
+      [
+        "ramp",
+        "斜板低的一端对准取物口。",
+        "Line up the low end of the ramp with the opening."
+      ],
+      [
+        "can stack",
+        "红罐在下，另外两罐沿直轨排好。",
+        "Load the red can first and stack the other two above it."
+      ],
+      [
+        "button",
+        "把红钮装回右侧的银色圆环。",
+        "Fit the button inside the silver rim."
+      ]
+    ]
+  },
+  "keywords": "饮料 饮品 汽水 自动售货机 易拉罐 出货 贩卖机 soda vending machine can dispenser drink",
+  "scope": [
+    "单列双挡片示意，省去电机和支付系统，三罐按一次出货的节奏复位。",
+    "One lane with two gates. Motors and payment are omitted. Three cans reset after each vend."
+  ]
+}

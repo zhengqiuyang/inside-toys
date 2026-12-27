@@ -2,9 +2,16 @@
 
 [在线试玩](https://zhengqiuyang.github.io/inside-toys/) · [怎么贡献](CONTRIBUTING.md) · [模型格式](skills/inside-explainer/references/format.md) · [English](#english)
 
-图鉴里有 **60 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
+图鉴里有 **100 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
 
 ## 已经可以玩
+
+### v0.9.0 · 一百件玩具
+
+在[挖掘机](https://zhengqiuyang.github.io/inside-toys/#play-excavator)里看连杆怎么带动铲斗。想换个手感，可以[慢慢刮过十二道木棱](https://zhengqiuyang.github.io/inside-toys/#play-guiro)，或者[把一管豆子倒过来](https://zhengqiuyang.github.io/inside-toys/#play-rainstick)。
+
+- 新增 40 件，分布在游乐场、厨房、交通机械和打击乐器几类里。每件都有中英文零件说明、动作和回装步骤。
+- 输入玩具全名或网址里的编号，按回车就能打开。超过 80 件后，往下滑才会接着显示后面的玩具。
 
 ### v0.8.0 · 逐件装配
 

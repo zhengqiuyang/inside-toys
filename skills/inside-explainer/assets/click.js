@@ -74,7 +74,8 @@
           context = new AudioContext({ latencyHint: 'interactive' });
           output = context.createGain();
           output.connect(context.destination);
-          buffer = context.createBuffer(1, Math.ceil(context.sampleRate * 0.065), context.sampleRate);
+          // Keep the noise alive until even the longest drum envelope has faded.
+          buffer = context.createBuffer(1, Math.ceil(context.sampleRate * 0.25), context.sampleRate);
           const data = buffer.getChannelData(0);
           for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
         }
@@ -106,6 +107,51 @@
     // A contact follows the moving parts. A fast drag can cross several
     // thresholds between frames. Cap it at one impact per sample of motion.
     const contacts = {
+      excavator: [[0.17, 0.39, 0.531, 0.786, 0.942], 303, 0.19, 0.082],
+      carousel: [8, 651, 0.13, 0.053],
+      espresso: [[0.24, 0.4, 0.46, 0.5, 0.56, 0.62, 0.67, 0.86], 1360, 0.13, 0.073],
+      maraca: [[0.11, 0.22, 0.33, 0.47, 0.65, 0.8, 0.93], 2610, 0.074, 0.079],
+      forklift: [17, 1189, 0.12, 0.039],
+      viking: [[0.12, 0.25, 0.39, 0.62, 0.75, 0.89], 452, 0.16, 0.08],
+      juicer: [[0.232, 0.359, 0.516, 0.61, 0.697], 748, 0.19, 0.068],
+      triangle: [[0.456], 3400, 0.17, 0.024],
+      helicopter: [18, 230, 0.17, 0.104],
+      claw: [[0.176, 0.253, 0.478, 0.702, 0.804], 1746, 0.27, 0.04],
+      mixer: [15, 959, 0.086, 0.058],
+      guiro: [Array.from({ length: 12 }, (_, i) => (i + 0.5) / 12), 1490, 0.29, 0.037],
+      locomotive: [8, 261, 0.25, 0.108],
+      pinball: [[0.176, 0.294, 0.397, 0.528, 0.664, 0.787, 0.92], 1520, 0.24, 0.038],
+      waffle: [[0.42, 0.663], 540, 0.31, 0.064],
+      castanet: [[0.433], 1310, 0.39, 0.04],
+      drawbridge: [[0.11, 0.34, 0.49, 0.61, 0.84, 0.99], 453, 0.22, 0.066],
+      duckpond: [[0.27, 0.43, 0.76], 810, 0.19, 0.065],
+      soda: [[0.23, 0.41, 0.56, 0.7, 0.794], 1065, 0.236, 0.06],
+      bolang: [[0.23, 0.74], 273, 0.29, 0.107],
+      cablecar: [24, 697, 0.086, 0.058],
+      shooter: [[0.184, 0.435, 0.513, 0.726, 0.902], 413, 0.28, 0.089],
+      tap: [
+        [0.16, 0.254, 0.323, 0.379, 0.416, 0.482, 0.541, 0.613, 0.691, 0.742, 0.82],
+        1780,
+        0.09,
+        0.119,
+      ],
+      kalimba: [[0.5], 1795, 0.128, 0.032],
+      cycle: [28, 2050, 0.094, 0.037],
+      rockhorse: [[0.22, 0.479, 0.659, 0.85], 449, 0.19, 0.057],
+      washer: [[0.27, 0.362, 0.454, 0.507, 0.556, 0.639, 0.711], 366, 0.18, 0.108],
+      flexatone: [Array.from({ length: 8 }, (_, i) => (i + 0.5) / 8), 2112, 0.095, 0.03],
+      sailboat: [12, 1331, 0.063, 0.116],
+      topsy: [[0.132, 0.19, 0.251, 0.29, 0.346, 0.41, 0.526, 0.841], 1985, 0.12, 0.071],
+      hihat: [[0.432], 5360, 0.37, 0.094],
+      tread: [24, 475, 0.17, 0.046],
+      tumbler: [12, 820, 0.127, 0.051],
+      gong: [[0.462], 610, 0.22, 0.08],
+      escalator: [24, 993, 0.108, 0.052],
+      skate: [[0.182, 0.75, 0.839, 0.928], 692, 0.27, 0.052],
+      rainstick: [34, 3020, 0.069, 0.076],
+      sewing: [12, 1760, 0.174, 0.031],
+      shutter: [10, 890, 0.146, 0.04],
+      vacuum: [10, 592, 0.132, 0.111],
       zipper: [11, 2550, 0.17, 0.024],
       flipclock: [4, 1230, 0.24, 0.042],
       chatter: [3, 1640, 0.24, 0.04],
@@ -125,6 +171,27 @@
       penguin: [[0.16, 0.8], 710, 0.21, 0.051],
       bunny: [[0.33, 0.87], 1090, 0.17, 0.046],
       ufo: [[0.18, 0.45, 0.86], 661, 0.15, 0.05],
+    };
+    // Inharmonic partials excited by a single tap. No recorded samples.
+    const resonance = {
+      gong: [
+        [166, 0.047, 1.64],
+        [293, 0.029, 1.35],
+        [403, 0.018, 0.98],
+        [711, 0.015, 0.66],
+        [1028, 0.009, 0.38],
+      ],
+      triangle: [
+        [1795, 0.018, 0.88],
+        [2639, 0.016, 1.39],
+        [4417, 0.011, 1.12],
+        [6832, 0.005, 0.67],
+      ],
+      kalimba: [
+        [327, 0.052, 0.94],
+        [1808, 0.009, 0.31],
+        [3083, 0.006, 0.111],
+      ],
     };
     let lastContact = -1;
     function move(id, from, to) {
@@ -146,7 +213,34 @@
       if (!crossed || now - lastContact < 0.028) return;
       lastContact = now;
       const f = hz * (0.95 + Math.random() * 0.1);
-      if (id === 'popcorn') {
+      if (resonance[id]) {
+        for (const [pitch, level, tail] of resonance[id]) {
+          glide(now, pitch, pitch * 0.997, tail, level);
+        }
+      } else if (id === 'maraca' || id === 'rainstick') {
+        for (let i = 1; i <= 3; i++)
+          impact(
+            now + i * 0.013 + Math.random() * 0.01,
+            f * (0.52 + Math.random()),
+            0.96,
+            gain * 0.88,
+            0.046
+          );
+      } else if (id === 'flexatone') {
+        const bend = Math.sin(Math.PI * to);
+        glide(now, 433 + 375 * bend, 482 + 350 * bend, 0.138, 0.029);
+      } else if (id === 'bolang' || id === 'shooter') {
+        glide(now, id === 'bolang' ? 278 : 153, 102, 0.128, 0.055);
+      } else if (id === 'hihat') {
+        impact(now + 0.008, 8270, 0.58, 0.16, 0.143);
+      } else if (id === 'castanet' || id === 'guiro') {
+        impact(now + 0.003, f * 0.49, 5.2, 0.27, 0.042);
+      } else if (['tap', 'duckpond', 'espresso', 'juicer'].includes(id)) {
+        glide(now, 0.42 * f, 0.87 * f, 0.061, 0.016);
+      } else if (id === 'pinball' || id === 'soda') {
+        glide(now, f * 0.67, f * 0.52, 0.063, 0.034);
+        impact(now + 0.008, f * 0.33, 4.5, gain, 0.056);
+      } else if (id === 'popcorn') {
         glide(now, 394 + Math.random() * 145, 121, 0.062, 0.044);
       } else if (id === 'flipclock' || id === 'chatter' || id === 'typewriter') {
         impact(now + 0.012, f * 0.38, 3, gain * 0.74, 0.047);

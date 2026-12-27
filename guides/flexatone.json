@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Flexatone",
+    "intro": "Watch the steel tongue. Wooden balls hit it from opposite sides as it bends and changes pitch.",
+    "action": "Shake",
+    "stages": [
+      "Shake",
+      "Bend",
+      "Release"
+    ],
+    "parts": {
+      "frame": [
+        "Wire frame",
+        "The wire frame leaves one end of the plate within reach of the thumb."
+      ],
+      "anchor": [
+        "Clamp",
+        "The clamp grips one end, leaving the rest of the plate free."
+      ],
+      "tongue": [
+        "Steel tongue",
+        "Thumb pressure changes the bend of the plate and the frequency of its vibration."
+      ],
+      "front": [
+        "Front striker",
+        "A springy wire lets the ball lag and rebound against the plate."
+      ],
+      "back": [
+        "Back striker",
+        "The rear ball approaches as the front ball rebounds."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "弹簧片琴",
+      "Flexatone"
+    ],
+    "hint": [
+      "晃一晃",
+      "Shake"
+    ],
+    "paper": "#e9e8dc"
+  },
+  "notes": {
+    "why": [
+      "手腕一晃，两颗木球轮着敲钢片。拇指再压住自由端，钢片一弯，声音就能拐个弯。",
+      "A shake makes the balls strike in turn. The thumb bends the free end to sweep the pitch up or down."
+    ],
+    "steps": [
+      [
+        "frame",
+        "握把朝下，把金属框架立好。",
+        "Set the frame upright with the grip below."
+      ],
+      [
+        "anchor",
+        "把压座固定在握把上端。",
+        "Fit the clamp to the top of the grip."
+      ],
+      [
+        "tongue",
+        "宽头插入红色压座，黄边向上。",
+        "Slip the wide end into the clamp, yellow edge up."
+      ],
+      [
+        "front back",
+        "在钢片前后各夹一根带球的钢丝。",
+        "Clamp a wire striker on each side of the plate."
+      ]
+    ]
+  },
+  "keywords": "弹簧片琴 弯音琴 钢片 木球 flexatone wobble pitch",
+  "scope": [
+    "钢片弯曲用小角度摆动代替，滑音按摆动阶段合成。",
+    "A small tilt stands in for plate bending. Pitch sweeps are synthesised."
+  ],
+  "poster": 0.38
+}

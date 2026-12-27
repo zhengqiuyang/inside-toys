@@ -1,0 +1,105 @@
+{
+  "english": {
+    "name": "Sewing machine",
+    "action": "Stitch",
+    "stages": [
+      "Up",
+      "Down",
+      "Pierce",
+      "Lift",
+      "Feed"
+    ],
+    "intro": "Turn the wheel once. In Cutaway compare the timing of the needle and feed dogs.",
+    "parts": {
+      "wheel": [
+        "Handwheel",
+        "The wheel turns the shaft across the head. Follow the gold knob around the rim for one complete stitch."
+      ],
+      "crank": [
+        "Crankpin",
+        "The offset pin carries the upper end of the link in a circle. Its lower end moves vertically."
+      ],
+      "rod": [
+        "Connecting rod",
+        "Both ends swivel while the length stays fixed. The upper end circles and the lower joint drives the needle bar."
+      ],
+      "needle": [
+        "Needle bar",
+        "Two guides keep the needle bar vertical. Check whether the feed dogs move back while the needle is in the fabric."
+      ],
+      "foot": [
+        "Presser foot and plate",
+        "The two toes straddle the needle. The plate has a needle hole and two slots for the feed dogs."
+      ],
+      "feed": [
+        "Feed dogs",
+        "Two rows of teeth rise once the needle is clear. They carry the fabric, sink below the plate, then return."
+      ],
+      "cloth": [
+        "Cloth and stitches",
+        "The blue cloth sits between the presser foot and the feed dogs. Watch the red seam as the fabric shifts once the needle lifts."
+      ],
+      "spool": [
+        "Spool and guides",
+        "The thread runs from the reel into the tension discs. This view ends at the guide and omits the moving thread loop."
+      ],
+      "body": [
+        "Cast body",
+        "The right pillar supports the arm. Its open arch leaves room for fabric. Cutaway shows the link at the left."
+      ],
+      "base": [
+        "Wooden base",
+        "The bed supports the needle plate. The space below would hold the hook. This model follows one needle stroke from the upper shaft."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "缝纫机",
+      "Sewing"
+    ],
+    "hint": [
+      "摇一圈手轮，看看红线下面的蓝布怎么挪。",
+      "Turn the wheel and watch the blue cloth move under the red thread."
+    ],
+    "paper": "#eee5d5"
+  },
+  "notes": {
+    "why": [
+      "横轴上的偏心销带着连杆转，针杆被导套限制，只能上下滑。针尖抬离布面后，送布牙才把布送到下一针的位置。",
+      "An offset pin drives the connecting rod. Guides constrain the needle bar to a vertical path. The feed dogs move the fabric to its next position after the needle clears it."
+    ],
+    "steps": [
+      [
+        "base body",
+        "铸铁机身安在木底座上，拱口朝左。",
+        "Set the cast body on the wooden base."
+      ],
+      [
+        "wheel crank",
+        "上轴穿过机身，左端装好偏心销。",
+        "Pass the shaft through the head and fit the crankpin at the left."
+      ],
+      [
+        "rod needle",
+        "连杆上接偏心销，下接针杆。",
+        "Link the crankpin to the needle bar."
+      ],
+      [
+        "foot feed",
+        "送布牙穿过底板槽，压脚留在上面。",
+        "Bring the feed dogs through the slots under the presser foot."
+      ],
+      [
+        "spool cloth",
+        "放上线轴，蓝布铺在压脚下。",
+        "Fit the spool and slide the cloth under the foot."
+      ]
+    ]
+  },
+  "keywords": "缝纫机 缝衣机 针线 缝纫 送布 曲柄 剪裁 sewing machine needle thread fabric",
+  "scope": [
+    "按曲柄连杆关系演示针杆，省略底梭、挑线和成结，布片位移在每轮复位。",
+    "A crank and link drive the needle. Hook, take-up and knot formation are omitted. Fabric travel resets each turn."
+  ]
+}

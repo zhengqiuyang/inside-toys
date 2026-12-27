@@ -109,6 +109,12 @@ async function gallery() {
       await p.reload();
       await p.waitForSelector('#pickGrid a');
       await p.evaluate(async () => {
+        // Keep a second page of toys in the README while the full shelf still fits.
+        if (InsideCatalog.order.length <= 160 && !document.querySelector('#pickPages').hidden) {
+          document.querySelector('#pickNext').click();
+          document.activeElement.blur();
+          window.scrollTo(0, 0);
+        }
         await document.fonts.ready;
         await Promise.all(Array.from(document.querySelectorAll('#picker img'), (im) => im.decode()));
       });

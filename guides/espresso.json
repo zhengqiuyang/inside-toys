@@ -1,0 +1,109 @@
+{
+  "english": {
+    "name": "Lever espresso machine",
+    "action": "Pull a shot",
+    "stages": [
+      "Up",
+      "Press",
+      "Brew",
+      "Drip",
+      "Reset"
+    ],
+    "intro": "Pull the wooden grip. Watch below the basket as the blue column shrinks in Cutaway.",
+    "parts": {
+      "handle": [
+        "Lever",
+        "The wooden grip travels in a long arc. The pin near the pivot descends a shorter distance."
+      ],
+      "piston": [
+        "Piston",
+        "The pin slides across a horizontal slot. The piston travels vertically, with a seal against the wall."
+      ],
+      "sleeve": [
+        "Brew cylinder",
+        "The cylinder holds hot water. Watch the space between the piston and the coffee bed shrink."
+      ],
+      "water": [
+        "Water",
+        "The blue column below the piston shortens as the lever goes down. Filling and heating are omitted."
+      ],
+      "basket": [
+        "Filter basket",
+        "The basket sits below the cylinder. Small holes hold back most of the grounds. Two short spouts carry the coffee."
+      ],
+      "puck": [
+        "Coffee bed",
+        "Water passes through the grounds and dissolves flavour compounds. A perforated screen sits beneath the coffee."
+      ],
+      "flow": [
+        "Twin streams",
+        "The lever sends coffee down both spouts. On release, the pale crema rises and the streams break off."
+      ],
+      "cup": [
+        "Cup and saucer",
+        "Both spouts sit over the cup. Use the gold line on the rim to judge the level."
+      ],
+      "crema": [
+        "Crema",
+        "The light foam on espresso is called crema. A dark rim outlines its level, which resets before the next cup."
+      ],
+      "frame": [
+        "Body and bracket",
+        "The rear column holds the lever pivot above the cylinder. The dial shows where a pressure reading would appear."
+      ],
+      "tray": [
+        "Drip tray",
+        "The bars support the cup. Splashes pass through the gaps into the tray below."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "咖啡机",
+      "Espresso"
+    ],
+    "hint": [
+      "压下右边的木柄，看两股咖啡流进瓷杯。",
+      "Pull the grip to send two streams into the cup."
+    ],
+    "paper": "#eee7d7"
+  },
+  "notes": {
+    "why": [
+      "木柄离支点远，活塞离支点近。手走一大段，活塞只走一小段，却能压着热水穿过细密的咖啡粉。",
+      "The grip is farther from the pivot than the piston. Your hand travels farther, multiplying the force on the piston to push hot water through fine grounds."
+    ],
+    "steps": [
+      [
+        "tray frame",
+        "机身落在底盘后方，前面留给杯子。",
+        "Set the body at the rear with space for the cup in front."
+      ],
+      [
+        "sleeve water",
+        "把冲煮缸装到支架上，蓝色水柱在里面。",
+        "Fit the cylinder and its water column to the bracket."
+      ],
+      [
+        "piston handle",
+        "活塞对准缸口，压杆的销穿过横槽。",
+        "Fit the piston with the lever pin through its slot."
+      ],
+      [
+        "basket puck",
+        "粉饼放进粉碗，两只短嘴朝下。",
+        "Fit the coffee bed with the spouts facing down."
+      ],
+      [
+        "cup crema flow",
+        "把瓷杯放在两股咖啡液正下方。",
+        "Set the cup under both streams."
+      ]
+    ]
+  },
+  "keywords": "咖啡机 意式 浓缩 拉杆 拿铁 萃取 咖啡厅 lever espresso coffee machine cafe pressure",
+  "scope": [
+    "以手压式为例，省略加热和补水，流量与液面用关键帧示意，表针不读数。",
+    "Manual piston example with heating and refilling omitted. Flow and level are animated and the gauge is decorative."
+  ]
+}

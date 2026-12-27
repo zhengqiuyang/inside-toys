@@ -146,6 +146,17 @@
     ],
     "paper": "#eee7da"
   },
+  "excavator": {
+    "label": [
+      "挖掘机",
+      "Excavator"
+    ],
+    "hint": [
+      "按住收斗抬臂，松手把铲斗送回地面。",
+      "Hold to curl and lift. Release to lower the bucket."
+    ],
+    "paper": "#f0e9d9"
+  },
   "zipper": {
     "label": [
       "金属拉链",
@@ -167,6 +178,17 @@
       "Press the duck, then count the nods as it bounces."
     ],
     "paper": "#dff0ed"
+  },
+  "carousel": {
+    "label": [
+      "旋转木马",
+      "Carousel"
+    ],
+    "hint": [
+      "白马转一圈，升高几次？",
+      "Count the lifts on one lap of the white horse."
+    ],
+    "paper": "#f1e7d9"
   },
   "capsule": {
     "label": [
@@ -190,6 +212,17 @@
     ],
     "paper": "#f2e6d6"
   },
+  "espresso": {
+    "label": [
+      "咖啡机",
+      "Espresso"
+    ],
+    "hint": [
+      "压下右边的木柄，看两股咖啡流进瓷杯。",
+      "Pull the grip to send two streams into the cup."
+    ],
+    "paper": "#eee7d7"
+  },
   "lucky": {
     "label": [
       "招财猫",
@@ -211,6 +244,17 @@
       "Press the red button and watch the six shutter blades."
     ],
     "paper": "#e9e7df"
+  },
+  "maraca": {
+    "label": [
+      "葫芦沙锤",
+      "Maraca"
+    ],
+    "hint": [
+      "摇一摇",
+      "Shake"
+    ],
+    "paper": "#efe6d5"
   },
   "typewriter": {
     "label": [
@@ -234,6 +278,17 @@
     ],
     "paper": "#e5e9e3"
   },
+  "forklift": {
+    "label": [
+      "叉车",
+      "Forklift"
+    ],
+    "hint": [
+      "按住举起纸箱，对比货叉和黄轮升高的距离。",
+      "Lift the parcel. Compare the travel of the forks and yellow wheel."
+    ],
+    "paper": "#f2e9d7"
+  },
   "doorstop": {
     "label": [
       "弹簧门挡",
@@ -244,6 +299,17 @@
       "Bend and release. Watch the smile wobble to a stop."
     ],
     "paper": "#e7e6dd"
+  },
+  "viking": {
+    "label": [
+      "海盗船",
+      "Pirates"
+    ],
+    "hint": [
+      "看龙头荡到最高点，再看它掠过正中。",
+      "Watch the prow pause high up and sweep through the centre."
+    ],
+    "paper": "#e4ebee"
   },
   "rocket": {
     "label": [
@@ -267,6 +333,17 @@
     ],
     "paper": "#eee7da"
   },
+  "juicer": {
+    "label": [
+      "榨汁器",
+      "Juicer"
+    ],
+    "hint": [
+      "压住橙子，看果汁从滤盘下面滴进量杯。",
+      "Press the fruit and watch drops fall through the strainer."
+    ],
+    "paper": "#e3eee3"
+  },
   "whack": {
     "label": [
       "打地鼠",
@@ -288,6 +365,17 @@
       "Turn the stick. Open the base to see which switch moves first."
     ],
     "paper": "#eee3d7"
+  },
+  "triangle": {
+    "label": [
+      "三角铁",
+      "Triangle"
+    ],
+    "hint": [
+      "敲一下",
+      "Strike"
+    ],
+    "paper": "#ede5d7"
   },
   "smash": {
     "label": [
@@ -311,6 +399,17 @@
     ],
     "paper": "#f4e5cf"
   },
+  "helicopter": {
+    "label": [
+      "直升机",
+      "Helicopter"
+    ],
+    "hint": [
+      "大桨转一圈，小桨转几圈？",
+      "How many turns does the little rotor make to one of the big one?"
+    ],
+    "paper": "#e2eced"
+  },
   "cradle": {
     "label": [
       "牛顿摆",
@@ -321,6 +420,17 @@
       "Tap the left ball and watch the far end swing out."
     ],
     "paper": "#e4eae6"
+  },
+  "claw": {
+    "label": [
+      "抓娃娃",
+      "Claw"
+    ],
+    "hint": [
+      "按住抓起黄桃，松手送到取物口。",
+      "Hold to lift the peach. Release to deliver it."
+    ],
+    "paper": "#f4e6ef"
   },
   "cork": {
     "label": [
@@ -344,6 +454,17 @@
     ],
     "paper": "#e8e7de"
   },
+  "mixer": {
+    "label": [
+      "打蛋机",
+      "Mixer"
+    ],
+    "hint": [
+      "碗没有转。看打蛋笼怎么绕到另一边。",
+      "The bowl stays still. Watch the whisk cross to the other side."
+    ],
+    "paper": "#eee4db"
+  },
   "ufo": {
     "label": [
       "飞碟",
@@ -354,6 +475,17 @@
       "Hold to lift the cow. Release to land."
     ],
     "paper": "#e4ebf3"
+  },
+  "guiro": {
+    "label": [
+      "木刮瓜",
+      "Güiro"
+    ],
+    "hint": [
+      "刮过去",
+      "Scrape"
+    ],
+    "paper": "#f2e8d8"
   },
   "jack": {
     "label": [
@@ -377,6 +509,17 @@
     ],
     "paper": "#e5ebe6"
   },
+  "locomotive": {
+    "label": [
+      "蒸汽火车",
+      "Locomotive"
+    ],
+    "hint": [
+      "看轮上的偏心销画一个圆，活塞正好往返一次。",
+      "One turn of the crank pin gives a return trip of the piston."
+    ],
+    "paper": "#e6e8e0"
+  },
   "chatter": {
     "label": [
       "发条牙齿",
@@ -399,6 +542,17 @@
     ],
     "paper": "#e8ebe5"
   },
+  "pinball": {
+    "label": [
+      "弹珠台",
+      "Pinball"
+    ],
+    "hint": [
+      "跟着钢珠看，数一数它撞了几颗星星。",
+      "Follow the ball and count the stars it hits."
+    ],
+    "paper": "#e8e5f2"
+  },
   "pump": {
     "label": [
       "打气筒",
@@ -409,6 +563,17 @@
       "Hold to puff up the balloon. Release to send air back."
     ],
     "paper": "#e6efe7"
+  },
+  "waffle": {
+    "label": [
+      "华夫饼机",
+      "Waffle"
+    ],
+    "hint": [
+      "按住把手合盖。松手时，看看方格是怎样压出来的。",
+      "Hold to close. Release to see the shape left by the two irons."
+    ],
+    "paper": "#f2e6d6"
   },
   "dancer": {
     "label": [
@@ -432,6 +597,17 @@
     ],
     "paper": "#e8e8db"
   },
+  "castanet": {
+    "label": [
+      "手持响板",
+      "Castanets"
+    ],
+    "hint": [
+      "合一下",
+      "Clack"
+    ],
+    "paper": "#e6e9e1"
+  },
   "windshield": {
     "label": [
       "双臂雨刷",
@@ -442,6 +618,17 @@
       "One turn of the crank sweeps both blades up and back."
     ],
     "paper": "#e0e7e6"
+  },
+  "drawbridge": {
+    "label": [
+      "双开吊桥",
+      "Drawbridge"
+    ],
+    "hint": [
+      "让小船开个来回。过桥时看两边的配重。",
+      "Send the boat through and back. Watch the counterweights."
+    ],
+    "paper": "#e2ecea"
   },
   "toaster": {
     "label": [
@@ -466,6 +653,17 @@
     "paper": "#e1eaee",
     "start": 1
   },
+  "duckpond": {
+    "label": [
+      "钓金鱼",
+      "Fishing"
+    ],
+    "hint": [
+      "碰一下鱼嘴，再看钓竿怎样把鱼提起来。",
+      "Watch the magnet touch the fish, then lift it up."
+    ],
+    "paper": "#dff0ee"
+  },
   "lipstick": {
     "label": [
       "唇膏",
@@ -488,6 +686,17 @@
       "Squeeze the handles. Where do the cutting edges meet first?"
     ],
     "paper": "#e5ebe8"
+  },
+  "soda": {
+    "label": [
+      "汽水机",
+      "Soda"
+    ],
+    "hint": [
+      "按红钮放出一罐。松开后，看看黄罐停在哪里。",
+      "Press to vend. Release and watch where the yellow can stops."
+    ],
+    "paper": "#e6ebed"
   },
   "bunny": {
     "label": [
@@ -512,6 +721,17 @@
     "paper": "#e0e9e7",
     "start": 0.75
   },
+  "bolang": {
+    "label": [
+      "拨浪鼓",
+      "Pellet drum"
+    ],
+    "hint": [
+      "转手柄",
+      "Twirl"
+    ],
+    "paper": "#e5eee8"
+  },
   "punch": {
     "label": [
       "打孔机",
@@ -534,6 +754,17 @@
     ],
     "paper": "#f2e9dd"
   },
+  "cablecar": {
+    "label": [
+      "山间缆车",
+      "Cable cars"
+    ],
+    "hint": [
+      "看红车往山上走，蓝车正好往下走。",
+      "The red cabin climbs as the blue one descends."
+    ],
+    "paper": "#e1ebed"
+  },
   "seesaw": {
     "label": [
       "木马跷跷板",
@@ -544,6 +775,17 @@
       "Hold to lower the red pony. Release to lower the blue one."
     ],
     "paper": "#f4e9d8"
+  },
+  "shooter": {
+    "label": [
+      "投篮机",
+      "Hoops"
+    ],
+    "hint": [
+      "看篮球入网，再看它从哪里滚回来。",
+      "Follow the ball through the net and back."
+    ],
+    "paper": "#f1e6d9"
   },
   "stapler": {
     "label": [
@@ -556,6 +798,17 @@
     ],
     "paper": "#ece8e1"
   },
+  "tap": {
+    "label": [
+      "水龙头",
+      "Tap"
+    ],
+    "hint": [
+      "按住开水，松手关水。盯住手轮上的小白点。",
+      "Hold for water and release to stop. Follow the white dot."
+    ],
+    "paper": "#e1e9eb"
+  },
   "crane": {
     "label": [
       "卷扬吊车",
@@ -566,6 +819,28 @@
       "Hold to hoist the crate. Release to lower it."
     ],
     "paper": "#f0ebe1"
+  },
+  "kalimba": {
+    "label": [
+      "拇指琴",
+      "Kalimba"
+    ],
+    "hint": [
+      "拨中间",
+      "Pluck"
+    ],
+    "paper": "#f3e8d9"
+  },
+  "cycle": {
+    "label": [
+      "自行车",
+      "Bicycle"
+    ],
+    "hint": [
+      "盯住后轮红点，再对照脚踏板数圈数。",
+      "Count turns of the rear dot against turns of the pedals."
+    ],
+    "paper": "#eee8df"
   },
   "penguin": {
     "label": [
@@ -578,6 +853,17 @@
     ],
     "paper": "#deedf2"
   },
+  "rockhorse": {
+    "label": [
+      "摇摇马",
+      "Rocker"
+    ],
+    "hint": [
+      "按住让马头低下去，松手看它前后摇摆。",
+      "Hold for a bow. Release to rock back and forth."
+    ],
+    "paper": "#f0e6d8"
+  },
   "semaphore": {
     "label": [
       "臂板信号机",
@@ -588,6 +874,28 @@
       "Hold the yellow grip. Watch the striped arm shift the lenses."
     ],
     "paper": "#e8e7df"
+  },
+  "washer": {
+    "label": [
+      "洗衣机",
+      "Washer"
+    ],
+    "hint": [
+      "红短袖刚往下掉，黄毛巾又被带起来。",
+      "Watch the striped top fall as the towel lifts."
+    ],
+    "paper": "#e5eeed"
+  },
+  "flexatone": {
+    "label": [
+      "弹簧片琴",
+      "Flexatone"
+    ],
+    "hint": [
+      "晃一晃",
+      "Shake"
+    ],
+    "paper": "#e9e8dc"
   },
   "coffeemill": {
     "label": [
@@ -600,6 +908,17 @@
     ],
     "paper": "#eee5d8"
   },
+  "sailboat": {
+    "label": [
+      "舵柄帆船",
+      "Sailboat"
+    ],
+    "hint": [
+      "从船尾看舵柄，再从下面看舵叶。",
+      "Watch the tiller from above and the rudder from below."
+    ],
+    "paper": "#e1ecea"
+  },
   "pencilsharpener": {
     "label": [
       "削笔器",
@@ -610,6 +929,128 @@
       "Crank the red handle. Watch the eraser as the pencil feeds in."
     ],
     "paper": "#eeebde"
+  },
+  "topsy": {
+    "label": [
+      "竹蜻蜓",
+      "Rotor"
+    ],
+    "hint": [
+      "看橙色叶尖，什么时候升到最高？",
+      "Follow the orange tip to its highest point."
+    ],
+    "paper": "#e3eee5"
+  },
+  "sewing": {
+    "label": [
+      "缝纫机",
+      "Sewing"
+    ],
+    "hint": [
+      "摇一圈手轮，看看红线下面的蓝布怎么挪。",
+      "Turn the wheel and watch the blue cloth move under the red thread."
+    ],
+    "paper": "#eee5d5"
+  },
+  "hihat": {
+    "label": [
+      "踩镲",
+      "Hi-hat"
+    ],
+    "hint": [
+      "踩踏板",
+      "Step"
+    ],
+    "paper": "#e5ebe9"
+  },
+  "tread": {
+    "label": [
+      "雪地车",
+      "Snowcat"
+    ],
+    "hint": [
+      "跟着黄色履带板走一圈，看看它怎样绕过车轮。",
+      "Follow the yellow shoe over the wheels and back."
+    ],
+    "paper": "#e9eeec"
+  },
+  "tumbler": {
+    "label": [
+      "仓鼠轮",
+      "Hamster"
+    ],
+    "hint": [
+      "看脚下的横条，再看头顶的横条。",
+      "Compare the treads above and below the hamster."
+    ],
+    "paper": "#e7efe4"
+  },
+  "shutter": {
+    "label": [
+      "百叶窗",
+      "Blind"
+    ],
+    "hint": [
+      "往右拉，看窗外的小帆船和落日。",
+      "Slide right to reveal a little sailboat at sunset."
+    ],
+    "paper": "#eee3d1",
+    "start": 0.662
+  },
+  "gong": {
+    "label": [
+      "小铜锣",
+      "Gong"
+    ],
+    "hint": [
+      "敲锣",
+      "Strike"
+    ],
+    "paper": "#ede4d5"
+  },
+  "escalator": {
+    "label": [
+      "自动扶梯",
+      "Escalator"
+    ],
+    "hint": [
+      "看台阶在顶层并成一排，再从底下绕回来。",
+      "Watch the steps flatten at the top and return underneath."
+    ],
+    "paper": "#e6eeeb"
+  },
+  "skate": {
+    "label": [
+      "指尖滑板",
+      "Skate"
+    ],
+    "hint": [
+      "按住看板底的闪电，松手落地。",
+      "Hold to see the bolt. Release to land."
+    ],
+    "paper": "#e3ebed"
+  },
+  "vacuum": {
+    "label": [
+      "吸尘器",
+      "Vacuum"
+    ],
+    "hint": [
+      "转一圈双色滚刷，看看面包屑去了哪里。",
+      "Turn the two-colour brush and follow the crumbs."
+    ],
+    "paper": "#e5e6e5"
+  },
+  "rainstick": {
+    "label": [
+      "雨棍",
+      "Rainstick"
+    ],
+    "hint": [
+      "倒过来",
+      "Tip over"
+    ],
+    "paper": "#e7efee"
   }
 };
   if(typeof module!=="undefined" && module.exports) module.exports = tray;

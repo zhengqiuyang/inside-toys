@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Gong",
+    "intro": "Watch the cords after a strike. The large slow swing is only one part of the motion.",
+    "action": "Strike",
+    "stages": [
+      "Ready",
+      "Strike",
+      "Return"
+    ],
+    "parts": {
+      "base": [
+        "Base",
+        "Wide feet support the rack and leave the gong clear of the table."
+      ],
+      "frame": [
+        "Rack",
+        "The two suspension points help keep the gong facing forward."
+      ],
+      "cords": [
+        "Cords",
+        "Thin cords hang from the two holes near the rim."
+      ],
+      "plate": [
+        "Gong",
+        "The raised boss receives the blow. The thinner plate around it vibrates."
+      ],
+      "mallet": [
+        "Mallet",
+        "The soft-wrapped head pulls back immediately after impact."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "小铜锣",
+      "Gong"
+    ],
+    "hint": [
+      "敲锣",
+      "Strike"
+    ],
+    "paper": "#ede4d5"
+  },
+  "notes": {
+    "why": [
+      "悬起来的锣可以自由振动。眼睛看得清的是整面锣的晃动，听得到的是锣面更快的振动。",
+      "The suspended plate can vibrate freely. You see the slow swing of the whole gong, but hear much faster vibrations in its surface."
+    ],
+    "steps": [
+      [
+        "base",
+        "把长木座架在两条短脚上。",
+        "Place the long base on the two feet."
+      ],
+      [
+        "frame",
+        "把立柱插进木座，扣上横梁。",
+        "Fit the uprights, then the crossbar."
+      ],
+      [
+        "cords",
+        "把绳子分挂在横梁两侧。",
+        "Hang the cords from the bar."
+      ],
+      [
+        "plate",
+        "挂好锣面，凸起的一面朝前。",
+        "Tie on the gong with the boss facing you."
+      ],
+      [
+        "mallet",
+        "把软槌对准锣心。",
+        "Line up the mallet with the boss."
+      ]
+    ]
+  },
+  "keywords": "铜锣 锣鼓 gongs percussion mallet",
+  "scope": [
+    "只演示敲击和摆动，不计算锣面形变。",
+    "The animation shows the blow and swing, omitting plate deformation."
+  ],
+  "poster": 0.24
+}

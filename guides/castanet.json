@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Castanets",
+    "intro": "Look across the gap. The rims of the hollow shells meet first.",
+    "action": "Clack",
+    "stages": [
+      "Open",
+      "Contact",
+      "Release"
+    ],
+    "parts": {
+      "lower": [
+        "Lower shell",
+        "The bowl is hollow, so the rim takes the impact."
+      ],
+      "upper": [
+        "Upper shell",
+        "The domed back fits under the moving fingers."
+      ],
+      "tie": [
+        "Lacing",
+        "The lacing holds the tails together while the other end opens."
+      ],
+      "knot": [
+        "Knot",
+        "A tight knot limits how far apart the shells can open."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "手持响板",
+      "Castanets"
+    ],
+    "hint": [
+      "合一下",
+      "Clack"
+    ],
+    "paper": "#e6e9e1"
+  },
+  "notes": {
+    "why": [
+      "木壳中间挖空，两片合起来时，外圈整齐地撞一下，声音短而脆。",
+      "The bowls are hollowed out. When they close, their rims meet in a sharp, short clack."
+    ],
+    "steps": [
+      [
+        "lower",
+        "下壳凹面朝上，尾耳向左。",
+        "Face the lower bowl up with the tab to the left."
+      ],
+      [
+        "upper",
+        "把上壳扣过来，对齐两片尾耳。",
+        "Turn the second bowl over and align the tabs."
+      ],
+      [
+        "tie",
+        "绳子穿过尾耳，在外侧绕回。",
+        "Thread the tabs and bring the loops back outside."
+      ],
+      [
+        "knot",
+        "系好绳结，给两片木壳留一道缝。",
+        "Tie the ends with space between the shells."
+      ]
+    ]
+  },
+  "keywords": "响板 木壳 castanet clack percussion",
+  "scope": [
+    "绳孔省略，两片木壳绕同一条线摆动。",
+    "Cord holes are omitted. The shells turn about a common line."
+  ],
+  "poster": 0
+}

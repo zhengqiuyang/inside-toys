@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Güiro",
+    "intro": "Slide the scraper across the ribs. Faster strokes bring the clicks closer together.",
+    "action": "Scrape",
+    "stages": [
+      "Start",
+      "Ridges",
+      "End"
+    ],
+    "parts": {
+      "gourd": [
+        "Body",
+        "The wide hollow body has two finger holes in its side."
+      ],
+      "plate": [
+        "Soundboard",
+        "A shared plate carries the taps to the body."
+      ],
+      "ribs": [
+        "Ribs",
+        "The scraper climbs and drops over each rib."
+      ],
+      "stick": [
+        "Scraper",
+        "The narrow tip rides the ridges. Drag slowly to see it bob."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "木刮瓜",
+      "Güiro"
+    ],
+    "hint": [
+      "刮过去",
+      "Scrape"
+    ],
+    "paper": "#f2e8d8"
+  },
+  "notes": {
+    "why": [
+      "慢慢拉，能数清十二下。每道木棱都是一个小台阶，刮棒落下来就敲响一次。",
+      "You can count twelve taps in a slow pass. Each rib lifts the scraper and lets it fall."
+    ],
+    "steps": [
+      [
+        "gourd",
+        "指孔朝外，平的一面朝上。",
+        "Face the finger holes forward and the flat back up."
+      ],
+      [
+        "plate",
+        "把背板的两头扣到瓜身上。",
+        "Seat both ends of the board on the body."
+      ],
+      [
+        "ribs",
+        "把十二道木棱横着排在背板上。",
+        "Fit the twelve ribs across the board."
+      ],
+      [
+        "stick",
+        "让刮棒细头搭在木棱前。",
+        "Place the thin tip just before the ridges."
+      ]
+    ]
+  },
+  "keywords": "刮胡 刮瓜 鱼蛙 guiro scraper wooden ridges percussion",
+  "scope": [
+    "木棱单独画出，瓜身的空腔和手指孔只画外观。",
+    "The ribs are separate. The cavity and finger holes are shown on the surface only."
+  ],
+  "poster": 0.66
+}

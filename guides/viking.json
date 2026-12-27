@@ -1,0 +1,98 @@
+{
+  "english": {
+    "name": "Pirate ship",
+    "intro": "Watch the horns on the prow. At each high point the ship pauses before speeding back down.",
+    "action": "Swing",
+    "stages": [
+      "Centre",
+      "Right",
+      "Centre",
+      "Left",
+      "Centre"
+    ],
+    "parts": {
+      "ship": [
+        "Hull",
+        "The prow and stern curl upwards. Trace the curved keel. It comes nearest to the base as the boat passes the middle."
+      ],
+      "bow": [
+        "Dragon prow",
+        "The dragon rises with the prow as the stern drops. Both ends swing about the same pin."
+      ],
+      "shields": [
+        "Shields",
+        "Five shields line each side. Follow the middle one along its own arc around the pivot."
+      ],
+      "arms": [
+        "Swing arms",
+        "The two red arms run from the boat to the upper sleeve. At either end the arms tilt without changing length."
+      ],
+      "pin": [
+        "Pivot pin",
+        "The pin through both supports stays still. Only the central sleeve turns. Look near the brass end cap to see the join."
+      ],
+      "front": [
+        "Front frame",
+        "The wide feet support one end of the pin. Use the cutaway to see the boat behind this frame."
+      ],
+      "back": [
+        "Rear frame",
+        "The two frames stand wider apart than the hull. At the top of the swing the shields pass between the supports."
+      ],
+      "base": [
+        "Wave base",
+        "Two rows of waves run along the base. Use the crests to judge how much clearance remains under the keel."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "海盗船",
+      "Pirates"
+    ],
+    "hint": [
+      "看龙头荡到最高点，再看它掠过正中。",
+      "Watch the prow pause high up and sweep through the centre."
+    ],
+    "paper": "#e4ebee"
+  },
+  "notes": {
+    "why": [
+      "摆臂把船限制在一段圆弧上。船从高处落下，重力势能转成动能，越过最低点后又逐渐减速。实物靠驱动装置补上每次摆动损失的能量。",
+      "The arms constrain the ship to an arc. As the ship drops it trades height for speed. Beyond the bottom it slows again. A real ride uses a drive to replace the energy lost on each swing."
+    ],
+    "steps": [
+      [
+        "base back",
+        "底座放平，在后排安好三角支架。",
+        "Seat the rear frame on the wave base."
+      ],
+      [
+        "ship bow shields",
+        "接上龙头，把盾牌挂在船舷两侧。",
+        "Fit the dragon prow and hang the shields on both sides."
+      ],
+      [
+        "arms",
+        "把两根红摆臂的下端接到船上。",
+        "Connect both red swing arms to the hull."
+      ],
+      [
+        "pin",
+        "让长销穿过摆臂上方的套筒。",
+        "Pass the pin through the sleeve at the top of the arms."
+      ],
+      [
+        "front",
+        "对齐前支架的轴孔，让摆轴两头都有支撑。",
+        "Match the front bearing to the free end of the pin."
+      ]
+    ]
+  },
+  "keywords": "海盗船 游乐场 秋千 摆 锤 船 pirate ship swing pendulum viking",
+  "scope": [
+    "摆角按正弦曲线变化，省略驱动轮和制动器。",
+    "The swing follows a sine curve. The drive wheel and brakes are omitted."
+  ],
+  "poster": 0.173
+}

@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Flying rotor",
+    "intro": "Pull the orange ring. The vanes spin up and the spindle lifts out of its socket.",
+    "action": "Pull",
+    "stages": [
+      "Ready",
+      "Spin",
+      "Lift",
+      "Descend",
+      "Ready"
+    ],
+    "parts": {
+      "sun": [
+        "Orange tip",
+        "View the long edges from the side. One is higher. The pitched vane pushes air down as it turns."
+      ],
+      "sea": [
+        "Blue tip",
+        "Sight along the blue tip. The two blades tilt opposite ways because they travel in opposite directions across the circle."
+      ],
+      "peg": [
+        "Spindle",
+        "The spindle turns with both blades. A brass plate grips the roots and a square tip meets the socket below."
+      ],
+      "ring": [
+        "Pull ring",
+        "The exposed cord grows longer as the ring moves right. It returns to the housing at the end of the pull."
+      ],
+      "cord": [
+        "Cord",
+        "The cord leaves the rim at a tangent. A straight pull spins the drum about its vertical axis."
+      ],
+      "spool": [
+        "Drum",
+        "Cut away the tube to see the cord meet the drum. It can rewind once the spindle lifts free."
+      ],
+      "tube": [
+        "Launcher",
+        "The top ring steadies the spindle. A brass eye guides the pull cord at the side. The return drive sits below."
+      ],
+      "base": [
+        "Stand",
+        "The handle flares out into a freestanding base. A narrow rubber foot sits underneath."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "竹蜻蜓",
+      "Rotor"
+    ],
+    "hint": [
+      "看橙色叶尖，什么时候升到最高？",
+      "Follow the orange tip to its highest point."
+    ],
+    "paper": "#e3eee5"
+  },
+  "notes": {
+    "why": [
+      "拉绳带动卷轮，卷轮把竹轴转起来。两片斜叶转动时把空气往下推，空气也向上推叶片。升力超过重力，竹蜻蜓才会离开发射筒。",
+      "A pull spins the drum and spindle. The pitched blades push air down and the air pushes back up. The rotor lifts clear of the socket when lift exceeds its weight."
+    ],
+    "steps": [
+      [
+        "base tube",
+        "把发射筒竖在握把底座上。",
+        "Stand the launcher on the handle base."
+      ],
+      [
+        "spool cord ring",
+        "装入卷轮，把绳子从侧孔穿到拉环。",
+        "Fit the drum and feed the cord through the side to the ring."
+      ],
+      [
+        "peg",
+        "让竹轴下端落进卷轮上的轴套。",
+        "Fit the spindle tip into the socket."
+      ],
+      [
+        "sun sea",
+        "把两片竹叶的根部夹到铜片下面。",
+        "Seat both blade roots beneath the brass plate."
+      ]
+    ]
+  },
+  "keywords": "竹蜻蜓 飞行器 拉绳 螺旋桨 飞天 bamboo rotor propeller pull spin",
+  "scope": [
+    "飞行高度和转速用关键帧表示，省略空气动力计算。落回筒内是演示复位。",
+    "Lift and spin are keyframed without an airflow simulation. The landing resets the model."
+  ],
+  "poster": 0.439
+}

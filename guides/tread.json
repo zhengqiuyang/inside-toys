@@ -1,0 +1,193 @@
+{
+  "english": {
+    "name": "Snowcat",
+    "action": "Run",
+    "stages": [
+      "Top",
+      "Front",
+      "Ground",
+      "Rear",
+      "Top"
+    ],
+    "intro": "Find the yellow shoe. Which way does it travel after passing the front wheel?",
+    "parts": {
+      "shoe-0": [
+        "Yellow shoe pair",
+        "The yellow shoe runs forward over the top, around the nose and back underneath."
+      ],
+      "shoe-1": [
+        "Track shoes 1",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-2": [
+        "Track shoes 2",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-3": [
+        "Track shoes 3",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-4": [
+        "Track shoes 4",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-5": [
+        "Track shoes 5",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-6": [
+        "Track shoes 6",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-7": [
+        "Track shoes 7",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-8": [
+        "Track shoes 8",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-9": [
+        "Track shoes 9",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-10": [
+        "Track shoes 10",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-11": [
+        "Track shoes 11",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-12": [
+        "Track shoes 12",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-13": [
+        "Track shoes 13",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-14": [
+        "Track shoes 14",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-15": [
+        "Track shoes 15",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-16": [
+        "Track shoes 16",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-17": [
+        "Track shoes 17",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-18": [
+        "Track shoes 18",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-19": [
+        "Track shoes 19",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-20": [
+        "Track shoes 20",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "shoe-21": [
+        "Track shoes 21",
+        "A crosswise ridge grips the ground. The chassis stays still here."
+      ],
+      "shoe-22": [
+        "Track shoes 22",
+        "The small gaps open on the outside as the shoes round the wheel."
+      ],
+      "shoe-23": [
+        "Track shoes 23",
+        "The tracks run at equal speed. Each pair of matching shoes is grouped together."
+      ],
+      "driver": [
+        "Drive wheels",
+        "A red mark makes three turns during one trip of the yellow shoe."
+      ],
+      "idler": [
+        "Idlers",
+        "The track changes direction here. The wheel touches its inner edge. Drive teeth are omitted."
+      ],
+      "road-0": [
+        "Road wheel 1",
+        "These smaller wheels bear on the lower run. A smaller radius means more turns over the same distance."
+      ],
+      "road-1": [
+        "Road wheel 2",
+        "These smaller wheels bear on the lower run. A smaller radius means more turns over the same distance."
+      ],
+      "road-2": [
+        "Road wheel 3",
+        "These smaller wheels bear on the lower run. A smaller radius means more turns over the same distance."
+      ],
+      "frame": [
+        "Frame and fenders",
+        "The fenders cover the upper runs. Cut away the frame to see each shoe follow the end wheels."
+      ],
+      "cab": [
+        "Cab",
+        "Broad windows wrap three sides of the cab. Use the fixed roof beacon as a reference for the moving shoe."
+      ],
+      "deck": [
+        "Rear housing",
+        "The rear housing sits above the drive wheels. The internal driveline is omitted."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "雪地车",
+      "Snowcat"
+    ],
+    "hint": [
+      "跟着黄色履带板走一圈，看看它怎样绕过车轮。",
+      "Follow the yellow shoe over the wheels and back."
+    ],
+    "paper": "#e9eeec"
+  },
+  "keywords": "雪地车 雪橇 履带 履带板 雪山 除雪车 snowcat snow crawler track tread belt",
+  "scope": [
+    "按闭合路径移动两列履带板，车架固定，省略驱动齿与悬架。",
+    "Paired shoes follow a loop on a fixed chassis. Drive teeth and suspension are omitted."
+  ],
+  "notes": {
+    "why": [
+      "驱动轮带着一圈履带板走。下方一排压在地面上，前后两端轮流弯过轮缘，上方的一排送回去。车身的重量由中间几只支重轮传到下段履带。",
+      "Drive wheels circulate the tracks. The lower shoes bear on the ground and the upper ones return. The smaller road wheels carry the chassis load onto the lower run."
+    ],
+    "steps": [
+      [
+        "frame",
+        "摆正底架，给两侧履带留出空间。",
+        "Centre the chassis between the tracks."
+      ],
+      [
+        "driver idler",
+        "在前后两端装上大轮。",
+        "Fit the large end wheels."
+      ],
+      [
+        "road-0 road-1 road-2",
+        "把三对小轮排在下方。",
+        "Line up the three road-wheel pairs."
+      ],
+      [
+        "shoe-0 shoe-1 shoe-2 shoe-3 shoe-4 shoe-5 shoe-6 shoe-7 shoe-8 shoe-9 shoe-10 shoe-11 shoe-12 shoe-13 shoe-14 shoe-15 shoe-16 shoe-17 shoe-18 shoe-19 shoe-20 shoe-21 shoe-22 shoe-23",
+        "让两圈履带板围住车轮，凸条朝外。",
+        "Wrap both tracks around the wheels, ridges out."
+      ],
+      [
+        "deck cab",
+        "动力舱放在后端，驾驶室朝前。",
+        "Seat the cab ahead of the power housing."
+      ]
+    ]
+  }
+}

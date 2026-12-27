@@ -1,0 +1,630 @@
+{
+  "version": 1,
+  "id": "gong",
+  "name": "小铜锣",
+  "intro": "敲完看挂绳。整面锣在晃，锣面上还有小得多、快得多的振动。",
+  "motion": "press",
+  "action": "敲锣",
+  "seconds": 0.88,
+  "stages": [
+    "举槌",
+    "敲响",
+    "摆回"
+  ],
+  "span": 9.2,
+  "expandedSpan": 14.1,
+  "view": [
+    0.372,
+    0.135,
+    1
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "木座",
+      "note": "两条宽脚托住横梁，锣底离桌面还留着空。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.62,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.992,
+            0
+          ],
+          "size": [
+            6.96,
+            0.34,
+            1.11
+          ],
+          "round": 0.112,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.59,
+            -3.23,
+            0
+          ],
+          "size": [
+            0.78,
+            0.25,
+            2.04
+          ],
+          "round": 0.1,
+          "color": "#47232a",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.59,
+            -3.23,
+            0
+          ],
+          "size": [
+            0.78,
+            0.25,
+            2.04
+          ],
+          "round": 0.1,
+          "color": "#47232a",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "name": "锣架",
+      "note": "悬挂点分在两侧，锣面不容易绕着绳子打转。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.25,
+        1.94,
+        -0.78
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            3.07,
+            0
+          ],
+          "size": [
+            7.36,
+            0.39,
+            0.56
+          ],
+          "round": 0.11,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.94,
+            0,
+            0
+          ],
+          "radius": 0.203,
+          "height": 6.2,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.94,
+            2.77,
+            0
+          ],
+          "radius": 0.28,
+          "height": 0.21,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.94,
+            -2.65,
+            0
+          ],
+          "radius": 0.28,
+          "height": 0.32,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -3.51,
+            3.25,
+            0
+          ],
+          "radius": 0.31,
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.94,
+            0,
+            0
+          ],
+          "radius": 0.203,
+          "height": 6.2,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.94,
+            2.77,
+            0
+          ],
+          "radius": 0.28,
+          "height": 0.21,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.94,
+            -2.65,
+            0
+          ],
+          "radius": 0.28,
+          "height": 0.32,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.51,
+            3.25,
+            0
+          ],
+          "radius": 0.31,
+          "color": "#ffbd3d",
+          "material": "brass"
+        }
+      ]
+    },
+    {
+      "id": "cords",
+      "name": "吊绳",
+      "note": "细绳只拴住上边缘的两个孔。",
+      "evidence": "illustrative",
+      "explode": [
+        1.53,
+        1.32,
+        0.25
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.2165,
+            2.425,
+            0.065
+          ],
+          "radius": 0.057,
+          "height": 1.088453,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            9.237498,
+            -41.924915,
+            -156.184824
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.053,
+            1.91,
+            0.13
+          ],
+          "radius": 0.129,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.2165,
+            2.425,
+            0.065
+          ],
+          "radius": 0.057,
+          "height": 1.088453,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            9.237498,
+            41.924915,
+            156.184824
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.053,
+            1.91,
+            0.13
+          ],
+          "radius": 0.129,
+          "color": "#df3229",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        2.94,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.48,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.62,
+          "rotate": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.79,
+          "rotate": [
+            -4.1,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.91,
+          "rotate": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plate",
+      "name": "铜锣",
+      "note": "槌子敲在中央的凸起上，周围较薄的锣面跟着振动。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.78
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.31,
+          "height": 0.177,
+          "color": "#ffbd3d",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            -0.047
+          ],
+          "radius": 2.26,
+          "wire": 0.125,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0.095
+          ],
+          "radius": 1.18,
+          "wire": 0.022,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0.095
+          ],
+          "radius": 1.28,
+          "wire": 0.022,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0.095
+          ],
+          "radius": 1.83,
+          "wire": 0.022,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0.095
+          ],
+          "radius": 1.94,
+          "wire": 0.022,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0.076
+          ],
+          "radius": 1,
+          "scale": [
+            0.858,
+            0.858,
+            0.354
+          ],
+          "color": "#c78029",
+          "material": "brass"
+        }
+      ],
+      "pivot": [
+        0,
+        2.94,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.48,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.62,
+          "rotate": [
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.79,
+          "rotate": [
+            -4.1,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.91,
+          "rotate": [
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mallet",
+      "name": "锣槌",
+      "note": "槌头裹一层软布，碰到锣就退回来。",
+      "evidence": "illustrative",
+      "explode": [
+        1.45,
+        -0.27,
+        2.5
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            1.29,
+            -0.95,
+            1.139
+          ],
+          "radius": 0.122,
+          "height": 2.994462,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            7.950636,
+            -16.074337,
+            -127.591029
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.15,
+            0,
+            0.94
+          ],
+          "radius": 0.52,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0.15,
+            0,
+            0.94
+          ],
+          "radius": 0.5,
+          "wire": 0.048,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "pivot": [
+        2.43,
+        -1.9,
+        1.338
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            34,
+            0
+          ]
+        },
+        {
+          "t": 0.35,
+          "rotate": [
+            0,
+            14,
+            0
+          ]
+        },
+        {
+          "t": 0.48,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.68,
+          "rotate": [
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            34,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

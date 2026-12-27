@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Stand mixer",
+    "action": "Whisk",
+    "stages": [
+      "Start",
+      "Back",
+      "Left",
+      "Front",
+      "Orbit"
+    ],
+    "intro": "Follow the gold wire. In Cutaway look down at the pinion running inside the ring.",
+    "parts": {
+      "whisk": [
+        "Balloon whisk",
+        "Track the gold wire as the whisk spins and changes position. Each loop passes near the wall and back across the centre."
+      ],
+      "pinion": [
+        "Whisk pinion",
+        "The pinion is fixed to the whisk shaft. Every eight ring teeth it passes mean one turn relative to the carrier."
+      ],
+      "arm": [
+        "Carrier",
+        "The central shaft spins the disc. An off-centre bearing takes the whisk once around the bowl."
+      ],
+      "gear": [
+        "Ring gear",
+        "Twenty-four teeth face inward. The ring is fixed to the head and the small pinion rolls along it."
+      ],
+      "cream": [
+        "Cream and bubbles",
+        "Wires pull cream along as they move. Pale swirls and bubbles indicate the stirring direction."
+      ],
+      "bowl": [
+        "Steel bowl",
+        "The narrow foot locks into a circular seat. The bowl stays still while its wide rim leaves room for the whisk to travel."
+      ],
+      "head": [
+        "Motor head",
+        "The head projects over the bowl. A round cap below the silver band marks the drive axis."
+      ],
+      "stand": [
+        "Stand and column",
+        "The seat supports the bowl and the column supports the head. Look from above to compare the centres of the bowl and carrier."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "打蛋机",
+      "Mixer"
+    ],
+    "hint": [
+      "碗没有转。看打蛋笼怎么绕到另一边。",
+      "The bowl stays still. Watch the whisk cross to the other side."
+    ],
+    "paper": "#eee4db"
+  },
+  "notes": {
+    "why": [
+      "偏心转盘带着打蛋笼绕碗心走，固定齿圈又迫使小轮自转。金色钢丝沿着两种转动叠成的路线，反复经过碗底不同位置。",
+      "The carrier takes the whisk around the bowl while the fixed ring makes it spin. The gold wire traces a path that combines both motions and reaches different parts of the bowl."
+    ],
+    "steps": [
+      [
+        "stand bowl",
+        "锁好碗底，让立柱留在右手边。",
+        "Lock in the bowl with the column on the right."
+      ],
+      [
+        "cream",
+        "把奶油放到打蛋笼能碰到的高度。",
+        "Fill to a level the whisk can reach."
+      ],
+      [
+        "gear arm",
+        "把固定齿圈对准转盘的中心。",
+        "Centre the fixed ring on the carrier."
+      ],
+      [
+        "pinion whisk",
+        "小轮接在笼轴上，靠住内齿。",
+        "Join the pinion to the whisk shaft against the ring teeth."
+      ],
+      [
+        "head",
+        "盖好机头，检查打蛋笼的绕行间隙。",
+        "Fit the head with room for the whisk to travel."
+      ]
+    ]
+  },
+  "keywords": "打蛋器 打蛋机 厨师机 奶油 烘焙 搅拌器 行星 mixer stand whisk cream planetary baking",
+  "scope": [
+    "用二十四齿内圈和八齿小轮示意双重转动，省略电机，奶油旋纹只标方向。",
+    "A 24-tooth ring and 8-tooth pinion show compound rotation. The motor is omitted and swirls indicate direction only."
+  ]
+}

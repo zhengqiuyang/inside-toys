@@ -1,0 +1,2096 @@
+{
+  "version": 1,
+  "id": "helicopter",
+  "name": "双桨小直升机",
+  "intro": "看带红条的主桨叶转回原地。再做一次，这次盯着尾桨上的黄点。",
+  "motion": "turn",
+  "action": "转动旋翼",
+  "seconds": 2.57,
+  "stages": [
+    "起点",
+    "四分之一圈",
+    "半圈",
+    "四分之三圈",
+    "一圈"
+  ],
+  "view": [
+    -0.343,
+    0.344,
+    1
+  ],
+  "span": 8.786,
+  "expandedSpan": 14.029,
+  "parts": [
+    {
+      "id": "rotor",
+      "name": "主旋翼",
+      "note": "三片桨叶绕着竖轴转。红白条纹只画在其中一片上，方便记圈数。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.779,
+        2.922,
+        0.555
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.141,
+            0.087,
+            0.734
+          ],
+          "round": 0.038,
+          "at": [
+            -0.323231,
+            0,
+            -0.098822
+          ],
+          "rotate": [
+            0,
+            253,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            2.244
+          ],
+          "round": 0.038,
+          "at": [
+            -1.599898,
+            0,
+            -0.489138
+          ],
+          "rotate": [
+            0,
+            253,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            0.146
+          ],
+          "round": 0.038,
+          "at": [
+            -2.715906,
+            0,
+            -0.830336
+          ],
+          "rotate": [
+            0,
+            253,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fffae7"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            0.228
+          ],
+          "round": 0.038,
+          "at": [
+            -2.886128,
+            0,
+            -0.882378
+          ],
+          "rotate": [
+            0,
+            253,
+            0
+          ],
+          "material": "plastic",
+          "color": "#df4436"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.104,
+          "at": [
+            -0.374871,
+            0.029,
+            -0.11461
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.141,
+            0.087,
+            0.734
+          ],
+          "round": 0.038,
+          "at": [
+            0.076033,
+            0,
+            0.329337
+          ],
+          "rotate": [
+            0,
+            373,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            2.244
+          ],
+          "round": 0.038,
+          "at": [
+            0.376343,
+            0,
+            1.630121
+          ],
+          "rotate": [
+            0,
+            373,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            0.146
+          ],
+          "round": 0.038,
+          "at": [
+            0.638861,
+            0,
+            2.767211
+          ],
+          "rotate": [
+            0,
+            373,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            0.228
+          ],
+          "round": 0.038,
+          "at": [
+            0.678902,
+            0,
+            2.940649
+          ],
+          "rotate": [
+            0,
+            373,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.104,
+          "at": [
+            0.088181,
+            0.029,
+            0.381953
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.141,
+            0.087,
+            0.734
+          ],
+          "round": 0.038,
+          "at": [
+            0.247198,
+            0,
+            -0.230515
+          ],
+          "rotate": [
+            0,
+            493,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            2.244
+          ],
+          "round": 0.038,
+          "at": [
+            1.223555,
+            0,
+            -1.140983
+          ],
+          "rotate": [
+            0,
+            493,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            0.146
+          ],
+          "round": 0.038,
+          "at": [
+            2.077045,
+            0,
+            -1.936875
+          ],
+          "rotate": [
+            0,
+            493,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.313,
+            0.087,
+            0.228
+          ],
+          "round": 0.038,
+          "at": [
+            2.207225,
+            0,
+            -2.058271
+          ],
+          "rotate": [
+            0,
+            493,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.104,
+          "at": [
+            0.286691,
+            0.029,
+            -0.267343
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.34,
+          "height": 0.193,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            0,
+            0.111,
+            0
+          ],
+          "scale": [
+            0.315,
+            0.164,
+            0.315
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "torus",
+          "radius": 0.302,
+          "wire": 0.023,
+          "at": [
+            0,
+            0.111,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        }
+      ],
+      "anchor": [
+        -2.477,
+        0.021,
+        0.023
+      ],
+      "at": [
+        -0.61,
+        1.823,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shaft",
+      "name": "主轴",
+      "note": "宽齿轮和主轴一起转。换到剖面，留意它旁边横着的小齿轮。",
+      "evidence": "illustrative",
+      "explode": [
+        -3.463,
+        0.541,
+        1.211
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.111,
+          "height": 1.566,
+          "at": [
+            0,
+            -0.767,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.206,
+          "height": 0.142,
+          "at": [
+            0,
+            -0.254,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.206,
+          "height": 0.142,
+          "at": [
+            0,
+            -0.542,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.612,
+          "height": 0.162,
+          "topRadius": 0.476,
+          "at": [
+            0,
+            -1.715,
+            0
+          ],
+          "material": "brass",
+          "color": "#e9aa42"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0,
+            -1.63,
+            0.531
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.181613,
+            -1.63,
+            0.498977
+          ],
+          "rotate": [
+            0,
+            20,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.34132,
+            -1.63,
+            0.40677
+          ],
+          "rotate": [
+            0,
+            40,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.459859,
+            -1.63,
+            0.2655
+          ],
+          "rotate": [
+            0,
+            60,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.522933,
+            -1.63,
+            0.092207
+          ],
+          "rotate": [
+            0,
+            80,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.522933,
+            -1.63,
+            -0.092207
+          ],
+          "rotate": [
+            0,
+            100,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.459859,
+            -1.63,
+            -0.2655
+          ],
+          "rotate": [
+            0,
+            120,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.34132,
+            -1.63,
+            -0.40677
+          ],
+          "rotate": [
+            0,
+            140,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0.181613,
+            -1.63,
+            -0.498977
+          ],
+          "rotate": [
+            0,
+            160,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            0,
+            -1.63,
+            -0.531
+          ],
+          "rotate": [
+            0,
+            180,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.181613,
+            -1.63,
+            -0.498977
+          ],
+          "rotate": [
+            0,
+            200,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.34132,
+            -1.63,
+            -0.40677
+          ],
+          "rotate": [
+            0,
+            220,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.459859,
+            -1.63,
+            -0.2655
+          ],
+          "rotate": [
+            0,
+            240,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.522933,
+            -1.63,
+            -0.092207
+          ],
+          "rotate": [
+            0,
+            260,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.522933,
+            -1.63,
+            0.092207
+          ],
+          "rotate": [
+            0,
+            280,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.459859,
+            -1.63,
+            0.2655
+          ],
+          "rotate": [
+            0,
+            300,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.34132,
+            -1.63,
+            0.40677
+          ],
+          "rotate": [
+            0,
+            320,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.047,
+            0.132
+          ],
+          "round": 0.022,
+          "at": [
+            -0.181613,
+            -1.63,
+            0.498977
+          ],
+          "rotate": [
+            0,
+            340,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        }
+      ],
+      "anchor": [
+        0,
+        -0.734,
+        0.137
+      ],
+      "at": [
+        -0.61,
+        1.823,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "name": "尾传动轴",
+      "note": "小齿轮绕水平轴转，带着长轴把转动一路传到机尾。这里用色块标出轮齿位置。",
+      "evidence": "illustrative",
+      "explode": [
+        1.006,
+        1.756,
+        -1.154
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.072,
+          "height": 2.978,
+          "at": [
+            1.519,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.225,
+          "height": 0.147,
+          "topRadius": 0.151,
+          "at": [
+            -0.053,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.162,
+          "height": 0.117,
+          "topRadius": 0.211,
+          "at": [
+            2.881,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.106,
+          "height": 0.129,
+          "at": [
+            0.298,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.126,
+            0.019,
+            0.048
+          ],
+          "round": 0.009,
+          "at": [
+            0.298,
+            0.103,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.106,
+          "height": 0.129,
+          "at": [
+            1.66,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.126,
+            0.019,
+            0.048
+          ],
+          "round": 0.009,
+          "at": [
+            1.66,
+            0.103,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.106,
+          "height": 0.129,
+          "at": [
+            2.711,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.126,
+            0.019,
+            0.048
+          ],
+          "round": 0.009,
+          "at": [
+            2.711,
+            0.103,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        }
+      ],
+      "anchor": [
+        1.562,
+        0.094,
+        0
+      ],
+      "at": [
+        0,
+        0.409,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "rotate": [
+            1080,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "name": "尾桨",
+      "note": "尾桨绕横向的短轴转，扫过的平面与主旋翼不同。数黄点经过上方的次数，三次就是演示里主旋翼的一圈。",
+      "evidence": "illustrative",
+      "explode": [
+        1.148,
+        0.874,
+        1.693
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.091,
+          "height": 0.829,
+          "at": [
+            0,
+            0,
+            -0.087
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.199,
+          "height": 0.084,
+          "at": [
+            0,
+            0,
+            -0.223
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#dba257"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.174,
+            0.85,
+            0.089
+          ],
+          "round": 0.04,
+          "at": [
+            0,
+            -0.45,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.186,
+            0.127,
+            0.095
+          ],
+          "round": 0.031,
+          "at": [
+            0,
+            -0.727,
+            0
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.157,
+            0.095
+          ],
+          "round": 0.041,
+          "at": [
+            0,
+            -0.864,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.174,
+            0.85,
+            0.089
+          ],
+          "round": 0.04,
+          "at": [
+            0,
+            0.45,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.186,
+            0.127,
+            0.095
+          ],
+          "round": 0.031,
+          "at": [
+            0,
+            0.727,
+            0
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.157,
+            0.095
+          ],
+          "round": 0.041,
+          "at": [
+            0,
+            0.864,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.024,
+          "at": [
+            0,
+            0.858,
+            0.049
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#ffb51d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.184,
+          "height": 0.193,
+          "at": [
+            0,
+            0,
+            0.065
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.066,
+          "at": [
+            0,
+            0,
+            0.184
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        }
+      ],
+      "anchor": [
+        0.09,
+        0.766,
+        0.084
+      ],
+      "at": [
+        3.09,
+        0.409,
+        0.42
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fin",
+      "name": "尾梁和尾翼",
+      "note": "尾梁从机身向右逐渐变细，最细处仍要留出长轴转动的空间。",
+      "evidence": "illustrative",
+      "explode": [
+        1.495,
+        -1.647,
+        -0.64
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.586,
+          "height": 2.76,
+          "topRadius": 0.202,
+          "at": [
+            1.797,
+            0.409,
+            -0.04
+          ],
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.308688,
+          "height": 0.128,
+          "topRadius": 0.287688,
+          "at": [
+            2.46768,
+            0.409,
+            -0.04
+          ],
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.269904,
+          "height": 0.128,
+          "topRadius": 0.248904,
+          "at": [
+            2.74644,
+            0.409,
+            -0.04
+          ],
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              2.299,
+              0.433
+            ],
+            [
+              2.893,
+              1.682
+            ],
+            [
+              3.283,
+              1.71
+            ],
+            [
+              3.353,
+              0.458
+            ],
+            [
+              3.263,
+              -0.471
+            ],
+            [
+              2.966,
+              -0.471
+            ],
+            [
+              2.801,
+              0.071
+            ]
+          ],
+          "depth": 0.249,
+          "at": [
+            0,
+            0,
+            -0.058
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.46,
+            0.175,
+            0.266
+          ],
+          "round": 0.051,
+          "at": [
+            3.072,
+            1.528,
+            -0.058
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.487,
+            0.087,
+            2.003
+          ],
+          "round": 0.041,
+          "at": [
+            2.384,
+            0.411,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        2.473,
+        0.652,
+        0.186
+      ],
+      "shell": true
+    },
+    {
+      "id": "engine",
+      "name": "传动箱",
+      "note": "从机顶看，两根轴成直角。深色罩子包住它们交会的地方。",
+      "evidence": "illustrative",
+      "explode": [
+        -3.717,
+        -1.897,
+        -0.951
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            1.536,
+            0.766,
+            1.126
+          ],
+          "round": 0.241,
+          "at": [
+            -0.61,
+            0.847,
+            0
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.456,
+          "height": 0.273,
+          "topRadius": 0.316,
+          "at": [
+            -0.61,
+            1.208,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.171,
+          "height": 0.683,
+          "at": [
+            0.227,
+            0.99,
+            -0.323
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.131,
+          "height": 0.026,
+          "at": [
+            0.573,
+            0.99,
+            -0.323
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.171,
+          "height": 0.683,
+          "at": [
+            0.227,
+            0.99,
+            0.323
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.131,
+          "height": 0.026,
+          "at": [
+            0.573,
+            0.99,
+            0.323
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        0.079,
+        1.205,
+        0.371
+      ],
+      "shell": true
+    },
+    {
+      "id": "hull",
+      "name": "橙色机身",
+      "note": "竖轴从座舱后方穿出。切到剖面，机身隐去后能看到里面两根轴的相对位置。",
+      "evidence": "illustrative",
+      "explode": [
+        0.018,
+        -0.241,
+        0.146
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -0.953,
+            -0.116,
+            0
+          ],
+          "scale": [
+            1.863,
+            1.187,
+            1.113
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -1.864,
+            0.163,
+            0
+          ],
+          "scale": [
+            1.104,
+            0.877,
+            1.032
+          ],
+          "material": "plastic",
+          "color": "#184566"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -2.509,
+            0.594,
+            0.719
+          ],
+          "rotate": [
+            0,
+            43,
+            -23
+          ],
+          "scale": [
+            0.232,
+            0.059,
+            0.117
+          ],
+          "material": "plastic",
+          "color": "#9bd4dd"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -2.414,
+            0.503,
+            0.829
+          ],
+          "rotate": [
+            0,
+            43,
+            -23
+          ],
+          "scale": [
+            0.096,
+            0.043,
+            0.092
+          ],
+          "material": "plastic",
+          "color": "#9bd4dd"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.878,
+            0.742,
+            0.143
+          ],
+          "round": 0.067,
+          "at": [
+            -0.899,
+            0.208,
+            -1.055
+          ],
+          "material": "plastic",
+          "color": "#184566"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.061,
+            0.746,
+            0.067
+          ],
+          "round": 0.0305,
+          "at": [
+            -0.889,
+            0.237,
+            -1.144
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.203,
+            0.054,
+            0.032
+          ],
+          "round": 0.016,
+          "at": [
+            -0.757,
+            -0.242,
+            -1.119
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.272,
+          "height": 0.064,
+          "at": [
+            -0.102,
+            -0.257,
+            -0.984
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.188
+            ],
+            [
+              0.050832,
+              0.069964
+            ],
+            [
+              0.178799,
+              0.058095
+            ],
+            [
+              0.082247,
+              -0.026724
+            ],
+            [
+              0.110504,
+              -0.152095
+            ],
+            [
+              0,
+              -0.08648
+            ],
+            [
+              -0.110504,
+              -0.152095
+            ],
+            [
+              -0.082247,
+              -0.026724
+            ],
+            [
+              -0.178799,
+              0.058095
+            ],
+            [
+              -0.050832,
+              0.069964
+            ]
+          ],
+          "depth": 0.034,
+          "at": [
+            -0.102,
+            -0.257,
+            -1.029
+          ],
+          "material": "plastic",
+          "color": "#174563"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.878,
+            0.742,
+            0.143
+          ],
+          "round": 0.067,
+          "at": [
+            -0.899,
+            0.208,
+            1.055
+          ],
+          "material": "plastic",
+          "color": "#184566"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.061,
+            0.746,
+            0.067
+          ],
+          "round": 0.0305,
+          "at": [
+            -0.889,
+            0.237,
+            1.144
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.203,
+            0.054,
+            0.032
+          ],
+          "round": 0.016,
+          "at": [
+            -0.757,
+            -0.242,
+            1.119
+          ],
+          "material": "aluminum",
+          "color": "#98aeb6"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.272,
+          "height": 0.064,
+          "at": [
+            -0.102,
+            -0.257,
+            0.984
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "plastic",
+          "color": "#fff0d4"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.188
+            ],
+            [
+              0.050832,
+              0.069964
+            ],
+            [
+              0.178799,
+              0.058095
+            ],
+            [
+              0.082247,
+              -0.026724
+            ],
+            [
+              0.110504,
+              -0.152095
+            ],
+            [
+              0,
+              -0.08648
+            ],
+            [
+              -0.110504,
+              -0.152095
+            ],
+            [
+              -0.082247,
+              -0.026724
+            ],
+            [
+              -0.178799,
+              0.058095
+            ],
+            [
+              -0.050832,
+              0.069964
+            ]
+          ],
+          "depth": 0.034,
+          "at": [
+            -0.102,
+            -0.257,
+            1.029
+          ],
+          "material": "plastic",
+          "color": "#174563"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -1.902,
+            -0.914,
+            0
+          ],
+          "scale": [
+            0.278,
+            0.233,
+            0.294
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        }
+      ],
+      "anchor": [
+        -1.056,
+        -0.508,
+        1.033
+      ],
+      "shell": true
+    },
+    {
+      "id": "skids",
+      "name": "滑橇",
+      "note": "四根支撑杆把机身架在两条滑橇上，两条滑橇的前端都向上弯。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.503,
+        -2.283,
+        1.47
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.069,
+          "height": 1.042052,
+          "topRadius": 0.068,
+          "at": [
+            -1.899,
+            -1.3725,
+            -0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            165.096917
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.069,
+          "height": 1.036139,
+          "topRadius": 0.068,
+          "at": [
+            0.093,
+            -1.3725,
+            -0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            -166.379519
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.093,
+          "height": 3.321,
+          "topRadius": 0.093,
+          "at": [
+            -0.8165,
+            -1.876,
+            -0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.443483,
+          "topRadius": 0.091,
+          "at": [
+            -2.6615,
+            -1.753,
+            -0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            56.309932
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -2.477,
+            -1.876,
+            -0.829
+          ],
+          "scale": [
+            0.093,
+            0.093,
+            0.093
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -2.849,
+            -1.63,
+            -0.829
+          ],
+          "scale": [
+            0.096,
+            0.096,
+            0.096
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.069,
+          "height": 1.042052,
+          "topRadius": 0.068,
+          "at": [
+            -1.899,
+            -1.3725,
+            0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            165.096917
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.069,
+          "height": 1.036139,
+          "topRadius": 0.068,
+          "at": [
+            0.093,
+            -1.3725,
+            0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            -166.379519
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.093,
+          "height": 3.321,
+          "topRadius": 0.093,
+          "at": [
+            -0.8165,
+            -1.876,
+            0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.443483,
+          "topRadius": 0.091,
+          "at": [
+            -2.6615,
+            -1.753,
+            0.829
+          ],
+          "rotate": [
+            0,
+            0,
+            56.309932
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -2.477,
+            -1.876,
+            0.829
+          ],
+          "scale": [
+            0.093,
+            0.093,
+            0.093
+          ],
+          "material": "plastic",
+          "color": "#202f3a"
+        },
+        {
+          "type": "sphere",
+          "radius": 1,
+          "at": [
+            -2.849,
+            -1.63,
+            0.829
+          ],
+          "scale": [
+            0.096,
+            0.096,
+            0.096
+          ],
+          "material": "plastic",
+          "color": "#f65124"
+        }
+      ],
+      "anchor": [
+        -1.355,
+        -1.886,
+        0.834
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "拆开看 · 原创模型与简化说明",
+      "url": "https://github.com/zhengqiuyang/inside-toys/blob/main/SOURCES.md"
+    }
+  ]
+}

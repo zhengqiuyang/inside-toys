@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Tiller sailboat",
+    "action": "Steer",
+    "stages": [
+      "Ahead",
+      "Helm over",
+      "Turning",
+      "Centring",
+      "New heading"
+    ],
+    "intro": "Look down over the stern and steer. Which way does the handle move compared with the blade below?",
+    "parts": {
+      "tiller": [
+        "Tiller",
+        "The tiller points forward. A hand at the long end has more leverage than one close to the shaft."
+      ],
+      "blade": [
+        "Rudder and shaft",
+        "The blade points aft and the handle forward. Their ends sweep opposite ways around the shared shaft."
+      ],
+      "hull": [
+        "Hull",
+        "The bow tapers ahead. The flat transom holds the shaft just outside the hull."
+      ],
+      "deck": [
+        "Wood deck",
+        "The deck tapers towards the bow. The short posts follow both rails as the boat turns."
+      ],
+      "keel": [
+        "Ballast keel",
+        "Look below the hull. The keel stays aligned with the boat even while the rudder swings."
+      ],
+      "mast": [
+        "Mast and jib",
+        "One side of the jib follows the mast. The other slopes towards the bow. Its shape stays fixed."
+      ],
+      "main": [
+        "Mainsail and boom",
+        "The boom pivots at the mast. The sail changes its angle as the boat turns."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "舵柄帆船",
+      "Sailboat"
+    ],
+    "hint": [
+      "从船尾看舵柄，再从下面看舵叶。",
+      "Watch the tiller from above and the rudder from below."
+    ],
+    "paper": "#e1ecea"
+  },
+  "keywords": "帆船 帆布 船舵 水手 转向 舵柄 舵叶 boat sailboat tiller rudder sail",
+  "scope": [
+    "舵柄与舵叶共轴，船身转向与帆角按预设轨迹变化，未计算水流。",
+    "The tiller and blade share a shaft. Hull and sail angles are preset without a flow simulation."
+  ],
+  "notes": {
+    "why": [
+      "木柄和舵叶固定在同一根舵轴上，分别伸向前后。推开木柄，舵叶的后缘朝另一边偏。船向前走时，水流对舵叶的侧向推力让船身转向。",
+      "The tiller points ahead and the blade extends aft from the same shaft. Push the handle and the trailing edge moves the other way. Under way, sideways force on the blade turns the boat."
+    ],
+    "steps": [
+      [
+        "keel hull",
+        "把龙骨装在船底中央。",
+        "Seat the keel on the hull centreline."
+      ],
+      [
+        "deck",
+        "铺上甲板，让尖端对准船头。",
+        "Align the pointed deck with the bow."
+      ],
+      [
+        "blade",
+        "把舵轴穿进船尾的两个铜环。",
+        "Pass the rudder shaft through both stern rings."
+      ],
+      [
+        "tiller",
+        "接上木柄，握把朝船头。",
+        "Fit the tiller with its grip forward."
+      ],
+      [
+        "mast main",
+        "立好桅杆，把主帆横杆接在桅脚。",
+        "Stand the mast and fit the boom at its foot."
+      ]
+    ]
+  }
+}

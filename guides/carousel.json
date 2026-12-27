@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Carousel",
+    "intro": "Follow the white horse for a turn. Lift off the red skirt to see what raises it.",
+    "action": "Ride",
+    "stages": [
+      "Climb",
+      "Over",
+      "Climb again",
+      "Down",
+      "Home"
+    ],
+    "parts": {
+      "horse-1": [
+        "White horse",
+        "The white horse makes one lap but its follower goes over two hills. Count the lifts."
+      ],
+      "horse-2": [
+        "Chestnut",
+        "The chestnut passes the same point a third of a turn after the white horse. Both follow the same track at different heights."
+      ],
+      "horse-3": [
+        "Blue horse",
+        "A brass pole runs through the blue horse and the deck. The horse and pole rise together as a follower rides the track."
+      ],
+      "tent": [
+        "Striped canopy",
+        "The canopy turns with the deck. Pick a seam between red and cream. Half a turn later it is on the far side."
+      ],
+      "spindle": [
+        "Centre post",
+        "The thick post joins the roof to the deck. Look for a brass collar at either end."
+      ],
+      "deck": [
+        "Deck",
+        "Three guide rings circle the centre post. The deck carries the poles round while allowing vertical travel. The rings mark simplified bores."
+      ],
+      "track": [
+        "Twin-rise track",
+        "In side view the brass rail has two crests. The rail stays still while the horses and their rollers travel around it."
+      ],
+      "skirt": [
+        "Skirt",
+        "The red skirt hides the followers. Its stars stay still. Cut it away to see when each wheel reaches the crest."
+      ],
+      "base": [
+        "Foot",
+        "The broad blue foot supports the fixed track and the short central axle."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "旋转木马",
+      "Carousel"
+    ],
+    "hint": [
+      "白马转一圈，升高几次？",
+      "Count the lifts on one lap of the white horse."
+    ],
+    "paper": "#f1e7d9"
+  },
+  "notes": {
+    "why": [
+      "马背上的杆子能上下滑。每根杆下面都有个滚轮，沿着固定的高低轨道前进。滚轮过坡顶，木马就升到最高。这圈轨道有两个坡顶。",
+      "Each horse slides up and down on a pole. A follower at its foot rides a fixed track. As the follower reaches a crest it lifts the horse to its highest point. This track has two crests."
+    ],
+    "steps": [
+      [
+        "base track",
+        "把双峰轨道安在底座上，两个高点相对。",
+        "Fit the track with its two crests opposite each other."
+      ],
+      [
+        "spindle deck",
+        "中心柱穿过转盘，三个导向圈朝上。",
+        "Fit the centre post and deck with the guide rings facing up."
+      ],
+      [
+        "horse-1 horse-2 horse-3",
+        "把三根马杆落进导向圈，滚轮对准轨道。",
+        "Align the three poles with their guides and the wheels with the track."
+      ],
+      [
+        "skirt",
+        "用红裙边围住下面的滚轮。",
+        "Set the red skirt around the followers."
+      ],
+      [
+        "tent",
+        "把顶棚扣在柱顶，给三根马杆留出升降的空隙。",
+        "Seat the canopy with clearance for the rising poles."
+      ]
+    ]
+  },
+  "keywords": "木马 游乐场 旋转 轨道 凸轮 carousel horse ride",
+  "scope": [
+    "双峰轨道用短圆杆分段表示，滚轮的自转和导向孔的内壁省略。",
+    "Short rods approximate the twin-rise track. Roller spin and bore walls are omitted."
+  ],
+  "poster": 0.012
+}

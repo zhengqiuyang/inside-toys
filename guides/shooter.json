@@ -1,0 +1,98 @@
+{
+  "english": {
+    "name": "Hoop shot",
+    "intro": "Press the red handle and watch the ball arc over the rim and drop through.",
+    "action": "Shoot",
+    "stages": [
+      "Load",
+      "Launch",
+      "Score",
+      "Roll",
+      "Ready"
+    ],
+    "parts": {
+      "ball": [
+        "Basketball",
+        "Watch the seams rotate after launch. At the top the ball stops climbing but still travels towards the hoop."
+      ],
+      "catapult": [
+        "Throwing lever",
+        "Push down on the short red end and the long arm rises. A small ring gives the ball a repeatable starting position."
+      ],
+      "pivot": [
+        "Fulcrum",
+        "The pin passes through the lever. Both ends turn through the same angle. The end farther from the pin sweeps faster."
+      ],
+      "hoop": [
+        "Hoop",
+        "The bracket fixes the rim below the target. Look down from above to see the clearance around the ball."
+      ],
+      "net": [
+        "Net",
+        "Two sets of crossed cords taper to a smaller opening. A real net moves as the ball passes. Here its shape stays fixed."
+      ],
+      "back": [
+        "Backboard",
+        "The blue target sits above the rim. Follow this shot. The ball clears the hoop without touching the board."
+      ],
+      "ramp": [
+        "Return ramp",
+        "The right end sits higher. After a small bounce below the net, the ball rolls down to the lever."
+      ],
+      "court": [
+        "Court base",
+        "The taller post under the hoop sets the uphill end of the return ramp."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "投篮机",
+      "Hoops"
+    ],
+    "hint": [
+      "看篮球入网，再看它从哪里滚回来。",
+      "Follow the ball through the net and back."
+    ],
+    "paper": "#f1e6d9"
+  },
+  "notes": {
+    "why": [
+      "手指把短柄压下去，长臂就把球斜着向上送。球一离开托勺，重力便不断改变它上下方向的速度。落到篮下的小斜坡以后，它又会滚回来。",
+      "Pressing the short handle swings the long end upwards. Once the ball leaves the lever, gravity changes its vertical speed. A sloping return lane brings it back after the shot."
+    ],
+    "steps": [
+      [
+        "court pivot",
+        "放好球场底座，把支点装在左侧。",
+        "Place the fulcrum on the left end of the court."
+      ],
+      [
+        "catapult ramp",
+        "托勺长臂朝左，斜槽高端朝右。",
+        "Point the long lever left and the high end of the ramp right."
+      ],
+      [
+        "back",
+        "篮板立在右端，方框朝向球场。",
+        "Fit the backboard with the target facing the court."
+      ],
+      [
+        "hoop net",
+        "把篮圈固定在篮板上，下面挂球网。",
+        "Fit the hoop to the backboard and hang the net below."
+      ],
+      [
+        "ball",
+        "把小篮球放回左边的金属圈。",
+        "Seat the basketball in the small ring on the left."
+      ]
+    ]
+  },
+  "keywords": "篮球机 迷你投篮 街机 篮球 抛物线 hoop basketball arcade shot",
+  "scope": [
+    "空中轨迹按抛物线取样，进网和回滚使用预设动画，省略球网形变。",
+    "A sampled parabolic flight leads into a scripted catch and return. The net stays rigid."
+  ],
+  "poster": 0.329
+}

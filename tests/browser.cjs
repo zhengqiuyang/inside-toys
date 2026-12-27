@@ -157,6 +157,7 @@ test('The full portable exhibition includes the real PDFs, examples, models and 
     fs.rmdirSync(temp);
   });
   const p = await opened(t, pathToFileURL(name).href);
+  await showShelf(p);
   await p.click('.tile[href="#play-pen"]');
   await p.waitForSelector('#act[data-model="pen"]');
   await p.click('#inspect');
@@ -357,6 +358,19 @@ test('Without WebGL, every exhibit still has an accessible image and parts', asy
 
 const toys = Object.keys(require('../play/tray.js'));
 const catalog = require('../guides/catalog.json');
+async function showShelf(p) {
+  await p.waitForSelector('#pickGrid a');
+  await p.evaluate(() => {
+    const pages = document.querySelector('#pickPages');
+    const grid = document.querySelector('#pickGrid');
+    while (!pages.hidden) {
+      const n = grid.childElementCount;
+      document.querySelector('#pickNext').click();
+      if (n === grid.childElementCount) throw Error('Show more did not reveal any toys');
+    }
+    window.scrollTo(0, 0);
+  });
+}
 async function getDownload(p, selector) {
   await p.waitForSelector(selector, { state: 'visible', timeout: 20000 });
   const [file] = await Promise.all([p.waitForEvent('download'), p.click(selector)]);
@@ -385,6 +399,7 @@ test('Play toggles between an unlabelled stage and a fully exploded mechanism', 
   await current(p, toys.at(-1));
   await p.click('#brand');
   await p.waitForSelector('#pickGrid a');
+  await showShelf(p);
   await p.click('.tile[href="#play-pen"]');
   await p.waitForSelector('#act[data-model="pen"]');
   await p.click('#inspect');
@@ -795,11 +810,14 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
     reducedMotion: 'reduce',
   });
   const tile = '#pickGrid a';
+  assert.equal(await p.locator(tile).count(), Math.min(80, catalog.order.length));
+  await showShelf(p);
   assert.equal(await p.locator(tile).count(), toys.length + ids.length);
   assert.equal(await p.evaluate(() => !!window.THREE), false);
   await p.tap('[data-group="new"]');
   assert.equal(await p.locator(tile).count(), catalog.fresh.length);
   await p.tap('[data-group="all"]');
+  await showShelf(p);
   for (const [i, target] of (await p.locator(tile).all()).entries()) {
     if (i >= 12) await target.scrollIntoViewIfNeeded();
     assert(
@@ -827,6 +845,7 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
   await waitForCount(p, '4/4');
   await p.tap('#pickAll');
   await p.waitForSelector(tile);
+  await showShelf(p);
   await p.tap('.tile[data-id="dial"]');
   await p.waitForSelector('#act[data-model="dial"]');
   await p.tap('#pickAll');
@@ -843,6 +862,7 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
   await p.tap('#pickEmpty button');
   await p.tap('[data-group="turn"]');
   assert.equal(await p.locator('.tile[data-id="switches"]').count(), 0);
+  await showShelf(p);
   await p.tap('.tile[data-id="pinwheel"]');
   await p.waitForSelector('#act[data-model="pinwheel"]');
   await p.tap('#act');
@@ -855,7 +875,7 @@ test('Bilingual search, slash shortcut and direct navigation from a mechanical v
   await p.keyboard.press('/');
   await p.waitForSelector('#pickSearch:focus');
   await p.keyboard.type('dial');
-  assert.equal(await p.locator('#pickGrid a').count(), 1);
+  assert.equal(await p.locator('#pickGrid a').first().getAttribute('data-id'), 'dial');
   await p.keyboard.press('Enter');
   await p.waitForSelector('#act[data-model="dial"]');
   await p.keyboard.press('g');
@@ -947,6 +967,7 @@ test('Remote mode requests only chosen models. An old response cannot replace a 
     )
   );
   const loading = p.waitForRequest('**/examples/dial.inside.json');
+  await showShelf(p);
   await p.click('.tile[data-id=dial]');
   await loading;
   await p.click('.tile[data-id=pop]');
@@ -955,12 +976,15 @@ test('Remote mode requests only chosen models. An old response cannot replace a 
   await p.waitForFunction(() => !!InsideLoader.model('dial'));
   assert.equal(await p.getAttribute('#act', 'data-model'), 'pop');
   await p.click('#pickAll');
+  await showShelf(p);
   await p.click('.tile[data-id=dial]');
   await p.waitForSelector('#act[data-model=dial]');
   assert.equal(urls.filter((s) => s === 'examples/dial.inside.json').length, 1);
   await p.click('#pickAll');
+  await showShelf(p);
   await p.click('.tile[data-id=bell]');
   await p.waitForSelector('#toast:not([hidden])');
+  await showShelf(p);
   await p.click('.tile[data-id=bell]');
   await p.waitForSelector('#act[data-model=bell]');
   assert.deepEqual(
@@ -1057,6 +1081,7 @@ test('Local player records persist. Auto, viewing and reset do not add plays.', 
     await p.waitForSelector('#pickGrid .tile');
   };
   const toy = async (id) => {
+    await showShelf(p);
     await p.tap('.tile[data-id="' + id + '"]');
     await p.waitForSelector('#act[data-model="' + id + '"]');
   };
@@ -1103,6 +1128,7 @@ test('Local player records persist. Auto, viewing and reset do not add plays.', 
 });
 test('All entries share the shelf, tray, inspection links and local totals, including old deep links', async (t) => {
   const p = await opened(t, pageUrl);
+  await showShelf(p);
   const cards = await p.locator('.tile').evaluateAll((tiles) => tiles.map((a) => a.hash));
   assert.equal(new Set(cards).size, catalog.order.length);
   assert(cards.every((h) => h.startsWith('#play-')));
@@ -1164,6 +1190,7 @@ test('The all-toys shortcut clears a filter. Direct hits drive all three rounds'
   for (let i = 0; i < 5; i++) await p.keyboard.press('Space');
   assert.equal(await p.innerText('#score'), '5 下');
   await p.tap('#trayAll');
+  await showShelf(p);
   await p.waitForSelector('.tile[data-id=clothespin]');
   assert.equal(await p.inputValue('#pickSearch'), '');
   const last = await p.locator('.tile').nth(39).boundingBox();

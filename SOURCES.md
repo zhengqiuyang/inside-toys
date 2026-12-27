@@ -142,6 +142,51 @@ These original illustrations use authored motion and group parts for clarity. As
 | [磨豆机](examples/coffeemill.inside.json) | 木箱正面留出观察口，磨环分成两半，单颗豆和两拨落粉用来示意研磨路径，不计算实际出粉量。 | A window and split ring reveal the burrs. One bean and two streams of grounds illustrate the path, without estimating output. |
 | [削笔器](examples/pencilsharpener.inside.json) | 滚刀绕笔杆公转并按三十齿内圈与十齿小轮的比值自转，进退笔和卷屑按一轮动作示意，未计算木材切除。 | The cutter rolls around the pencil using a 30-to-10 tooth ratio. Feed, retraction and shavings illustrate one cycle without modelling wood removal. |
 
+### v0.9 · 原创模型和示意范围 · Model notes
+
+| 模型 · Model | 画法与省略 | Scope |
+| --- | --- | --- |
+| [挖掘机](examples/excavator.inside.json) | 主油缸随铰点运动，小臂和铲斗按预设角度转动。 | The lift cylinder follows its pivots. Dipper and bucket angles are preset. |
+| [旋转木马](examples/carousel.inside.json) | 双峰轨道用短圆杆分段表示，滚轮的自转和导向孔的内壁省略。 | Short rods approximate the twin-rise track. Roller spin and bore walls are omitted. |
+| [咖啡机](examples/espresso.inside.json) | 以手压式为例，省略加热和补水，流量与液面用关键帧示意，表针不读数。 | Manual piston example with heating and refilling omitted. Flow and level are animated and the gauge is decorative. |
+| [葫芦沙锤](examples/maraca.inside.json) | 用透明上壳和三组豆子示意惯性，轨迹预设。 | Three groups follow set paths inside a transparent shell. |
+| [叉车](examples/forklift.inside.json) | 用两段直线和半圆弧表示链条，按二比一的行程比联动。 | Two straight spans and a semicircle represent the chain with a two-to-one travel ratio. |
+| [海盗船](examples/viking.inside.json) | 摆角按正弦曲线变化，省略驱动轮和制动器。 | The swing follows a sine curve. The drive wheel and brakes are omitted. |
+| [榨汁器](examples/juicer.inside.json) | 用分瓣橙肉、放大的汁滴和复位液面演示一次压汁，未模拟果肉破裂与流体。 | The segments, enlarged drops and resetting level illustrate one squeeze. Pulp rupture and fluid flow are not simulated. |
+| [三角铁](examples/triangle.inside.json) | 摆幅放大，声音由浏览器合成。 | Swing is exaggerated. The ringing sound is synthesised. |
+| [直升机](examples/helicopter.inside.json) | 示意两次传动换向，主尾桨转速比设为一比三，未计算气动力。 | Two changes of axis are illustrated. The rotor speeds use a 1:3 ratio without aerodynamics. |
+| [抓娃娃](examples/claw.inside.json) | 按预设路线抓取，省略电机和抓力计算。取物后玩偶会自动归位。 | Pickup follows a set path without motors or a grip-force simulation. The toy resets after delivery. |
+| [打蛋机](examples/mixer.inside.json) | 用二十四齿内圈和八齿小轮示意双重转动，省略电机，奶油旋纹只标方向。 | A 24-tooth ring and 8-tooth pinion show compound rotation. The motor is omitted and swirls indicate direction only. |
+| [木刮瓜](examples/guiro.inside.json) | 木棱单独画出，瓜身的空腔和手指孔只画外观。 | The ribs are separate. The cavity and finger holes are shown on the surface only. |
+| [蒸汽火车](examples/locomotive.inside.json) | 按曲柄滑块几何演示单侧传动，未模拟阀门、蒸汽或车体平移。 | One side follows slider-crank geometry without valves, steam flow or train translation. |
+| [弹珠台](examples/pinball.inside.json) | 弹道和拨片时机预先编排，回收后钢珠自动回到发射道。 | Ball and flipper timing is scripted. The ball resets to the lane after draining. |
+| [华夫饼机](examples/waffle.inside.json) | 用成形的华夫饼演示压纹，只画下板发热管，省略面糊流动、加热和温控。 | A formed waffle shows the pattern. Only the lower heating element is shown. Batter flow, heating and thermostat action are omitted. |
+| [手持响板](examples/castanet.inside.json) | 绳孔省略，两片木壳绕同一条线摆动。 | Cord holes are omitted. The shells turn about a common line. |
+| [双开吊桥](examples/drawbridge.inside.json) | 两半桥同步反转，小艇沿预设航线往返，配重质量与驱动机构未模拟。 | The decks turn in opposite directions and the boat follows a preset route. Masses and drives are omitted. |
+| [钓金鱼](examples/duckpond.inside.json) | 磁铁在接触时吸附，回到原位后自动分离。线的摇摆和水面阻力省略。 | The magnet catches on contact and releases on return. Line sway and water resistance are omitted. |
+| [汽水机](examples/soda.inside.json) | 单列双挡片示意，省去电机和支付系统，三罐按一次出货的节奏复位。 | One lane with two gates. Motors and payment are omitted. Three cans reset after each vend. |
+| [拨浪鼓](examples/bolang.inside.json) | 珠绳画成直线，摆幅按鼓面位置预设。 | The straight tethers follow set arcs about the drum. |
+| [山间缆车](examples/cablecar.inside.json) | 承载索近似为直线，牵引绳与驱动轮省略，吊厢保持水平。 | Stationary cables are straight. Haul rope and drive are omitted. The cabins stay level. |
+| [投篮机](examples/shooter.inside.json) | 空中轨迹按抛物线取样，进网和回滚使用预设动画，省略球网形变。 | A sampled parabolic flight leads into a scripted catch and return. The net stays rigid. |
+| [水龙头](examples/tap.inside.json) | 用扇形孔示意四分之一转陶瓷阀，水柱粗细代表开度，省略密封结构和水压变化。 | Sector ports depict a quarter-turn ceramic valve. Stream width indicates opening. Seals and pressure changes are omitted. |
+| [拇指琴](examples/kalimba.inside.json) | 中键振动已放慢，箱体只画了外表和孔位。 | The centre tine moves in slow motion. The box is shown as a shell with a marked port. |
+| [自行车](examples/cycle.inside.json) | 等效半径表示齿比，链节按路径取样，前轮静止，省略棘轮。 | Effective radii set the ratio. Markers trace the chain. The front wheel stays still and the freewheel is omitted. |
+| [摇摇马](examples/rockhorse.inside.json) | 按圆弧无滑动滚动计算位移，回摆角度预先设定。 | Displacement follows rolling without slip. The return angles are preset. |
+| [洗衣机](examples/washer.inside.json) | 采用皮带传动，衣物翻落和泡沫位置按关键帧示意，省略排水、加热和减振机构。 | Belt drive with animated tumbling and suds. Drainage, heating and suspension are omitted. |
+| [弹簧片琴](examples/flexatone.inside.json) | 钢片弯曲用小角度摆动代替，滑音按摆动阶段合成。 | A small tilt stands in for plate bending. Pitch sweeps are synthesised. |
+| [舵柄帆船](examples/sailboat.inside.json) | 舵柄与舵叶共轴，船身转向与帆角按预设轨迹变化，未计算水流。 | The tiller and blade share a shaft. Hull and sail angles are preset without a flow simulation. |
+| [竹蜻蜓](examples/topsy.inside.json) | 飞行高度和转速用关键帧表示，省略空气动力计算。落回筒内是演示复位。 | Lift and spin are keyframed without an airflow simulation. The landing resets the model. |
+| [缝纫机](examples/sewing.inside.json) | 按曲柄连杆关系演示针杆，省略底梭、挑线和成结，布片位移在每轮复位。 | A crank and link drive the needle. Hook, take-up and knot formation are omitted. Fabric travel resets each turn. |
+| [踩镲](examples/hihat.inside.json) | 省略内部弹簧和脚踏连接件，外管透视可看中杆。 | Return spring and pedal linkage are omitted. A cutaway shows the pull rod. |
+| [雪地车](examples/tread.inside.json) | 按闭合路径移动两列履带板，车架固定，省略驱动齿与悬架。 | Paired shoes follow a loop on a fixed chassis. Drive teeth and suspension are omitted. |
+| [仓鼠轮](examples/tumbler.inside.json) | 跑轮匀速转动，四只脚按节拍交替，省略脚掌和横条之间的碰撞。 | The wheel turns steadily with timed paw movements. Contact with each tread is not simulated. |
+| [百叶窗](examples/shutter.inside.json) | 把翻片和升降连成一次动作，省略梯绳和锁绳结构，窗外风景为原创图形。 | Tilt and lift share one control. Ladder tapes and cord lock are omitted. The landscape is an original illustration. |
+| [小铜锣](examples/gong.inside.json) | 只演示敲击和摆动，不计算锣面形变。 | The animation shows the blow and swing, omitting plate deformation. |
+| [自动扶梯](examples/escalator.inside.json) | 梯级按分段轨迹回转，省略梳齿、双导轨细节和扶手带传动。 | A segmented path illustrates the step loop. Combs, detailed guides and the handrail drive are omitted. |
+| [指尖滑板](examples/skate.inside.json) | 翻转轨迹与轮速按关键帧设定，省略手指动作，着地后滑回起点。 | Flip and wheel speeds follow keyframes. Fingers are omitted and the board returns to the starting mark. |
+| [吸尘器](examples/vacuum.inside.json) | 只展示地刷和一截吸尘管，省略风机和滤尘系统，碎屑路线为动画示意。 | Only the nozzle and part of the wand are shown. The fan and filters are omitted and the crumb path is animated. |
+| [雨棍](examples/rainstick.inside.json) | 透明管里分五组演示下落路径，略去颗粒之间的碰撞。 | Five groups follow set paths. Grain-to-grain collisions are omitted. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

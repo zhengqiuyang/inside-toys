@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Kalimba",
+    "intro": "Look along the red tip. After release it overshoots its resting position several times.",
+    "action": "Pluck",
+    "stages": [
+      "Free",
+      "Down",
+      "Ring"
+    ],
+    "parts": {
+      "box": [
+        "Sound box",
+        "The box receives vibrations from the bridge. Its round port opens into the cavity."
+      ],
+      "bridge": [
+        "Bridge",
+        "The rod supports the keys. The section from the rod to the red tip is free to vibrate."
+      ],
+      "reeds": [
+        "Short tines",
+        "For the same thickness and width, a shorter overhang gives a higher pitch."
+      ],
+      "key": [
+        "Long tine",
+        "This long tine flexes more slowly than its shorter neighbours."
+      ],
+      "bar": [
+        "Clamping bar",
+        "Two end screws pull the bar against the tines, holding them across both supports."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "拇指琴",
+      "Kalimba"
+    ],
+    "hint": [
+      "拨中间",
+      "Pluck"
+    ],
+    "paper": "#f3e8d9"
+  },
+  "notes": {
+    "why": [
+      "一端被夹住，另一端能上下振动。露在琴桥外的部分越长，回弹一趟花的时间越久，听到的音就越低。",
+      "A steel strip is held at one end and free at the other. A longer free section takes longer to spring back and gives a lower pitch."
+    ],
+    "steps": [
+      [
+        "box",
+        "把出音孔摆在下方。",
+        "Place the sound hole at the bottom."
+      ],
+      [
+        "bridge",
+        "横着安好琴桥，圆杆朝外。",
+        "Lay the bridge across the box, rod out."
+      ],
+      [
+        "reeds",
+        "两边排好短键，最短的放外侧。",
+        "Place the shortest tines at the outside."
+      ],
+      [
+        "key",
+        "把红头长键留在正中。",
+        "Centre the red-tipped tine."
+      ],
+      [
+        "bar",
+        "压条盖在两根支撑之间，拧紧两端。",
+        "Secure the bar between the supports."
+      ]
+    ]
+  },
+  "keywords": "拇指琴 卡林巴 弹片 木琴 thumb piano tine pluck",
+  "scope": [
+    "中键振动已放慢，箱体只画了外表和孔位。",
+    "The centre tine moves in slow motion. The box is shown as a shell with a marked port."
+  ],
+  "poster": 0.2
+}

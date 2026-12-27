@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Rainstick",
+    "intro": "Turn the tube upside down. Pins break up the falling stream into several small showers.",
+    "action": "Tip over",
+    "stages": [
+      "Rest",
+      "Tip",
+      "Settle"
+    ],
+    "parts": {
+      "tube": [
+        "Tube",
+        "The clear tube shows how the grains spread as they fall."
+      ],
+      "pins": [
+        "Pins",
+        "Staggered pins deflect the grains from one level to the next."
+      ],
+      "foot": [
+        "Bottom plug",
+        "The bottom plug lets the grains collect for the next turn."
+      ],
+      "seed0": [
+        "Grains 1",
+        "Some grains slip between pins. Others hit several before reaching the end."
+      ],
+      "seed1": [
+        "Grains 2",
+        "Some grains slip between pins. Others hit several before reaching the end."
+      ],
+      "seed2": [
+        "Grains 3",
+        "Some grains slip between pins. Others hit several before reaching the end."
+      ],
+      "seed3": [
+        "Grains 4",
+        "Some grains slip between pins. Others hit several before reaching the end."
+      ],
+      "seed4": [
+        "Grains 5",
+        "Some grains slip between pins. Others hit several before reaching the end."
+      ],
+      "cap": [
+        "Cap",
+        "The coloured rings help you track which end is up."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "雨棍",
+      "Rainstick"
+    ],
+    "hint": [
+      "倒过来",
+      "Tip over"
+    ],
+    "paper": "#e7efee"
+  },
+  "notes": {
+    "why": [
+      "一整把豆子落在桌上只响一阵。管里的横钉让它们一路磕碰，落地时间也就错开了。",
+      "A handful of grains landing together makes a brief sound. The pins spread their impacts over a much longer time."
+    ],
+    "steps": [
+      [
+        "tube",
+        "把透明管立起来。",
+        "Stand the tube upright."
+      ],
+      [
+        "pins",
+        "把十根横钉错开角度插进管壁。",
+        "Fit ten pins at successive angles."
+      ],
+      [
+        "foot",
+        "压紧带红圈的底塞。",
+        "Fit the bottom plug with its red stripe."
+      ],
+      [
+        "seed0 seed1 seed2 seed3 seed4",
+        "倒入豆粒，给它们留出一整段落下的路。",
+        "Pour in the grains, leaving the tube mostly empty."
+      ],
+      [
+        "cap",
+        "压上带绿圈的盖子。",
+        "Fit the top plug with its green stripe."
+      ]
+    ]
+  },
+  "keywords": "雨棍 雨声筒 沙子 rain stick beads rainmaker",
+  "scope": [
+    "透明管里分五组演示下落路径，略去颗粒之间的碰撞。",
+    "Five groups follow set paths. Grain-to-grain collisions are omitted."
+  ],
+  "poster": 0.58
+}

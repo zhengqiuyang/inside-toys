@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Steam locomotive",
+    "action": "Turn",
+    "stages": [
+      "Right",
+      "Return",
+      "Left",
+      "Forward",
+      "Right"
+    ],
+    "intro": "Turn a red wheel slowly. Where does the piston rod on the right reverse?",
+    "parts": {
+      "driver": [
+        "Main driver",
+        "The brass pin sits off centre. One complete piston cycle turns this wheel once."
+      ],
+      "coupled": [
+        "Rear driver",
+        "The coupling rod keeps the two crank pins pointing in the same direction."
+      ],
+      "coupler": [
+        "Coupling rod",
+        "The pin spacing matches the axle spacing. This rod circles while staying level."
+      ],
+      "link": [
+        "Main rod",
+        "The big end follows the crank pin. The small end runs with the crosshead. Turn to the side to see the rod rock."
+      ],
+      "piston": [
+        "Piston and crosshead",
+        "The crosshead slides between two guides and moves with the piston inside the cylinder."
+      ],
+      "cylinder": [
+        "Cylinder and guides",
+        "Steam alternates between the piston faces. Use cutaway to see each end of the stroke. Valves are omitted."
+      ],
+      "frame": [
+        "Chassis",
+        "The frame locates the two large axles. The smaller front wheels carry the nose and have no coupling rod."
+      ],
+      "boiler": [
+        "Boiler",
+        "The green barrel supplies steam to the cylinder. Its internal piping is omitted."
+      ],
+      "chimney": [
+        "Chimney",
+        "The stack stands toward the front. The flared black rim is wider than the pipe below."
+      ],
+      "cab": [
+        "Cab",
+        "The cab under the red roof sits behind the boiler."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "蒸汽火车",
+      "Locomotive"
+    ],
+    "hint": [
+      "看轮上的偏心销画一个圆，活塞正好往返一次。",
+      "One turn of the crank pin gives a return trip of the piston."
+    ],
+    "paper": "#e6e8e0"
+  },
+  "keywords": "蒸汽机车 小火车 铁路 车轮 偏心 曲柄连杆 piston locomotive steam train connecting rod",
+  "scope": [
+    "按曲柄滑块几何演示单侧传动，未模拟阀门、蒸汽或车体平移。",
+    "One side follows slider-crank geometry without valves, steam flow or train translation."
+  ],
+  "notes": {
+    "why": [
+      "活塞只能沿汽缸滑动，偏心销却绕着轮轴画圆。主连杆一头直走，一头绕圈，让两种运动接得上。轮间联杆又把第二只轮子带着一起转。",
+      "The piston runs straight while the crank pin travels in a circle. The main rod follows both paths at once. A second rod carries the rotation to the other driving wheel."
+    ],
+    "steps": [
+      [
+        "frame",
+        "把底架放稳，小轮在车头下方。",
+        "Set the chassis down with the small wheels forward."
+      ],
+      [
+        "driver coupled",
+        "放好两只大轮，铜销朝同一边。",
+        "Seat the large wheels with their pins aligned."
+      ],
+      [
+        "coupler",
+        "把轮间联杆套在两枚偏心销上。",
+        "Connect the crank pins with the coupling rod."
+      ],
+      [
+        "cylinder piston link",
+        "把活塞送进汽缸，连杆接到主动轮。",
+        "Slide the piston into the cylinder and connect the main rod."
+      ],
+      [
+        "cab boiler",
+        "放好锅炉，司机室留在后面。",
+        "Seat the boiler ahead of the cab."
+      ],
+      [
+        "chimney",
+        "把黑色烟囱装到锅炉前端。",
+        "Set the chimney near the front of the boiler."
+      ]
+    ]
+  }
+}

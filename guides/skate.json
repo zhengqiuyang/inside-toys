@@ -1,0 +1,98 @@
+{
+  "english": {
+    "name": "Fingerboard",
+    "intro": "The tail taps the pad first. Hold the board upside down to see the lightning bolt. Release to land.",
+    "action": "Kickflip",
+    "stages": [
+      "Ready",
+      "Pop",
+      "Flip",
+      "Level",
+      "Land"
+    ],
+    "parts": {
+      "deck": [
+        "Deck",
+        "Both ends curve up. Popping the tail raises the nose and gives the deck room to roll."
+      ],
+      "grip": [
+        "Grip tape",
+        "Dark grip tape gives a fingertip traction. Four screw heads at each end mark the trucks below."
+      ],
+      "bolt": [
+        "Base graphic",
+        "The yellow bolt faces up halfway through. Follow the graphic to see the board roll about the long axis from nose to tail."
+      ],
+      "rear": [
+        "Rear truck",
+        "The rear truck sits near the tail. Its wheels stay near the pad while the nose starts up."
+      ],
+      "back-wheels": [
+        "Rear wheels",
+        "The two orange wheels flank the axle. Both follow the tail off the pad."
+      ],
+      "front": [
+        "Front truck",
+        "Each truck carries one axle. Halfway through the flip both axles sit above the deck."
+      ],
+      "front-wheels": [
+        "Front wheels",
+        "Watch the dot on the rim. Each wheel spins about its axle while the whole board rolls about its long axis."
+      ],
+      "pad": [
+        "Landing pad",
+        "Use the white marks at the edge of the pad to compare takeoff and landing positions."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "指尖滑板",
+      "Skate"
+    ],
+    "hint": [
+      "按住看板底的闪电，松手落地。",
+      "Hold to see the bolt. Release to land."
+    ],
+    "paper": "#e3ebed"
+  },
+  "notes": {
+    "why": [
+      "指尖压板尾，板头就抬起来。另一根手指从板边拨出去，给滑板一个绕长轴转动的力矩。离地后，滑板靠惯性继续翻转，四只轮子又回到底下。",
+      "Pressing the tail lifts the nose. Flicking the edge with another finger applies torque about the long axis. Once airborne, the board keeps rolling until all four wheels face down again."
+    ],
+    "steps": [
+      [
+        "pad",
+        "把防滑台放平，刻线朝前。",
+        "Set the pad level with the ticks facing forward."
+      ],
+      [
+        "deck bolt",
+        "把黄色闪电贴到板底。",
+        "Fit the lightning graphic underneath the deck."
+      ],
+      [
+        "front rear",
+        "在板底两端装好桥座，轮轴横着放。",
+        "Fit a truck at each end with both axles across the board."
+      ],
+      [
+        "front-wheels back-wheels",
+        "白轮装在板头，橙轮装在板尾。",
+        "Fit the white wheels at the nose and orange wheels at the tail."
+      ],
+      [
+        "grip",
+        "贴好砂纸，八个圆点对准桥座。",
+        "Fit the grip tape, lining up the eight screw heads."
+      ]
+    ]
+  },
+  "keywords": "手指滑板 跳板 翻板 长轴 finger skate kickflip skateboard deck",
+  "scope": [
+    "翻转轨迹与轮速按关键帧设定，省略手指动作，着地后滑回起点。",
+    "Flip and wheel speeds follow keyframes. Fingers are omitted and the board returns to the starting mark."
+  ],
+  "poster": 0.43
+}

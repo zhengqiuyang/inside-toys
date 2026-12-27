@@ -1,0 +1,105 @@
+{
+  "english": {
+    "name": "Vacuum brush",
+    "action": "Sweep",
+    "stages": [
+      "Approach",
+      "Sweep",
+      "Collect",
+      "Lift",
+      "Reset"
+    ],
+    "intro": "Follow the crumbs. In Cutaway watch them leave the carpet and travel up the wand.",
+    "parts": {
+      "roller": [
+        "Roller",
+        "The orange brush sweeps towards the inlet at the bottom of its turn. Narrow journals ride in bearings at both ends."
+      ],
+      "tufts": [
+        "Brush strips",
+        "Two rows of tufts wind around the drum. As it turns, the two ends of each strip sweep the carpet at different times."
+      ],
+      "drive": [
+        "Drive end",
+        "The motor on the right drives the brush. Suction comes from farther up the tube and is separate from brush rotation."
+      ],
+      "window": [
+        "Clear guard",
+        "The guard covers the top half and leaves the floor side open. Check the clearance at each end of the roller."
+      ],
+      "inlet": [
+        "Suction slot",
+        "The narrow opening sits behind the brush. Debris lifts off the carpet and travels towards the central tube."
+      ],
+      "swivel": [
+        "Swivel neck",
+        "The joint turns between the side lugs so the nozzle can sit flat under an angled wand. One angle is shown here."
+      ],
+      "wand": [
+        "Wand",
+        "The hollow wand carries dust towards the collector. Cutaway hides the metal tube so the path beyond the inlet is visible."
+      ],
+      "chassis": [
+        "Nozzle chassis",
+        "Two wheels carry the back of the nozzle. Turn it over and compare the rubber lip with the longer tufts."
+      ],
+      "dust": [
+        "Crumbs",
+        "Follow the yellow crumbs. After the brush sweeps them in, they gather towards the centre and travel up the inclined tube."
+      ],
+      "rug": [
+        "Rug",
+        "The pale stripe marks the contact area. The rug stays still in this demonstration."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "吸尘器",
+      "Vacuum"
+    ],
+    "hint": [
+      "转一圈双色滚刷，看看面包屑去了哪里。",
+      "Turn the two-colour brush and follow the crumbs."
+    ],
+    "paper": "#e5e6e5"
+  },
+  "notes": {
+    "why": [
+      "滚刷把夹在毯毛里的碎屑扫松，真正把它们带进管子的是气流。刷条绕成螺旋形，整排刷毛会分先后接触地面。",
+      "The brush loosens debris caught in the pile. Moving air then carries it up the wand. Spiral rows bring the tufts into contact with the floor one section at a time."
+    ],
+    "steps": [
+      [
+        "rug chassis",
+        "把后轮放在毯面上，吸口朝前。",
+        "Set the wheels on the rug with the nozzle facing forward."
+      ],
+      [
+        "inlet swivel",
+        "扁吸口接到中央的转向关节。",
+        "Connect the wide slot to the central swivel."
+      ],
+      [
+        "drive roller",
+        "接好驱动端，把滚轴放入两侧支座。",
+        "Join the drive and seat the roller between its supports."
+      ],
+      [
+        "tufts window",
+        "排好两道螺旋刷条，扣上透明罩。",
+        "Align both spiral strips and fit the clear guard."
+      ],
+      [
+        "wand dust",
+        "吸尘管对准转接头，碎屑留在刷子前面。",
+        "Fit the wand and leave the crumbs in front of the brush."
+      ]
+    ]
+  },
+  "keywords": "吸尘器 滚刷 扫地 地毯 清洁 面包屑 毛刷 家务 vacuum cleaner roller brush carpet suction",
+  "scope": [
+    "只展示地刷和一截吸尘管，省略风机和滤尘系统，碎屑路线为动画示意。",
+    "Only the nozzle and part of the wand are shown. The fan and filters are omitted and the crumb path is animated."
+  ]
+}

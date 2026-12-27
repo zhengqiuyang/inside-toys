@@ -48,7 +48,7 @@
   async function fetchToy(id) {
     if (!known(id)) return;
     if (location.protocol === 'file:' && !scope.InsideGuides) {
-      await script('play/models.js?v=080');
+      await script('play/models.js?v=090');
       return;
     }
     const requests = [];
@@ -74,7 +74,7 @@
   }
   async function engine() {
     if (!scope.THREE) await script('vendor/three.min.js');
-    if (!scope.InsideStage) await script('skills/inside-explainer/assets/stage.js?v=080');
+    if (!scope.InsideStage) await script('skills/inside-explainer/assets/stage.js?v=090');
   }
   function ready(id, en) {
     return (
@@ -87,7 +87,7 @@
     await Promise.all([
       engine(),
       fetchToy(id),
-      en && registered(id) && !scope.InsideToyEnglish ? script('play/english.js?v=080') : null,
+      en && registered(id) && !scope.InsideToyEnglish ? script('play/english.js?v=090') : null,
     ]);
     if (!ready(id, en)) throw Error('Missing model assets');
   }
@@ -96,6 +96,6 @@
     guide,
     ready,
     prepare,
-    player: () => (scope.InsidePlayer ? Promise.resolve() : script('play/player.js?v=080')),
+    player: () => (scope.InsidePlayer ? Promise.resolve() : script('play/player.js?v=090')),
   };
 })(globalThis);

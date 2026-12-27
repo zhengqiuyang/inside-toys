@@ -1,0 +1,107 @@
+{
+  "english": {
+    "name": "Twin bascule bridge",
+    "action": "Open",
+    "stages": [
+      "Closed",
+      "Outward",
+      "Turning",
+      "Returning",
+      "Closed"
+    ],
+    "intro": "Wait for the boat, then look from the side. Which way do the weights move as the bridge opens?",
+    "parts": {
+      "ferry": [
+        "Harbour boat",
+        "The light above the cabin is the highest point on the boat. It needs the gap between the open leaves."
+      ],
+      "west": [
+        "Left leaf",
+        "Watch the yellow road lines meet. This leaf turns on a pivot beside the left bank."
+      ],
+      "lead": [
+        "Left counterweight",
+        "The short arm points towards the bank. Its weight drops when the road rises."
+      ],
+      "pier-l": [
+        "Left pier",
+        "The bearings hold the pivot. A gap between the columns leaves room for the short arm."
+      ],
+      "east": [
+        "Right leaf",
+        "The two leaves turn through equal angles in opposite directions. A fine seam remains when closed."
+      ],
+      "weight": [
+        "Right counterweight",
+        "Near the pivot, this weight traces a shorter arc than the far end of the road."
+      ],
+      "pier-r": [
+        "Right pier",
+        "The piers stand on either side of the channel. Foundations and drives are omitted."
+      ],
+      "banks": [
+        "Approaches",
+        "The approaches end beside the pivots. Cut them away to see the pockets for the descending weights."
+      ],
+      "water": [
+        "Channel base",
+        "Pale streaks mark the channel. The piers stay still as the boat turns."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "双开吊桥",
+      "Drawbridge"
+    ],
+    "hint": [
+      "让小船开个来回。过桥时看两边的配重。",
+      "Send the boat through and back. Watch the counterweights."
+    ],
+    "paper": "#e2ecea"
+  },
+  "keywords": "升降桥 双开桥 过河 大桥 桥梁 轮船 配重 港口 bascule drawbridge bridge ship harbour river counterweight",
+  "poster": 0.267,
+  "scope": [
+    "两半桥同步反转，小艇沿预设航线往返，配重质量与驱动机构未模拟。",
+    "The decks turn in opposite directions and the boat follows a preset route. Masses and drives are omitted."
+  ],
+  "notes": {
+    "why": [
+      "桥面和配重在转轴的两侧。桥头升起来时，配重往下落，帮着抬桥。配重离轴近，同样转过一段角度，移动的距离比桥头短得多。",
+      "Each deck and its weight sit on opposite sides of a pivot. As the deck rises, the weight descends and helps lift it. The weight is closer to the pivot, so it travels a shorter arc."
+    ],
+    "steps": [
+      [
+        "water",
+        "放平蓝色水道，让白线顺着水流。",
+        "Set the blue base down with the lines along the channel."
+      ],
+      [
+        "pier-l pier-r",
+        "桥墩分放两岸，轴孔朝着同一方向。",
+        "Place the piers on opposite banks with parallel shafts."
+      ],
+      [
+        "lead weight",
+        "配重短臂朝岸边，下面留出摆动空间。",
+        "Fit the weights on the bank side with clearance below."
+      ],
+      [
+        "west east",
+        "两片桥面朝河心合拢，对齐黄色中线。",
+        "Line up the two leaves along the yellow road marks."
+      ],
+      [
+        "banks",
+        "把固定引桥放到轴的外侧。",
+        "Fit the approaches behind the pivots."
+      ],
+      [
+        "ferry",
+        "让小艇回到两条白线之间。",
+        "Return the boat to the channel."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "english": {
+    "name": "Maraca",
+    "intro": "Watch the window. The beans travel on even as the handle changes direction.",
+    "action": "Shake",
+    "stages": [
+      "Swing",
+      "Reverse",
+      "Rest"
+    ],
+    "parts": {
+      "handle": [
+        "Handle",
+        "A short turn of the wrist sends the distant shell through a wide arc."
+      ],
+      "shell": [
+        "Shell",
+        "The hard wall deflects the beans. A clear band shows their flight."
+      ],
+      "beans0": [
+        "Beans 1",
+        "After a reversal the beans continue briefly, then hit the far wall."
+      ],
+      "beans1": [
+        "Beans 2",
+        "After a reversal the beans continue briefly, then hit the far wall."
+      ],
+      "beans2": [
+        "Beans 3",
+        "After a reversal the beans continue briefly, then hit the far wall."
+      ],
+      "lid": [
+        "Cap",
+        "The cap closes the filling port."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "葫芦沙锤",
+      "Maraca"
+    ],
+    "hint": [
+      "摇一摇",
+      "Shake"
+    ],
+    "paper": "#efe6d5"
+  },
+  "notes": {
+    "why": [
+      "摇的时候豆子撞上硬壳。把手停住，散开的豆子还会接连响几下。",
+      "Beans strike the shell at different moments, so a shake ends with a short scattering of clicks."
+    ],
+    "steps": [
+      [
+        "handle",
+        "握住木柄，把细头朝上。",
+        "Point the narrow end up."
+      ],
+      [
+        "shell",
+        "把彩壳底孔套进绿色的颈圈。",
+        "Fit the shell to the green collar."
+      ],
+      [
+        "beans0 beans1 beans2",
+        "装入豆子，留些空当给它们滚动。",
+        "Drop in the beans with room to move."
+      ],
+      [
+        "lid",
+        "把顶盖拧到壳口上。",
+        "Tighten the cap over the port."
+      ]
+    ]
+  },
+  "keywords": "沙锤 沙槌 打击乐 豆子 maracas rattle percussion",
+  "scope": [
+    "用透明上壳和三组豆子示意惯性，轨迹预设。",
+    "Three groups follow set paths inside a transparent shell."
+  ],
+  "poster": 0.22
+}

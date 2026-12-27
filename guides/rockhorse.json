@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Rocking horse",
+    "intro": "Rock the pony. Watch the row of brass studs. Which one is closest to the floor?",
+    "action": "Rock",
+    "stages": [
+      "Ready",
+      "Forward",
+      "Back",
+      "Ease",
+      "Rest"
+    ],
+    "parts": {
+      "near": [
+        "Near rocker",
+        "Follow the brass studs. As the horse bows, the stud nearest the floor shifts towards its head."
+      ],
+      "far": [
+        "Far rocker",
+        "Equal radii let both rockers roll in step. Two crossbars hold them apart."
+      ],
+      "struts": [
+        "Leg frame",
+        "Splayed legs meet the curved rockers. The footrests and braces tilt with the horse."
+      ],
+      "pony": [
+        "Body",
+        "The body resembles a thick wood carving. Both pairs of legs meet it at an angle below the saddle."
+      ],
+      "head": [
+        "Head and mane",
+        "Follow the dark mane to the fixed neck joint. The head travels up and down farther than the saddle."
+      ],
+      "bar": [
+        "Grip bar",
+        "The rounded end stops are wider than the central dowel. Look across the neck to see both grips."
+      ],
+      "floor": [
+        "Floor",
+        "Floor marks reveal how far the curved rails roll as the horse rocks."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "摇摇马",
+      "Rocker"
+    ],
+    "hint": [
+      "按住让马头低下去，松手看它前后摇摆。",
+      "Hold for a bow. Release to rock back and forth."
+    ],
+    "paper": "#f0e6d8"
+  },
+  "notes": {
+    "why": [
+      "弧板沿着地面滚动，接触点跟着移动。马身倾斜后，重心会略微升高。松手时重力把它带回低处，惯性又让它越过中间位置。",
+      "The contact point shifts as each rocker rolls. Tilting the horse raises its centre of mass slightly. Gravity pulls it back down, and inertia carries it past the middle."
+    ],
+    "steps": [
+      [
+        "floor",
+        "铺好地板，刻线朝前。",
+        "Set the floor with the ticks facing forward."
+      ],
+      [
+        "near far",
+        "平放两块弧板，弧面朝下。",
+        "Align the rockers with both curves down."
+      ],
+      [
+        "struts",
+        "用两根横木连接弧板，腿架向上收拢。",
+        "Join the rockers with both braces. The legs taper upwards."
+      ],
+      [
+        "pony",
+        "把红鞍座下方的马身放到腿架上。",
+        "Seat the body and saddle over the legs."
+      ],
+      [
+        "head bar",
+        "接上马颈，把手从颈部穿过。",
+        "Fit the head and thread the bar through the neck."
+      ]
+    ]
+  },
+  "keywords": "木马 摇马 玩具马 圆弧 摇摆 rocking horse wooden pony",
+  "scope": [
+    "按圆弧无滑动滚动计算位移，回摆角度预先设定。",
+    "Displacement follows rolling without slip. The return angles are preset."
+  ],
+  "poster": 0.627
+}

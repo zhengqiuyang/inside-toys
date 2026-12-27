@@ -1,0 +1,182 @@
+{
+  "english": {
+    "name": "Escalator",
+    "action": "Ride",
+    "stages": [
+      "Entry",
+      "Rising",
+      "Turn",
+      "Returning",
+      "Entry"
+    ],
+    "intro": "Find the yellow step and follow it up. Open the cutaway to see how it gets downstairs again.",
+    "parts": {
+      "step-0": [
+        "Yellow step",
+        "The yellow tread stays level on the slope. Its neighbours reach the same height at the landing."
+      ],
+      "step-1": [
+        "Step 1",
+        "Watch the vertical riser appear as one step climbs above the next."
+      ],
+      "step-2": [
+        "Step 2",
+        "The steps follow one loop, travelling up on top and returning empty underneath."
+      ],
+      "step-3": [
+        "Step 3",
+        "Several treads share a height at each landing before separating on the incline."
+      ],
+      "step-4": [
+        "Step 4",
+        "A yellow strip marks the edge, showing the height difference between steps."
+      ],
+      "step-5": [
+        "Step 5",
+        "Watch the vertical riser appear as one step climbs above the next."
+      ],
+      "step-6": [
+        "Step 6",
+        "The steps follow one loop, travelling up on top and returning empty underneath."
+      ],
+      "step-7": [
+        "Step 7",
+        "Several treads share a height at each landing before separating on the incline."
+      ],
+      "step-8": [
+        "Step 8",
+        "A yellow strip marks the edge, showing the height difference between steps."
+      ],
+      "step-9": [
+        "Step 9",
+        "Watch the vertical riser appear as one step climbs above the next."
+      ],
+      "step-10": [
+        "Step 10",
+        "The steps follow one loop, travelling up on top and returning empty underneath."
+      ],
+      "step-11": [
+        "Step 11",
+        "Several treads share a height at each landing before separating on the incline."
+      ],
+      "step-12": [
+        "Step 12",
+        "A yellow strip marks the edge, showing the height difference between steps."
+      ],
+      "step-13": [
+        "Step 13",
+        "Watch the vertical riser appear as one step climbs above the next."
+      ],
+      "step-14": [
+        "Step 14",
+        "The steps follow one loop, travelling up on top and returning empty underneath."
+      ],
+      "step-15": [
+        "Step 15",
+        "Several treads share a height at each landing before separating on the incline."
+      ],
+      "step-16": [
+        "Step 16",
+        "A yellow strip marks the edge, showing the height difference between steps."
+      ],
+      "step-17": [
+        "Step 17",
+        "Watch the vertical riser appear as one step climbs above the next."
+      ],
+      "step-18": [
+        "Step 18",
+        "The steps follow one loop, travelling up on top and returning empty underneath."
+      ],
+      "step-19": [
+        "Step 19",
+        "Several treads share a height at each landing before separating on the incline."
+      ],
+      "step-20": [
+        "Step 20",
+        "A yellow strip marks the edge, showing the height difference between steps."
+      ],
+      "step-21": [
+        "Step 21",
+        "Watch the vertical riser appear as one step climbs above the next."
+      ],
+      "step-22": [
+        "Step 22",
+        "The steps follow one loop, travelling up on top and returning empty underneath."
+      ],
+      "step-23": [
+        "Step 23",
+        "Several treads share a height at each landing before separating on the incline."
+      ],
+      "lower": [
+        "Lower wheel",
+        "The treads turn upright here. Follow the yellow step back to the entrance."
+      ],
+      "upper": [
+        "Upper wheel",
+        "Steps turn over this wheel into the return run. The two guide tracks are simplified."
+      ],
+      "rear": [
+        "Far balustrade",
+        "A dark handrail follows this edge. Its drive is omitted."
+      ],
+      "front": [
+        "Near balustrade",
+        "The cutaway removes this panel to reveal the returning steps."
+      ],
+      "frame": [
+        "Step frame",
+        "Girders link the landings. Treads climb above the frame and return underneath."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "自动扶梯",
+      "Escalator"
+    ],
+    "hint": [
+      "看台阶在顶层并成一排，再从底下绕回来。",
+      "Watch the steps flatten at the top and return underneath."
+    ],
+    "paper": "#e6eeeb"
+  },
+  "keywords": "滚梯 电梯 上楼 楼梯 自动扶梯 台阶 conveyor escalator moving staircase steps",
+  "poster": 0.1875,
+  "scope": [
+    "梯级按分段轨迹回转，省略梳齿、双导轨细节和扶手带传动。",
+    "A segmented path illustrates the step loop. Combs, detailed guides and the handrail drive are omitted."
+  ],
+  "notes": {
+    "why": [
+      "相邻梯级沿着导轨上坡，踏面保持水平，高低差由下面的竖板补上。到楼层平台，导轨逐渐变平，几级踏面又并在一起，随后翻到底下回程。",
+      "The guides keep the tread tops level on the incline. Risers fill the height difference. At a landing the track flattens, the treads meet at one height and the steps turn under for the return trip."
+    ],
+    "steps": [
+      [
+        "frame",
+        "放好桁架，让长斜梁连接两个平台。",
+        "Set the sloping frame between the landings."
+      ],
+      [
+        "upper lower",
+        "把两端回转轮放到平台下方。",
+        "Place the wheels under the landings."
+      ],
+      [
+        "step-12 step-13 step-14 step-15 step-16 step-17 step-18 step-19 step-20 step-21 step-22 step-23",
+        "把下方回程的梯级接到两端轮子上。",
+        "Join the return steps around the ends."
+      ],
+      [
+        "step-0 step-1 step-2 step-3 step-4 step-5 step-6 step-7 step-8 step-9 step-10 step-11",
+        "接上上行的梯级，踏面朝上。",
+        "Seat the rising run with the treads facing up."
+      ],
+      [
+        "front rear",
+        "安好两侧护板，深色扶手朝上。",
+        "Fit the balustrades with the rails on top."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "english": {
+    "name": "Claw crane",
+    "intro": "Hold to grab the peach. Let go to carry it across to the chute.",
+    "action": "Grab",
+    "stages": [
+      "Lower",
+      "Grip",
+      "Raise",
+      "Drop",
+      "Reset"
+    ],
+    "parts": {
+      "claw-l": [
+        "Left claw",
+        "As the claw closes, the padded tip swings around the side of the peach and supports it from below."
+      ],
+      "claw-r": [
+        "Right claw",
+        "The two claws turn in opposite directions. They stay closed as the carriage moves right."
+      ],
+      "head": [
+        "Gripper",
+        "Two parallel pins sit under the round housing. Their spacing stays fixed as the claws close. The internal actuator is omitted."
+      ],
+      "peach": [
+        "Peach plush",
+        "The leaf stays on top. Both tips hold up the peach until the claws open over the chute. It then slides out below."
+      ],
+      "cord": [
+        "Hoist cable",
+        "Cable length sets the claw height. The trolley must lift the prize clear of the divider before crossing."
+      ],
+      "trolley": [
+        "Trolley",
+        "Twin rails carry this trolley. It stays on the left during the drop and moves right only once the claw has lifted."
+      ],
+      "rails": [
+        "Ceiling rails",
+        "The cable passes between the rails. Small blue blocks at each end limit trolley travel."
+      ],
+      "bin": [
+        "Prize tray",
+        "An opening at the right feeds a sloped exit. The low gold divider keeps waiting toys out of the chute."
+      ],
+      "case": [
+        "Pink cabinet",
+        "A red button sits beside the stick. The demonstration combines positioning and gripping in a single cycle."
+      ],
+      "sign": [
+        "Star marquee",
+        "The marquee covers the trolley rails. Its three gold stars are decorations rather than score lights."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "抓娃娃",
+      "Claw"
+    ],
+    "hint": [
+      "按住抓起黄桃，松手送到取物口。",
+      "Hold to lift the peach. Release to deliver it."
+    ],
+    "paper": "#f4e6ef"
+  },
+  "notes": {
+    "why": [
+      "小车管左右，吊索管高低，两只爪子在玩偶下方合拢。先提起再横移，黄桃就能越过挡板。松爪后，它靠重力落进右边的取物口。",
+      "The trolley travels sideways, the cable moves vertically and the claws support the toy from below. Lifting first clears the divider. Once the claws open, gravity drops the peach into the chute."
+    ],
+    "steps": [
+      [
+        "case bin",
+        "把奖品台装进机身，右边留出取物口。",
+        "Seat the prize tray with the chute on the right."
+      ],
+      [
+        "peach",
+        "把黄桃放在左边的抓取位置。",
+        "Set the peach under the left pickup point."
+      ],
+      [
+        "rails trolley",
+        "把横移小车套在两根顶梁上。",
+        "Fit the trolley over the two rails."
+      ],
+      [
+        "cord head",
+        "吊索垂直放下，接上粉色爪座。",
+        "Attach the pink housing to the hanging cable."
+      ],
+      [
+        "claw-l claw-r",
+        "两只爪尖相对，软垫朝里。",
+        "Fit both claws with the pads facing each other."
+      ],
+      [
+        "sign",
+        "合上灯箱，给下面的小车留出通道。",
+        "Fit the marquee with space for the trolley underneath."
+      ]
+    ]
+  },
+  "keywords": "抓娃娃 夹娃娃 玩偶 黄桃 爪子 街机 奖品 crane claw plush peach arcade",
+  "scope": [
+    "按预设路线抓取，省略电机和抓力计算。取物后玩偶会自动归位。",
+    "Pickup follows a set path without motors or a grip-force simulation. The toy resets after delivery."
+  ],
+  "poster": 0.525
+}

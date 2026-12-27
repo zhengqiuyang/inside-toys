@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Citrus juicer",
+    "action": "Squeeze",
+    "stages": [
+      "Lift",
+      "Twist",
+      "Squeeze",
+      "Drip",
+      "Reset"
+    ],
+    "intro": "Press the orange onto the white cone. Where do the juice and seeds end up?",
+    "parts": {
+      "orange": [
+        "Orange half",
+        "The peel surrounds the segments and their white pith. Both turn together as the fruit goes down."
+      ],
+      "pulp": [
+        "Segments",
+        "Look underneath for the eight segments. A recess makes it easier to see where the ribs press into the pulp."
+      ],
+      "cone": [
+        "Reamer",
+        "The tip meets the fruit first. Twisting the orange presses the segments against eight ribs. Juice runs down the channels between them."
+      ],
+      "filter": [
+        "Strainer",
+        "Liquid passes through the short slots. The seeds beside the orange rim are too wide to fit."
+      ],
+      "jug": [
+        "Measuring jug",
+        "The marks on the jug are evenly spaced. Compare the liquid level with them before and after a squeeze."
+      ],
+      "handle": [
+        "Handle and foot",
+        "Two lugs attach the handle to the jug. A rubber foot helps the base resist turning when you twist the fruit."
+      ],
+      "drops": [
+        "Drips",
+        "Watch through the jug as the first drops emerge under the slots and reach the juice."
+      ],
+      "juice": [
+        "Juice",
+        "Juice collects below, with bubbles at the surface. The level resets before the next squeeze."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "榨汁器",
+      "Juicer"
+    ],
+    "hint": [
+      "压住橙子，看果汁从滤盘下面滴进量杯。",
+      "Press the fruit and watch drops fall through the strainer."
+    ],
+    "paper": "#e3eee3"
+  },
+  "notes": {
+    "why": [
+      "拧橙子时，果肉沿着固定的凸棱来回挤压，里面的小汁囊破开。滤盘上的窄槽放过果汁，把比较大的籽留在上面。",
+      "Twisting squeezes the pulp against stationary ribs, breaking open little sacs of juice. Narrow slots let the juice pass while larger seeds remain above."
+    ],
+    "steps": [
+      [
+        "handle jug",
+        "把量杯安在底圈里，贴好两处把手。",
+        "Seat the jug on its foot and attach the handle at both ends."
+      ],
+      [
+        "juice drops",
+        "对照刻线，把液面放在汁滴下方。",
+        "Place the juice below the drips using the marks as a guide."
+      ],
+      [
+        "filter",
+        "把滤籽盘放平，外圈架在杯沿。",
+        "Rest the strainer flat on the lip of the jug."
+      ],
+      [
+        "cone",
+        "锥头朝上，底边对着滤盘中心。",
+        "Centre the reamer on the strainer, point up."
+      ],
+      [
+        "pulp orange",
+        "合上果皮和果肉，切面正对锥头。",
+        "Fit the peel around the segments, cut face down."
+      ]
+    ]
+  },
+  "keywords": "橙汁 手动 柠檬 柑橘 橙子 果汁 榨汁器 桔子 squeeze citrus juice lemon orange reamer",
+  "scope": [
+    "用分瓣橙肉、放大的汁滴和复位液面演示一次压汁，未模拟果肉破裂与流体。",
+    "The segments, enlarged drops and resetting level illustrate one squeeze. Pulp rupture and fluid flow are not simulated."
+  ]
+}

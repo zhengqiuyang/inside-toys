@@ -78,6 +78,9 @@ test('Contact noise follows the teeth, limits overlapping hits, and stays silent
     createBufferSource() {
       return node();
     }
+    createOscillator() {
+      return { ...node(), frequency: param };
+    }
     createBiquadFilter() {
       return node();
     }
@@ -105,4 +108,29 @@ test('Contact noise follows the teeth, limits overlapping hits, and stays silent
   audio.set(false);
   audio.move('zipper', 0.96, 0.01);
   assert.equal(events, 2);
+
+  audio.set(true);
+  for (const [id, contacts] of [
+    ['triangle', 5],
+    ['gong', 6],
+    ['maraca', 4],
+    ['kalimba', 4],
+    ['castanet', 2],
+    ['hihat', 2],
+  ]) {
+    const before = events;
+    time += 0.15;
+    audio.move(id, 0.01, 0.08);
+    assert.equal(events, before, id + ' before contact');
+    audio.move(id, 0.08, 0.5);
+    assert.equal(events - before, contacts, id + ' strike');
+  }
+  let taps = 0;
+  for (let i = 0; i < 24; i++) {
+    time += 0.05;
+    const before = events;
+    audio.move('guiro', i / 24, (i + 1) / 24);
+    if (events > before) taps++;
+  }
+  assert.equal(taps, 12);
 });

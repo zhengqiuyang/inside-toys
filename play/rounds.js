@@ -26,6 +26,18 @@
     'pump',
     'ufo',
     'bunny',
+    'maraca',
+    'triangle',
+    'castanet',
+    'bolang',
+    'kalimba',
+    'hihat',
+    'gong',
+    'flexatone',
+    'shooter',
+    'skate',
+    'pinball',
+    'soda',
   ]);
   scope.InsideRounds = function ({ $, t, icon, stopLoop }) {
     let panel, timer, game, state, start, taps;

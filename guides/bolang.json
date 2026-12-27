@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Pellet drum",
+    "intro": "Twirl the handle. The beads trail the turning drum and then hit its faces.",
+    "action": "Twirl",
+    "stages": [
+      "Left",
+      "Strike",
+      "Right",
+      "Strike",
+      "Rest"
+    ],
+    "parts": {
+      "body": [
+        "Hoop",
+        "Two cords are anchored at opposite points on the hoop."
+      ],
+      "handle": [
+        "Handle",
+        "Rolling the handle between the palms reverses the drum."
+      ],
+      "skin": [
+        "Front head",
+        "The taut head vibrates briefly at each hit."
+      ],
+      "rear": [
+        "Back head",
+        "A reversal swings the same bead onto the opposite head."
+      ],
+      "right": [
+        "Right bead",
+        "The tether keeps the bead near the drum. On reversal it swings in an arc towards the head."
+      ],
+      "left": [
+        "Left bead",
+        "The tether keeps the bead near the drum. On reversal it swings in an arc towards the head."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "拨浪鼓",
+      "Pellet drum"
+    ],
+    "hint": [
+      "转手柄",
+      "Twirl"
+    ],
+    "paper": "#e5eee8"
+  },
+  "notes": {
+    "why": [
+      "转动鼓框时，绳端的珠子会落后。来回换向，两颗珠子轮流敲在鼓皮的两面。",
+      "The beads lag as the hoop turns. Reversing the handle swings them between the two drumheads."
+    ],
+    "steps": [
+      [
+        "body",
+        "把两个穿绳耳摆到左右两边。",
+        "Set the cord eyes to the left and right."
+      ],
+      [
+        "handle",
+        "把手柄插进鼓框下沿。",
+        "Fit the handle into the bottom of the hoop."
+      ],
+      [
+        "skin rear",
+        "两面都蒙上鼓皮，把图案朝外。",
+        "Fit both heads with the patterns facing out."
+      ],
+      [
+        "right left",
+        "把两根等长的珠绳分别系到鼓框两侧。",
+        "Tie equal bead cords to the two sides."
+      ]
+    ]
+  },
+  "keywords": "拨浪鼓 婴儿 鼓珠 pellet drum rattle",
+  "scope": [
+    "珠绳画成直线，摆幅按鼓面位置预设。",
+    "The straight tethers follow set arcs about the drum."
+  ],
+  "poster": 0.03
+}

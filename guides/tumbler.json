@@ -1,0 +1,106 @@
+{
+  "english": {
+    "name": "Hamster wheel",
+    "intro": "Track the orange dot. The hamster runs right. Which way do the slats move under its feet?",
+    "action": "Run",
+    "stages": [
+      "Step",
+      "Switch",
+      "Half lap",
+      "Switch",
+      "Home"
+    ],
+    "parts": {
+      "hamster": [
+        "Hamster",
+        "The hamster steps forward but stays near the bottom. Watch the little tail rise and fall with each change of stride."
+      ],
+      "foot-1": [
+        "Far forepaw",
+        "As this paw pushes a slat back, the opposite forepaw lifts."
+      ],
+      "foot-2": [
+        "Near forepaw",
+        "The pink toes reach forward in the air and move back on the wheel."
+      ],
+      "foot-3": [
+        "Far hind paw",
+        "Watch the gap to the axle. The paw comes closer to the centre as it lifts."
+      ],
+      "foot-4": [
+        "Near hind paw",
+        "The paw lands inside the rim. Alternating steps stand in for a run without simulating individual slat contacts."
+      ],
+      "bars": [
+        "Treads",
+        "Each slat joins both rims. Follow one from the floor to the top. Its direction across the screen reverses."
+      ],
+      "ring": [
+        "Front rim",
+        "The orange mark is fixed to the rim. Its trip from top to bottom and back marks one full turn."
+      ],
+      "spokes": [
+        "Rear spokes",
+        "The spokes connect the rear rim to its sleeve. Both make one turn, but a point on the rim travels farther."
+      ],
+      "pin": [
+        "Axle",
+        "The axle stays still. Lift off the wheel to see the narrow clearance inside the sleeve."
+      ],
+      "base": [
+        "Base",
+        "Two angled supports hold the axle. The low base leaves room under the rim."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "仓鼠轮",
+      "Hamster"
+    ],
+    "hint": [
+      "看脚下的横条，再看头顶的横条。",
+      "Compare the treads above and below the hamster."
+    ],
+    "paper": "#e7efe4"
+  },
+  "notes": {
+    "why": [
+      "仓鼠的爪子朝后推跑道，跑轮就绕着横轴转起来。脚下的横条往后退，仓鼠虽然一直向前跑，却能留在原处。看轮顶，那里正朝相反方向移动。",
+      "The hamster pushes back on the treads, turning the wheel around its axle. The floor recedes as the hamster runs forward, so it stays near one spot. The top moves the other way."
+    ],
+    "steps": [
+      [
+        "base pin",
+        "把短轴安在后面两条斜腿的交点上。",
+        "Fit the axle where the rear supports meet."
+      ],
+      [
+        "spokes",
+        "把后轮架中央的套筒套上短轴。",
+        "Slide the rear hub over the axle."
+      ],
+      [
+        "bars ring",
+        "接好横条，再扣上带橙点的前轮圈。",
+        "Fit the treads and the marked front rim."
+      ],
+      [
+        "foot-1 foot-2 foot-3 foot-4",
+        "把两对小爪子放在跑道内侧。",
+        "Seat the two pairs of paws inside the running surface."
+      ],
+      [
+        "hamster",
+        "放上仓鼠，鼻子朝向右边。",
+        "Set the hamster in place facing right."
+      ]
+    ]
+  },
+  "keywords": "仓鼠 鼠 跑步机 运动 跑轮 hamster wheel exercise running",
+  "scope": [
+    "跑轮匀速转动，四只脚按节拍交替，省略脚掌和横条之间的碰撞。",
+    "The wheel turns steadily with timed paw movements. Contact with each tread is not simulated."
+  ],
+  "poster": 0.161
+}

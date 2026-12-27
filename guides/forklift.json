@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Warehouse forklift",
+    "action": "Lift",
+    "stages": [
+      "Low",
+      "Rising",
+      "High",
+      "Lowering",
+      "Low"
+    ],
+    "intro": "Watch the yellow wheel on the mast. Does its axle rise as far as the forks?",
+    "parts": {
+      "parcel": [
+        "Parcel",
+        "Blue tape wraps the box. Watch the two arrows on its front. They stay upright during the lift."
+      ],
+      "forks": [
+        "Forks",
+        "Both steel tines ride on one carriage. Their tips taper to slide under a load."
+      ],
+      "wheel": [
+        "Chain wheel",
+        "The wheel rises with its piston rod. The anchored span lies to the left and the moving span to the right."
+      ],
+      "chain-a": [
+        "Anchored span",
+        "The left end stays anchored. As the wheel rises this span grows at the expense of the right one."
+      ],
+      "chain-b": [
+        "Carriage span",
+        "The right end fastens to the carriage. It rises two units for each unit the axle rises."
+      ],
+      "piston": [
+        "Lift ram",
+        "A crosspiece joins the shaft to the rod. Both rise by exactly the same amount."
+      ],
+      "mast": [
+        "Mast",
+        "Two guides keep the carriage upright. Use cutaway to expose the moving rod."
+      ],
+      "cage": [
+        "Canopy and seat",
+        "Four posts carry the canopy. The steering wheel faces the seat across the footwell."
+      ],
+      "truck": [
+        "Truck body",
+        "The heavy red tail represents the counterweight. It sits on the opposite side of the front axle from the load."
+      ],
+      "wheels": [
+        "Wheels",
+        "The front wheels sit near the forks. The axles stay put as the load rises."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "叉车",
+      "Forklift"
+    ],
+    "hint": [
+      "按住举起纸箱，对比货叉和黄轮升高的距离。",
+      "Lift the parcel. Compare the travel of the forks and yellow wheel."
+    ],
+    "paper": "#f2e9d7"
+  },
+  "keywords": "仓库 物流 货车 叉车 液压 升降 链轮 门架 滑轮 forklift lift truck warehouse parcel chains",
+  "scope": [
+    "用两段直线和半圆弧表示链条，按二比一的行程比联动。",
+    "Two straight spans and a semicircle represent the chain with a two-to-one travel ratio."
+  ],
+  "notes": {
+    "why": [
+      "链条一头钉在车架上，另一头绕过黄轮接到货叉。轮心升高一格，左边的链段就多占一格，右边那段也得缩短一格。两项加起来，货叉升了两格。",
+      "One chain end stays fixed. Lift the wheel by one unit and the left span lengthens by one. The right span shortens by one at the same time, lifting the carriage by two units in all."
+    ],
+    "steps": [
+      [
+        "wheels truck",
+        "把车身放上轮轴，配重在车尾。",
+        "Set the body on the wheels with the weight at the rear."
+      ],
+      [
+        "cage",
+        "把顶棚支柱接到座椅四周。",
+        "Fit the canopy around the seat."
+      ],
+      [
+        "mast piston",
+        "竖起门架，升降杆装进筒里。",
+        "Stand the mast upright and seat the lift rod."
+      ],
+      [
+        "wheel chain-a chain-b",
+        "让链条绕过黄轮，左端连到车架。",
+        "Drape the chain over the wheel and anchor its left end."
+      ],
+      [
+        "forks",
+        "把货叉架接到链条的右端。",
+        "Attach the carriage to the right end."
+      ],
+      [
+        "parcel",
+        "让纸箱平放在两根钢叉上。",
+        "Rest the parcel across both forks."
+      ]
+    ]
+  }
+}

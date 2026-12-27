@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Pinball",
+    "intro": "Follow the ball up the right lane. Watch for the flipper that sends it back up the table.",
+    "action": "Launch",
+    "stages": [
+      "Load",
+      "Launch",
+      "Hit",
+      "Flip",
+      "Reset"
+    ],
+    "parts": {
+      "ball": [
+        "Steel ball",
+        "Look down the launch lane. The plunger stops, but the ball keeps going and rounds the top bend."
+      ],
+      "pusher": [
+        "Plunger",
+        "The red handle sticks out below. A black pad at the far end meets the ball. Slow the action to see where they part."
+      ],
+      "spring": [
+        "Launch spring",
+        "The spring shortens between the stop and the pad as the handle moves down. It returns to length as the ball leaves."
+      ],
+      "lane": [
+        "Launch lane",
+        "The divider separates the plunger from the playfield. A bank at the top turns the straight launch into a leftward run."
+      ],
+      "bumper-1": [
+        "Upper bumper",
+        "The first rubber ring turns the ball just after it leaves the bend. Compare its path in and out."
+      ],
+      "bumper-2": [
+        "Lower bumper",
+        "The two left bumpers are close together. The ball also clips the left rail between these hits."
+      ],
+      "bumper-3": [
+        "Gold bumper",
+        "Only after a flipper sends the ball back up does it strike the lower edge of the gold bumper."
+      ],
+      "left": [
+        "Left flipper",
+        "The left flipper pivots upwards and sends the ball back towards the gold bumper."
+      ],
+      "right": [
+        "Right flipper",
+        "The right tip lifts a little late. The ball slips through the gap between the flippers."
+      ],
+      "rim": [
+        "Rails",
+        "Long rails keep the ball on the board. An opening below clears the handle. The dark gate marks the drain."
+      ],
+      "board": [
+        "Playfield",
+        "The end beside the handle is lower. As the ball loses speed it runs back down towards the flippers."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "弹珠台",
+      "Pinball"
+    ],
+    "hint": [
+      "跟着钢珠看，数一数它撞了几颗星星。",
+      "Follow the ball and count the stars it hits."
+    ],
+    "paper": "#e8e5f2"
+  },
+  "notes": {
+    "why": [
+      "发射簧把储存的能量交给钢珠。碰到护栏时，钢珠沿护栏方向的速度变化小，垂直护栏的那部分会反向。拨片主动向上扫，还能给钢珠加速。",
+      "The spring launches the ball. A smooth rail mostly reverses the part of the velocity perpendicular to it. A moving flipper can also add speed and send the ball back uphill."
+    ],
+    "steps": [
+      [
+        "board rim",
+        "把护栏围在球台边上，回收口朝下。",
+        "Fit the rails around the board with the drain at the bottom."
+      ],
+      [
+        "lane spring pusher",
+        "右侧安发射道，发射杆穿进弹簧。",
+        "Fit the launch lane and thread the handle through its spring."
+      ],
+      [
+        "bumper-1 bumper-2 bumper-3",
+        "装好三颗碰柱，金色的在右边。",
+        "Seat the three bumpers, gold on the right."
+      ],
+      [
+        "left right",
+        "固定两只拨片，窄头都指向回收口。",
+        "Mount the flippers with both tips towards the drain."
+      ],
+      [
+        "ball",
+        "把钢珠放到发射杆的软垫上。",
+        "Rest the ball against the plunger pad."
+      ]
+    ]
+  },
+  "keywords": "弹珠台 弹珠游戏 发射弹簧 钢珠 反弹 arcade pinball marble launcher flipper",
+  "scope": [
+    "弹道和拨片时机预先编排，回收后钢珠自动回到发射道。",
+    "Ball and flipper timing is scripted. The ball resets to the lane after draining."
+  ],
+  "poster": 0.53
+}

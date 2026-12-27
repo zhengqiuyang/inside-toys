@@ -1,0 +1,119 @@
+{
+  "english": {
+    "name": "Mountain cable cars",
+    "action": "Ride",
+    "stages": [
+      "Valley",
+      "Passing",
+      "Summit",
+      "Passing",
+      "Valley"
+    ],
+    "intro": "Look along the cables. When the cars meet, one passes behind the other.",
+    "parts": {
+      "red": [
+        "Red cabin",
+        "The red sill stays parallel to the ground on the climb. Sway at start-up is omitted."
+      ],
+      "red-frame": [
+        "Red hanger",
+        "The carriage follows the slope. Upright links suspend the level roof."
+      ],
+      "red-wheels": [
+        "Red left wheel",
+        "The mark goes clockwise on the climb and reverses on descent."
+      ],
+      "red-marker": [
+        "Red right wheel",
+        "The yellow dot slows as the cabin approaches the station. Its angle follows travel along the slope."
+      ],
+      "blue": [
+        "Blue cabin",
+        "Each cabin rides its own cable. Look downhill to see the space between them."
+      ],
+      "blue-frame": [
+        "Blue hanger",
+        "The two cabins attach to opposite runs of a haul rope. The haul rope and drive are omitted."
+      ],
+      "blue-wheels": [
+        "Blue left wheel",
+        "The mark goes clockwise on the climb and reverses on descent."
+      ],
+      "blue-marker": [
+        "Blue right wheel",
+        "The yellow dot slows as the cabin approaches the station. Its angle follows travel along the slope."
+      ],
+      "cables": [
+        "Track ropes",
+        "The stationary track ropes carry the cabins. The model draws both as straight lines without sag."
+      ],
+      "valley": [
+        "Lower tower",
+        "The two saddles face matching ones on the high tower."
+      ],
+      "hill": [
+        "Upper tower",
+        "The crossbeam spans both cables. Despite the incline, the cabins stay upright."
+      ],
+      "ground": [
+        "Snow base",
+        "The trees share a level base. The height difference between the two beams sets the slope."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "山间缆车",
+      "Cable cars"
+    ],
+    "hint": [
+      "看红车往山上走，蓝车正好往下走。",
+      "The red cabin climbs as the blue one descends."
+    ],
+    "paper": "#e1ebed"
+  },
+  "keywords": "雪山 观光车 缆车 索道 滚轮 车厢 alpine tram gondola cable car ski lift",
+  "poster": 0.145,
+  "scope": [
+    "承载索近似为直线，牵引绳与驱动轮省略，吊厢保持水平。",
+    "Stationary cables are straight. Haul rope and drive are omitted. The cabins stay level."
+  ],
+  "notes": {
+    "why": [
+      "承载索托着车厢，另一条绕回来的牵引绳拉着两辆车走。红车上坡，蓝车就下坡。车轮沿坡面滚动，车厢从吊架下面竖直垂着。",
+      "Fixed cables carry the weight. Opposite runs of a haul rope pull the cars in opposite directions. The wheels follow the incline while each cabin hangs upright."
+    ],
+    "steps": [
+      [
+        "ground",
+        "放平积雪底盘，两端空出来装塔架。",
+        "Set down the snowy base with both ends clear."
+      ],
+      [
+        "valley hill",
+        "低塔在左，高塔在右，横梁互相平行。",
+        "Stand the short tower on the left and the tall one on the right."
+      ],
+      [
+        "cables",
+        "把两条承载索接到塔顶绳座上。",
+        "Seat the track ropes in the tower saddles."
+      ],
+      [
+        "red-wheels red-marker blue-wheels blue-marker",
+        "把两组行走轮分别放到两条索上。",
+        "Set a pair of wheels on each track."
+      ],
+      [
+        "red-frame blue-frame",
+        "接好吊架，立杆竖直，轮架随坡度倾斜。",
+        "Fit both hangers beneath the inclined carriages."
+      ],
+      [
+        "red blue",
+        "挂好两辆车，车窗下沿保持水平。",
+        "Hang both cabins with the window sills level."
+      ]
+    ]
+  }
+}

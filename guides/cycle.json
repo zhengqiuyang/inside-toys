@@ -1,0 +1,137 @@
+{
+  "english": {
+    "name": "Bicycle chain drive",
+    "action": "Pedal",
+    "stages": [
+      "Start",
+      "Half",
+      "One",
+      "One and a half",
+      "Two"
+    ],
+    "intro": "Watch the red dot on the rear tyre. How many times does it come back for each pedal turn?",
+    "parts": {
+      "crank": [
+        "Chainring and cranks",
+        "Two cranks point in opposite directions so the pedals stay half a turn apart."
+      ],
+      "left": [
+        "Left pedal",
+        "The pedal circles the crank axle. Its platform stays level here."
+      ],
+      "right": [
+        "Right pedal",
+        "A separate bearing lets the platform remain level while the crank turns."
+      ],
+      "gear": [
+        "Rear sprocket",
+        "The rear sprocket has half the radius of the chainring. It turns twice as fast for the same chain speed."
+      ],
+      "chain": [
+        "Chain",
+        "The upper span moves forward while the lower one returns. The line marks the chain path."
+      ],
+      "pin-0": [
+        "Link marker 0",
+        "Watch the gold pin. Two pedal turns carry it around the complete loop."
+      ],
+      "pin-1": [
+        "Link marker 1",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-2": [
+        "Link marker 2",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-3": [
+        "Link marker 3",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-4": [
+        "Link marker 4",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-5": [
+        "Link marker 5",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-6": [
+        "Link marker 6",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-7": [
+        "Link marker 7",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "pin-8": [
+        "Link marker 8",
+        "Follow the change in direction as the chain rounds a sprocket."
+      ],
+      "rear": [
+        "Rear wheel",
+        "The rear sprocket drives the hub. Each return of the red dot marks one revolution."
+      ],
+      "front": [
+        "Front wheel",
+        "The front wheel has no chain. In this stationary model only the driven wheel spins."
+      ],
+      "frame": [
+        "Frame and fork",
+        "The frame keeps the crank axle and rear axle a fixed distance apart, defining the chain path."
+      ],
+      "cockpit": [
+        "Bars and saddle",
+        "The bar connects to the fork and a short seatpost fits the frame. Steering stays fixed."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "自行车",
+      "Bicycle"
+    ],
+    "hint": [
+      "盯住后轮红点，再对照脚踏板数圈数。",
+      "Count turns of the rear dot against turns of the pedals."
+    ],
+    "paper": "#eee8df"
+  },
+  "keywords": "自行车 脚踏车 齿比 传动 链条 后轮 牙盘 骑行 bicycle bike chain crank sprocket pedal",
+  "scope": [
+    "等效半径表示齿比，链节按路径取样，前轮静止，省略棘轮。",
+    "Effective radii set the ratio. Markers trace the chain. The front wheel stays still and the freewheel is omitted."
+  ],
+  "notes": {
+    "why": [
+      "牙盘拉着链条走，链条又带动后链轮。两个轮子用的是同一条链，线速度相同。模型里的后链轮半径只有牙盘的一半，脚踏转一圈，后轮转两圈。",
+      "The chainring pulls one chain around both sprockets. They share the same chain speed. Here the rear sprocket has half the radius, so one pedal revolution turns the wheel twice."
+    ],
+    "steps": [
+      [
+        "frame cockpit",
+        "接好车架、车把和坐垫。",
+        "Fit the bars and saddle to the frame."
+      ],
+      [
+        "front rear",
+        "把前后轮安到各自的叉口上。",
+        "Seat each wheel in its fork."
+      ],
+      [
+        "crank gear",
+        "把大牙盘和小链轮放到同一侧。",
+        "Align the two sprockets on the same side."
+      ],
+      [
+        "chain pin-0 pin-1 pin-2 pin-3 pin-4 pin-5 pin-6 pin-7 pin-8",
+        "把链条套到两轮上，记住金点的位置。",
+        "Loop the chain over both wheels. Find the gold pin."
+      ],
+      [
+        "left right",
+        "把两只脚踏装在曲柄末端。",
+        "Connect each pedal to its crank."
+      ]
+    ]
+  }
+}

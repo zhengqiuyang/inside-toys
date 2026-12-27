@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Waffle iron",
+    "action": "Close",
+    "stages": [
+      "Open",
+      "Close",
+      "Press",
+      "Lift",
+      "Open"
+    ],
+    "intro": "Close the lid and raise it again. Compare the number of pads with the pockets on the waffle.",
+    "parts": {
+      "lid": [
+        "Lid and grip",
+        "The grip lies far from the hinge. Its edge closes last. The top iron moves with the lid."
+      ],
+      "top": [
+        "Top iron",
+        "Twenty raised pads line up with the pockets on the top of the waffle."
+      ],
+      "waffle": [
+        "Waffle",
+        "The same recesses appear underneath. The pockets are thin and the ridges between the pads are thicker."
+      ],
+      "bottom": [
+        "Bottom iron",
+        "The lower iron stays on the base. Its rim contains the batter while the grooves give it room to spread."
+      ],
+      "heater": [
+        "Heating tubes",
+        "Both plates have heaters. Only the lower one is shown. Follow the bends to see how much of the plate it covers."
+      ],
+      "hinge": [
+        "Rear hinge",
+        "A pin runs through two lugs on the lid and a central sleeve on the base. It keeps the plates aligned as they turn."
+      ],
+      "base": [
+        "Base",
+        "Four feet support the lower plate. When the lid shuts there is still a gap between the two handles."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "华夫饼机",
+      "Waffle"
+    ],
+    "hint": [
+      "按住把手合盖。松手时，看看方格是怎样压出来的。",
+      "Hold to close. Release to see the shape left by the two irons."
+    ],
+    "paper": "#f2e6d6"
+  },
+  "notes": {
+    "why": [
+      "烤板上凸起来的地方，在饼上就成了方窝。面糊填进凸台之间的沟槽，烤好后留下厚厚的格子边。",
+      "Raised pads leave pockets in the waffle. Batter fills the grooves between the pads, forming the thicker ridges around each pocket."
+    ],
+    "steps": [
+      [
+        "base heater",
+        "发热管平放在机座里。",
+        "Lay the heating tube flat inside the base."
+      ],
+      [
+        "bottom",
+        "下烤板盖住弯管，凸台朝上。",
+        "Cover the heater with the lower iron, pads up."
+      ],
+      [
+        "hinge",
+        "把转轴装在下板背后的套筒里。",
+        "Fit the pin through the rear sleeve."
+      ],
+      [
+        "lid top",
+        "对好上板和上盖，凸台朝向下板。",
+        "Align the lid and upper iron with the pads facing in."
+      ],
+      [
+        "waffle",
+        "把饼的方窝对准下板凸台。",
+        "Line up the pockets with the lower pads."
+      ]
+    ]
+  },
+  "keywords": "华夫饼机 格子饼 松饼 烤盘 早餐 waffle iron press baking plate",
+  "scope": [
+    "用成形的华夫饼演示压纹，只画下板发热管，省略面糊流动、加热和温控。",
+    "A formed waffle shows the pattern. Only the lower heating element is shown. Batter flow, heating and thermostat action are omitted."
+  ]
+}

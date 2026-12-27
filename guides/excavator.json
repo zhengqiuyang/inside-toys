@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Mini excavator",
+    "action": "Scoop",
+    "stages": [
+      "Ready",
+      "Curl",
+      "Lift",
+      "Reach",
+      "Ready"
+    ],
+    "intro": "Lift the bucket. Watch how far the silver rod emerges beside the boom.",
+    "parts": {
+      "bucket": [
+        "Bucket",
+        "Four teeth line the lip. The bucket curls towards the cab before it rises."
+      ],
+      "stick": [
+        "Dipper",
+        "The top turns about the elbow pin. A second pin holds the bucket. The dipper and bucket cylinders are omitted."
+      ],
+      "boom": [
+        "Boom",
+        "The elbow pin at the far end of the boom traces an arc about the pivot in front of the cab."
+      ],
+      "cylinder": [
+        "Lift cylinder",
+        "The foot of the cylinder pivots, letting it follow the curved path of the upper pin."
+      ],
+      "rod": [
+        "Piston rod",
+        "The eye on the rod attaches to a lug on the boom. As more silver shows, the two pins move apart."
+      ],
+      "cab": [
+        "Cab",
+        "The cab sits beside the boom. Two large pins in front locate the boom and the lift cylinders."
+      ],
+      "platform": [
+        "Upper frame",
+        "The black disc supports a rotating upper body. This demonstration keeps it still during the dig."
+      ],
+      "tracks": [
+        "Crawler base",
+        "Three wheels sit inside each stationary track while the arm moves."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "挖掘机",
+      "Excavator"
+    ],
+    "hint": [
+      "按住收斗抬臂，松手把铲斗送回地面。",
+      "Hold to curl and lift. Release to lower the bucket."
+    ],
+    "paper": "#f0e9d9"
+  },
+  "keywords": "挖机 工地 挖土机 液压 活塞 机械臂 excavator digger bucket boom hydraulics",
+  "scope": [
+    "主油缸随铰点运动，小臂和铲斗按预设角度转动。",
+    "The lift cylinder follows its pivots. Dipper and bucket angles are preset."
+  ],
+  "notes": {
+    "why": [
+      "油缸把银杆推出去，两个销轴之间的距离变长，动臂就被顶高。动臂顶端还连着小臂和铲斗，所以斗尖能先往里勾，再向上抬。",
+      "Extending the rod increases the distance between its pins and lifts the boom. Two more joints at the dipper and bucket let the teeth curl in before they rise."
+    ],
+    "steps": [
+      [
+        "tracks platform",
+        "把回转台放到两条履带中间。",
+        "Seat the upper frame between the tracks."
+      ],
+      [
+        "cab",
+        "把驾驶室安在平台后部。",
+        "Fit the cab at the back."
+      ],
+      [
+        "boom",
+        "将动臂根部套在前方的大销轴上。",
+        "Fit the boom over the large front pivot."
+      ],
+      [
+        "cylinder rod",
+        "把银杆穿进缸筒，杆顶接上动臂。",
+        "Slide the rod into the cylinder and attach its eye."
+      ],
+      [
+        "stick",
+        "把小臂装在动臂最远端。",
+        "Join the dipper to the far end of the boom."
+      ],
+      [
+        "bucket",
+        "让铲斗的两片耳板夹住小臂末端。",
+        "Seat the dipper between the bucket ears."
+      ]
+    ]
+  }
+}

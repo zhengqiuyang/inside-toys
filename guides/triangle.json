@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Triangle",
+    "intro": "Follow the lower bar to the right. It stops short of the bend. Strike it and listen to the tail.",
+    "action": "Strike",
+    "stages": [
+      "Ready",
+      "Strike",
+      "Rebound"
+    ],
+    "parts": {
+      "bow": [
+        "Bent rod",
+        "The continuous rod has two free ends at the lower right."
+      ],
+      "loop": [
+        "Loop",
+        "The loop touches only a short section at the top."
+      ],
+      "grip": [
+        "Grip",
+        "The grip keeps fingers off the ringing steel."
+      ],
+      "beater": [
+        "Beater",
+        "The beater springs away. Left against the rod it would damp the sound."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "三角铁",
+      "Triangle"
+    ],
+    "hint": [
+      "敲一下",
+      "Strike"
+    ],
+    "paper": "#ede5d7"
+  },
+  "notes": {
+    "why": [
+      "钢条受撞后会同时以好几种方式弯曲。悬线碰到的地方少，余音能留得久些。",
+      "Several modes of bending ring at once. The narrow cord takes little energy out of the steel."
+    ],
+    "steps": [
+      [
+        "bow",
+        "让开口朝右下方。",
+        "Face the gap to the lower right."
+      ],
+      [
+        "loop",
+        "把细绳套在上角。",
+        "Loop the cord around the apex."
+      ],
+      [
+        "grip",
+        "把绳结卡进提手中间。",
+        "Seat the knot at the centre of the grip."
+      ],
+      [
+        "beater",
+        "让敲棒的细端对准右侧斜边。",
+        "Aim the thin end at the right side."
+      ]
+    ]
+  },
+  "keywords": "三角铃 打击乐 铁棒 triangle beater percussion",
+  "scope": [
+    "摆幅放大，声音由浏览器合成。",
+    "Swing is exaggerated. The ringing sound is synthesised."
+  ],
+  "poster": 0.32
+}

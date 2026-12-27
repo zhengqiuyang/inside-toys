@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Hi-hat",
+    "intro": "Step on the pedal. The centre rod pulls the top cymbal down. Let go and the pair opens.",
+    "action": "Step",
+    "stages": [
+      "Open",
+      "Shut",
+      "Release"
+    ],
+    "parts": {
+      "stand": [
+        "Tripod",
+        "The outer tube supports the lower cymbal and guides a sliding rod."
+      ],
+      "pedal": [
+        "Footboard",
+        "The heel is hinged. Lowering the toe pulls the rod down."
+      ],
+      "bottom": [
+        "Bottom cymbal",
+        "The lower cymbal rests on the stand with its rim up."
+      ],
+      "pull": [
+        "Pull rod",
+        "The pedal pulls the rod down. A return spring lifts it again."
+      ],
+      "top": [
+        "Top cymbal",
+        "The clutch grips the top cymbal. Its position sets the gap."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "踩镲",
+      "Hi-hat"
+    ],
+    "hint": [
+      "踩踏板",
+      "Step"
+    ],
+    "paper": "#e5ebe9"
+  },
+  "notes": {
+    "why": [
+      "脚尖下压，踏板拉低中杆。上下两片的边缘合在一起，发出短短一声。松脚时，管里的弹簧把它们分开。",
+      "The footboard pulls the centre rod down until the rims meet. A spring in the tube opens the pair when the foot lifts."
+    ],
+    "steps": [
+      [
+        "stand",
+        "展开三个支脚，踏板座朝前。",
+        "Spread the three legs with the footplate facing out."
+      ],
+      [
+        "pedal",
+        "对准脚跟那头，插上金色转轴。",
+        "Insert the gold hinge pin at the heel."
+      ],
+      [
+        "bottom",
+        "让下片凹面向上，落在软垫上。",
+        "Rest the lower cymbal on the pad, bowl up."
+      ],
+      [
+        "pull",
+        "把拉杆从管中穿下，接到踏板前端。",
+        "Slide the rod through the stand to the toe of the pedal."
+      ],
+      [
+        "top",
+        "把上片固定在拉杆上，留出间隙。",
+        "Clamp the top cymbal with a small gap."
+      ]
+    ]
+  },
+  "keywords": "踩镲 钹 爵士鼓 hihat hi hat cymbal pedal",
+  "scope": [
+    "省略内部弹簧和脚踏连接件，外管透视可看中杆。",
+    "Return spring and pedal linkage are omitted. A cutaway shows the pull rod."
+  ],
+  "poster": 0
+}

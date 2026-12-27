@@ -1,0 +1,119 @@
+{
+  "english": {
+    "name": "Venetian blind",
+    "action": "Lift / lower",
+    "stages": [
+      "Shut",
+      "Tilt",
+      "Lift",
+      "Stack",
+      "Up"
+    ],
+    "intro": "Slide right. The slats level first and then stack. Watch the wooden pull move opposite the bottom rail.",
+    "parts": {
+      "bottom": [
+        "Bottom rail",
+        "Both lift cords attach to this rail. It collects the slats from the bottom up."
+      ],
+      "slat-1": [
+        "Top slat",
+        "The top slat lifts last. A narrow gap remains under the headrail."
+      ],
+      "slat-2": [
+        "Second slat",
+        "The cords pass through matching positions in every slat to limit sideways drift."
+      ],
+      "slat-3": [
+        "Third slat",
+        "Closed slats overlap. Tilt them a little and a strip of sky appears."
+      ],
+      "slat-4": [
+        "Fourth slat",
+        "Each slat tilts about its long axis. Flat slats take less space in the stack."
+      ],
+      "slat-5": [
+        "Fifth slat",
+        "This slat stays at its original height until the blades below reach it."
+      ],
+      "slat-6": [
+        "Bottom slat",
+        "The nearest slat is the first to ride up with the bottom rail."
+      ],
+      "lift": [
+        "Lift cords",
+        "Both free spans shorten equally, keeping the two ends level. Individual supporting ladder strings are omitted."
+      ],
+      "pull": [
+        "Cord and pull",
+        "The first part of the movement levels the slats. As more cord comes out of the headrail the bottom rail rises."
+      ],
+      "tail": [
+        "Hanging cord",
+        "Watch the wooden pull. It moves farther from the headrail as the bottom rail rises."
+      ],
+      "rollers": [
+        "Guide pulleys",
+        "The little wheels guide the cords across the top and down the right side. Follow the groove by each rim."
+      ],
+      "head": [
+        "Headrail",
+        "The cords turn inside this cover. Look for two guide pulleys and the outlet at the right in Cutaway."
+      ],
+      "window": [
+        "Window frame",
+        "The frame supports the headrail. As you lower the blind, watch which vanishes first, the sun or the ridge."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "百叶窗",
+      "Blind"
+    ],
+    "hint": [
+      "往右拉，看窗外的小帆船和落日。",
+      "Slide right to reveal a little sailboat at sunset."
+    ],
+    "paper": "#eee3d1",
+    "start": 0.662
+  },
+  "notes": {
+    "why": [
+      "顶端的导轮改变了拉绳用力的方向。往下拉木坠，两根升降绳托起下梁。叶片先翻平，下面碰到上面一片，就一起升高。",
+      "The pulleys change the direction of the pull. As the wooden knob goes down, both cords lift the bottom rail. The slats tilt flat, then rise together as each meets the one above."
+    ],
+    "steps": [
+      [
+        "window head rollers",
+        "顶盒安在窗框上沿，出绳口朝右。",
+        "Fit the headrail and pulleys with the outlet on the right."
+      ],
+      [
+        "lift bottom",
+        "升降绳的两端固定在下梁左右。",
+        "Attach the lift cords at the ends of the bottom rail."
+      ],
+      [
+        "slat-1 slat-2 slat-3",
+        "上方三片对齐两根升降绳。",
+        "Line up the top three slats with both cords."
+      ],
+      [
+        "slat-4 slat-5 slat-6",
+        "再排好下方三片，底片挨着下梁。",
+        "Fit the other three slats above the bottom rail."
+      ],
+      [
+        "tail pull",
+        "垂绳从右端引出，末端系上木坠。",
+        "Bring the cord down at the right and add its wooden pull."
+      ]
+    ]
+  },
+  "keywords": "窗户 窗帘 百叶窗 遮光 升降 卷帘 拉绳 夕阳 blind shutter window slats sunset pulley",
+  "scope": [
+    "把翻片和升降连成一次动作，省略梯绳和锁绳结构，窗外风景为原创图形。",
+    "Tilt and lift share one control. Ladder tapes and cord lock are omitted. The landscape is an original illustration."
+  ],
+  "poster": 0.766
+}

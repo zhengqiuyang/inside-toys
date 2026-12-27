@@ -1,0 +1,105 @@
+{
+  "english": {
+    "name": "Washing machine",
+    "action": "Tumble",
+    "stages": [
+      "Lift",
+      "Roll",
+      "Drop",
+      "Lift",
+      "Repeat"
+    ],
+    "intro": "Watch where the striped top leaves the wall. In Cutaway, turn to the back to compare both pulleys.",
+    "parts": {
+      "drum": [
+        "Drum",
+        "The perforated drum carries the laundry. Watch the three raised ribs lift fabric from the bottom."
+      ],
+      "towel": [
+        "Towel",
+        "The folded towel rides up the wall and falls back towards the bottom. Compare its timing with the top."
+      ],
+      "shirt": [
+        "Striped top",
+        "A rib lifts the garment. Near the top it loses support and tumbles down."
+      ],
+      "foam": [
+        "Suds",
+        "The water stays low as the drum turns. A small rocking motion carries the foam up and down."
+      ],
+      "door": [
+        "Porthole",
+        "The glass door stays still. Look for the dark rubber seal that runs around the opening."
+      ],
+      "tub": [
+        "Outer tub",
+        "The grey tub contains the water around the inner drum. It stays still while the drum rotates."
+      ],
+      "pulley": [
+        "Drum pulley",
+        "The shaft passes through the tub to the rear of the drum. Each revolution of the large pulley turns the drum once."
+      ],
+      "motor": [
+        "Motor pulley",
+        "The small pulley has one third of the working radius. Its yellow dot circles three times per drum revolution."
+      ],
+      "belt": [
+        "Drive belt",
+        "The belt links both pulleys. This drawing shows its path without simulating stretch or slip."
+      ],
+      "case": [
+        "Front panel",
+        "The drawer and dial sit above the circular door. Cutaway removes the case to expose the drum."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "洗衣机",
+      "Washer"
+    ],
+    "hint": [
+      "红短袖刚往下掉，黄毛巾又被带起来。",
+      "Watch the striped top fall as the towel lifts."
+    ],
+    "paper": "#e5eeed"
+  },
+  "notes": {
+    "why": [
+      "滚筒里三道凸条把湿衣服托到高处。转过一个角度，衣服失去支撑，落回下方的水里。两件衣服轮流翻动，玻璃门始终不动。",
+      "Ribs lift the laundry. As a rib turns past the top, the fabric loses support and tumbles back into the water. The two garments take turns while the door stays still."
+    ],
+    "steps": [
+      [
+        "case tub",
+        "外筒装在机身里，敞口朝前。",
+        "Fit the stationary tub with its opening forward."
+      ],
+      [
+        "drum pulley",
+        "内筒放进外筒，背后接上大带轮。",
+        "Place the drum inside and fit its pulley at the back."
+      ],
+      [
+        "motor belt",
+        "装小带轮，沿两只轮子的外缘绕好皮带。",
+        "Fit the small pulley and loop the belt around both rims."
+      ],
+      [
+        "shirt towel foam",
+        "把短袖和毛巾放进内筒，水面留在下方。",
+        "Put both garments in the drum with water at the bottom."
+      ],
+      [
+        "door",
+        "玻璃门对准外筒前面的密封圈。",
+        "Align the door with the tub seal."
+      ]
+    ]
+  },
+  "keywords": "洗衣机 洗衣服 洗涤 滚筒 衣物 转筒 washer washing machine laundry drum belt clothes",
+  "scope": [
+    "采用皮带传动，衣物翻落和泡沫位置按关键帧示意，省略排水、加热和减振机构。",
+    "Belt drive with animated tumbling and suds. Drainage, heating and suspension are omitted."
+  ]
+}

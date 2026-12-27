@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Magnet fishing",
+    "intro": "Watch the silver disc on the fish. The red fish rises with the pole once the magnet touches it.",
+    "action": "Fish",
+    "stages": [
+      "Aim",
+      "Catch",
+      "Lift",
+      "Return",
+      "Aim"
+    ],
+    "parts": {
+      "rod": [
+        "Fishing pole",
+        "The pole pivots on a brass pin. Follow the arc of the gold tip. It moves a little left as it rises."
+      ],
+      "thread": [
+        "Line",
+        "The line is tied to the tip. It keeps the same length even at the top of the lift."
+      ],
+      "magnet": [
+        "Magnet",
+        "A silver rim peeks out beneath the red cap. Magnetic attraction holds the iron disc on the fish as the pole lifts."
+      ],
+      "minnow": [
+        "Goldfish",
+        "A small iron disc sits in the mouth. The whole fish rises, keeping the tail the same distance from the magnet."
+      ],
+      "shoal": [
+        "Fish turntable",
+        "Three fish circle on the blue outer ring. The red fish waits in the open middle, ready for another catch."
+      ],
+      "pool": [
+        "Pool",
+        "The outer ring turns around a still central pool. The tail of the red fish sits down inside that opening."
+      ],
+      "rack": [
+        "Rod stand",
+        "A post stands on the rim. The brass pin stays fixed while the far end of the pole moves up and down."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "钓金鱼",
+      "Fishing"
+    ],
+    "hint": [
+      "碰一下鱼嘴，再看钓竿怎样把鱼提起来。",
+      "Watch the magnet touch the fish, then lift it up."
+    ],
+    "paper": "#dff0ee"
+  },
+  "notes": {
+    "why": [
+      "磁铁能吸住鱼嘴上的铁片。钓竿以支架为支点，手柄转过一个小角度，较长的竿尖就会走过更长的弧线。这里省去了收竿后取下小鱼的动作。",
+      "A magnet catches the iron disc in the mouth. A small turn of the handle sweeps the long end of the pole through a larger distance. Unhooking the toy is omitted."
+    ],
+    "steps": [
+      [
+        "pool shoal",
+        "把蓝色转盘放进鱼池，留出中间的空位。",
+        "Fit the blue ring around the central opening."
+      ],
+      [
+        "rack rod",
+        "把竿架立在池边，钓竿套上铜销。",
+        "Stand the post on the rim and fit the pole to the pin."
+      ],
+      [
+        "thread magnet",
+        "鱼线挂在竿尖，磁铁的银边朝下。",
+        "Hang the line from the tip with the silver rim down."
+      ],
+      [
+        "minnow",
+        "红鱼放在池子中间，铁片正对磁铁。",
+        "Set the fish in the middle with the disc under the magnet."
+      ]
+    ]
+  },
+  "keywords": "钓鱼 鱼池 磁铁 钓竿 磁力 fish pond fishing magnet rod",
+  "scope": [
+    "磁铁在接触时吸附，回到原位后自动分离。线的摇摆和水面阻力省略。",
+    "The magnet catches on contact and releases on return. Line sway and water resistance are omitted."
+  ],
+  "poster": 0.472
+}

@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Quarter-turn tap",
+    "action": "Turn tap",
+    "stages": [
+      "Shut",
+      "Opening",
+      "Open",
+      "Closing",
+      "Shut"
+    ],
+    "intro": "Hold to turn the red handle through 90 degrees. Look down at the disc openings in Cutaway.",
+    "parts": {
+      "wheel": [
+        "Cross handle",
+        "Track the arm with the white dot. It turns a quarter of a revolution from closed to open."
+      ],
+      "stem": [
+        "Spindle",
+        "The square top keys into the handle. Two tabs below turn the moving disc by the same angle."
+      ],
+      "disc": [
+        "Moving disc",
+        "The pale disc has two sector cutouts. Look down at both discs. Halfway through the turn the openings overlap by half."
+      ],
+      "seat": [
+        "Fixed disc",
+        "The blue disc stays fixed with its holes over the inlet. Turning the disc above changes the exposed area."
+      ],
+      "body": [
+        "Valve body",
+        "Water enters below, passes through both discs and leaves for the curved pipe at the side. Cutaway hides this metal case."
+      ],
+      "spout": [
+        "Spout",
+        "Water follows the curve to the outlet. A small screen under the lip divides the stream into fine jets."
+      ],
+      "stream": [
+        "Stream",
+        "A thicker stream indicates a larger opening. As the valve shuts the stream dwindles to a bead."
+      ],
+      "splash": [
+        "Splash",
+        "Drops scatter as the stream strikes the strainer. They are enlarged to show where it lands."
+      ],
+      "basin": [
+        "Enamel sink",
+        "The stream lands on a round strainer. Water can drain through the slots instead of collecting in the basin."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "水龙头",
+      "Tap"
+    ],
+    "hint": [
+      "按住开水，松手关水。盯住手轮上的小白点。",
+      "Hold for water and release to stop. Follow the white dot."
+    ],
+    "paper": "#e1e9eb"
+  },
+  "notes": {
+    "why": [
+      "阀门里有两片带孔的瓷片。转动手轮，两片的孔逐渐重合，水就能通过。转回来，实心的部分盖住下面的孔，水便停了。",
+      "Inside the valve are two perforated discs. Turning the handle aligns their openings to let water through. Turning back covers each opening with solid ceramic."
+    ],
+    "steps": [
+      [
+        "basin body",
+        "把进水端竖在水槽左边的座上。",
+        "Seat the inlet upright to the left of the sink."
+      ],
+      [
+        "seat disc",
+        "蓝片朝下，浅色瓷片平贴在它上面。",
+        "Seat the pale disc flat against the blue one below."
+      ],
+      [
+        "stem wheel",
+        "两只拨爪卡住动片，方头套进手轮。",
+        "Engage the tabs with the moving disc and fit the wheel on the square end."
+      ],
+      [
+        "spout",
+        "弯管接到右侧，出口对准滤网。",
+        "Connect the spout with its lip above the strainer."
+      ],
+      [
+        "stream splash",
+        "把水柱和水花对在同一条线上。",
+        "Align the stream with the splash."
+      ]
+    ]
+  },
+  "keywords": "水龙头 十字阀 陶瓷片 水槽 洗手 水流 faucet valve tap sink water handle",
+  "scope": [
+    "用扇形孔示意四分之一转陶瓷阀，水柱粗细代表开度，省略密封结构和水压变化。",
+    "Sector ports depict a quarter-turn ceramic valve. Stream width indicates opening. Seals and pressure changes are omitted."
+  ],
+  "poster": 0.5
+}

@@ -4,26 +4,34 @@
 
 点开[木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo)，试着连敲几下空格。也可以用鼠标点，或直接用手指敲。点「温润」换成「低沉」或「清脆」。想安静玩，点右上角的小喇叭。
 
-[![从图鉴里挑一件，60 件物品都能直接打开](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/)
+[![从图鉴里挑一件，100 件物品都能直接打开](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/)
 
-## 60 件玩具
+## 100 件玩具
 
 图鉴和底栏的顺序相同。选一件玩，点「看结构」就能拆开它。旁边有原理说明，点零件能看它在做什么。点「随手玩」回到这件玩具。
 
 | 编号 | 点名字直接玩 |
 | --- | --- |
-| 01–05 | [木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo) · [双排金属拉链](https://zhengqiuyang.github.io/inside-toys/#play-zipper) · [弹簧小黄鸭](https://zhengqiuyang.github.io/inside-toys/#play-duck) · [扭蛋机](https://zhengqiuyang.github.io/inside-toys/#play-capsule) · [爆米花机](https://zhengqiuyang.github.io/inside-toys/#play-popcorn) |
-| 06–10 | [招财猫](https://zhengqiuyang.github.io/inside-toys/#play-lucky) · [旁轴相机](https://zhengqiuyang.github.io/inside-toys/#play-camera) · [老式打字机](https://zhengqiuyang.github.io/inside-toys/#play-typewriter) · [桌面小鼓](https://zhengqiuyang.github.io/inside-toys/#play-drum) · [行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#play-gears) |
-| 11–15 | [弹簧门挡](https://zhengqiuyang.github.io/inside-toys/#play-doorstop) · [小火箭发射台](https://zhengqiuyang.github.io/inside-toys/#play-rocket) · [熊猫不倒翁](https://zhengqiuyang.github.io/inside-toys/#play-roly) · [打地鼠机](https://zhengqiuyang.github.io/inside-toys/#play-whack) · [街机摇杆](https://zhengqiuyang.github.io/inside-toys/#play-joystick) |
-| 16–20 | [街机大按钮](https://zhengqiuyang.github.io/inside-toys/#play-smash) · [机械翻页钟](https://zhengqiuyang.github.io/inside-toys/#play-flipclock) · [牛顿摆](https://zhengqiuyang.github.io/inside-toys/#play-cradle) · [机械键盘轴](https://zhengqiuyang.github.io/inside-toys/#play-switch) · [双翼开瓶器](https://zhengqiuyang.github.io/inside-toys/#play-cork) |
-| 21–25 | [黄铜沙漏](https://zhengqiuyang.github.io/inside-toys/#play-hourglass) · [按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#play-pen) · [飞碟吊奶牛](https://zhengqiuyang.github.io/inside-toys/#play-ufo) · [弹跳小熊盒](https://zhengqiuyang.github.io/inside-toys/#play-jack) · [回墨印章](https://zhengqiuyang.github.io/inside-toys/#play-stamp) |
-| 26–30 | [发条牙齿](https://zhengqiuyang.github.io/inside-toys/#play-chatter) · [日地月仪](https://zhengqiuyang.github.io/inside-toys/#play-planet) · [镜头光圈](https://zhengqiuyang.github.io/inside-toys/#play-iris) · [气球打气筒](https://zhengqiuyang.github.io/inside-toys/#play-pump) · [芭蕾舞偶八音盒](https://zhengqiuyang.github.io/inside-toys/#play-dancer) |
-| 31–35 | [弹簧挂锁](https://zhengqiuyang.github.io/inside-toys/#play-lock) · [双臂雨刷器](https://zhengqiuyang.github.io/inside-toys/#play-windshield) · [翘板开关](https://zhengqiuyang.github.io/inside-toys/#play-rocker) · [复古烤面包机](https://zhengqiuyang.github.io/inside-toys/#play-toaster) · [折叠雨伞](https://zhengqiuyang.github.io/inside-toys/#play-umbrella) |
-| 36–40 | [旋转唇膏](https://zhengqiuyang.github.io/inside-toys/#play-lipstick) · [圆头剪刀](https://zhengqiuyang.github.io/inside-toys/#play-scissors) · [魔术礼帽](https://zhengqiuyang.github.io/inside-toys/#play-bunny) · [钢卷尺](https://zhengqiuyang.github.io/inside-toys/#play-tape) · [单孔打孔机](https://zhengqiuyang.github.io/inside-toys/#play-punch) |
-| 41–45 | [溜溜球](https://zhengqiuyang.github.io/inside-toys/#play-yoyo) · [木马跷跷板](https://zhengqiuyang.github.io/inside-toys/#play-seesaw) · [旋转拨号盘](https://zhengqiuyang.github.io/inside-toys/#play-dial) · [订书机](https://zhengqiuyang.github.io/inside-toys/#play-stapler) · [纸风车](https://zhengqiuyang.github.io/inside-toys/#play-pinwheel) |
-| 46–50 | [四联拨杆](https://zhengqiuyang.github.io/inside-toys/#play-switches) · [手摇卷扬吊车](https://zhengqiuyang.github.io/inside-toys/#play-crane) · [按泡板](https://zhengqiuyang.github.io/inside-toys/#play-pop) · [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird) · [企鹅滑梯](https://zhengqiuyang.github.io/inside-toys/#play-penguin) |
-| 51–55 | [机械计数器](https://zhengqiuyang.github.io/inside-toys/#play-counter) · [手摇摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel) · [铁路臂板信号机](https://zhengqiuyang.github.io/inside-toys/#play-semaphore) · [前台按铃](https://zhengqiuyang.github.io/inside-toys/#play-bell) · [色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan) |
-| 56–60 | [手摇磨豆机](https://zhengqiuyang.github.io/inside-toys/#play-coffeemill) · [指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner) · [长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder) · [手摇削笔器](https://zhengqiuyang.github.io/inside-toys/#play-pencilsharpener) · [木质晾衣夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin) |
+| 01–05 | [木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo) · [液压挖掘机](https://zhengqiuyang.github.io/inside-toys/#play-excavator) · [双排金属拉链](https://zhengqiuyang.github.io/inside-toys/#play-zipper) · [弹簧小黄鸭](https://zhengqiuyang.github.io/inside-toys/#play-duck) · [旋转木马](https://zhengqiuyang.github.io/inside-toys/#play-carousel) |
+| 06–10 | [扭蛋机](https://zhengqiuyang.github.io/inside-toys/#play-capsule) · [爆米花机](https://zhengqiuyang.github.io/inside-toys/#play-popcorn) · [拉杆咖啡机](https://zhengqiuyang.github.io/inside-toys/#play-espresso) · [招财猫](https://zhengqiuyang.github.io/inside-toys/#play-lucky) · [旁轴相机](https://zhengqiuyang.github.io/inside-toys/#play-camera) |
+| 11–15 | [葫芦沙锤](https://zhengqiuyang.github.io/inside-toys/#play-maraca) · [老式打字机](https://zhengqiuyang.github.io/inside-toys/#play-typewriter) · [桌面小鼓](https://zhengqiuyang.github.io/inside-toys/#play-drum) · [仓库叉车](https://zhengqiuyang.github.io/inside-toys/#play-forklift) · [行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#play-gears) |
+| 16–20 | [弹簧门挡](https://zhengqiuyang.github.io/inside-toys/#play-doorstop) · [海盗船](https://zhengqiuyang.github.io/inside-toys/#play-viking) · [小火箭发射台](https://zhengqiuyang.github.io/inside-toys/#play-rocket) · [熊猫不倒翁](https://zhengqiuyang.github.io/inside-toys/#play-roly) · [手动柑橘榨汁器](https://zhengqiuyang.github.io/inside-toys/#play-juicer) |
+| 21–25 | [打地鼠机](https://zhengqiuyang.github.io/inside-toys/#play-whack) · [街机摇杆](https://zhengqiuyang.github.io/inside-toys/#play-joystick) · [三角铁](https://zhengqiuyang.github.io/inside-toys/#play-triangle) · [街机大按钮](https://zhengqiuyang.github.io/inside-toys/#play-smash) · [机械翻页钟](https://zhengqiuyang.github.io/inside-toys/#play-flipclock) |
+| 26–30 | [双桨小直升机](https://zhengqiuyang.github.io/inside-toys/#play-helicopter) · [牛顿摆](https://zhengqiuyang.github.io/inside-toys/#play-cradle) · [机械键盘轴](https://zhengqiuyang.github.io/inside-toys/#play-switch) · [抓娃娃机](https://zhengqiuyang.github.io/inside-toys/#play-claw) · [双翼开瓶器](https://zhengqiuyang.github.io/inside-toys/#play-cork) |
+| 31–35 | [黄铜沙漏](https://zhengqiuyang.github.io/inside-toys/#play-hourglass) · [立式打蛋机](https://zhengqiuyang.github.io/inside-toys/#play-mixer) · [按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#play-pen) · [飞碟吊奶牛](https://zhengqiuyang.github.io/inside-toys/#play-ufo) · [木刮瓜](https://zhengqiuyang.github.io/inside-toys/#play-guiro) |
+| 36–40 | [弹跳小熊盒](https://zhengqiuyang.github.io/inside-toys/#play-jack) · [回墨印章](https://zhengqiuyang.github.io/inside-toys/#play-stamp) · [蒸汽小火车](https://zhengqiuyang.github.io/inside-toys/#play-locomotive) · [发条牙齿](https://zhengqiuyang.github.io/inside-toys/#play-chatter) · [日地月仪](https://zhengqiuyang.github.io/inside-toys/#play-planet) |
+| 41–45 | [弹珠发射台](https://zhengqiuyang.github.io/inside-toys/#play-pinball) · [镜头光圈](https://zhengqiuyang.github.io/inside-toys/#play-iris) · [气球打气筒](https://zhengqiuyang.github.io/inside-toys/#play-pump) · [方格华夫饼机](https://zhengqiuyang.github.io/inside-toys/#play-waffle) · [芭蕾舞偶八音盒](https://zhengqiuyang.github.io/inside-toys/#play-dancer) |
+| 46–50 | [弹簧挂锁](https://zhengqiuyang.github.io/inside-toys/#play-lock) · [手持响板](https://zhengqiuyang.github.io/inside-toys/#play-castanet) · [双臂雨刷器](https://zhengqiuyang.github.io/inside-toys/#play-windshield) · [翘板开关](https://zhengqiuyang.github.io/inside-toys/#play-rocker) · [双开吊桥](https://zhengqiuyang.github.io/inside-toys/#play-drawbridge) |
+| 51–55 | [复古烤面包机](https://zhengqiuyang.github.io/inside-toys/#play-toaster) · [折叠雨伞](https://zhengqiuyang.github.io/inside-toys/#play-umbrella) · [磁力钓鱼](https://zhengqiuyang.github.io/inside-toys/#play-duckpond) · [旋转唇膏](https://zhengqiuyang.github.io/inside-toys/#play-lipstick) · [圆头剪刀](https://zhengqiuyang.github.io/inside-toys/#play-scissors) |
+| 56–60 | [汽水贩卖机](https://zhengqiuyang.github.io/inside-toys/#play-soda) · [魔术礼帽](https://zhengqiuyang.github.io/inside-toys/#play-bunny) · [钢卷尺](https://zhengqiuyang.github.io/inside-toys/#play-tape) · [拨浪鼓](https://zhengqiuyang.github.io/inside-toys/#play-bolang) · [单孔打孔机](https://zhengqiuyang.github.io/inside-toys/#play-punch) |
+| 61–65 | [溜溜球](https://zhengqiuyang.github.io/inside-toys/#play-yoyo) · [山间往复式缆车](https://zhengqiuyang.github.io/inside-toys/#play-cablecar) · [木马跷跷板](https://zhengqiuyang.github.io/inside-toys/#play-seesaw) · [旋转拨号盘](https://zhengqiuyang.github.io/inside-toys/#play-dial) · [迷你投篮机](https://zhengqiuyang.github.io/inside-toys/#play-shooter) |
+| 66–70 | [订书机](https://zhengqiuyang.github.io/inside-toys/#play-stapler) · [纸风车](https://zhengqiuyang.github.io/inside-toys/#play-pinwheel) · [十字水龙头](https://zhengqiuyang.github.io/inside-toys/#play-tap) · [四联拨杆](https://zhengqiuyang.github.io/inside-toys/#play-switches) · [手摇卷扬吊车](https://zhengqiuyang.github.io/inside-toys/#play-crane) |
+| 71–75 | [拇指琴](https://zhengqiuyang.github.io/inside-toys/#play-kalimba) · [按泡板](https://zhengqiuyang.github.io/inside-toys/#play-pop) · [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird) · [自行车链传动](https://zhengqiuyang.github.io/inside-toys/#play-cycle) · [企鹅滑梯](https://zhengqiuyang.github.io/inside-toys/#play-penguin) |
+| 76–80 | [机械计数器](https://zhengqiuyang.github.io/inside-toys/#play-counter) · [弧底摇摇马](https://zhengqiuyang.github.io/inside-toys/#play-rockhorse) · [手摇摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel) · [铁路臂板信号机](https://zhengqiuyang.github.io/inside-toys/#play-semaphore) · [滚筒洗衣机](https://zhengqiuyang.github.io/inside-toys/#play-washer) |
+| 81–85 | [前台按铃](https://zhengqiuyang.github.io/inside-toys/#play-bell) · [色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan) · [弹簧片琴](https://zhengqiuyang.github.io/inside-toys/#play-flexatone) · [手摇磨豆机](https://zhengqiuyang.github.io/inside-toys/#play-coffeemill) · [指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner) |
+| 86–90 | [舵柄小帆船](https://zhengqiuyang.github.io/inside-toys/#play-sailboat) · [长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder) · [手摇削笔器](https://zhengqiuyang.github.io/inside-toys/#play-pencilsharpener) · [拉绳竹蜻蜓](https://zhengqiuyang.github.io/inside-toys/#play-topsy) · [木质晾衣夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin) |
+| 91–95 | [老式缝纫机](https://zhengqiuyang.github.io/inside-toys/#play-sewing) · [踩镲](https://zhengqiuyang.github.io/inside-toys/#play-hihat) · [履带雪地车](https://zhengqiuyang.github.io/inside-toys/#play-tread) · [仓鼠跑轮](https://zhengqiuyang.github.io/inside-toys/#play-tumbler) · [木框百叶窗](https://zhengqiuyang.github.io/inside-toys/#play-shutter) |
+| 96–100 | [小铜锣](https://zhengqiuyang.github.io/inside-toys/#play-gong) · [循环自动扶梯](https://zhengqiuyang.github.io/inside-toys/#play-escalator) · [指尖滑板](https://zhengqiuyang.github.io/inside-toys/#play-skate) · [吸尘器滚刷](https://zhengqiuyang.github.io/inside-toys/#play-vacuum) · [雨棍](https://zhengqiuyang.github.io/inside-toys/#play-rainstick) |
 
 底栏点「全部」，可以直接换到任意一件，也会清掉上次的筛选。木鱼、大按钮和小鼓旁边有「玩一局」。等灯变绿再按，凭感觉敲出三秒的间隔，或者试试五秒能敲几下。自动播放不计分。
 
@@ -33,7 +41,7 @@
 
 打开[前台铃](https://zhengqiuyang.github.io/inside-toys/#inspect-bell)，切到「剖面」。把橙色按钮往下按，右边的小锤怎么反而往上走？看看连着它的短臂和圆销。
 
-点「装回去」，按提示把零件一组组拖回原位，也可以用按钮一步步装。装好后点「试一试」，再按一次铃。60 件玩具都有各自的步骤。模型按工作原理分组，实物的装配顺序可能不同。
+点「装回去」，按提示把零件一组组拖回原位，也可以用按钮一步步装。装好后点「试一试」，再按一次铃。100 件玩具都有各自的步骤。模型按工作原理分组，实物的装配顺序可能不同。
 
 | 看结构 | 注意看哪里 |
 | --- | --- |
@@ -150,7 +158,7 @@ node skills/inside-explainer/scripts/build.cjs examples/clothespin.inside.json c
 | + / − / R | 放大、缩小、视角复位 |
 | F / Esc | 切换专注、退出专注或关闭弹窗 |
 
-三维拆解和分步组装需要 WebGL。无法创建三维视图时，60 件物品都有静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
+三维拆解和分步组装需要 WebGL。无法创建三维视图时，100 件物品都有静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
 
 <a id="license"></a>
 ## 许可

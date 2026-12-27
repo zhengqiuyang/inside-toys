@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Twin-rotor helicopter",
+    "action": "Spin",
+    "stages": [
+      "Start",
+      "Quarter",
+      "Half",
+      "Three quarters",
+      "Full turn"
+    ],
+    "intro": "Follow the striped main blade once around. Then follow the yellow dot on the tail rotor.",
+    "parts": {
+      "rotor": [
+        "Main rotor",
+        "Three blades turn on the upright shaft. Only one carries the red and white bands for counting turns."
+      ],
+      "shaft": [
+        "Rotor shaft",
+        "The broad gear turns with the shaft. Use cutaway to find its smaller horizontal neighbour."
+      ],
+      "drive": [
+        "Tail drive shaft",
+        "A small gear turns the horizontal shaft and carries motion to the tail. Coloured blocks indicate tooth positions."
+      ],
+      "tail": [
+        "Tail rotor",
+        "The tail rotor sweeps a different plane. The yellow dot passes the top three times per main rotor turn in this model."
+      ],
+      "fin": [
+        "Tail boom and fin",
+        "The boom narrows toward the tail while leaving space for the long shaft."
+      ],
+      "engine": [
+        "Gearbox housing",
+        "Viewed from above the two shafts meet at right angles. The dark housing covers the gears."
+      ],
+      "hull": [
+        "Orange fuselage",
+        "The mast emerges behind the cockpit. Cut away the shell to see the two shaft axes."
+      ],
+      "skids": [
+        "Landing skids",
+        "Four legs hold the fuselage over two rails. Each rail curves upward at the nose."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "直升机",
+      "Helicopter"
+    ],
+    "hint": [
+      "大桨转一圈，小桨转几圈？",
+      "How many turns does the little rotor make to one of the big one?"
+    ],
+    "paper": "#e2eced"
+  },
+  "keywords": "飞机 飞行 直升机 旋翼 传动 尾桨 机舱 aircraft helicopter chopper rotor engine",
+  "scope": [
+    "示意两次传动换向，主尾桨转速比设为一比三，未计算气动力。",
+    "Two changes of axis are illustrated. The rotor speeds use a 1:3 ratio without aerodynamics."
+  ],
+  "notes": {
+    "why": [
+      "主桨的轴竖着，尾梁里的轴横着，一对锥齿轮把转动拐了个直角。机尾再换一次方向，尾桨就在竖直平面内旋转。",
+      "The main shaft stands upright. A bevel gear pair turns the drive through a right angle into the tail boom. A second change of axis lets the tail rotor spin in a vertical plane."
+    ],
+    "steps": [
+      [
+        "skids",
+        "放平两条滑橇，让弯头朝向机头。",
+        "Set the skids down with their curved tips forward."
+      ],
+      [
+        "shaft drive",
+        "让主轴和尾传动轴的小齿轮相接。",
+        "Bring the main gear and tail drive gear together."
+      ],
+      [
+        "engine hull",
+        "罩上传动箱，合上橙色机身。",
+        "Fit the gearbox cover and orange fuselage."
+      ],
+      [
+        "fin tail",
+        "接上尾梁，把小尾桨装到短轴上。",
+        "Add the boom and fit the tail rotor."
+      ],
+      [
+        "rotor",
+        "把三片主桨叶装在竖轴顶部。",
+        "Set the main rotor on top of the mast."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,737 @@
+{
+  "version": 1,
+  "id": "hihat",
+  "name": "踩镲",
+  "intro": "踩下踏板，上片跟着中间的细杆往下走。松开，两片镲就分开了。",
+  "motion": "press",
+  "action": "踩踏板",
+  "seconds": 0.69,
+  "stages": [
+    "张开",
+    "合拢",
+    "松开"
+  ],
+  "span": 7.8,
+  "expandedSpan": 12.4,
+  "view": [
+    0.64,
+    0.2,
+    1
+  ],
+  "parts": [
+    {
+      "id": "stand",
+      "name": "三脚架",
+      "note": "外管撑住下片，细杆能在管内上下穿行。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.52,
+        -1.1,
+        -0.44
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.58,
+            0
+          ],
+          "radius": 0.184,
+          "height": 3.36,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.13,
+            0
+          ],
+          "radius": 0.269,
+          "height": 0.32,
+          "color": "#47232a",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.895,
+            -0.7
+          ],
+          "radius": 0.082,
+          "height": 1.972841,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            -134.79464,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -2.6,
+            -1.4
+          ],
+          "radius": 1,
+          "scale": [
+            0.21,
+            0.137,
+            0.24
+          ],
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.606218,
+            -1.895,
+            0.35
+          ],
+          "radius": 0.082,
+          "height": 1.972841,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            -63.598885,
+            -37.602059,
+            129.131311
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.212436,
+            -2.6,
+            0.7
+          ],
+          "radius": 1,
+          "scale": [
+            0.21,
+            0.137,
+            0.24
+          ],
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            60,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.606218,
+            -1.895,
+            0.35
+          ],
+          "radius": 0.082,
+          "height": 1.972841,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            -63.598885,
+            37.602059,
+            -129.131311
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.212436,
+            -2.6,
+            0.7
+          ],
+          "radius": 1,
+          "scale": [
+            0.21,
+            0.137,
+            0.24
+          ],
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -60,
+            -180
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.69,
+            1.03
+          ],
+          "size": [
+            0.99,
+            0.13,
+            2.66
+          ],
+          "round": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "pedal",
+      "name": "踏板",
+      "note": "脚跟一端有转轴，踩低脚尖就能拉动中杆。",
+      "evidence": "illustrative",
+      "explode": [
+        1,
+        -0.68,
+        1.6
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.14,
+            1.03
+          ],
+          "size": [
+            0.78,
+            0.195,
+            2.38
+          ],
+          "round": 0.097,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.92,
+            0.4
+          ],
+          "size": [
+            0.616,
+            0.108,
+            0.081
+          ],
+          "round": 0.036,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.014,
+            0.718
+          ],
+          "size": [
+            0.616,
+            0.108,
+            0.081
+          ],
+          "round": 0.036,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.108,
+            1.036
+          ],
+          "size": [
+            0.616,
+            0.108,
+            0.081
+          ],
+          "round": 0.036,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.202,
+            1.354
+          ],
+          "size": [
+            0.616,
+            0.108,
+            0.081
+          ],
+          "round": 0.036,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.296,
+            1.672
+          ],
+          "size": [
+            0.616,
+            0.108,
+            0.081
+          ],
+          "round": 0.036,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.39,
+            1.99
+          ],
+          "size": [
+            0.616,
+            0.108,
+            0.081
+          ],
+          "round": 0.036,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -2.47,
+            2.16
+          ],
+          "radius": 0.15,
+          "height": 1,
+          "color": "#ffbd3d",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        -2.47,
+        2.16
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.45,
+          "rotate": [
+            -14,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            -14,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.83,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.914,
+          "rotate": [
+            -0.56,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bottom",
+      "name": "下镲",
+      "note": "下片固定，外缘向上，正好接住上片。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.7,
+        0.6,
+        0.28
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            0,
+            1.37,
+            0
+          ],
+          "points": [
+            [
+              0.17,
+              -0.4
+            ],
+            [
+              0.38,
+              -0.41
+            ],
+            [
+              0.61,
+              -0.238
+            ],
+            [
+              1.92,
+              -0.06
+            ],
+            [
+              2.47,
+              -0.017
+            ],
+            [
+              2.47,
+              0.017
+            ],
+            [
+              1.83,
+              -0.011
+            ],
+            [
+              0.56,
+              -0.177
+            ],
+            [
+              0.375,
+              -0.34
+            ],
+            [
+              0.17,
+              -0.34
+            ]
+          ],
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.913,
+            0
+          ],
+          "radius": 0.32,
+          "height": 0.18,
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "pull",
+      "name": "拉杆",
+      "note": "踏板向下拉，回位弹簧在松脚时把它推回去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.4,
+        1.85,
+        -0.45
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.55,
+            0
+          ],
+          "radius": 0.098,
+          "height": 4.69,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.86,
+            0
+          ],
+          "radius": 0.15,
+          "height": 0.159,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.836,
+            0
+          ],
+          "radius": 0.155,
+          "height": 0.27,
+          "color": "#ad4c28",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.45,
+          "move": [
+            0,
+            -0.54,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -0.54,
+            0
+          ]
+        },
+        {
+          "t": 0.83,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.914,
+          "move": [
+            0,
+            -0.0216,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top",
+      "name": "上镲",
+      "note": "锁紧套夹住上片，两片镲的间隙取决于套的位置。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        2.33,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            0,
+            1.944,
+            0
+          ],
+          "points": [
+            [
+              0.17,
+              0.4
+            ],
+            [
+              0.38,
+              0.41
+            ],
+            [
+              0.61,
+              0.238
+            ],
+            [
+              1.92,
+              0.06
+            ],
+            [
+              2.47,
+              0.017
+            ],
+            [
+              2.47,
+              -0.017
+            ],
+            [
+              1.83,
+              0.011
+            ],
+            [
+              0.56,
+              0.177
+            ],
+            [
+              0.375,
+              0.34
+            ],
+            [
+              0.17,
+              0.34
+            ]
+          ],
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.449,
+            0
+          ],
+          "radius": 0.266,
+          "height": 0.25,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.545,
+            0
+          ],
+          "radius": 0.36,
+          "height": 0.095,
+          "color": "#c5d0cd",
+          "material": "steel"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.45,
+          "move": [
+            0,
+            -0.54,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -0.54,
+            0
+          ]
+        },
+        {
+          "t": 0.83,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.914,
+          "move": [
+            0,
+            -0.0216,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}
