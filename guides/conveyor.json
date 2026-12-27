@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Parcel sorter",
+    "action": "Sort",
+    "stages": [
+      "Arrive",
+      "Scan",
+      "Stop",
+      "Push",
+      "Divert"
+    ],
+    "intro": "Slide the box under the blue scanner. Watch the paddle behind the yellow line.",
+    "parts": {
+      "chassis": [
+        "Support bed",
+        "The long side supports the belt and a short branch receives the sorted box."
+      ],
+      "drive": [
+        "End rollers",
+        "The rim dots track rotation. Both rollers stop while the box moves sideways."
+      ],
+      "idle": [
+        "Return roller",
+        "At the right end the belt wraps round and returns underneath."
+      ],
+      "mat": [
+        "Conveyor belt",
+        "The belt wraps around both rollers, carrying the box to the branch before pausing."
+      ],
+      "gate": [
+        "Scanner arch",
+        "A reader above the arch faces the black stripes on the box lid."
+      ],
+      "ram": [
+        "Diverter",
+        "The paddle waits for the box to stop before extending on two guide rods."
+      ],
+      "sleeve": [
+        "Sleeves",
+        "Each sleeve extends part of the way before the thinner rod reaches the branch."
+      ],
+      "cylinder": [
+        "Guide block",
+        "Both rods slide in this fixed block. More of the rods appear as the paddle extends."
+      ],
+      "box": [
+        "Parcel",
+        "The strip of tape marks the centre seam. It moves right, then towards you."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "分拣带",
+      "Sorter"
+    ],
+    "hint": [
+      "拖动纸箱，看它什么时候拐弯。",
+      "Slide the parcel and watch for the turn."
+    ],
+    "paper": "#f1e8da"
+  },
+  "keywords": "物流 推杆 快递 滚筒 输送带 parcel conveyor belt sorting",
+  "poster": 0.453,
+  "scope": [
+    "用预定行程示意扫码后的间歇分拣，支路滚筒与带面纹路静置。",
+    "The sorter follows a preset stop-and-push sequence. The belt surface and side rollers stay static."
+  ],
+  "notes": {
+    "why": [
+      "纸箱先靠摩擦力跟着输送带向右走。停在分流口时，红推板把箱子横着推出去。支路上的小滚筒朝另一个方向转，接住拐弯的纸箱。",
+      "Friction carries the box along the main belt. At the branch a red paddle pushes it sideways onto rollers mounted at right angles to the main pair."
+    ],
+    "steps": [
+      [
+        "chassis drive idle",
+        "在长托架两端各装一个滚筒。",
+        "Fit a roller at each end of the long bed."
+      ],
+      [
+        "mat",
+        "套上输送带，让黄线对着支路。",
+        "Fit the belt with the yellow line by the branch."
+      ],
+      [
+        "gate",
+        "把门架跨在输送带左半段。",
+        "Straddle the left section with the arch."
+      ],
+      [
+        "cylinder sleeve ram",
+        "把两根推杆对准固定导向座。",
+        "Line up the paddle rods with the guides."
+      ],
+      [
+        "box",
+        "把纸箱放在进料端，条纹朝上。",
+        "Load the box with the barcode up."
+      ]
+    ]
+  }
+}

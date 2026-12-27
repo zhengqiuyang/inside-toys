@@ -1,0 +1,110 @@
+{
+  "english": {
+    "name": "Walking spring",
+    "intro": "Follow the top red turn. One step puts it underneath, the next brings it back on top.",
+    "action": "Walk",
+    "stages": [
+      "Stand",
+      "Step",
+      "Turn",
+      "Land",
+      "Reset"
+    ],
+    "parts": {
+      "coil0": [
+        "Red end",
+        "The top turn leads the first step and lands underneath."
+      ],
+      "coil1": [
+        "Scarlet",
+        "It arches just behind the red end and settles above it."
+      ],
+      "coil2": [
+        "Coral",
+        "The leading turns lift while the trailing end still rests on the upper step."
+      ],
+      "coil3": [
+        "Orange",
+        "At the top of the arch this turn changes from climbing to descending."
+      ],
+      "coil4": [
+        "Gold",
+        "The middle bends visibly as the spring bridges adjacent treads."
+      ],
+      "coil5": [
+        "Green",
+        "Spacing opens along the arch and closes as the stack settles."
+      ],
+      "coil6": [
+        "Teal",
+        "As the ends alternate, this turn changes its place in the sequence."
+      ],
+      "coil7": [
+        "Sky blue",
+        "On the first step it follows the front end after that end has landed."
+      ],
+      "coil8": [
+        "Blue",
+        "The last few turns to move on step one lead the next."
+      ],
+      "coil9": [
+        "Violet end",
+        "Last off the first tread, violet ends up on top of the next."
+      ],
+      "stairs": [
+        "Steps",
+        "Each tread is wider than one turn, giving the leading end room to land before the tail follows."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "下楼弹簧",
+      "Stair spring"
+    ],
+    "hint": [
+      "跟着最上面那圈红色走。第一步它翻到底下，第二步又回到顶上。",
+      "Follow the top red turn. One step puts it underneath, the next brings it back on top."
+    ],
+    "paper": "#e7e2d8"
+  },
+  "notes": {
+    "why": [
+      "弹簧前端落向下一阶时，会拉开中间几圈。后半截被带着离开原来的踏面，绕过拱顶再叠起来。每下一阶，原来的头和尾就交换一次位置。",
+      "As the leading end falls to the next tread, the middle stretches. The trailing end lifts, passes over the arch and stacks up again. Each step swaps the two ends."
+    ],
+    "steps": [
+      [
+        "stairs",
+        "放好木阶，圆点多的一头在右。",
+        "Place the steps with four dots at the right."
+      ],
+      [
+        "coil9 coil8 coil7",
+        "把紫端和两圈蓝色叠在高处。",
+        "Start with violet and the two blues on the top tread."
+      ],
+      [
+        "coil6 coil5 coil4",
+        "依次接上青、绿、金三圈。",
+        "Add teal, green and gold in order."
+      ],
+      [
+        "coil3 coil2 coil1",
+        "把橙圈和两圈暖红对齐。",
+        "Align the orange, coral and scarlet turns."
+      ],
+      [
+        "coil0",
+        "合上红端，白色接点朝前。",
+        "Finish with the red end and its white spot facing forwards."
+      ]
+    ]
+  },
+  "keywords": "弹簧 下台阶 弹性 楼梯 walking spring steps",
+  "scope": [
+    "用十段分色螺线表示连续弹簧，逐圈演示形变，最后自动回到起点。",
+    "Ten coloured segments stand in for one continuous spring. Keyframes show the bend and automatic reset."
+  ],
+  "poster": 0.117
+}

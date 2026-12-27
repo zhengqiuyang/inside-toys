@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Pumpjack",
+    "action": "Nod",
+    "stages": [
+      "Rise",
+      "Top",
+      "Lower",
+      "Bottom",
+      "Rise"
+    ],
+    "intro": "Watch the silver pin circle. At the far end the polished rod only moves up and down.",
+    "parts": {
+      "skid": [
+        "Skid and wellhead",
+        "The base locates both pivot supports. The wellhead on the right lines up with the rod."
+      ],
+      "tower": [
+        "Samson post",
+        "A pair of triangular supports holds the beam pivot at a fixed height."
+      ],
+      "crank": [
+        "Crank and balance weight",
+        "The silver pin pulls the pitman. A weight opposite it evens out the load on the drive."
+      ],
+      "pitman": [
+        "Pitman",
+        "Pin spacing stays constant. The lower end follows a circle and the upper end follows the beam."
+      ],
+      "beam": [
+        "Beam and horsehead",
+        "The curved head rocks about the beam pivot. Cable wraps over its face so the rod stays in line with the well."
+      ],
+      "rod": [
+        "Polished rod",
+        "The silver rod runs straight through the wellhead. Greater head rotation takes up more cable."
+      ],
+      "line": [
+        "Cables",
+        "Two cables hang down to the rod head."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "抽油机",
+      "Pumpjack"
+    ],
+    "hint": [
+      "跟着银销看横梁怎么点头。",
+      "Trace the pin through one nod."
+    ],
+    "paper": "#ece3d7"
+  },
+  "keywords": "采油机 磕头机 连杆 曲柄 oil pumpjack walking beam",
+  "poster": 0.298,
+  "scope": [
+    "示意地面连杆机构，悬绳长度简化，省略井下泵。",
+    "The model follows the surface linkage with a simplified cable and no downhole pump."
+  ],
+  "notes": {
+    "why": [
+      "曲柄上的偏心销绕圈，连杆把游梁后端拉高又压低。前端的弧面沿钢索滚过，收放一段绳子，让抽油杆沿井口上下往复。",
+      "An offset crank pin drives the rear of the beam via a pitman. The curved nose takes up and releases cable, moving the polished rod in a straight line."
+    ],
+    "steps": [
+      [
+        "skid tower",
+        "把人字架固定在底座中间。",
+        "Set the post in the centre of the skid."
+      ],
+      [
+        "crank",
+        "把红色曲柄套在左侧横轴上。",
+        "Fit the crank to the left shaft."
+      ],
+      [
+        "beam",
+        "把游梁搁上支点，弧面朝井口。",
+        "Rest the beam on its pivot, head over the well."
+      ],
+      [
+        "pitman",
+        "让连杆两端分别挂在上下两根销上。",
+        "Connect the two pins with the pitman."
+      ],
+      [
+        "rod line",
+        "让下垂的银杆对准井口。",
+        "Line up the polished rod with the wellhead."
+      ]
+    ]
+  }
+}

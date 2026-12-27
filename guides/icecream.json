@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Ice cream disher",
+    "action": "Squeeze",
+    "stages": [
+      "Hold",
+      "Sweep",
+      "Drop",
+      "Land",
+      "Reset"
+    ],
+    "intro": "Squeeze the green handle to drop a scoop into the cone.",
+    "parts": {
+      "arm": [
+        "Squeeze handle",
+        "The lower grip pivots on a pin. A small transmission turns this stroke into a much larger sweep."
+      ],
+      "cone": [
+        "Cone",
+        "The rim is narrower than the scoop and cradles the lower half."
+      ],
+      "bowl": [
+        "Scoop bowl",
+        "A hemispherical bowl lets the wiper sweep from one lip to the other."
+      ],
+      "cream": [
+        "Strawberry ice cream",
+        "The wiper releases the ice cream. Once clear of the rim, the scoop falls into the cone."
+      ],
+      "handle": [
+        "Fixed grip",
+        "The upper grip is rigidly joined to the bowl. A shaft turns inside."
+      ],
+      "wiper": [
+        "Curved wiper",
+        "A thin semicircular strip pivots about the diameter. A squeeze sweeps it through nearly half a turn."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "挖球勺",
+      "Disher"
+    ],
+    "hint": [
+      "捏一下绿色手柄，让草莓球落到脆筒上。",
+      "Squeeze the green handle to drop a scoop into the cone."
+    ],
+    "paper": "#f1e8df",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "冰淇淋有时会黏在勺里。捏动下柄，一条弧形刮片贴着碗壁扫过去，把整球从勺里剥下来。",
+      "Ice cream can stick to the bowl. Squeezing the handle drives a curved wiper around the inner wall to separate the scoop."
+    ],
+    "steps": [
+      [
+        "cone",
+        "筒口对准勺碗下方。",
+        "Line the cone up under the bowl."
+      ],
+      [
+        "bowl",
+        "勺口向下，让碗沿保持水平。",
+        "Fit the scoop opening downwards."
+      ],
+      [
+        "cream",
+        "把草莓球放在勺碗中央。",
+        "Centre the scoop under the bowl."
+      ],
+      [
+        "handle",
+        "固定柄接在碗沿右侧。",
+        "Join the fixed grip to the rim."
+      ],
+      [
+        "wiper",
+        "弧形刮片两端接到同一根轴线上。",
+        "Align both ends of the curved strip."
+      ],
+      [
+        "arm",
+        "活动柄根部对好铰链销。",
+        "Fit the moving grip over the pivot pin."
+      ]
+    ]
+  },
+  "keywords": "冰淇淋 冰激凌 挖球勺 雪糕 甜筒 ice cream scoop disher cone",
+  "scope": [
+    "省略柄根齿轮组，刮片和落球动作按一轮复位。",
+    "The handle gearing is omitted. The sweep and scoop reset together."
+  ],
+  "poster": 0.51
+}

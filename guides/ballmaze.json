@@ -1,0 +1,86 @@
+{
+  "english": {
+    "name": "Tilt maze",
+    "intro": "Roll the marble towards the middle. Watch the low edge change at each corner.",
+    "action": "Tilt",
+    "stages": [
+      "Start",
+      "Outside",
+      "Turn in",
+      "Centre",
+      "Reset"
+    ],
+    "parts": {
+      "ball": [
+        "Marble",
+        "The marble pauses at the low wall, then rolls around the corner as the tilt changes."
+      ],
+      "path": [
+        "Maze",
+        "The straight runs shorten towards the middle. The last opening leads into the yellow ring."
+      ],
+      "rim": [
+        "Rim",
+        "The raised rim stops the marble from leaving the low side of the tray."
+      ],
+      "board": [
+        "Tray",
+        "The floor and walls tilt together. A single support underneath lets each corner rise."
+      ],
+      "base": [
+        "Ball joint",
+        "A round joint supports the centre. The base stays fixed as the floor changes slope."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "倾斜迷宫",
+      "Tilt maze"
+    ],
+    "hint": [
+      "让红珠从外圈滚到正中。看盘边的高度，每到一个拐角，低的一边就换了。",
+      "Roll the marble towards the middle. Watch the low edge change at each corner."
+    ],
+    "paper": "#e8e9d9"
+  },
+  "notes": {
+    "why": [
+      "盘面一斜，重力就有一部分沿着坡面把滚珠往低处带。到了墙角，原来的下坡方向被挡住。把相邻的一边放低，珠子就能继续往前。",
+      "Tilting the tray gives gravity a component down the slope. A wall blocks that direction at the corner. Lower the next edge and the marble can roll on."
+    ],
+    "steps": [
+      [
+        "base",
+        "把球头支座放在盘子中心下方。",
+        "Centre the joint under the tray."
+      ],
+      [
+        "board",
+        "把摇盘扣到球头上。",
+        "Seat the tray on the joint."
+      ],
+      [
+        "rim",
+        "沿四条边装好深蓝护边。",
+        "Fit the navy rim around the edges."
+      ],
+      [
+        "path",
+        "将螺旋隔墙装在盘内，黄环朝中。",
+        "Fit the spiral with the yellow ring at the centre."
+      ],
+      [
+        "ball",
+        "把红珠放进外角的起点圈。",
+        "Set the marble in the starting ring."
+      ]
+    ]
+  },
+  "keywords": "迷宫 重力 滚珠 倾斜 marble tilt gravity maze",
+  "scope": [
+    "摇盘和滚珠沿预设路线同步演示，珠子在终点自动复位。",
+    "Tilt and marble positions follow a fixed solution. The marble resets automatically."
+  ],
+  "poster": 0.22
+}

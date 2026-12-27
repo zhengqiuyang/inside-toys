@@ -1,0 +1,629 @@
+{
+  "version": 1,
+  "id": "windchime",
+  "name": "玻璃风铃",
+  "intro": "纸条先被吹斜，吊线才把里面的小珠带到玻璃边上。",
+  "motion": "press",
+  "action": "吹一阵风",
+  "seconds": 1.68,
+  "stages": [
+    "微风",
+    "碰壁",
+    "回摆"
+  ],
+  "span": 8.84,
+  "expandedSpan": 13.5252,
+  "view": [
+    0.351,
+    0.054,
+    1
+  ],
+  "parts": [
+    {
+      "id": "loop",
+      "name": "吊环",
+      "note": "顶端的环把铃罩悬在空中。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.375,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "torus",
+          "at": [
+            0,
+            3.169,
+            0
+          ],
+          "radius": 0.425,
+          "wire": 0.068,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.746,
+            0
+          ],
+          "radius": 0.107,
+          "height": 0.512,
+          "color": "#f9be16",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "bell",
+      "name": "玻璃罩",
+      "note": "下缘敞开，小珠从里面敲这圈边。",
+      "evidence": "illustrative",
+      "explode": [
+        1.458,
+        0.48,
+        -1.09
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.123,
+              2.64
+            ],
+            [
+              0.672,
+              2.541
+            ],
+            [
+              1.12,
+              2.306
+            ],
+            [
+              1.428,
+              1.874
+            ],
+            [
+              1.576,
+              1.329
+            ],
+            [
+              1.482,
+              0.711
+            ],
+            [
+              1.253,
+              0.33
+            ],
+            [
+              1.069,
+              0.253
+            ],
+            [
+              1.072,
+              0.375
+            ],
+            [
+              1.37,
+              0.747
+            ],
+            [
+              1.467,
+              1.33
+            ],
+            [
+              1.329,
+              1.82
+            ],
+            [
+              1.077,
+              2.18
+            ],
+            [
+              0.571,
+              2.438
+            ],
+            [
+              0.11,
+              2.557
+            ]
+          ],
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.419
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.281,
+            0
+          ],
+          "radius": 1.122,
+          "wire": 0.071,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.688,
+            0
+          ],
+          "radius": 1.434,
+          "wire": 0.047,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.319,
+            1.563
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.845022,
+            1.319,
+            1.314879
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.421755,
+            1.319,
+            0.649294
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.547091,
+            1.319,
+            -0.222438
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.181237,
+            1.319,
+            -1.023547
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.440348,
+            1.319,
+            -1.499688
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.440348,
+            1.319,
+            -1.499688
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.181237,
+            1.319,
+            -1.023547
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.547091,
+            1.319,
+            -0.222438
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.421755,
+            1.319,
+            0.649294
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.845022,
+            1.319,
+            1.314879
+          ],
+          "radius": 0.114,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.615,
+            0
+          ],
+          "radius": 0.259,
+          "height": 0.244,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "clapper",
+      "name": "铃舌",
+      "note": "红珠碰上玻璃后立即离开，铃罩便可以继续振动。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.704,
+        0.26,
+        0.09
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.068,
+            0
+          ],
+          "radius": 0.031,
+          "height": 3.19,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.101,
+            0
+          ],
+          "radius": 0.329,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.249,
+            0
+          ],
+          "radius": 0.117,
+          "height": 0.173,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        2.591,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.125,
+          "rotate": [
+            0,
+            0,
+            -4
+          ]
+        },
+        {
+          "t": 0.24,
+          "rotate": [
+            0,
+            0,
+            19.8
+          ]
+        },
+        {
+          "t": 0.31,
+          "rotate": [
+            0,
+            0,
+            14
+          ]
+        },
+        {
+          "t": 0.472,
+          "rotate": [
+            0,
+            0,
+            -19.8
+          ]
+        },
+        {
+          "t": 0.55,
+          "rotate": [
+            0,
+            0,
+            -13
+          ]
+        },
+        {
+          "t": 0.681,
+          "rotate": [
+            0,
+            0,
+            12
+          ]
+        },
+        {
+          "t": 0.84,
+          "rotate": [
+            0,
+            0,
+            -6.5
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "name": "风签",
+      "note": "纸面迎风，摆动的幅度比上方的红珠大。",
+      "evidence": "illustrative",
+      "explode": [
+        0.423,
+        -0.776,
+        1.8
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.737,
+            0
+          ],
+          "size": [
+            1.147,
+            2.667,
+            0.067
+          ],
+          "round": 0.032,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            0,
+            -1.715,
+            0.059
+          ],
+          "points": [
+            [
+              0,
+              0.477
+            ],
+            [
+              0.128972,
+              0.177515
+            ],
+            [
+              0.453654,
+              0.147401
+            ],
+            [
+              0.208681,
+              -0.067805
+            ],
+            [
+              0.280374,
+              -0.385901
+            ],
+            [
+              0,
+              -0.21942
+            ],
+            [
+              -0.280374,
+              -0.385901
+            ],
+            [
+              -0.208681,
+              -0.067805
+            ],
+            [
+              -0.453654,
+              0.147401
+            ],
+            [
+              -0.128972,
+              0.177515
+            ]
+          ],
+          "depth": 0.037,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -2.37,
+            0.046
+          ],
+          "radius": 0.051,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -2.559,
+            0.046
+          ],
+          "radius": 0.051,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -2.748,
+            0.046
+          ],
+          "radius": 0.051,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        2.591,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.125,
+          "rotate": [
+            0,
+            0,
+            -4
+          ]
+        },
+        {
+          "t": 0.24,
+          "rotate": [
+            0,
+            0,
+            19.8
+          ]
+        },
+        {
+          "t": 0.31,
+          "rotate": [
+            0,
+            0,
+            14
+          ]
+        },
+        {
+          "t": 0.472,
+          "rotate": [
+            0,
+            0,
+            -19.8
+          ]
+        },
+        {
+          "t": 0.55,
+          "rotate": [
+            0,
+            0,
+            -13
+          ]
+        },
+        {
+          "t": 0.681,
+          "rotate": [
+            0,
+            0,
+            12
+          ]
+        },
+        {
+          "t": 0.84,
+          "rotate": [
+            0,
+            0,
+            -6.5
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

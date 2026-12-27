@@ -1,0 +1,1467 @@
+{
+  "version": 1,
+  "id": "hanoi",
+  "name": "三层汉诺塔",
+  "intro": "盯着最小的红盘。它每隔一步就要搬一次。数一数，整座塔搬过去要几步？",
+  "motion": "press",
+  "action": "搬一座塔",
+  "seconds": 6.71,
+  "stages": [
+    "左塔",
+    "腾空",
+    "大盘过桥",
+    "叠好",
+    "归位"
+  ],
+  "span": 10.442,
+  "expandedSpan": 15.562,
+  "view": [
+    0.542,
+    0.601,
+    1
+  ],
+  "parts": [
+    {
+      "id": "large",
+      "name": "大盘",
+      "note": "大盘只搬一次。等另外两只都让到中柱，它才从左柱直达右柱。",
+      "evidence": "illustrative",
+      "explode": [
+        0.647,
+        0.951,
+        0.956
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.235,
+              -0.31
+            ],
+            [
+              1.239,
+              -0.31
+            ],
+            [
+              1.347,
+              -0.261
+            ],
+            [
+              1.376,
+              -0.173
+            ],
+            [
+              1.376,
+              0.177
+            ],
+            [
+              1.339,
+              0.261
+            ],
+            [
+              1.239,
+              0.31
+            ],
+            [
+              0.235,
+              0.31
+            ]
+          ],
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.265,
+            0
+          ],
+          "radius": 1.314,
+          "wire": 0.041,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -0.257,
+            0
+          ],
+          "radius": 1.323,
+          "wire": 0.032,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.311,
+            0
+          ],
+          "radius": 0.293,
+          "wire": 0.029,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.316,
+            1.138
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.569,
+            0.316,
+            0.985537
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            30,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.985537,
+            0.316,
+            0.569
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            60,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.138,
+            0.316,
+            0
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.985537,
+            0.316,
+            -0.569
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            60,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.569,
+            0.316,
+            -0.985537
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            30,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.316,
+            -1.138
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            0,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.569,
+            0.316,
+            -0.985537
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -30,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.985537,
+            0.316,
+            -0.569
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -60,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.138,
+            0.316,
+            0
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.985537,
+            0.316,
+            0.569
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -60,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.569,
+            0.316,
+            0.985537
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -30,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            -3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.38,
+          "move": [
+            -3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.412,
+          "move": [
+            -3.018,
+            1.551,
+            0
+          ]
+        },
+        {
+          "t": 0.461,
+          "move": [
+            3.018,
+            1.551,
+            0
+          ]
+        },
+        {
+          "t": 0.494,
+          "move": [
+            3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.889,
+          "move": [
+            3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.929,
+          "move": [
+            3.018,
+            1.462,
+            0
+          ]
+        },
+        {
+          "t": 0.967,
+          "move": [
+            -3.018,
+            1.462,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            -3.018,
+            -1.676,
+            0
+          ]
+        }
+      ],
+      "shell": false
+    },
+    {
+      "id": "mid",
+      "name": "中盘",
+      "note": "中盘先去中柱暂住，等红盘让开，才能叠到大盘上。",
+      "evidence": "illustrative",
+      "explode": [
+        0.647,
+        2.246,
+        0.956
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.235,
+              -0.31
+            ],
+            [
+              0.887,
+              -0.31
+            ],
+            [
+              0.995,
+              -0.261
+            ],
+            [
+              1.024,
+              -0.173
+            ],
+            [
+              1.024,
+              0.177
+            ],
+            [
+              0.987,
+              0.261
+            ],
+            [
+              0.887,
+              0.31
+            ],
+            [
+              0.235,
+              0.31
+            ]
+          ],
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.265,
+            0
+          ],
+          "radius": 0.962,
+          "wire": 0.041,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -0.257,
+            0
+          ],
+          "radius": 0.971,
+          "wire": 0.032,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.311,
+            0
+          ],
+          "radius": 0.293,
+          "wire": 0.029,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.316,
+            0.786
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.555786,
+            0.316,
+            0.555786
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.786,
+            0.316,
+            0
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.555786,
+            0.316,
+            -0.555786
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            45,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.316,
+            -0.786
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            0,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.555786,
+            0.316,
+            -0.555786
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -45,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.786,
+            0.316,
+            0
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.555786,
+            0.316,
+            0.555786
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -45,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            -3.018,
+            -1.028,
+            0
+          ]
+        },
+        {
+          "t": 0.136,
+          "move": [
+            -3.018,
+            -1.028,
+            0
+          ]
+        },
+        {
+          "t": 0.168,
+          "move": [
+            -3.018,
+            1.641,
+            0
+          ]
+        },
+        {
+          "t": 0.217,
+          "move": [
+            0,
+            1.641,
+            0
+          ]
+        },
+        {
+          "t": 0.25,
+          "move": [
+            0,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.624,
+          "move": [
+            0,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.656,
+          "move": [
+            0,
+            1.641,
+            0
+          ]
+        },
+        {
+          "t": 0.705,
+          "move": [
+            3.018,
+            1.641,
+            0
+          ]
+        },
+        {
+          "t": 0.738,
+          "move": [
+            3.018,
+            -1.028,
+            0
+          ]
+        },
+        {
+          "t": 0.889,
+          "move": [
+            3.018,
+            -1.028,
+            0
+          ]
+        },
+        {
+          "t": 0.929,
+          "move": [
+            3.018,
+            2.11,
+            0
+          ]
+        },
+        {
+          "t": 0.967,
+          "move": [
+            -3.018,
+            2.11,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            -3.018,
+            -1.028,
+            0
+          ]
+        }
+      ],
+      "shell": false
+    },
+    {
+      "id": "small",
+      "name": "小盘",
+      "note": "红盘第一步就移到右柱，之后还要走三次。只有它可以放在任意盘上。",
+      "evidence": "illustrative",
+      "explode": [
+        0.647,
+        3.541,
+        0.956
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.235,
+              -0.31
+            ],
+            [
+              0.535,
+              -0.31
+            ],
+            [
+              0.643,
+              -0.261
+            ],
+            [
+              0.672,
+              -0.173
+            ],
+            [
+              0.672,
+              0.177
+            ],
+            [
+              0.635,
+              0.261
+            ],
+            [
+              0.535,
+              0.31
+            ],
+            [
+              0.235,
+              0.31
+            ]
+          ],
+          "color": "#e43a22",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.265,
+            0
+          ],
+          "radius": 0.61,
+          "wire": 0.041,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -0.257,
+            0
+          ],
+          "radius": 0.619,
+          "wire": 0.032,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.311,
+            0
+          ],
+          "radius": 0.293,
+          "wire": 0.029,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.316,
+            0.434
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.412759,
+            0.316,
+            0.134113
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            72,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.255099,
+            0.316,
+            -0.351113
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            36,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.255099,
+            0.316,
+            -0.351113
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -36,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.412759,
+            0.316,
+            0.134113
+          ],
+          "radius": 0.072,
+          "height": 0.022,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -72,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            -3.018,
+            -0.38,
+            0
+          ]
+        },
+        {
+          "t": 0.014,
+          "move": [
+            -3.018,
+            -0.38,
+            0
+          ]
+        },
+        {
+          "t": 0.046,
+          "move": [
+            -3.018,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.095,
+          "move": [
+            3.018,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.128,
+          "move": [
+            3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.258,
+          "move": [
+            3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.29,
+          "move": [
+            3.018,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.339,
+          "move": [
+            0,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.372,
+          "move": [
+            0,
+            -1.028,
+            0
+          ]
+        },
+        {
+          "t": 0.502,
+          "move": [
+            0,
+            -1.028,
+            0
+          ]
+        },
+        {
+          "t": 0.534,
+          "move": [
+            0,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.583,
+          "move": [
+            -3.018,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.616,
+          "move": [
+            -3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.746,
+          "move": [
+            -3.018,
+            -1.676,
+            0
+          ]
+        },
+        {
+          "t": 0.778,
+          "move": [
+            -3.018,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.827,
+          "move": [
+            3.018,
+            1.731,
+            0
+          ]
+        },
+        {
+          "t": 0.86,
+          "move": [
+            3.018,
+            -0.38,
+            0
+          ]
+        },
+        {
+          "t": 0.889,
+          "move": [
+            3.018,
+            -0.38,
+            0
+          ]
+        },
+        {
+          "t": 0.929,
+          "move": [
+            3.018,
+            2.758,
+            0
+          ]
+        },
+        {
+          "t": 0.967,
+          "move": [
+            -3.018,
+            2.758,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            -3.018,
+            -0.38,
+            0
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "posts",
+      "name": "三根柱",
+      "note": "三根柱子一样高，搬盘前要先把盘底抬过柱头。中间这根用来腾位置。",
+      "evidence": "illustrative",
+      "explode": [
+        0.91,
+        1.273,
+        -3.334
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -3.018,
+            -0.494,
+            0
+          ],
+          "radius": 0.177,
+          "height": 3.007,
+          "color": "#df9952",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -3.018,
+            1.0095,
+            0
+          ],
+          "radius": 0.177,
+          "color": "#943e21",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.018,
+            0.851,
+            0
+          ],
+          "radius": 0.181,
+          "height": 0.083,
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.494,
+            0
+          ],
+          "radius": 0.177,
+          "height": 3.007,
+          "color": "#df9952",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.0095,
+            0
+          ],
+          "radius": 0.177,
+          "color": "#943e21",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.851,
+            0
+          ],
+          "radius": 0.181,
+          "height": 0.083,
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.018,
+            -0.494,
+            0
+          ],
+          "radius": 0.177,
+          "height": 3.007,
+          "color": "#df9952",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.018,
+            1.0095,
+            0
+          ],
+          "radius": 0.177,
+          "color": "#943e21",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.018,
+            0.851,
+            0
+          ],
+          "radius": 0.181,
+          "height": 0.083,
+          "color": "#ffbd3d",
+          "material": "brass"
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "name": "三位底板",
+      "note": "柱距比大盘直径略大。即便两个大些的盘并排摆放，边沿也不会相碰。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -2.252,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.243,
+            0
+          ],
+          "size": [
+            9.385,
+            0.428,
+            3.308
+          ],
+          "round": 0.181,
+          "color": "#943e21",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -2.039,
+            0
+          ],
+          "size": [
+            9.069,
+            0.072,
+            2.992
+          ],
+          "round": 0.035,
+          "color": "#f0bb78",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.669535,
+            -2.507,
+            -1.147876
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.669535,
+            -2.507,
+            1.147876
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.669535,
+            -2.507,
+            -1.147876
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.669535,
+            -2.507,
+            1.147876
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "torus",
+          "at": [
+            -3.018,
+            -2.001,
+            0
+          ],
+          "radius": 1.386,
+          "wire": 0.038,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.018,
+            -2.011,
+            0
+          ],
+          "radius": 0.42,
+          "height": 0.073,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -2.001,
+            0
+          ],
+          "radius": 1.386,
+          "wire": 0.038,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -2.011,
+            0
+          ],
+          "radius": 0.42,
+          "height": 0.073,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            3.018,
+            -2.001,
+            0
+          ],
+          "radius": 1.386,
+          "wire": 0.038,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.018,
+            -2.011,
+            0
+          ],
+          "radius": 0.42,
+          "height": 0.073,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.018,
+            -2.226,
+            1.655
+          ],
+          "radius": 0.088,
+          "height": 0.04,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.155,
+            -2.226,
+            1.655
+          ],
+          "radius": 0.088,
+          "height": 0.04,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.155,
+            -2.226,
+            1.655
+          ],
+          "radius": 0.088,
+          "height": 0.04,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.708,
+            -2.226,
+            1.655
+          ],
+          "radius": 0.088,
+          "height": 0.04,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.018,
+            -2.226,
+            1.655
+          ],
+          "radius": 0.088,
+          "height": 0.04,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.328,
+            -2.226,
+            1.655
+          ],
+          "radius": 0.088,
+          "height": 0.04,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

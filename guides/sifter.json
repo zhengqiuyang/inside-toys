@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Flour sifter",
+    "action": "Sift",
+    "stages": [
+      "Hold",
+      "Sweep",
+      "Sift",
+      "Return",
+      "Reset"
+    ],
+    "intro": "Squeeze the brass bar and watch the five wire arms.",
+    "parts": {
+      "catch": [
+        "Squeeze bar",
+        "The inner lever pivots at the top. A short link at the bottom rocks the agitator."
+      ],
+      "barrel": [
+        "Barrel and grip",
+        "The barrel is open underneath. A rolled rim supports the mesh."
+      ],
+      "mesh": [
+        "Fine mesh",
+        "Powder falls through the openings. Larger clumps stay on the mesh."
+      ],
+      "brush": [
+        "Agitator",
+        "Arched wires sweep the mesh and break up soft clumps."
+      ],
+      "flour": [
+        "Flour",
+        "Fine particles rain down with each pass of the wire arms."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "面粉筛",
+      "Sifter"
+    ],
+    "hint": [
+      "捏一下把手里的铜柄，留意筛网上的五条钢丝。",
+      "Squeeze the brass bar and watch the five wire arms."
+    ],
+    "paper": "#eae4db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "钢丝来回扫过筛网，把结成小团的面粉拨散。足够细的颗粒才能穿过网眼。",
+      "The wires break up clumps as they sweep the screen. Only particles small enough to fit the mesh fall through."
+    ],
+    "steps": [
+      [
+        "barrel",
+        "筛筒竖起来，把手朝右。",
+        "Stand the barrel with its grip on the right."
+      ],
+      [
+        "mesh",
+        "把网边压进下方的卷边里。",
+        "Seat the mesh in the bottom rim."
+      ],
+      [
+        "brush",
+        "把扫粉弓接到网心的小轴上。",
+        "Fit the wire arms over the hub."
+      ],
+      [
+        "catch",
+        "内压柄顶端对准固定柄的销子。",
+        "Hang the inner lever from the grip pin."
+      ],
+      [
+        "flour",
+        "让细粉落在筛网下方。",
+        "Line up the flour under the mesh."
+      ]
+    ]
+  },
+  "keywords": "面粉筛 糕点 烘焙 筛子 flour baking sifter sieve",
+  "scope": [
+    "放大了网格和粉粒，用摆动示意连杆的作用。",
+    "The mesh and particles are enlarged. The sweep stands in for the linkage."
+  ],
+  "poster": 0.474
+}

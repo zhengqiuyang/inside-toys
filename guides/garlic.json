@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Garlic press",
+    "action": "Press",
+    "stages": [
+      "Open",
+      "Close",
+      "Press",
+      "Release",
+      "Open"
+    ],
+    "intro": "Squeeze the handles and look below the holes.",
+    "parts": {
+      "lever": [
+        "Lever",
+        "The handle sweeps a long arc while the plate travels a shorter path into the cup."
+      ],
+      "jaw": [
+        "Lower handle",
+        "Short lugs hold the hinge above the cup. The clove sits near the pivot of the lower handle."
+      ],
+      "screen": [
+        "Perforated plate",
+        "The holes size the emerging strands. Turn the press over to see them."
+      ],
+      "pin": [
+        "Pivot pin",
+        "The pin is the common pivot. The press plate is much closer to it than the grips."
+      ],
+      "clove": [
+        "Clove",
+        "The clove flattens as the plate enters the cup. Watch the change of height in Cutaway."
+      ],
+      "paste": [
+        "Pulp",
+        "Strands grow below the holes, then reset on release."
+      ],
+      "plunger": [
+        "Press plate",
+        "The guided plate descends while staying square to the holes."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "压蒜器",
+      "Garlic"
+    ],
+    "hint": [
+      "合上两只长柄，观察底下的小孔。",
+      "Squeeze the handles and look below the holes."
+    ],
+    "paper": "#e9e6dd",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "比起压头，手离铰链远得多。用手压下长柄，压头就能用较大的力把蒜瓣挤过小孔。",
+      "The grip lies much farther from the hinge than the plunger. The long lever multiplies the force pressing garlic through the holes."
+    ],
+    "steps": [
+      [
+        "jaw",
+        "下柄放平，圆槽开口向上。",
+        "Rest the lower handle with the cup facing up."
+      ],
+      [
+        "screen",
+        "孔板贴在圆槽底部。",
+        "Fit the plate at the bottom."
+      ],
+      [
+        "pin",
+        "横销穿过左右两只短耳。",
+        "Pass the pin through both lugs."
+      ],
+      [
+        "clove",
+        "蒜瓣放在孔板中央。",
+        "Centre the clove on the plate."
+      ],
+      [
+        "paste",
+        "蒜泥的起点对准小孔。",
+        "Match the strands with the holes."
+      ],
+      [
+        "lever plunger",
+        "把压柄根部套上横销，压头朝向圆槽。",
+        "Fit the handle with the plate facing into the cup."
+      ]
+    ]
+  },
+  "keywords": "蒜蓉 压泥 厨房 大蒜 蒜泥 garlic press lever",
+  "scope": [
+    "用形变和短条示意压碎与出泥，未模拟纤维。",
+    "Compression and strands illustrate the pulp without simulating fibres."
+  ],
+  "poster": 0.127
+}

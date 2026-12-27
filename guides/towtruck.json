@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Rollback carrier",
+    "action": "Load",
+    "stages": [
+      "Ramp",
+      "Winch",
+      "Parked",
+      "Lower",
+      "Ramp"
+    ],
+    "intro": "Follow the line in front of the car. Does the ramp move while the car rolls up it?",
+    "parts": {
+      "deck": [
+        "Sliding deck",
+        "The winch sits at the upper end. The ramp stays tilted while the car rolls, then slides home."
+      ],
+      "coupe": [
+        "Roadster",
+        "The hook sits at the nose. The roof stays parallel to the ramp."
+      ],
+      "winch": [
+        "Winch",
+        "Each wrap shortens the free span by the distance the car moves."
+      ],
+      "cable": [
+        "Winch line",
+        "The line runs along the ramp from the bottom of the drum. Its length stays fixed as the deck lowers."
+      ],
+      "slide": [
+        "Sliding pivot",
+        "The support travels along the chassis while the ramp pivots about its pin."
+      ],
+      "cab": [
+        "Truck cab",
+        "An upright guard stands behind the cab. The drum stops short of the guard."
+      ],
+      "base": [
+        "Truck frame",
+        "The straight rails show where the pivot travels. Two rear axles support the deck."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "平板拖车",
+      "Carrier"
+    ],
+    "hint": [
+      "先收绳，再把斜板放平。",
+      "Reel in the car, then lower the deck."
+    ],
+    "paper": "#e9eddf"
+  },
+  "keywords": "清障车 拖车 跑车 运输车 平板绞车 tow truck winch car carrier",
+  "poster": 0.141,
+  "scope": [
+    "按顺序演示收绳和滑板回位，未模拟轮胎滚动与液压机构。",
+    "Winching and deck motion are sequenced. Tyre rotation and hydraulics are omitted."
+  ],
+  "notes": {
+    "why": [
+      "卷扬机先把小车沿斜板拉上来。收绳结束，支架沿底梁前移，平板绕销轴放平。这两个动作分开做，能看清车轮和平板各自移动了多远。",
+      "First the winch pulls the car along the inclined deck. Then the support slides forward and the deck pivots level. Following each motion separately shows how far the car and deck travel."
+    ],
+    "steps": [
+      [
+        "base cab",
+        "车头放在最前面的一排车轮上方。",
+        "Place the cab above the front wheels."
+      ],
+      [
+        "slide deck",
+        "把平板接在滑轨上的圆销处。",
+        "Join the deck to the sliding pivot."
+      ],
+      [
+        "winch cable",
+        "装好卷筒，钢绳沿平板向后伸。",
+        "Fit the drum with the line running back."
+      ],
+      [
+        "coupe",
+        "把小车放在板上，绳端对准挂钩。",
+        "Seat the car with the line at its hook."
+      ]
+    ]
+  }
+}

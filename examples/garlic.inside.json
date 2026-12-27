@@ -1,0 +1,1173 @@
+{
+  "version": 1,
+  "id": "garlic",
+  "name": "长柄压蒜器",
+  "intro": "合上两只长柄，观察底下的小孔。",
+  "motion": "press",
+  "action": "压蒜",
+  "seconds": 1.387,
+  "stages": [
+    "张开",
+    "合拢",
+    "压紧",
+    "松开",
+    "张开"
+  ],
+  "view": [
+    0.312,
+    0.375,
+    1
+  ],
+  "span": 9.052,
+  "expandedSpan": 12.312,
+  "parts": [
+    {
+      "id": "lever",
+      "name": "压柄",
+      "note": "握把转过很大一段弧线，压头只走一小段。用剖面看它是怎么进入压槽的。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.832,
+        1.447,
+        -0.561
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            4.718,
+            0.229,
+            0.376
+          ],
+          "round": 0.09389,
+          "at": [
+            0.556,
+            0.293,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        },
+        {
+          "type": "box",
+          "size": [
+            2.553,
+            0.386,
+            0.709
+          ],
+          "round": 0.15826,
+          "at": [
+            1.842,
+            0.352,
+            0
+          ],
+          "material": "red",
+          "color": "#274746"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            1.073,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            1.303,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            1.533,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            1.763,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            1.993,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            2.223,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.092,
+            0.048,
+            0.482
+          ],
+          "round": 0.01968,
+          "at": [
+            2.453,
+            0.546,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        }
+      ],
+      "pivot": [
+        -1.663,
+        0.294,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            42
+          ]
+        },
+        {
+          "t": 0.18,
+          "rotate": [
+            0,
+            0,
+            28.98
+          ]
+        },
+        {
+          "t": 0.33,
+          "rotate": [
+            0,
+            0,
+            6.048
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.74,
+          "rotate": [
+            0,
+            0,
+            30.324
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            42
+          ]
+        }
+      ],
+      "at": [
+        -0.554,
+        -0.786,
+        0
+      ]
+    },
+    {
+      "id": "jaw",
+      "name": "下柄和压槽",
+      "note": "圆槽两侧的短耳托住铰链。下柄保持不动，蒜瓣就放在靠近铰链的一端。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.422,
+        -1.421,
+        -0.52
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.826,
+          "inner": 0.683,
+          "height": 0.909,
+          "at": [
+            -0.756,
+            -0.364,
+            0
+          ],
+          "material": "steel",
+          "color": "#b4c3cf"
+        },
+        {
+          "type": "torus",
+          "radius": 0.76,
+          "wire": 0.077,
+          "at": [
+            -0.756,
+            0.084,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        },
+        {
+          "type": "box",
+          "size": [
+            3.116,
+            0.279,
+            0.589
+          ],
+          "round": 0.11439,
+          "at": [
+            1.502,
+            -0.421,
+            0
+          ],
+          "material": "steel",
+          "color": "#b4c3cf"
+        },
+        {
+          "type": "box",
+          "size": [
+            2.446,
+            0.394,
+            0.707
+          ],
+          "round": 0.16154,
+          "at": [
+            1.898,
+            -0.418,
+            0
+          ],
+          "material": "red",
+          "color": "#274746"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.397,
+            0.816,
+            0.179
+          ],
+          "round": 0.07339,
+          "at": [
+            -1.553,
+            0.058,
+            -0.436
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.397,
+            0.816,
+            0.179
+          ],
+          "round": 0.07339,
+          "at": [
+            -1.553,
+            0.058,
+            0.436
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.034,
+            0.485
+          ],
+          "round": 0.01394,
+          "at": [
+            1.111,
+            -0.218,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.034,
+            0.485
+          ],
+          "round": 0.01394,
+          "at": [
+            1.337,
+            -0.218,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.034,
+            0.485
+          ],
+          "round": 0.01394,
+          "at": [
+            1.563,
+            -0.218,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.034,
+            0.485
+          ],
+          "round": 0.01394,
+          "at": [
+            1.789,
+            -0.218,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.034,
+            0.485
+          ],
+          "round": 0.01394,
+          "at": [
+            2.015,
+            -0.218,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.072,
+            0.034,
+            0.485
+          ],
+          "round": 0.01394,
+          "at": [
+            2.241,
+            -0.218,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        }
+      ],
+      "shell": true,
+      "at": [
+        -0.554,
+        -0.786,
+        0
+      ]
+    },
+    {
+      "id": "screen",
+      "name": "孔板",
+      "note": "底部的圆孔限制蒜泥出来的粗细。朝下翻一翻，能看到一圈小孔。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.239,
+        -1.82,
+        1.023
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.752,
+          "height": 0.081,
+          "at": [
+            0,
+            -0.852,
+            0
+          ],
+          "material": "steel",
+          "color": "#99a7ab"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0,
+            -0.899,
+            0.489
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0.2445,
+            -0.899,
+            0.4234864
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0.4234864,
+            -0.899,
+            0.2445
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0.489,
+            -0.899,
+            0
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0.4234864,
+            -0.899,
+            -0.2445
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0.2445,
+            -0.899,
+            -0.4234864
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            0,
+            -0.899,
+            -0.489
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            -0.2445,
+            -0.899,
+            -0.4234864
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            -0.4234864,
+            -0.899,
+            -0.2445
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            -0.489,
+            -0.899,
+            0
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            -0.4234864,
+            -0.899,
+            0.2445
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.022,
+          "at": [
+            -0.2445,
+            -0.899,
+            0.4234864
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.022,
+          "at": [
+            0,
+            -0.899,
+            0.238
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.022,
+          "at": [
+            0.206114,
+            -0.899,
+            0.119
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.022,
+          "at": [
+            0.206114,
+            -0.899,
+            -0.119
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.022,
+          "at": [
+            0,
+            -0.899,
+            -0.238
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.022,
+          "at": [
+            -0.206114,
+            -0.899,
+            -0.119
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.067,
+          "height": 0.022,
+          "at": [
+            -0.206114,
+            -0.899,
+            0.119
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        }
+      ],
+      "at": [
+        -1.31,
+        -0.786,
+        0
+      ]
+    },
+    {
+      "id": "pin",
+      "name": "铰链销",
+      "note": "铰链销固定了两个手柄的相对转轴。压头离它近，握把离它远。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.221,
+        0.473,
+        1.03
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.123,
+          "height": 1.249,
+          "at": [
+            -1.663,
+            0.294,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.144,
+          "height": 0.105,
+          "at": [
+            -1.663,
+            0.294,
+            -0.618
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.144,
+          "height": 0.105,
+          "at": [
+            -1.663,
+            0.294,
+            0.618
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        -0.554,
+        -0.786,
+        0
+      ]
+    },
+    {
+      "id": "clove",
+      "name": "蒜瓣",
+      "note": "压头刚进入圆槽时，蒜瓣开始压扁。剖面里能看到它的高度变化。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.154,
+        0.61,
+        1.251
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.446,
+          "at": [
+            -0.756,
+            -0.389,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ffefc9",
+          "scale": [
+            1.104,
+            1,
+            1.065
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.216,
+          "height": 0.427,
+          "at": [
+            -0.862,
+            0.042,
+            0
+          ],
+          "material": "ivory",
+          "color": "#f6ce79",
+          "topRadius": 0.024,
+          "rotate": [
+            0,
+            0,
+            27
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        -0.808,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.18,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.33,
+          "scale": [
+            1,
+            0.4967861,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            1,
+            0.219,
+            1
+          ]
+        },
+        {
+          "t": 0.74,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "at": [
+        -0.554,
+        -0.786,
+        0
+      ]
+    },
+    {
+      "id": "paste",
+      "name": "蒜泥",
+      "note": "孔板背面挤出的蒜泥越来越长，松开后回到演示起点。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.378,
+        -0.937,
+        0.657
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.792,
+          "at": [
+            0,
+            -0.396,
+            0.489
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.7216663,
+          "at": [
+            0.2445,
+            -0.3606033,
+            0.4234864
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.5753295,
+          "at": [
+            0.4234864,
+            -0.2869567,
+            0.2445
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.4875311,
+          "at": [
+            0.489,
+            -0.2427706,
+            0
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.5389925,
+          "at": [
+            0.4234864,
+            -0.2686694,
+            -0.2445
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.6824003,
+          "at": [
+            0.2445,
+            -0.340842,
+            -0.4234864
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.7859061,
+          "at": [
+            0,
+            -0.3929331,
+            -0.489
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.754347,
+          "at": [
+            -0.2445,
+            -0.3770505,
+            -0.4234864
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.6167385,
+          "at": [
+            -0.4234864,
+            -0.3077965,
+            -0.2445
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.4995971,
+          "at": [
+            -0.489,
+            -0.248843,
+            0
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.5106221,
+          "at": [
+            -0.4234864,
+            -0.2543915,
+            0.2445
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.6396771,
+          "at": [
+            -0.2445,
+            -0.3193408,
+            0.4234864
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        }
+      ],
+      "at": [
+        -1.31,
+        -1.68,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            0.027,
+            1
+          ]
+        },
+        {
+          "t": 0.245,
+          "scale": [
+            1,
+            0.027,
+            1
+          ]
+        },
+        {
+          "t": 0.39,
+          "scale": [
+            1,
+            0.578,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.842,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            0.027,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plunger",
+      "name": "压头",
+      "note": "圆形压头沿着杯壁降下去，底面一直对准小孔。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.188,
+        0.816,
+        0.187
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.213,
+          "height": 0.584,
+          "at": [
+            -0.756,
+            -0.042,
+            0
+          ],
+          "material": "steel",
+          "color": "#65717d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.564,
+          "height": 0.236,
+          "at": [
+            -0.756,
+            -0.424,
+            0
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0.8166665,
+            0
+          ]
+        },
+        {
+          "t": 0.18,
+          "move": [
+            0,
+            0.5023445,
+            0
+          ]
+        },
+        {
+          "t": 0.33,
+          "move": [
+            0,
+            0.0960978,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.74,
+          "move": [
+            0,
+            0.5305178,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0.8166665,
+            0
+          ]
+        }
+      ],
+      "at": [
+        -0.554,
+        -0.786,
+        0
+      ]
+    }
+  ],
+  "sources": []
+}

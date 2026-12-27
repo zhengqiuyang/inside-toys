@@ -1,0 +1,98 @@
+{
+  "english": {
+    "name": "Tangram sailboat",
+    "intro": "Pick out the two large triangles in the square. Where do they go when the boat takes shape?",
+    "action": "Make a boat",
+    "stages": [
+      "Square",
+      "Lift",
+      "Turn",
+      "Boat",
+      "Reset"
+    ],
+    "parts": {
+      "port": [
+        "Left sail",
+        "The long edge on the left of the square turns through forty-five degrees to become a sloping edge of sail."
+      ],
+      "starboard": [
+        "Right sail",
+        "The large triangles match. Each covers a quarter of the original square."
+      ],
+      "bow": [
+        "Medium",
+        "The hypotenuse forms the upper edge of the bow, with the right angle pointing down."
+      ],
+      "stern": [
+        "Stern",
+        "The small triangle at the stern moves to the far left with its long edge facing out."
+      ],
+      "keel": [
+        "Keel",
+        "The other small triangle fits the gap along the keel."
+      ],
+      "square": [
+        "Square",
+        "The square turns upright, its lower edge level with the keel."
+      ],
+      "slant": [
+        "Parallelogram",
+        "The short sides run parallel to the keel. The long sides meet triangles of different sizes."
+      ],
+      "board": [
+        "Tray",
+        "Extra room at both sides accommodates the bow and stern."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "七巧板",
+      "Tangram"
+    ],
+    "hint": [
+      "记住正方形里的两块大三角。换成帆船以后，它们到了哪里？",
+      "Pick out the two large triangles in the square. Where do they go when the boat takes shape?"
+    ],
+    "paper": "#e9e1cc"
+  },
+  "notes": {
+    "why": [
+      "两片大三角拼成帆，另外五块拼成船身。中三角、小方块和平行四边形看着差别大，面积却相同，都刚好抵两块小三角。",
+      "The large triangles become sails and five pieces form the hull. Despite their different shapes, the medium triangle, square and parallelogram each cover the area of two small triangles."
+    ],
+    "steps": [
+      [
+        "board",
+        "托板放平，长边朝向左右。",
+        "Set the long tray across the table."
+      ],
+      [
+        "port starboard",
+        "拼上两块全等的大三角。",
+        "Fit the two matching large triangles."
+      ],
+      [
+        "square slant",
+        "放入小正方形和平行四边形。",
+        "Place the square and parallelogram."
+      ],
+      [
+        "bow",
+        "中三角贴紧平行四边形。",
+        "Fit the medium triangle against the parallelogram."
+      ],
+      [
+        "stern keel",
+        "用两块小三角补齐空位。",
+        "Fill the gaps with the two small triangles."
+      ]
+    ]
+  },
+  "keywords": "七巧板 帆船 面积 拼图 tangram geometry puzzle sailboat",
+  "scope": [
+    "拼片按相同比例缩小一点以显出缝隙，演示一组方形与帆船的拼法。",
+    "Small gaps separate the pieces. The sequence shows one arrangement for a square and a sailboat."
+  ],
+  "poster": 0.511
+}

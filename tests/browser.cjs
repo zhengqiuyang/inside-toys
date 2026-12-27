@@ -1300,3 +1300,45 @@ test('Topics narrow the tray for shuffle and exact searches cross topics', async
   await p.waitForSelector('nav a[href="#inspect-prism"][aria-current]');
   assert(await other.evaluate((a) => a.isConnected && a.hasAttribute('aria-current')));
 });
+test('Unplayed follows the active player, excludes real plays and ignores previews', async (t) => {
+  const p = await opened(t, pageUrl + '?lang=en', {
+    viewport: { width: 320, height: 667 },
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  const all = catalog.order.length;
+  await p.selectOption('#pickTopic', 'unplayed');
+  const remaining = async (n) => {
+    await p.waitForFunction(
+      (n) => document.querySelector('#shelfTotal')?.textContent === String(n),
+      n
+    );
+    assert.equal(await p.inputValue('#pickTopic'), 'unplayed');
+    assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  };
+  const open = async () => {
+    await p.tap('[data-id="mokugyo"].tile');
+    await p.waitForSelector('#act[data-model=mokugyo]');
+  };
+  await remaining(all);
+  await open();
+  await p.tap('#pickAll');
+  await remaining(all);
+  await open();
+  await p.tap('#act');
+  await p.tap('#pickAll');
+  await remaining(all - 1);
+  assert.equal(await p.locator('[data-id="mokugyo"].tile').count(), 0);
+  const switchTo = async (slot) => {
+    await p.tap('#recordOpen');
+    await p.tap('[data-player="' + slot + '"]');
+    await p.tap('#close');
+  };
+  await switchTo(1);
+  await remaining(all);
+  await switchTo(0);
+  await remaining(all - 1);
+  await p.tap('#pickRandom');
+  await p.waitForSelector('.playing #act');
+  assert.notEqual(await p.getAttribute('#act', 'data-model'), 'mokugyo');
+});

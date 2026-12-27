@@ -2,9 +2,15 @@
 
 [在线试玩](https://zhengqiuyang.github.io/inside-toys/) · [怎么贡献](CONTRIBUTING.md) · [模型格式](skills/inside-explainer/references/format.md) · [English](#english)
 
-图鉴里有 **150 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
+图鉴里有 **210 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
 
 ## 已经可以玩
+
+### v0.11.0 · 再挑一件没玩过的
+
+「主题」里的「没玩过」读取当前玩家在这个浏览器里的次数。点骰子从中抽一件。只看零件、打开页面、自动循环都不计数。暂停记录时，这份列表也会停在暂停前。
+
+这次新做了 60 件。看看[弹簧下楼梯](https://zhengqiuyang.github.io/inside-toys/#play-springwalk)怎么把最后一圈翻到前面，转一下[风铃](https://zhengqiuyang.github.io/inside-toys/#play-windchime)找敲击的位置，或把[七巧板](https://zhengqiuyang.github.io/inside-toys/#play-tangram)拼成帆船。
 
 ### v0.10.0 · 按主题挑玩具
 

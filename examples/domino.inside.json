@@ -1,0 +1,2135 @@
+{
+  "version": 1,
+  "id": "domino",
+  "name": "七张骨牌",
+  "intro": "推倒红牌，顺着点数看过去。靠右的牌会越来越平，最后一张直接躺在桌上。",
+  "motion": "press",
+  "action": "推第一张",
+  "seconds": 2.568,
+  "stages": [
+    "排好",
+    "第一碰",
+    "连倒",
+    "落平",
+    "重排"
+  ],
+  "span": 10.472,
+  "expandedSpan": 15.35,
+  "view": [
+    -0.976,
+    0.854,
+    1
+  ],
+  "parts": [
+    {
+      "id": "tile0",
+      "name": "红牌",
+      "note": "第一张牌要越过平衡位置，重力才会接着把它拉倒。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.251,
+        0.121,
+        0.821
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#e43a22",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.728,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.728,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        -4.068,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.029,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.069,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.114,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.165,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.226,
+          "rotate": [
+            0,
+            0,
+            -74
+          ]
+        },
+        {
+          "t": 0.244,
+          "rotate": [
+            0,
+            0,
+            -72
+          ]
+        },
+        {
+          "t": 0.259,
+          "rotate": [
+            0,
+            0,
+            -74
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -74
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tile1",
+      "name": "橙牌",
+      "note": "红牌上沿先碰到橙牌，短短一碰就把它推离原位。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.834,
+        1.793,
+        -0.872
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#f56955",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.728,
+            0
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.078,
+            0
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        -3.098,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.114,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.154,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.199,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.25,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.311,
+          "rotate": [
+            0,
+            0,
+            -74.4
+          ]
+        },
+        {
+          "t": 0.329,
+          "rotate": [
+            0,
+            0,
+            -72.4
+          ]
+        },
+        {
+          "t": 0.344,
+          "rotate": [
+            0,
+            0,
+            -74.4
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -74.4
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tile2",
+      "name": "黄牌",
+      "note": "前一张搭上来时，黄牌也开始绕底角转动。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.417,
+        0.121,
+        0.821
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        -2.128,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.199,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.239,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.284,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.335,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.396,
+          "rotate": [
+            0,
+            0,
+            -75.2
+          ]
+        },
+        {
+          "t": 0.414,
+          "rotate": [
+            0,
+            0,
+            -73.2
+          ]
+        },
+        {
+          "t": 0.429,
+          "rotate": [
+            0,
+            0,
+            -75.2
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -75.2
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tile3",
+      "name": "绿牌",
+      "note": "倒到中间，还能看见前几张斜搭成一道坡。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.793,
+        -0.872
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#66b742",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.728,
+            0
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.078,
+            0
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        -1.158,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.284,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.324,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.369,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.42,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.481,
+          "rotate": [
+            0,
+            0,
+            -76.6
+          ]
+        },
+        {
+          "t": 0.499,
+          "rotate": [
+            0,
+            0,
+            -74.6
+          ]
+        },
+        {
+          "t": 0.514,
+          "rotate": [
+            0,
+            0,
+            -76.6
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -76.6
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tile4",
+      "name": "青牌",
+      "note": "青牌落下时，接住它的蓝牌已经在动。",
+      "evidence": "illustrative",
+      "explode": [
+        0.417,
+        0.121,
+        0.821
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.077,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.379,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        -0.188,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.369,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.409,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.454,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.505,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.566,
+          "rotate": [
+            0,
+            0,
+            -78.3
+          ]
+        },
+        {
+          "t": 0.584,
+          "rotate": [
+            0,
+            0,
+            -76.3
+          ]
+        },
+        {
+          "t": 0.599,
+          "rotate": [
+            0,
+            0,
+            -78.3
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -78.3
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tile5",
+      "name": "蓝牌",
+      "note": "蓝牌靠在最后一张上，离桌面只剩一个小角度。",
+      "evidence": "illustrative",
+      "explode": [
+        0.834,
+        1.793,
+        -0.872
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#2276ac",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            0.728,
+            0
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.078,
+            0
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        0.782,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.454,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.494,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.539,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.59,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.651,
+          "rotate": [
+            0,
+            0,
+            -81.522
+          ]
+        },
+        {
+          "t": 0.669,
+          "rotate": [
+            0,
+            0,
+            -79.522
+          ]
+        },
+        {
+          "t": 0.684,
+          "rotate": [
+            0,
+            0,
+            -81.522
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -81.522
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tile6",
+      "name": "紫牌",
+      "note": "紫牌前面没有下一张，能一直转到平躺。",
+      "evidence": "illustrative",
+      "explode": [
+        1.251,
+        0.121,
+        0.821
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.139,
+            1.402,
+            0
+          ],
+          "size": [
+            0.286,
+            2.803,
+            1.414
+          ],
+          "round": 0.091,
+          "color": "#875ba6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.292,
+            1.401,
+            0
+          ],
+          "size": [
+            0.032,
+            0.038,
+            1.267
+          ],
+          "round": 0.016,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.427,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            1.729,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.078,
+            0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.279,
+            2.078,
+            -0.349
+          ],
+          "radius": 0.115,
+          "height": 0.032,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        1.752,
+        -1.092,
+        0
+      ],
+      "anchor": [
+        -0.127,
+        1.4,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.539,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.579,
+          "rotate": [
+            0,
+            0,
+            -5
+          ]
+        },
+        {
+          "t": 0.624,
+          "rotate": [
+            0,
+            0,
+            -15.4
+          ]
+        },
+        {
+          "t": 0.675,
+          "rotate": [
+            0,
+            0,
+            -42
+          ]
+        },
+        {
+          "t": 0.736,
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "t": 0.754,
+          "rotate": [
+            0,
+            0,
+            -88
+          ]
+        },
+        {
+          "t": 0.769,
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "t": 0.812,
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "t": 0.88,
+          "rotate": [
+            0,
+            0,
+            -46
+          ]
+        },
+        {
+          "t": 0.967,
+          "rotate": [
+            0,
+            0,
+            -2
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "track",
+      "name": "定位条",
+      "note": "七段刻线间距相等。每张牌往前倒，都能碰到下一张的上半部。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.211,
+        0.726
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.062,
+            -1.162,
+            0
+          ],
+          "size": [
+            9.841,
+            0.14,
+            1.908
+          ],
+          "round": 0.066,
+          "color": "#f9cf8b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -4.195,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#e43a22",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.225,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#f56955",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.255,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.285,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#66b742",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.315,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.655,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#2276ac",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.625,
+            -1.089,
+            0
+          ],
+          "size": [
+            0.124,
+            0.022,
+            1.876
+          ],
+          "round": 0.01,
+          "color": "#875ba6",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            3,
+            -1.086,
+            0
+          ],
+          "points": [
+            [
+              0.206,
+              0
+            ],
+            [
+              -0.178,
+              0.283
+            ],
+            [
+              -0.178,
+              -0.283
+            ]
+          ],
+          "depth": 0.022,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "profile",
+          "at": [
+            3.612,
+            -1.086,
+            0
+          ],
+          "points": [
+            [
+              0.206,
+              0
+            ],
+            [
+              -0.178,
+              0.283
+            ],
+            [
+              -0.178,
+              -0.283
+            ]
+          ],
+          "depth": 0.022,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "profile",
+          "at": [
+            4.224,
+            -1.086,
+            0
+          ],
+          "points": [
+            [
+              0.206,
+              0
+            ],
+            [
+              -0.178,
+              0.283
+            ],
+            [
+              -0.178,
+              -0.283
+            ]
+          ],
+          "depth": 0.022,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "board",
+      "name": "长底板",
+      "note": "右侧多出一块空地，长度刚够接住最后一张牌。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -2.562,
+        -0.834
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.475,
+            0
+          ],
+          "size": [
+            10.313,
+            0.428,
+            2.375
+          ],
+          "round": 0.181,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.271,
+            0
+          ],
+          "size": [
+            9.997,
+            0.072,
+            2.059
+          ],
+          "round": 0.035,
+          "color": "#df9952",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -4.032383,
+            -1.739,
+            -0.824125
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -4.032383,
+            -1.739,
+            0.824125
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            4.032383,
+            -1.739,
+            -0.824125
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            4.032383,
+            -1.739,
+            0.824125
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        }
+      ],
+      "shell": true
+    }
+  ]
+}

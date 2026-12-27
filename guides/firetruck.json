@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Ladder truck",
+    "action": "Raise",
+    "stages": [
+      "Stowed",
+      "Tilt",
+      "Extend",
+      "Extend",
+      "High"
+    ],
+    "intro": "Follow the ladder from its heel to the white basket. Does the floor tilt with the ladder?",
+    "parts": {
+      "outer": [
+        "Lower ladder",
+        "The gold hinge turns in place. Once the lower ladder tilts up the inner section reaches farther."
+      ],
+      "inner": [
+        "Inner ladder",
+        "The narrow section slides between the outer rails. It overlaps the lower section when stowed."
+      ],
+      "basket": [
+        "Basket",
+        "The basket follows the tip while its floor stays level. The levelling mechanism is omitted."
+      ],
+      "mount": [
+        "Turret",
+        "Two cheeks carry the hinge. The illustration keeps the turntable fixed."
+      ],
+      "locker": [
+        "Equipment lockers",
+        "Silver shutters line the body. The roof carries the ladder base."
+      ],
+      "cab": [
+        "Cab",
+        "Two blue beacons flank the folded ladder."
+      ],
+      "chassis": [
+        "Chassis",
+        "The single front axle sits under the cab. Two rear axles carry the equipment."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "云梯车",
+      "Fire truck"
+    ],
+    "hint": [
+      "拖动云梯，先抬高，再伸出内梯。",
+      "Lift the ladder, then slide the inner section out."
+    ],
+    "paper": "#e5e5dd"
+  },
+  "keywords": "消防车 云梯车 救援 升降 平台 ladder truck fire engine",
+  "poster": 0.536,
+  "scope": [
+    "两段云梯按预设顺序运动，篮底直接保持水平，省略液压与调平机构。",
+    "Ladder motion is preset and the basket stays level without hydraulic or levelling hardware."
+  ],
+  "notes": {
+    "why": [
+      "梯根的转轴改变仰角，内梯沿着外梯滑动，改变伸出的长度。小篮还要相对梯尖转过相反的角度，这样梯子抬高时，篮底仍能保持水平。",
+      "The base hinge sets the angle. The inner section slides to change the reach. An opposite turn at the tip keeps the basket floor level."
+    ],
+    "steps": [
+      [
+        "chassis cab locker",
+        "把驾驶室和器材箱放上三轴底架。",
+        "Seat the cab and lockers on the chassis."
+      ],
+      [
+        "mount",
+        "把回转座装在器材箱顶上。",
+        "Fit the turret above the lockers."
+      ],
+      [
+        "outer",
+        "把宽梯根部对准金色横轴。",
+        "Fit the wide section to the hinge."
+      ],
+      [
+        "inner basket",
+        "套入窄梯，前端接好工作篮。",
+        "Add the narrow ladder and basket."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "english": {
+    "name": "Tower of Hanoi",
+    "intro": "Follow the small red disc. It moves on every other turn. How many moves does it take to transfer the whole tower?",
+    "action": "Move tower",
+    "stages": [
+      "Start",
+      "Make room",
+      "Large disc",
+      "Finish",
+      "Reset"
+    ],
+    "parts": {
+      "large": [
+        "Large disc",
+        "The large disc moves once, going straight from left to right when the other two are on the middle peg."
+      ],
+      "mid": [
+        "Middle disc",
+        "The middle disc waits on the centre peg until the small red disc moves out of the way."
+      ],
+      "small": [
+        "Small disc",
+        "Red starts by moving right and makes three more trips. Only the smallest disc can rest on either of the others."
+      ],
+      "posts": [
+        "Pegs",
+        "The disc has to clear the tops of the pegs before it moves across. The middle peg provides waiting space."
+      ],
+      "base": [
+        "Board",
+        "The peg spacing exceeds the diameter of the largest disc, leaving room for neighbouring discs."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "汉诺塔",
+      "Hanoi"
+    ],
+    "hint": [
+      "盯着最小的红盘。它每隔一步就要搬一次。数一数，整座塔搬过去要几步？",
+      "Follow the small red disc. It moves on every other turn. How many moves does it take to transfer the whole tower?"
+    ],
+    "paper": "#f1e0c7"
+  },
+  "notes": {
+    "why": [
+      "每次只能搬最上面一只盘，大盘不能压小盘。先用三步把两只小盘挪到中柱，第四步搬大盘，再用三步把小盘叠回来，一共七步。",
+      "Move one top disc at a time and never put a large disc on a smaller one. Three moves free the large disc, one transfers it, and three rebuild the stack. Seven moves in all."
+    ],
+    "steps": [
+      [
+        "base",
+        "把标有圆点的长边转向自己。",
+        "Face the dotted edge towards you."
+      ],
+      [
+        "posts",
+        "将三根柱分别插进圆心。",
+        "Seat a peg in the centre of each circle."
+      ],
+      [
+        "large",
+        "把青色大盘套在左柱上。",
+        "Slide the large teal disc onto the left peg."
+      ],
+      [
+        "mid",
+        "橙色中盘叠在大盘上。",
+        "Stack the orange disc on the large one."
+      ],
+      [
+        "small",
+        "红色小盘放到最上面。",
+        "Finish with the red disc."
+      ]
+    ]
+  },
+  "keywords": "汉诺塔 河内塔 递归 益智 hanoi recursion puzzle",
+  "scope": [
+    "演示三层的最短解。结束时整叠归位，这一步不计入解法。",
+    "The three-disc solution is optimal. The automatic reset is separate from the seven moves."
+  ],
+  "poster": 0.043
+}

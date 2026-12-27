@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Tipper truck",
+    "action": "Tip",
+    "stages": [
+      "Level",
+      "Lift",
+      "Tip",
+      "Return",
+      "Level"
+    ],
+    "intro": "Look at the pins above the tailgate. Its lower edge swings clear as the bed tips.",
+    "parts": {
+      "bed": [
+        "Tipper bed",
+        "The tail hinge stays fixed. The ram lifts the middle and the cab end rises farthest."
+      ],
+      "gate": [
+        "Tailgate",
+        "The top hinge moves with the bed. The hanging gate stays vertical here."
+      ],
+      "sleeve": [
+        "Outer ram",
+        "The barrel pivots on the fixed chassis pin."
+      ],
+      "middle": [
+        "Middle stage",
+        "An extra sleeve slides between the barrel and the rod."
+      ],
+      "rod": [
+        "Inner ram",
+        "The silver rod follows an arc at the pin beneath the bed."
+      ],
+      "cab": [
+        "Cab",
+        "The cab roof leaves space for the lifting bed."
+      ],
+      "base": [
+        "Chassis",
+        "Long rails carry the rear hinge. A smaller seat supports the ram."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "自卸车",
+      "Tipper"
+    ],
+    "hint": [
+      "压住把车斗举起来，看看后挡板下面的开口。",
+      "Lift the bed to open the gap under the tailgate."
+    ],
+    "paper": "#ede8d8"
+  },
+  "keywords": "工程车 翻斗车 自卸车 车厢 液压 dump truck tipper bed",
+  "poster": 0.315,
+  "scope": [
+    "油缸按两端铰点计算伸长量，尾门保持竖直，省略物料流动。",
+    "Ram length follows both pivots. The gate hangs upright and the bed is empty."
+  ],
+  "notes": {
+    "why": [
+      "油缸两端的距离变长，翻斗就绕着车尾的横轴升起。后挡板挂在上沿，能相对车斗转动。车斗越斜，挡板下方露出的口子就越大。",
+      "As the ram extends the bed tilts about the rear shaft. The top-hinged tailgate can turn independently, opening a larger gap as the bed rises."
+    ],
+    "steps": [
+      [
+        "base cab",
+        "把驾驶室安在前轮上方。",
+        "Fit the cab over the front axle."
+      ],
+      [
+        "sleeve middle rod",
+        "三节油缸从粗到细依次套入。",
+        "Nest the three ram sections."
+      ],
+      [
+        "bed",
+        "把车斗尾端接到主铰轴上。",
+        "Seat the bed on the rear hinge."
+      ],
+      [
+        "gate",
+        "把挡板挂在车斗后沿。",
+        "Hang the gate from its upper edge."
+      ]
+    ]
+  }
+}

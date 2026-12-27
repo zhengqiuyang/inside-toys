@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Paper towel stand",
+    "action": "Tear",
+    "stages": [
+      "Pull",
+      "Turn",
+      "Tension",
+      "Tear",
+      "Reset"
+    ],
+    "intro": "Pull to the right and watch where the sheet breaks away.",
+    "parts": {
+      "sheet": [
+        "Torn sheet",
+        "A tug starts a tear at one end of the perforated line."
+      ],
+      "rod": [
+        "Stand and rod",
+        "A broad base holds a post that keeps the roll from wandering sideways."
+      ],
+      "paper": [
+        "Paper roll",
+        "Clearance around the post lets the cardboard core turn as the sheet is pulled."
+      ],
+      "brake": [
+        "Tension arm",
+        "The slim arm bears against the roll to resist free spinning during a tear."
+      ],
+      "edge": [
+        "Loose edge",
+        "A row of cuts leaves only narrow bridges of paper holding adjacent sheets together."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "卷纸架",
+      "Paper roll"
+    ],
+    "hint": [
+      "把纸头往右拉，看这张纸从哪条线断开。",
+      "Pull to the right and watch where the sheet breaks away."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "压纸杆让整卷纸转得慢一些，纸上的短切口又减少了连接的纤维。两处配合，纸就容易沿虚线撕下。",
+      "The arm keeps the roll from spinning freely. Along the perforations only a few fibres remain, so a tug separates one sheet."
+    ],
+    "steps": [
+      [
+        "rod",
+        "把立杆放在木托中心。",
+        "Fit the post in the middle of the base."
+      ],
+      [
+        "paper",
+        "把纸卷套上木杆，纸头朝前。",
+        "Slide the roll on with the loose edge at the front."
+      ],
+      [
+        "brake",
+        "把压纸杆贴到纸卷右侧。",
+        "Rest the brake against the right of the roll."
+      ],
+      [
+        "edge",
+        "对好这一排间断的切口。",
+        "Line up the perforations."
+      ],
+      [
+        "sheet",
+        "把下一张纸接到切口右边。",
+        "Align the sheet with the cut edge."
+      ]
+    ]
+  },
+  "keywords": "厨房纸 纸巾 纸卷 撕纸 kitchen towel paper tear stand",
+  "scope": [
+    "用伸长的纸边表示放卷，纸卷直径保持不变。",
+    "The loose edge extends to show unwinding. The roll diameter stays fixed."
+  ],
+  "poster": 0.691
+}

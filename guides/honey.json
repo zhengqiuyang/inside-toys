@@ -1,0 +1,104 @@
+{
+  "english": {
+    "name": "Honey extractor",
+    "intro": "Watch the transparent wall. Honey leaves the rotating combs and drains down the sides.",
+    "action": "Crank",
+    "stages": [
+      "Crank",
+      "Spin",
+      "Drain"
+    ],
+    "parts": {
+      "bin": [
+        "Drum",
+        "The wall catches honey from the frames and a low tap drains the drum."
+      ],
+      "shaft": [
+        "Basket",
+        "Two crossbars hold the combs and spin with the shaft."
+      ],
+      "west": [
+        "Left frame",
+        "Two opposed combs help balance the basket."
+      ],
+      "east": [
+        "Right frame",
+        "Two opposed combs help balance the basket."
+      ],
+      "honey0": [
+        "Drop 1",
+        "A drop leaves the comb, touches the wall and drains to the bottom."
+      ],
+      "honey1": [
+        "Drop 2",
+        "A drop leaves the comb, touches the wall and drains to the bottom."
+      ],
+      "honey2": [
+        "Drop 3",
+        "A drop leaves the comb, touches the wall and drains to the bottom."
+      ],
+      "honey3": [
+        "Drop 4",
+        "A drop leaves the comb, touches the wall and drains to the bottom."
+      ],
+      "honey4": [
+        "Drop 5",
+        "A drop leaves the comb, touches the wall and drains to the bottom."
+      ],
+      "honey5": [
+        "Drop 6",
+        "A drop leaves the comb, touches the wall and drains to the bottom."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "摇蜜机",
+      "Honey extractor"
+    ],
+    "hint": [
+      "摇一圈",
+      "Crank"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "巢框不断转弯，流出的蜜滴却沿离开时的方向运动，直到撞上桶壁。再靠重力，蜜就聚到了桶底。",
+      "The frame travels in a circle. Released honey continues out to the wall and gravity draws it down to the bottom."
+    ],
+    "steps": [
+      [
+        "bin",
+        "出蜜口朝前，立好桶身。",
+        "Face the tap towards you."
+      ],
+      [
+        "shaft",
+        "把中轴落进桶底的轴座。",
+        "Seat the shaft in the bottom bearing."
+      ],
+      [
+        "west",
+        "把一片蜂巢竖着插进转篮。",
+        "Slide a comb into one side of the basket."
+      ],
+      [
+        "east",
+        "把一片蜂巢竖着插进转篮。",
+        "Slide a comb into one side of the basket."
+      ],
+      [
+        "honey0 honey1 honey2 honey3 honey4 honey5",
+        "在巢脾和桶壁之间放入金色蜜滴。",
+        "Place the honey markers between combs and wall."
+      ]
+    ]
+  },
+  "keywords": "摇蜜 蜂蜜 蜂巢 离心 蜂箱 honey centrifuge beehive",
+  "scope": [
+    "蜜滴按简化路径循环，省略实际黏度和出蜜阀机构。",
+    "Drops loop on simplified paths. Viscosity and valve internals are omitted."
+  ],
+  "poster": 0.137
+}

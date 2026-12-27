@@ -1,0 +1,90 @@
+{
+  "english": {
+    "name": "Gimbal gyro",
+    "intro": "Track the brass rotor, then its two rings. One tilts forward and back, the other turns from side to side.",
+    "action": "Spin",
+    "stages": [
+      "Spin",
+      "Tilt",
+      "Turn",
+      "Swing back",
+      "Align"
+    ],
+    "parts": {
+      "wheel": [
+        "Flywheel",
+        "Most metal is near the rim. The red mark on one spoke makes each complete turn easy to follow."
+      ],
+      "shaft": [
+        "Spindle",
+        "An axle runs through the wheel between two bearing seats. The inner ring sets its direction."
+      ],
+      "bearing": [
+        "Yokes",
+        "The yokes span the rotor, clearing the rim to support the central bearings."
+      ],
+      "inner": [
+        "Inner gimbal",
+        "Two pins above and below join the rings. The inner gimbal pivots around that line and carries the rotor with it."
+      ],
+      "outer": [
+        "Outer gimbal",
+        "The horizontal pins sit in the stand. The entire inner assembly tilts with the outer ring."
+      ],
+      "stand": [
+        "Stand",
+        "The uprights hold the pivot high enough for the outer ring to tilt freely."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "陀螺仪",
+      "Gyroscope"
+    ],
+    "hint": [
+      "先看金色飞轮，再看托住它的两道环。一道前后俯仰，另一道左右转向。",
+      "Track the brass rotor, then its two rings. One tilts forward and back, the other turns from side to side."
+    ],
+    "paper": "#e5e7de"
+  },
+  "notes": {
+    "why": [
+      "飞轮自转，内环左右摆，外环前后倾，这三条转轴各有分工。实物中，高速飞轮有角动量，扭转它的轴线需要力矩。双环给轴线留出了转动空间。",
+      "The wheel spins, the inner ring turns and the outer ring tilts. A spinning rotor has angular momentum, so changing its direction requires torque. The gimbals allow this change of orientation."
+    ],
+    "steps": [
+      [
+        "stand",
+        "把两侧立架固定在底座上。",
+        "Set the uprights at either end of the base."
+      ],
+      [
+        "outer",
+        "把外环横销放进两侧轴座。",
+        "Seat the outer ring pins in the uprights."
+      ],
+      [
+        "inner",
+        "上下销对正，套入内环。",
+        "Align the vertical pins and fit the inner ring."
+      ],
+      [
+        "bearing shaft",
+        "将弓形轴架扣住轮轴两端。",
+        "Fit the yokes around the ends of the spindle."
+      ],
+      [
+        "wheel",
+        "合上飞轮，红色辐条朝外可见。",
+        "Fit the wheel with the red spoke visible."
+      ]
+    ]
+  },
+  "keywords": "陀螺仪 万向节 飞轮 角动量 gyroscope gimbal angular momentum",
+  "scope": [
+    "双环按预设角度摆动，展示转轴关系，不演算实际进动。",
+    "Preset tilts show the three axes. Gyroscopic precession is not simulated."
+  ],
+  "poster": 0.043
+}

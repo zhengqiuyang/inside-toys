@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Water ring game",
+    "intro": "Press the two buttons and watch the current lift the rings. Which colour lands first?",
+    "action": "Pump",
+    "stages": [
+      "Press",
+      "Rise",
+      "Drift",
+      "Catch",
+      "Release"
+    ],
+    "parts": {
+      "red": [
+        "Red ring",
+        "The first pulse lifts red over the left peg. The ring levels out on the way down."
+      ],
+      "gold": [
+        "Gold ring",
+        "Gold turns on edge before levelling out. A tilted opening looks narrower from above."
+      ],
+      "green": [
+        "Green ring",
+        "The green ring drifts between the pegs and settles back to the bottom."
+      ],
+      "pink": [
+        "Violet ring",
+        "Violet rises a little later from the right and settles above gold."
+      ],
+      "pegs": [
+        "Catch pegs",
+        "Both pegs stand inboard of the jets. The rings clear them on the way up and can land on the descent."
+      ],
+      "bubbles": [
+        "Jet markers",
+        "Small bubbles mark the rising jets near the walls, clear of the two central pegs."
+      ],
+      "pump": [
+        "Pumps",
+        "The buttons move inward and push water through the two outlets. The flow subsides as they spring back."
+      ],
+      "case": [
+        "Case",
+        "Openings line up with the buttons beneath the window. Two short pipes feed the water tank."
+      ],
+      "window": [
+        "Window",
+        "The window covers the play area. Remove it for a side view of the clearance around the pegs."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "水压套圈",
+      "Water rings"
+    ],
+    "hint": [
+      "按下两颗圆钮，看彩圈从底下被水流托起来。哪一只会先套住柱子？",
+      "Press the two buttons and watch the current lift the rings. Which colour lands first?"
+    ],
+    "paper": "#dce9e6"
+  },
+  "notes": {
+    "why": [
+      "压钮把一股水挤进水箱，先托起靠近喷口的圈。离开水流后，圈会在水里翻滚、减速，再慢慢下沉。落到柱头时，开口得对准才套得进去。",
+      "Pressing a button sends a jet into the tank and lifts the nearest rings. Away from the jet they tumble, slow and sink. To land on a peg the opening must line up with its cap."
+    ],
+    "steps": [
+      [
+        "case",
+        "放好机壳，让喷口对着水箱两侧。",
+        "Set the outlets at either side of the tank."
+      ],
+      [
+        "pump bubbles",
+        "对正两颗压钮和喷口，水流朝上。",
+        "Align both buttons and the upward jets."
+      ],
+      [
+        "pegs",
+        "把两根接圈柱立在喷口内侧。",
+        "Seat the pegs between the jets."
+      ],
+      [
+        "red gold green pink",
+        "将四个彩圈放入窗内。",
+        "Place all four coloured rings in the tank."
+      ],
+      [
+        "window",
+        "扣上透明窗，留出压钮的行程。",
+        "Close the window and leave room for button travel."
+      ]
+    ]
+  },
+  "keywords": "水压套圈 游戏机 水流 浮力 water jet ring toss pump",
+  "scope": [
+    "用小泡泡表示水流，彩圈沿设定轨迹移动，省略压钮后的水路。",
+    "Bubbles mark the jets. The rings follow preset paths and internal plumbing is omitted."
+  ],
+  "poster": 0.328
+}

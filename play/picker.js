@@ -37,7 +37,7 @@
       localStorage.setItem('inside.' + key, JSON.stringify(data));
     } catch {}
   }
-  scope.InsidePicker = function ({ $, t, app, resource, make, icon }) {
+  scope.InsidePicker = function ({ $, t, app, resource, make, icon, counts = () => ({}) }) {
     let focusSearch = false;
     const batch = 80;
     let limit = batch,
@@ -129,6 +129,7 @@
         draw();
       };
       select.add(new Option(t('主题', 'Topics'), 'all'));
+      select.add(new Option(t('没玩过', 'Unplayed'), 'unplayed'));
       groups.forEach(({ name }, i) => select.add(new Option(t(...name), 'topic-' + i)));
       select.hidden = !groups.length;
       select.onchange = () => filter(select.value);
@@ -178,8 +179,11 @@
       const normalized = normalize(query);
       if (!offset) {
         const group = mode.startsWith('topic-') ? groups[Number(mode.slice(6))] : null;
-        $('#pickTopic').value = group ? mode : 'all';
+        const unseen = mode === 'unplayed';
+        const played = unseen ? counts() : null;
+        $('#pickTopic').value = group || unseen ? mode : 'all';
         cards = all.filter((o) => {
+          if (unseen) return !played[o.id];
           if (group) return group.ids.has(o.id);
           if (normalized && !index.get(o.id).includes(normalized)) return false;
           return (
@@ -253,11 +257,11 @@
         frag.append(card);
       });
       const random = $('#pickRandom');
-      random.disabled = cards.length < 2;
+      random.disabled = !cards.length;
       random.onclick = () => {
         const other = cards.filter((o) => href(o) !== last);
         const unseen = other.filter((o) => !recent.includes(o.id));
-        const pool = unseen.length ? unseen : other;
+        const pool = unseen.length ? unseen : other.length ? other : cards;
         if (pool.length) location.hash = href(pool[Math.floor(Math.random() * pool.length)]);
       };
       const shelf = $('#pickGrid');
@@ -270,9 +274,11 @@
       $('#pickEmpty').hidden = cards.length > 0;
       $('#pickEmpty p').textContent = normalized
         ? t('没有找到，试试别的名字。', 'No matches. Try another name.')
-        : mode === 'stars'
-          ? t('点玩具右上角的星星，下次来这里找。', 'Star a toy to find it here.')
-          : t('玩过的玩具会排在这里。', 'Toys you open will appear here.');
+        : mode === 'unplayed'
+          ? t('这位玩家已经全部玩过了。', 'This player has tried every toy.')
+          : mode === 'stars'
+            ? t('点玩具右上角的星星，下次来这里找。', 'Star a toy to find it here.')
+            : t('玩过的玩具会排在这里。', 'Toys you open will appear here.');
     }
     function open(items) {
       app.classList.add('browsing');
@@ -367,6 +373,9 @@
     // One order for the shelf, the play strip, numbering and the exploded views.
     const rank = new Map(order.map((id, i) => [id, i]));
     const compare = (a, b) => (rank.get(a.id) ?? order.length) - (rank.get(b.id) ?? order.length);
-    return { bind, open, leave, key, remember, compare, paper };
+    function history() {
+      if (mode === 'unplayed' && app.classList.contains('browsing')) draw();
+    }
+    return { bind, open, leave, key, remember, compare, paper, history };
   };
 })(globalThis);

@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Counterweight toss",
+    "action": "Toss",
+    "stages": [
+      "Ready",
+      "Tip",
+      "Basket",
+      "Replay",
+      "Ready"
+    ],
+    "intro": "A soft ball rests opposite a blue weight. Press and hold to follow the ball into its basket.",
+    "parts": {
+      "platform": [
+        "Plinth",
+        "The pivot sits on the left and a blue ring locates the basket on the right."
+      ],
+      "stands": [
+        "Pivot",
+        "Two stands flank the arm. The brass axle lets it swing in one plane."
+      ],
+      "arm": [
+        "Unequal arms",
+        "Both ends turn through the same angle. The longer end covers a greater distance."
+      ],
+      "weight": [
+        "Blue weight",
+        "A blue weight hangs from a short pin. As it drops the cradle at the far end rises."
+      ],
+      "basket": [
+        "Basket",
+        "The basket flares at the rim. Open the side to see where the ball comes to rest."
+      ],
+      "ball": [
+        "Soft ball",
+        "The pink ball continues to rise briefly after leaving its cradle before dropping into the basket."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "投球台",
+      "Ball toss"
+    ],
+    "hint": [
+      "按住投球，松开看倒放。",
+      "Hold to toss, release to rewind."
+    ],
+    "paper": "#eee4cf"
+  },
+  "keywords": "玩具球 投篮 杠杆 重力 投球台 seesaw toss counterweight ball hoop",
+  "poster": 0.311,
+  "scope": [
+    "桌面投球玩具，采用预设弧线，松手回放。",
+    "A desk toy with a preset arc that rewinds on release."
+  ],
+  "notes": {
+    "why": [
+      "短臂的蓝色配重往下落，摆臂绕铜轴转过一段。长臂末端比短臂走得远，球托也升得快。软球离开托盘后沿弧线落进筐里。",
+      "The blue weight falls on the short side. The long end travels farther in the same time and lifts the cradle faster. The soft ball leaves the cradle and drops into the basket."
+    ],
+    "steps": [
+      [
+        "platform stands",
+        "把支点立在木台左侧。",
+        "Seat the pivot stands on the left."
+      ],
+      [
+        "arm",
+        "让球托朝左，摆臂套上铜轴。",
+        "Centre the arm with the cradle on the left."
+      ],
+      [
+        "weight",
+        "把蓝色配重挂到短臂上。",
+        "Hang the blue weight from the short end."
+      ],
+      [
+        "basket ball",
+        "把筐摆回蓝圈内，软球放在托盘上。",
+        "Seat the basket in its ring and load the soft ball."
+      ]
+    ]
+  }
+}

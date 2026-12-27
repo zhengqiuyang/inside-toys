@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Well windlass",
+    "action": "Draw",
+    "stages": [
+      "Bottom",
+      "Wind",
+      "Lifted",
+      "Unwind",
+      "Bottom"
+    ],
+    "intro": "A turn of the handle lifts the bucket. Open the well to see how far it rises.",
+    "parts": {
+      "well": [
+        "Well curb",
+        "Two staggered courses surround the round opening. Cut away the wall to see the blue water."
+      ],
+      "pool": [
+        "Water",
+        "The blue disc marks the water level. The base of the bucket dips into it at the bottom."
+      ],
+      "timber": [
+        "Well frame",
+        "Front and rear uprights support the windlass in their top bearings."
+      ],
+      "winder": [
+        "Drum",
+        "Rope winds onto the wooden barrel. Each turn draws in about one circumference."
+      ],
+      "handle": [
+        "Crank",
+        "The grip travels in a wider circle than the barrel, reducing the force at the handle."
+      ],
+      "line": [
+        "Rope",
+        "The rope drops vertically from the right edge. The bucket rises by the length taken up."
+      ],
+      "pail": [
+        "Bucket",
+        "The line meets the handle at its highest point, keeping the bucket beneath it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "辘轳",
+      "Windlass"
+    ],
+    "hint": [
+      "按住把水桶提到井口。",
+      "Hold to draw up the bucket."
+    ],
+    "paper": "#eee6d9"
+  },
+  "keywords": "打水 水井 桶 绳索 摇把 well winch windlass bucket",
+  "poster": 0.437,
+  "scope": [
+    "按单层定半径卷绳，省略绳子沿筒面移动和水桶摆动。",
+    "A constant winding radius omits sideways rope travel and bucket sway."
+  ],
+  "notes": {
+    "why": [
+      "摇柄和木筒共用一根轴。柄绕一大圈，木筒也转一圈，收起的绳长约等于筒的周长。绳子另一头直接系在提梁上，桶就升高这么多。",
+      "Handle and barrel share a shaft. Each turn winds in about one barrel circumference of rope. With the line tied directly to the bucket, the rise equals that length."
+    ],
+    "steps": [
+      [
+        "pool well",
+        "把井壁围在蓝色水面周围。",
+        "Fit the stone curb around the pool."
+      ],
+      [
+        "timber",
+        "把两根柱子立在井沿前后。",
+        "Stand the timber posts on opposite sides."
+      ],
+      [
+        "winder handle",
+        "卷筒穿过轴孔，摇柄朝外。",
+        "Place the barrel in its bearings, crank out."
+      ],
+      [
+        "line pail",
+        "沿筒边垂下井绳，系住提梁。",
+        "Drop the line from the rim to the bucket handle."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Flip-top bottle",
+    "action": "Flip",
+    "stages": [
+      "Press",
+      "Release",
+      "Flip",
+      "Close",
+      "Latch"
+    ],
+    "intro": "Press the orange button and watch the spring flip the lid up.",
+    "parts": {
+      "rocker": [
+        "Release rocker",
+        "Press the orange lower end. The upper hook rocks outward and releases the lid."
+      ],
+      "flask": [
+        "Flask",
+        "A thread around the neck keeps the collar on the flask."
+      ],
+      "spout": [
+        "Drinking spout",
+        "A short white spout leads inside. A soft stopper presses on its lip."
+      ],
+      "spring": [
+        "Torsion spring",
+        "Closing the lid winds this spring. It lifts the lid when the latch moves away."
+      ],
+      "cap": [
+        "Lid and stopper",
+        "As the lid swings away the stopper clears the spout."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "弹盖水壶",
+      "Bottle"
+    ],
+    "hint": [
+      "按下橙色按键，看看后面的弹簧怎样把盖子弹起来。",
+      "Press the orange button and watch the spring flip the lid up."
+    ],
+    "paper": "#eae4db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "按键中间有一根横轴。按下下端，上端的钩子向外退，原先被拧紧的扭簧就把盖子推开。",
+      "The rocker pivots midway up the button. Pressing its lower end swings the hook away, freeing the wound spring to lift the lid."
+    ],
+    "steps": [
+      [
+        "flask",
+        "把瓶身立好，窄口朝上。",
+        "Stand the flask with the neck up."
+      ],
+      [
+        "spout",
+        "盖座旋上瓶口，铰链朝后。",
+        "Screw on the collar with the hinge at the back."
+      ],
+      [
+        "spring",
+        "扭簧穿过铰链销，两条簧脚一上一下。",
+        "Slip the spring over the hinge pin with one leg on each side."
+      ],
+      [
+        "cap",
+        "弹盖套在后轴上，密封塞朝下。",
+        "Hang the lid on the rear pin with the seal facing down."
+      ],
+      [
+        "rocker",
+        "按键装在前轴上，钩尖向内。",
+        "Fit the rocker on the front pin, hook pointing inward."
+      ]
+    ]
+  },
+  "keywords": "弹盖水杯 水壶 水瓶 保温杯 drinking bottle flip top latch",
+  "scope": [
+    "省略内胆，弹簧随盖摆动，松手合盖便于重复观察。",
+    "The liner is omitted. Spring motion is schematic and the lid closes on release for another cycle."
+  ],
+  "poster": 0.392
+}

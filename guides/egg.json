@@ -1,0 +1,115 @@
+{
+  "english": {
+    "name": "Egg slicer",
+    "action": "Slice",
+    "stages": [
+      "Open",
+      "Cut",
+      "Down",
+      "Split",
+      "Reset"
+    ],
+    "intro": "Press and release. How many slices do seven wires make?",
+    "parts": {
+      "rim": [
+        "Pivoting frame",
+        "The orange grip moves both arms together so the wires stay parallel."
+      ],
+      "tray": [
+        "Egg cradle",
+        "The gaps in the cradle let each wire pass below the egg."
+      ],
+      "pin": [
+        "Hinge pin",
+        "The frame turns about a long pin. Wire ends near the grip travel a longer arc."
+      ],
+      "slice0": [
+        "Boiled egg 1",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice1": [
+        "Boiled egg 2",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice2": [
+        "Boiled egg 3",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice3": [
+        "Boiled egg 4",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice4": [
+        "Boiled egg 5",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice5": [
+        "Boiled egg 6",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice6": [
+        "Boiled egg 7",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "slice7": [
+        "Boiled egg 8",
+        "The yolk shows between the white slices. Equal wire spacing gives nearly equal thickness."
+      ],
+      "wires": [
+        "Parallel wires",
+        "Thin wires concentrate pressure along a narrow line. Seven passes at once split the egg into eight slices."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "切蛋器",
+      "Slicer"
+    ],
+    "hint": [
+      "合上压框再松开，数一数七根钢丝能分出几片。",
+      "Press and release. How many slices do seven wires make?"
+    ],
+    "paper": "#f0eadc",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "钢丝细，按下去时力集中在很窄的接触线上。托架预留的缝隙让钢丝穿过最底下的蛋白。",
+      "Each thin wire presses along a narrow line. Gaps in the cradle let the wires cut through the bottom layer of white."
+    ],
+    "steps": [
+      [
+        "tray",
+        "把托架放平，铰链在后。",
+        "Seat the cradle with its hinge at the back."
+      ],
+      [
+        "pin",
+        "横轴穿过后端两只耳座。",
+        "Fit the pin through both rear lugs."
+      ],
+      [
+        "slice0 slice1 slice2 slice3 slice4 slice5 slice6 slice7",
+        "把鸡蛋横着放在蛋托中央。",
+        "Lay the egg across the cradle."
+      ],
+      [
+        "rim",
+        "两侧压臂扣上横轴。",
+        "Seat the two arms on the hinge."
+      ],
+      [
+        "wires",
+        "钢丝两端接到压框上，对准托架的缝。",
+        "Match the wires to the slots and fit both ends."
+      ]
+    ]
+  },
+  "keywords": "鸡蛋 熟蛋 切片器 蛋黄 egg slicer wires kitchen",
+  "scope": [
+    "八片蛋白预先分段，收尾时放大片间距以便观察。",
+    "Eight prepared segments spread apart at the end to reveal the slices."
+  ],
+  "poster": 0.721
+}

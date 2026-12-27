@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Ring toss",
+    "intro": "Three rope rings fly in. The blue one clips the cap and tips. Which peg does it land on?",
+    "action": "Toss",
+    "stages": [
+      "Aim",
+      "Red",
+      "Blue",
+      "Gold",
+      "Reset"
+    ],
+    "parts": {
+      "ring0": [
+        "Red ring",
+        "The first ring approaches the tall centre peg nearly level. Its cap passes through the opening."
+      ],
+      "ring1": [
+        "Blue ring",
+        "The blue ring clips the rounded right cap, tilts and slides down the peg."
+      ],
+      "ring2": [
+        "Gold ring",
+        "The last ring flies farthest and passes over the rear cap after the peak of its flight."
+      ],
+      "posts": [
+        "Pegs",
+        "The centre peg is tallest. Rounded caps allow glancing rings to slide off the crown."
+      ],
+      "arms": [
+        "Cross base",
+        "The five sockets sit at the centre and four ends of a crossed pair of rails."
+      ],
+      "tray": [
+        "Ring tray",
+        "A tray holds the rings near the player. Each lifts off in turn."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "套圈桩",
+      "Ring toss"
+    ],
+    "hint": [
+      "三只绳圈依次飞过来。蓝圈蹭到柱头转了一下，最后落在了哪根桩上？",
+      "Three rope rings fly in. The blue one clips the cap and tips. Which peg does it land on?"
+    ],
+    "paper": "#e9e2cf"
+  },
+  "notes": {
+    "why": [
+      "从正上方看，平放的绳圈是个圆。圈一歪，开口看起来就变窄，能偏离柱头的余地也更小。蓝圈碰到桩头先翘起来，随后才套进桩身。",
+      "A level ring looks circular from above. Tilting narrows the projected opening and reduces the room for error. The blue ring tips against the cap before slipping over it."
+    ],
+    "steps": [
+      [
+        "arms tray",
+        "把十字底架摆好，左前方放绳圈托。",
+        "Set out the cross with the tray at the front left."
+      ],
+      [
+        "posts",
+        "将最高的一根圆桩插在中央。",
+        "Fit the tallest peg at the centre."
+      ],
+      [
+        "ring2 ring1",
+        "托盘上先放黄圈，再放蓝圈。",
+        "Place gold on the tray, then blue."
+      ],
+      [
+        "ring0",
+        "红圈放在最上面，轮到它先飞。",
+        "Put red on top for the first toss."
+      ]
+    ]
+  },
+  "keywords": "套圈 投掷 绳圈 ring toss peg game",
+  "scope": [
+    "三次抛投和擦碰按预设轨迹演示，绳圈保持圆形。",
+    "Three preset flights illustrate the tosses and glancing contact. The rope stays circular."
+  ],
+  "poster": 0.369
+}

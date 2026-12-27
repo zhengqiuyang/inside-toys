@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Marble run",
+    "intro": "Follow the red marble through the opening at each end. A little lift returns it to the top.",
+    "action": "Release",
+    "stages": [
+      "Start",
+      "Drop",
+      "Return",
+      "Catch",
+      "Lift"
+    ],
+    "parts": {
+      "marble": [
+        "Marble",
+        "Watch the white stripe turn faster on the slopes. A gap lets the ball drop, and the curved stop turns it back."
+      ],
+      "ramp0": [
+        "Yellow slope",
+        "The first slope falls to the right. Two lips guide the marble to a gap."
+      ],
+      "ramp1": [
+        "Teal slope",
+        "The second track catches the drop. Notice the arrows pointing back to the left."
+      ],
+      "ramp2": [
+        "Blue slope",
+        "The third slope falls to the right again. A curved stop contains the outward motion."
+      ],
+      "ramp3": [
+        "Wooden slope",
+        "The last track ends at the lift. The marble stops at the left and waits for the return trip."
+      ],
+      "lift": [
+        "Lift",
+        "The lift steps forward to clear the tracks, then carries the marble up the front."
+      ],
+      "rack": [
+        "Frame",
+        "The supports alternate high and low on the two uprights behind the tracks."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "滚珠架",
+      "Marble run"
+    ],
+    "hint": [
+      "顺着红珠往下看，每层尽头都有个缺口。滚到最底下，小托盘会把珠子送回顶层。",
+      "Follow the red marble through the opening at each end. A little lift returns it to the top."
+    ],
+    "paper": "#e4ecde"
+  },
+  "notes": {
+    "why": [
+      "每条坡都有一头略低，珠子沿坡滚动，一边向前一边加速。低处留出缺口，下面一层接住珠子，弯挡帮它换向。四段坡就能排在同一块底板上。",
+      "The marble accelerates down a slight incline until it reaches the gap. A curved stop guides it onto a track sloping the other way. Four runs fit above a single base."
+    ],
+    "steps": [
+      [
+        "rack",
+        "把两根立柱装在底板后侧。",
+        "Fit both posts near the back of the base."
+      ],
+      [
+        "ramp3 lift",
+        "装好木坡和左端的小托盘。",
+        "Fit the wooden ramp and the lift at its left end."
+      ],
+      [
+        "ramp2 ramp1",
+        "从下往上装蓝坡和青坡，缺口错开。",
+        "Fit blue and then teal with the gaps at opposite ends."
+      ],
+      [
+        "ramp0",
+        "把黄坡固定在最高一层。",
+        "Mount yellow on the top supports."
+      ],
+      [
+        "marble",
+        "把红珠放在黄坡左端。",
+        "Set the marble on the left end of the yellow run."
+      ]
+    ]
+  },
+  "keywords": "滚珠 弹珠 滑道 重力 势能 marble run ramps gravity",
+  "scope": [
+    "用预设轨迹表现滚动、落下与折返，托盘的升降传动未展开。",
+    "Rolling, drops and rebounds follow a fixed path. The lift drive is omitted."
+  ],
+  "poster": 0.108
+}

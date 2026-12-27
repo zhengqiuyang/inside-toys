@@ -1,0 +1,140 @@
+{
+  "english": {
+    "name": "Wooden lotus",
+    "intro": "Pause halfway. The outer petals open before the inner petals clear the seed head.",
+    "action": "Open petals",
+    "stages": [
+      "Bud",
+      "Outer ring",
+      "Bloom"
+    ],
+    "parts": {
+      "pond": [
+        "Pond",
+        "The round foot leaves space for a central pushrod."
+      ],
+      "disk": [
+        "Calyx",
+        "Staggering the pivots gives the petals room to open."
+      ],
+      "out0": [
+        "Outer 1",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out1": [
+        "Outer 2",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out2": [
+        "Outer 3",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out3": [
+        "Outer 4",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out4": [
+        "Outer 5",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out5": [
+        "Outer 6",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out6": [
+        "Outer 7",
+        "The outer petal hinges outwards at its base."
+      ],
+      "out7": [
+        "Outer 8",
+        "The outer petal hinges outwards at its base."
+      ],
+      "in0": [
+        "Inner 1",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in1": [
+        "Inner 2",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in2": [
+        "Inner 3",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in3": [
+        "Inner 4",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in4": [
+        "Inner 5",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in5": [
+        "Inner 6",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in6": [
+        "Inner 7",
+        "The inner ring starts later and stays more upright."
+      ],
+      "in7": [
+        "Inner 8",
+        "The inner ring starts later and stays more upright."
+      ],
+      "heart": [
+        "Seed head",
+        "The seed head rises on a rod as the flower opens."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "木莲花",
+      "Wooden lotus"
+    ],
+    "hint": [
+      "推开花瓣",
+      "Open petals"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "内外两圈花瓣绕各自的根部转动，先后动作，合拢时也能交错收好。",
+      "Two staggered rings turn on individual hinges. Their timing lets the petals nest when closed."
+    ],
+    "steps": [
+      [
+        "pond",
+        "把蓝色底座平放。",
+        "Set down the blue foot."
+      ],
+      [
+        "disk",
+        "把两层花托穿到绿杆上。",
+        "Fit both decks of the calyx to the stalk."
+      ],
+      [
+        "out0 out1 out2 out3 out4 out5 out6 out7",
+        "围着花托装一圈深粉色花瓣。",
+        "Ring the calyx with the darker petals."
+      ],
+      [
+        "in0 in1 in2 in3 in4 in5 in6 in7",
+        "把内层插在外层的缝隙之间。",
+        "Stagger the inner petals between the outer ones."
+      ],
+      [
+        "heart",
+        "把莲蓬插在正中间。",
+        "Seat the seed head at the centre."
+      ]
+    ]
+  },
+  "keywords": "莲花 荷花 开花机关 花苞 lotus bloom blossom petals",
+  "scope": [
+    "木制开花机关示意，省略底座里的连杆，花瓣角度按顺序预设。",
+    "A wooden automaton with timed hinges. Linkages in the base are omitted."
+  ],
+  "poster": 0.923
+}

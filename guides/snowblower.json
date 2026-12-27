@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Walk-behind snow blower",
+    "action": "Clear",
+    "stages": [
+      "Intake",
+      "Gather",
+      "Throw",
+      "Scatter",
+      "Intake"
+    ],
+    "intro": "Follow the two ends of the orange auger. Open the cowl to find the impeller behind it.",
+    "parts": {
+      "auger": [
+        "Opposed augers",
+        "Both spirals turn on one shaft. The opposite twists bring snow in from both ends."
+      ],
+      "impeller": [
+        "Impeller",
+        "The fan behind the augers spins faster. Its blades fling the gathered snow outwards."
+      ],
+      "hood": [
+        "Intake cowl",
+        "Side plates flank the auger. The low scraper skims the ground."
+      ],
+      "cart": [
+        "Cart and drive",
+        "Handles and wheels sit behind the cowl. The motor drives both rotors."
+      ],
+      "chute": [
+        "Discharge chute",
+        "The tube bends left, turning the stream away from the intake."
+      ],
+      "flake-0": [
+        "Snow puff 1",
+        "The white puff marks the outlet and fades as it falls."
+      ],
+      "flake-1": [
+        "Snow puff 2",
+        "The white puff marks the outlet and fades as it falls."
+      ],
+      "flake-2": [
+        "Snow puff 3",
+        "The white puff marks the outlet and fades as it falls."
+      ],
+      "flake-3": [
+        "Snow puff 4",
+        "The white puff marks the outlet and fades as it falls."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "抛雪机",
+      "Snow blower"
+    ],
+    "hint": [
+      "转一转，看看雪从哪边飞出来。",
+      "Turn the auger and watch the snow leave the chute."
+    ],
+    "paper": "#e1e9ea"
+  },
+  "keywords": "除雪 吹雪 抛雪器 螺旋 叶轮 snow blower auger impeller",
+  "poster": 0.212,
+  "scope": [
+    "示意螺旋与叶轮的相对转速，雪团只标注出口方向。",
+    "Rotor rates illustrate the two stages. The puffs only mark discharge direction."
+  ],
+  "notes": {
+    "why": [
+      "两段螺旋的绕向相反，轴一转，积雪便从两侧向中央聚拢。后面的叶轮转得更快，雪被叶片抛进弯管，最后从朝左的管口飞出。",
+      "Opposite spirals bring snow from both sides to the centre. The faster impeller behind them flings it up a curved tube, which redirects it to the left."
+    ],
+    "steps": [
+      [
+        "cart impeller",
+        "把四叶轮放回动力箱前面。",
+        "Centre the fan at the front of the drive."
+      ],
+      [
+        "auger",
+        "把左右两段螺旋横放在叶轮前方。",
+        "Set the two spirals across the front of the fan."
+      ],
+      [
+        "hood",
+        "把罩子扣在螺旋轴两端。",
+        "Fit the cowl around both ends of the shaft."
+      ],
+      [
+        "chute",
+        "弯管接回叶轮上方，管口朝左。",
+        "Place the tube above the impeller with its mouth pointing left."
+      ],
+      [
+        "flake-0 flake-1 flake-2 flake-3",
+        "用几团雪标出抛出的方向。",
+        "Add the puffs to trace the discharge."
+      ]
+    ]
+  }
+}

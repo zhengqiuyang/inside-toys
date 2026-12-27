@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Bouncing zoetrope",
+    "intro": "From above, there are twelve drawings. Spin the drum and look at the far side through the slots.",
+    "action": "Spin",
+    "stages": [
+      "First frame",
+      "Rise",
+      "Peak",
+      "Fall",
+      "Land"
+    ],
+    "parts": {
+      "cells": [
+        "Picture strip",
+        "Twelve drawings line the drum. The differences in height get smaller near the top of the bounce."
+      ],
+      "drum": [
+        "Slotted drum",
+        "Each of the twelve vertical slots gives a brief glimpse of a drawing on the opposite wall."
+      ],
+      "hub": [
+        "Turntable",
+        "The turntable carries both the pictures and the slots so their spacing stays fixed."
+      ],
+      "axle": [
+        "Spindle",
+        "A slender spindle passes through the centre of the turntable into the base."
+      ],
+      "base": [
+        "Pedestal",
+        "The broad base stays still. The brass bands help distinguish it from the moving drum."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "走马筒",
+      "Zoetrope"
+    ],
+    "hint": [
+      "从上面看，红球画在十二张纸上。转起来，试着隔着前排狭缝看后排的球。",
+      "From above, there are twelve drawings. Spin the drum and look at the far side through the slots."
+    ],
+    "paper": "#e9e5dd"
+  },
+  "notes": {
+    "why": [
+      "连续盯着旋转的图带，图很容易糊成一片。狭缝把观看时间切成一段一段，对面的画每次只露出一瞬。画中红球的位置稍有不同，看起来就像在弹。",
+      "A strip in continuous motion looks blurred. Passing slots break the view into brief glimpses. The ball occupies a slightly different position each time, suggesting a bounce."
+    ],
+    "steps": [
+      [
+        "base axle",
+        "把铜轴竖直插进木座。",
+        "Set the brass spindle upright in the base."
+      ],
+      [
+        "hub",
+        "将转盘中心套在铜轴上。",
+        "Seat the turntable on the spindle."
+      ],
+      [
+        "cells",
+        "沿着盘边排好十二格图带。",
+        "Arrange the twelve drawings around the turntable."
+      ],
+      [
+        "drum",
+        "套上外筒，让竖缝朝上。",
+        "Fit the drum with the slots facing up."
+      ]
+    ]
+  },
+  "keywords": "走马筒 动画 视觉 狭缝 zoetrope animation frames",
+  "scope": [
+    "模型展示图带和狭缝的位置。屏幕帧率和视角会影响观看效果。",
+    "The model shows the strip and slots. The illusion depends on viewing angle and display frame rate."
+  ],
+  "poster": 0.094
+}

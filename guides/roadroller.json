@@ -1,0 +1,80 @@
+{
+  "english": {
+    "name": "Vibratory roller",
+    "action": "Roll",
+    "stages": [
+      "Start",
+      "Vibrate",
+      "Halfway",
+      "Vibrate",
+      "Turn"
+    ],
+    "intro": "Open the big drum to see the red sector spin faster than its shell.",
+    "parts": {
+      "roller": [
+        "Steel drum",
+        "The broad drum bears on the surface. Its yellow spot goes around twice."
+      ],
+      "eccentric": [
+        "Eccentric weight",
+        "The mass sits to one side. As it spins, the force on the bearings keeps changing direction."
+      ],
+      "fork": [
+        "Drum yoke",
+        "The two arms flank the drum. A bearing at each end centres the axle."
+      ],
+      "rear": [
+        "Rear tyres",
+        "Smaller rear wheels must turn more times over the same distance."
+      ],
+      "body": [
+        "Frame and seat",
+        "The drum spans the machine in front of the seat. The frame stays still to show the two different speeds."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "压路机",
+      "Roller"
+    ],
+    "hint": [
+      "一边数外圈的黄点，一边数里面的红块。",
+      "Compare the yellow rim mark with the red weight."
+    ],
+    "paper": "#ebeadc"
+  },
+  "keywords": "压路 铺路 偏心 振动 钢轮 roller grader vibration road",
+  "scope": [
+    "示意偏心块高速旋转，未模拟路面变形和车体振幅。",
+    "A rotating offset weight illustrates vibration without calculating amplitude or road compression."
+  ],
+  "notes": {
+    "why": [
+      "红色偏心块的重心偏离转轴。它在钢筒里快速旋转，作用在轴承上的力也跟着转，带动钢轮振动。这里把两者的转速分开演示。",
+      "The red weight has an off-centre mass. As it spins inside the drum the force on the bearings rotates with it, making the drum vibrate. The model shows the two speeds separately."
+    ],
+    "steps": [
+      [
+        "body rear",
+        "把后轮装在座椅下方。",
+        "Fit the rear tyres under the seat."
+      ],
+      [
+        "fork",
+        "让两条支臂朝前伸出。",
+        "Extend the two arms forward."
+      ],
+      [
+        "eccentric",
+        "把红色偏心块的轴对准轮心。",
+        "Align the weight shaft with the bearings."
+      ],
+      [
+        "roller",
+        "套上宽钢轮，让黄点留在外面。",
+        "Add the drum with its marker outside."
+      ]
+    ]
+  }
+}

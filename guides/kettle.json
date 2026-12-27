@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Whistling kettle",
+    "action": "Open",
+    "stages": [
+      "Steam",
+      "Press",
+      "Lift",
+      "Vent",
+      "Close"
+    ],
+    "intro": "Press the black tab. How many holes does the steam pass through now?",
+    "parts": {
+      "whistle": [
+        "Whistle cap",
+        "A small cavity sits between two pierced plates. Press the black tab to lift the cap clear."
+      ],
+      "enamel": [
+        "Enamel body",
+        "The broad base narrows to a neck. Steam leaves through the spout as water boils."
+      ],
+      "lid": [
+        "Lid and handle",
+        "The lid covers the wide opening. The handle is fixed to both shoulders."
+      ],
+      "pipe": [
+        "Spout",
+        "The tapered spout carries steam up to the whistle."
+      ],
+      "steam": [
+        "Steam path",
+        "With the cap raised, steam escapes directly instead of passing through both holes."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "鸣笛壶",
+      "Kettle"
+    ],
+    "hint": [
+      "按一下黑色小柄，看蒸汽还要经过几个小孔。",
+      "Press the black tab. How many holes does the steam pass through now?"
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "笛帽合着时，气流穿过两片薄片上的小孔，激起振动，发出笛声。掀开笛帽，出口变宽，蒸汽就绕开了小孔。",
+      "With the cap shut, steam passing through two holes sets up a vibrating flow that whistles. Lift the cap and the flow bypasses the holes."
+    ],
+    "steps": [
+      [
+        "enamel",
+        "壶身放平，短管接口朝右。",
+        "Seat the body with the spout opening to the right."
+      ],
+      [
+        "lid",
+        "盖好壶盖，对齐提梁两端。",
+        "Seat the lid and align the two handle ends."
+      ],
+      [
+        "pipe",
+        "把粗端装进壶肩，细端朝上。",
+        "Fit the wide end to the shoulder."
+      ],
+      [
+        "whistle",
+        "两只小孔上下对齐，把笛帽扣到壶嘴上。",
+        "Align the two holes and hang the cap on the hinge."
+      ],
+      [
+        "steam",
+        "让气流沿壶嘴向上。",
+        "Align the steam path with the spout."
+      ]
+    ]
+  },
+  "keywords": "鸣笛 水壶 烧水壶 热水 茶壶 whistle tea kettle steam",
+  "scope": [
+    "浅蓝色表示气流方向，省去加热和声学模拟。",
+    "Blue marks the flow path. Heating and acoustics are omitted."
+  ],
+  "poster": 0.342
+}

@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Street sweeper",
+    "action": "Sweep",
+    "stages": [
+      "Leaves",
+      "Inward",
+      "Intake",
+      "Clear",
+      "Leaves"
+    ],
+    "intro": "Watch the red dots on the fronts of both brushes. Which way do they move?",
+    "parts": {
+      "far": [
+        "Far brush",
+        "Opposite rotation brings both leading edges towards the middle."
+      ],
+      "near": [
+        "Near brush",
+        "The splayed bristles cover a wider circle than the disc above."
+      ],
+      "arms": [
+        "Brush arms",
+        "Each arm carries an upright shaft for one brush."
+      ],
+      "mouth": [
+        "Intake",
+        "The low nozzle leads into the collection hopper. The leaves approach down the middle."
+      ],
+      "leaf-b": [
+        "Orange leaf",
+        "The leaf slips into the grey intake. Airflow is omitted."
+      ],
+      "leaf-a": [
+        "Gold leaf",
+        "The leaf takes a preset path between the brushes."
+      ],
+      "cab": [
+        "Forward cab",
+        "The cab overlooks the arms with a brush on either side."
+      ],
+      "hopper": [
+        "Hopper",
+        "The rear hopper collects debris. Dark stripes mark the exhaust grille."
+      ],
+      "base": [
+        "Running gear",
+        "The underside leaves a passage for the central nozzle and duct."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "扫路车",
+      "Sweeper"
+    ],
+    "hint": [
+      "看刷盘把两边的落叶拢到吸口前。",
+      "Watch the brushes gather leaves at the intake."
+    ],
+    "paper": "#e1ece9"
+  },
+  "keywords": "扫地车 清扫刷 刷盘 落叶 环卫 street sweeper cleaner broom",
+  "poster": 0.173,
+  "scope": [
+    "刷毛不变形，落叶按预设路径汇入吸口。",
+    "The bristles stay rigid and the leaves follow preset paths."
+  ],
+  "notes": {
+    "why": [
+      "左右刷盘朝相反方向旋转。两只刷子的前缘都把落叶往中间扫，宽吸口再把聚拢的落叶收走。后方的大箱子用来存放扫进来的杂物。",
+      "The brushes turn in opposite directions so both leading edges sweep leaves inward. A wide nozzle collects them in the middle and feeds the rear hopper."
+    ],
+    "steps": [
+      [
+        "base cab hopper",
+        "驾驶室在前，集尘箱在后。",
+        "Fit the cab ahead of the hopper."
+      ],
+      [
+        "arms mouth",
+        "吸口放在两根刷臂中间。",
+        "Set the intake between the two arms."
+      ],
+      [
+        "near far",
+        "把两把圆刷接到两端的竖轴上。",
+        "Seat one disc on each vertical shaft."
+      ],
+      [
+        "leaf-a leaf-b",
+        "把两片叶子放在刷盘前面。",
+        "Put both leaves ahead of the brushes."
+      ]
+    ]
+  }
+}

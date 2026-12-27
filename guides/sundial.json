@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Sundial",
+    "intro": "Look down. The shadow stays on the side opposite the moving sun.",
+    "action": "Move sun",
+    "stages": [
+      "Morning",
+      "Noon",
+      "Evening"
+    ],
+    "parts": {
+      "foot": [
+        "Base",
+        "The foot keeps the dial level."
+      ],
+      "face": [
+        "Dial",
+        "The row of dots marks the sweep of the shadow."
+      ],
+      "pin": [
+        "Gnomon",
+        "The rod blocks light and casts a shadow."
+      ],
+      "sun": [
+        "Sun marker",
+        "The sun appears higher around midday than near the horizon."
+      ],
+      "shade": [
+        "Shadow",
+        "The shadow swings as the sun moves and shortens as it climbs."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "桌上日晷",
+      "Sundial"
+    ],
+    "hint": [
+      "移动太阳",
+      "Move sun"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "太阳偏向一边，竖杆的影子就落到另一边。日晷把不同时间的影子方向刻在盘面上，用来读时。",
+      "The shadow points away from the sun. A sundial uses calibrated shadow directions to indicate the time."
+    ],
+    "steps": [
+      [
+        "foot",
+        "让圆形底座站稳。",
+        "Set the pedestal upright."
+      ],
+      [
+        "face",
+        "把晷面安在底座上。",
+        "Set the dial on the foot."
+      ],
+      [
+        "pin",
+        "把晷针立在晷盘中心。",
+        "Place the rod in the centre."
+      ],
+      [
+        "sun",
+        "金色标记放在晷盘上方。",
+        "Place the sun marker above the dial."
+      ],
+      [
+        "shade",
+        "把黑色影子的根部放在晷针脚下。",
+        "Align the base of the shadow with the rod."
+      ]
+    ]
+  },
+  "keywords": "日晷 太阳 影子 时间 sundial shadow sun",
+  "scope": [
+    "简化为立杆测影，刻线没有按地理纬度标定。",
+    "A vertical shadow rod illustrates the idea. Marks are not calibrated for latitude."
+  ],
+  "poster": 0.671
+}

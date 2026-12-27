@@ -47,6 +47,17 @@
     'turtle',
     'woodpecker',
     'monkey',
+    'domino',
+    'kendama',
+    'flytrap',
+    'cherry',
+    'egg',
+    'bottle',
+    'ringtoss',
+    'tablefootball',
+    'cupstack',
+    'quoit',
+    'windchime',
   ]);
   scope.InsideRounds = function ({ $, t, icon, stopLoop }) {
     let panel, timer, game, state, start, taps;

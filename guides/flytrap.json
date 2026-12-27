@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Venus flytrap",
+    "intro": "Watch the two fine hairs. The insect bends one and then the other before the trap closes.",
+    "action": "Touch twice",
+    "stages": [
+      "Touch",
+      "Close",
+      "Reset"
+    ],
+    "parts": {
+      "root": [
+        "Rhizome",
+        "The leaves grow from a short stem near the soil surface."
+      ],
+      "left": [
+        "Left lobe",
+        "Long marginal teeth leave small gaps when the lobes close."
+      ],
+      "right": [
+        "Right lobe",
+        "Offset teeth on both sides interleave at closure."
+      ],
+      "beetle": [
+        "Beetle",
+        "The beetle brushes two hairs in succession during this cycle."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "捕蝇草",
+      "Venus flytrap"
+    ],
+    "hint": [
+      "碰两下",
+      "Touch twice"
+    ],
+    "paper": "#e8ebd5"
+  },
+  "notes": {
+    "why": [
+      "触毛受到短时间内的连续刺激，两片叶瓣会迅速改变弯曲方向。叶缘的长齿交错，先围成一道栅栏。",
+      "Successive touches can trigger rapid changes in the curvature of the two lobes. The teeth meet to form a loose cage."
+    ],
+    "steps": [
+      [
+        "root",
+        "把根茎安在盆里。",
+        "Place the rootstock in the pot."
+      ],
+      [
+        "left",
+        "沿着中脉装好左边的叶片。",
+        "Set the left lobe along the midrib."
+      ],
+      [
+        "right",
+        "右叶片边上的齿与左侧错开。",
+        "Offset the teeth of the right lobe."
+      ],
+      [
+        "beetle",
+        "把小甲虫放到两片叶子上方。",
+        "Set the beetle over the trap."
+      ]
+    ]
+  },
+  "keywords": "植物 触毛 叶片 捕蝇草 flytrap trigger venus plant",
+  "scope": [
+    "用转动代替叶片变形，重新张开已加快。",
+    "Hinge motion stands in for curvature changes. Reopening is sped up."
+  ],
+  "poster": 0.18
+}

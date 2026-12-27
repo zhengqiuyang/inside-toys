@@ -1,0 +1,149 @@
+{
+  "english": {
+    "name": "Bucket waterwheel",
+    "action": "Lift",
+    "stages": [
+      "Dip",
+      "Lift",
+      "Pour",
+      "Descend",
+      "Dip"
+    ],
+    "intro": "Watch the blue in each bucket recede at the top as it tips into the wooden trough.",
+    "parts": {
+      "canal": [
+        "Channel",
+        "The blue channel marks the lower water level. The buckets dip below its surface."
+      ],
+      "frame": [
+        "Trestles",
+        "A trestle on each bank holds up the horizontal shaft."
+      ],
+      "wheel": [
+        "Wheel and paddles",
+        "Paddles bridge two wooden rims. Water pushing on the bottom paddles turns the whole wheel."
+      ],
+      "scoop-0": [
+        "Bucket 1",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-0": [
+        "Water level 1",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-1": [
+        "Bucket 2",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-1": [
+        "Water level 2",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-2": [
+        "Bucket 3",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-2": [
+        "Water level 3",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-3": [
+        "Bucket 4",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-3": [
+        "Water level 4",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-4": [
+        "Bucket 5",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-4": [
+        "Water level 5",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-5": [
+        "Bucket 6",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-5": [
+        "Water level 6",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-6": [
+        "Bucket 7",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-6": [
+        "Water level 7",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "scoop-7": [
+        "Bucket 8",
+        "The mouth follows the direction of travel. Each bucket fills below and tips out at the crown."
+      ],
+      "fill-7": [
+        "Water level 8",
+        "Blue shows a filled bucket on the way up and shrinks as it empties."
+      ],
+      "trough": [
+        "Upper trough",
+        "A slight fall to the right carries the lifted water away."
+      ],
+      "drop": [
+        "Stream",
+        "A stream falls as each bucket passes the upper trough."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "筒车",
+      "Waterwheel"
+    ],
+    "hint": [
+      "从水底跟着一只竹筒看一圈。",
+      "Pick a bucket at the bottom and follow it around."
+    ],
+    "paper": "#e6ecdf"
+  },
+  "keywords": "水车 灌溉 竹筒 农田 waterwheel noria irrigation",
+  "scope": [
+    "水面与水滴标出提水路径，省略水流和竹筒内液面的实际运动。",
+    "Coloured markers trace water transfer without simulating the current or liquid surfaces."
+  ],
+  "notes": {
+    "why": [
+      "水流推动轮底的桨叶，带着一圈竹筒转动。筒口在低处迎水，转到上方又逐渐向下倾，把水倒入高过河面的木槽。",
+      "Current pushes the bottom paddles. Buckets along the rim scoop water at the bottom, rise, then tip it into a trough above the river."
+    ],
+    "steps": [
+      [
+        "canal frame",
+        "把支架分别立在水道两边。",
+        "Place the trestles on opposite banks."
+      ],
+      [
+        "wheel",
+        "将水轮中心套上横轴。",
+        "Fit the wheel onto the shaft."
+      ],
+      [
+        "scoop-0 scoop-1 scoop-2 scoop-3 scoop-4 scoop-5 scoop-6 scoop-7",
+        "沿轮圈排好八只提水筒。",
+        "Arrange eight buckets around the wheel."
+      ],
+      [
+        "trough",
+        "让木槽的高端靠近轮顶。",
+        "Position the upper end near the crown."
+      ],
+      [
+        "fill-0 fill-1 fill-2 fill-3 fill-4 fill-5 fill-6 fill-7 drop",
+        "添上水面和水滴，看水从哪边落下。",
+        "Add the water markers to show the drop."
+      ]
+    ]
+  }
+}

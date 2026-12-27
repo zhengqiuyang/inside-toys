@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Tipping rain gauge",
+    "intro": "The drops fall at the centre. The buckets take turns underneath.",
+    "action": "Make it rain",
+    "stages": [
+      "Fill",
+      "Tip",
+      "Refill",
+      "Return"
+    ],
+    "parts": {
+      "rack": [
+        "Stand",
+        "A fixed outlet feeds the two tipping buckets."
+      ],
+      "funnel": [
+        "Funnel",
+        "The funnel collects rain over a fixed area and channels it into a narrow stream."
+      ],
+      "l": [
+        "Left bucket",
+        "A high centre partition and low lip let water spill over the outside when the bucket tips."
+      ],
+      "r": [
+        "Right bucket",
+        "A high centre partition and low lip let water spill over the outside when the bucket tips."
+      ],
+      "rain0": [
+        "Drop 1",
+        "An accumulated load eventually tips the bucket."
+      ],
+      "rain1": [
+        "Drop 2",
+        "An accumulated load eventually tips the bucket."
+      ],
+      "rain2": [
+        "Drop 3",
+        "An accumulated load eventually tips the bucket."
+      ],
+      "rain3": [
+        "Drop 4",
+        "An accumulated load eventually tips the bucket."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "翻斗雨量计",
+      "Tipping rain gauge"
+    ],
+    "hint": [
+      "下一阵雨",
+      "Make it rain"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "一边积够水，重心越过支点，整个翻斗就会倾斜，把另一边送到漏斗下。记下翻了几次，就能估算这场雨的雨量。",
+      "Once water shifts the centre of gravity past the pivot, the bucket tips. Counting calibrated tips gives a rainfall estimate."
+    ],
+    "steps": [
+      [
+        "rack",
+        "立柱插进底座两侧。",
+        "Place the posts at the sides."
+      ],
+      [
+        "funnel",
+        "漏斗嘴放在两只小斗正上方。",
+        "Centre the funnel over both buckets."
+      ],
+      [
+        "l",
+        "左斗薄边向外，套在中轴上。",
+        "Seat the left bucket, lip out."
+      ],
+      [
+        "r",
+        "右斗与左斗背靠背。",
+        "Fit the second bucket back to back."
+      ],
+      [
+        "rain0 rain1 rain2 rain3",
+        "让雨滴对准漏斗的小口。",
+        "Align the stream with the outlet."
+      ]
+    ]
+  },
+  "keywords": "降水 雨水 翻斗 测雨 rain gauge tipping bucket",
+  "scope": [
+    "翻斗内部和计数开关未画出，翻转时刻固定。",
+    "Preset tips omit the hollow interiors and counting switch."
+  ],
+  "poster": 0.159
+}

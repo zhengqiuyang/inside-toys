@@ -1129,3 +1129,6 @@
     font-size: 11.5px;
   }
 }
+:lang(en) #pickTopic:has(option[value='unplayed']:checked) {
+  width: 6.14em;
+}

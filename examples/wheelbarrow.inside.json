@@ -1,0 +1,589 @@
+{
+  "version": 1,
+  "id": "wheelbarrow",
+  "name": "独轮手推车",
+  "intro": "车轮留在地面，后脚离地，车斗就可以往前倾。",
+  "motion": "slide",
+  "action": "抬把手",
+  "seconds": 2.178,
+  "stages": [
+    "落脚",
+    "抬起",
+    "倾倒"
+  ],
+  "span": 10.82,
+  "expandedSpan": 16.5546,
+  "view": [
+    0.41,
+    0.29,
+    1
+  ],
+  "parts": [
+    {
+      "id": "wheel",
+      "name": "独轮",
+      "note": "抬把手时，整个车架绕着轮轴转动。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.217,
+        -1.192,
+        1.68
+      ],
+      "shapes": [
+        {
+          "type": "torus",
+          "at": [
+            -2.47,
+            -1.696,
+            0
+          ],
+          "radius": 0.943,
+          "wire": 0.244,
+          "color": "#1c3954",
+          "material": "rubber",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.47,
+            -1.696,
+            0
+          ],
+          "radius": 0.829,
+          "height": 0.305,
+          "color": "#f9be16",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.47,
+            -1.696,
+            0
+          ],
+          "radius": 0.35,
+          "height": 0.583,
+          "color": "#d66136",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.47,
+            -1.696,
+            0
+          ],
+          "radius": 0.172,
+          "height": 1.945,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.951,
+            -1.696,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.103012,
+            -1.329012,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.47,
+            -1.177,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.836988,
+            -1.329012,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.989,
+            -1.696,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.836988,
+            -2.062988,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.47,
+            -2.215,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.103012,
+            -2.062988,
+            0.16
+          ],
+          "radius": 0.078,
+          "color": "#ad4c28",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "handles",
+      "name": "长把手",
+      "note": "车斗在中间，手离轮轴远。把手越长，抬起同样的重量越省力。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.728
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0.4345,
+            -0.7655,
+            -0.8315
+          ],
+          "radius": 0.124,
+          "height": 6.10083,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            -1.042603,
+            0.760603,
+            -72.222521
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.1195,
+            0.1025,
+            -0.888
+          ],
+          "radius": 0.184,
+          "height": 1.247212,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            -1.838371,
+            1.325457,
+            -71.580651
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.4345,
+            -0.7655,
+            0.8315
+          ],
+          "radius": 0.124,
+          "height": 6.10083,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            1.042603,
+            -0.760603,
+            -72.222521
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.1195,
+            0.1025,
+            0.888
+          ],
+          "radius": 0.184,
+          "height": 1.247212,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            1.838371,
+            -1.325457,
+            -71.580651
+          ]
+        }
+      ],
+      "pivot": [
+        -2.47,
+        -1.696,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legs",
+      "name": "停车脚",
+      "note": "放下把手时，两只脚和车轮一起撑住车斗。",
+      "evidence": "illustrative",
+      "explode": [
+        1.2,
+        -1.13,
+        -0.256
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            1.0095,
+            -1.7265,
+            -0.9375
+          ],
+          "radius": 0.117,
+          "height": 2.233249,
+          "color": "#ad4c28",
+          "material": "plastic",
+          "rotate": [
+            -8.79758,
+            53.116972,
+            -162.502409
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.6885,
+            -1.5135,
+            -0.949
+          ],
+          "radius": 0.109,
+          "height": 2.787995,
+          "color": "#ad4c28",
+          "material": "plastic",
+          "rotate": [
+            3.743173,
+            -0.661365,
+            -20.033094
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.211,
+            -2.819,
+            -1.041
+          ],
+          "size": [
+            0.433,
+            0.132,
+            0.316
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.0095,
+            -1.7265,
+            0.9375
+          ],
+          "radius": 0.117,
+          "height": 2.233249,
+          "color": "#ad4c28",
+          "material": "plastic",
+          "rotate": [
+            8.79758,
+            -53.116972,
+            -162.502409
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.6885,
+            -1.5135,
+            0.949
+          ],
+          "radius": 0.109,
+          "height": 2.787995,
+          "color": "#ad4c28",
+          "material": "plastic",
+          "rotate": [
+            -3.743173,
+            0.661365,
+            -20.033094
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.211,
+            -2.819,
+            1.041
+          ],
+          "size": [
+            0.433,
+            0.132,
+            0.316
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        -2.47,
+        -1.696,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "name": "车斗",
+      "note": "前壁向外倾，车把一抬高，货物就更容易滑出去。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.682,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            0,
+            0,
+            -1.23
+          ],
+          "points": [
+            [
+              -3.137,
+              1.042
+            ],
+            [
+              -1.271,
+              -1.13
+            ],
+            [
+              1.852,
+              -0.137
+            ],
+            [
+              2.18,
+              1.042
+            ]
+          ],
+          "depth": 0.145,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            0,
+            0,
+            1.23
+          ],
+          "points": [
+            [
+              -3.137,
+              1.042
+            ],
+            [
+              -1.271,
+              -1.13
+            ],
+            [
+              1.852,
+              -0.137
+            ],
+            [
+              2.18,
+              1.042
+            ]
+          ],
+          "depth": 0.145,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.319,
+            -0.603,
+            0
+          ],
+          "size": [
+            3.386,
+            0.145,
+            2.463
+          ],
+          "round": 0.054,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            17.62
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.21,
+            -0.054,
+            0
+          ],
+          "size": [
+            2.904,
+            0.134,
+            2.459
+          ],
+          "round": 0.044,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -49.14
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            2.05,
+            0.443,
+            0
+          ],
+          "size": [
+            0.156,
+            1.338,
+            2.451
+          ],
+          "round": 0.065,
+          "color": "#d66136",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        }
+      ],
+      "pivot": [
+        -2.47,
+        -1.696,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            30
+          ]
+        }
+      ]
+    }
+  ]
+}

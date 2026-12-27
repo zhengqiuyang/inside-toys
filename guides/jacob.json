@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Ribbon ladder",
+    "intro": "Watch a block flip down towards the bottom. Why does the falling block keep changing colour?",
+    "action": "Cascade",
+    "stages": [
+      "Stack",
+      "Flip",
+      "Relay",
+      "Land",
+      "Reset"
+    ],
+    "parts": {
+      "leaf0": [
+        "Red",
+        "The red block rolls forwards, moves down a single place and overlaps the next block."
+      ],
+      "leaf1": [
+        "Teal",
+        "The teal block swings out behind. From the side the alternating directions are easy to spot."
+      ],
+      "leaf2": [
+        "Orange",
+        "A single star gives way to two smaller stars on the reverse."
+      ],
+      "leaf3": [
+        "Blue",
+        "This last moving block folds behind the foot of the ladder."
+      ],
+      "header": [
+        "Hanger",
+        "The ring supports the top plate. It stays in place while the first moving block swings away."
+      ],
+      "foot": [
+        "Foot",
+        "There is no further hinge at the bottom. This fixed block receives the final blue leaf."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "翻板梯",
+      "Flip ladder"
+    ],
+    "hint": [
+      "看第一块板翻下去，接着看最底下。一路往下走的那块板，颜色怎么总在变？",
+      "Watch a block flip down towards the bottom. Why does the falling block keep changing colour?"
+    ],
+    "paper": "#e6e9df"
+  },
+  "notes": {
+    "why": [
+      "相邻木板靠交错的带子连接。上面一块翻过来，带子的松紧就跟着换，下一块从背面翻下去。每块只挪一格，远看像一块板连翻到底。",
+      "Crossed ribbons pass between adjacent boards. As one turns over, tension shifts and the next swings out on the other side. Each travels just one place, giving the illusion of one block falling all the way down."
+    ],
+    "steps": [
+      [
+        "foot",
+        "末板放在最下方，双带面朝前。",
+        "Place the foot with the two outer bands facing forwards."
+      ],
+      [
+        "leaf3",
+        "在末板上方接上靛蓝板。",
+        "Fit the blue block above the foot."
+      ],
+      [
+        "leaf2 leaf1",
+        "往上依次接橙黄板和湖蓝板。",
+        "Add orange and then teal from below."
+      ],
+      [
+        "header leaf0",
+        "把朱红板叠在带吊环的顶板前面。",
+        "Stack red in front of the top plate."
+      ]
+    ]
+  },
+  "keywords": "翻板梯 木板 翻转 绸带 jacob ladder ribbon cascade",
+  "scope": [
+    "板面色带标示走向，省去带子的连续弯折，用交替转轴演示翻落。",
+    "Bands show ribbon positions. Alternating pivots illustrate the sequence without simulating ribbon flex."
+  ],
+  "poster": 0.29
+}

@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Seven dominoes",
+    "intro": "Tip the red tile and follow the dots. The last few tiles lie flatter, and the seventh lands right on the board.",
+    "action": "Tip one",
+    "stages": [
+      "Line up",
+      "Tip",
+      "Cascade",
+      "Settle",
+      "Reset"
+    ],
+    "parts": {
+      "tile0": [
+        "Red",
+        "The first tile must tip past its balance point for gravity to take over."
+      ],
+      "tile1": [
+        "Orange",
+        "One tap from the upper edge of the red tile tips the orange tile."
+      ],
+      "tile2": [
+        "Yellow",
+        "The yellow tile pivots about its base as the previous tile catches up."
+      ],
+      "tile3": [
+        "Green",
+        "At the halfway mark the first few tiles form a sloping stack."
+      ],
+      "tile4": [
+        "Teal",
+        "By the time teal settles, blue is moving."
+      ],
+      "tile5": [
+        "Blue",
+        "The blue tile comes to rest at a shallow angle on the last tile."
+      ],
+      "tile6": [
+        "Violet",
+        "Nothing ahead of the violet tile interrupts its fall."
+      ],
+      "track": [
+        "Spacing strip",
+        "Seven equally spaced marks keep the upper half of the next tile within reach."
+      ],
+      "board": [
+        "Board",
+        "An extra length of board on the right catches the final tile."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "骨牌",
+      "Dominoes"
+    ],
+    "hint": [
+      "推倒红牌，顺着点数看过去。靠右的牌会越来越平，最后一张直接躺在桌上。",
+      "Tip the red tile and follow the dots. The last few tiles lie flatter, and the seventh lands right on the board."
+    ],
+    "paper": "#ece6d4"
+  },
+  "notes": {
+    "why": [
+      "一张牌倾斜到重心越过底边，重力就会让它继续倒下。上沿碰到下一张，又推它越过这个位置。牌间距太大，传到一半就会断。",
+      "Once the centre of mass passes the base edge, gravity keeps the tile turning. Its upper edge tips the next one past the same point. Leave too much space and the chain stops."
+    ],
+    "steps": [
+      [
+        "board",
+        "把底板放平，右端留出倒牌的位置。",
+        "Lay the board flat, leaving space at the right."
+      ],
+      [
+        "track",
+        "嵌入定位条，箭头指向右端。",
+        "Insert the spacing strip with its arrows pointing right."
+      ],
+      [
+        "tile0 tile1 tile2",
+        "按刻线排好红、橙、黄三张。",
+        "Line up the red, orange and yellow tiles."
+      ],
+      [
+        "tile3 tile4",
+        "绿牌和青牌跟上，保持间距。",
+        "Stand the green and teal tiles on their marks."
+      ],
+      [
+        "tile5 tile6",
+        "在末端立好蓝牌和紫牌。",
+        "Stand blue and violet at the end."
+      ]
+    ]
+  },
+  "keywords": "骨牌 多米诺 重力 dominoes gravity tipping",
+  "scope": [
+    "倒下的角度和接触时间逐张指定，结束后整排自动立起。",
+    "Tip angles and contact times are set individually. The row resets automatically."
+  ],
+  "poster": 0.331
+}

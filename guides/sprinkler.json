@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Garden sprinkler",
+    "intro": "The nozzles turn sideways. The crossbar spins against the jets.",
+    "action": "Spray",
+    "stages": [
+      "Jet",
+      "Half turn",
+      "Full turn"
+    ],
+    "parts": {
+      "base": [
+        "Foot",
+        "The foot feeds water to the centre."
+      ],
+      "joint": [
+        "Swivel",
+        "The outer sleeve stays fixed. The inner axle turns with the arm."
+      ],
+      "bar": [
+        "Arms",
+        "The crossbar splits the flow between both ends."
+      ],
+      "west": [
+        "Left jet",
+        "The off-centre jet gives the reaction force a turning moment."
+      ],
+      "east": [
+        "Right jet",
+        "The off-centre jet gives the reaction force a turning moment."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "旋转喷头",
+      "Garden sprinkler"
+    ],
+    "hint": [
+      "喷水",
+      "Spray"
+    ],
+    "paper": "#deece4"
+  },
+  "notes": {
+    "why": [
+      "两个喷口朝相反方向喷水。它们分别推横臂的两头，却都让横臂往同一个方向转。",
+      "The jets point in opposite directions. Their reactions push opposite ends of the crossbar and turn it in the same sense."
+    ],
+    "steps": [
+      [
+        "base",
+        "把三脚座摊平。",
+        "Lay down the tripod base."
+      ],
+      [
+        "joint",
+        "用接头套住立管。",
+        "Seat the swivel on the riser."
+      ],
+      [
+        "bar",
+        "横臂装在转轴顶端。",
+        "Mount the arms on the spindle."
+      ],
+      [
+        "west east",
+        "把两条水线接在相反的喷口上。",
+        "Line up the two jets with opposite outlets."
+      ]
+    ]
+  },
+  "keywords": "反作用力 喷灌 草坪 旋转 rotating sprinkler reaction garden",
+  "scope": [
+    "水线表示喷射方向，未计算水滴离开喷头后的实际轨迹。",
+    "Jet markers show direction. The trajectories of free drops are not simulated."
+  ],
+  "poster": 0.129
+}

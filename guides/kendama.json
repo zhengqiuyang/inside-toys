@@ -1,0 +1,102 @@
+{
+  "english": {
+    "name": "Kendama",
+    "intro": "Toss the ball from the big cup to the small one and back. Look from the side to see where the rim meets the ball.",
+    "action": "Toss",
+    "stages": [
+      "Big cup",
+      "Toss",
+      "Small cup",
+      "Return",
+      "Catch"
+    ],
+    "parts": {
+      "ball": [
+        "Tama",
+        "A hole opens at the bottom. Follow the white stripe to judge the rotation as the ball clears the spike."
+      ],
+      "handle": [
+        "Ken",
+        "The top tapers to a spike. The flared base forms a third cup beneath a slender grip."
+      ],
+      "cross": [
+        "Crosspiece",
+        "A shoulder on the grip supports the crosspiece. The string exits through a small front eyelet."
+      ],
+      "small": [
+        "Small cup",
+        "The narrow rim cradles less of the ball, leaving the centre a little higher."
+      ],
+      "big": [
+        "Big cup",
+        "The larger rim reaches farther around the same ball, so the centre sits lower."
+      ],
+      "line": [
+        "Fixed end",
+        "The string starts at the crosspiece. Its two sections open out at the top of the toss."
+      ],
+      "loop": [
+        "Ball end",
+        "A cord keeps the ball close if a catch is missed. Two straight sections stand in for the slack."
+      ],
+      "knot": [
+        "Knot",
+        "A small knot marks the bend in the cord. The two sections nearly straighten at the top of the toss."
+      ],
+      "lug": [
+        "Cord guide",
+        "A short guide brings the string out in front of the crosspiece."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "剑玉",
+      "Kendama"
+    ],
+    "hint": [
+      "红球从大皿跳到小皿，再飞回来。转到侧面，看看碗沿怎样托住球。",
+      "Toss the ball from the big cup to the small one and back. Look from the side to see where the rim meets the ball."
+    ],
+    "paper": "#f3e5cf"
+  },
+  "notes": {
+    "why": [
+      "红球靠一圈皿沿托住。两只皿的边沿一样高，大皿能兜住球身更宽的一圈，球心也就坐得更低。换到小皿时，留心白色腰线的位置。",
+      "Both rims are level. The large cup supports a wider circle on the ball, so the centre sits lower. Watch the white stripe rise a little when the ball lands on the narrow cup."
+    ],
+    "steps": [
+      [
+        "handle",
+        "尖端朝上，握柄粗端朝下。",
+        "Point the spike up and the flared grip down."
+      ],
+      [
+        "cross lug",
+        "架上横梁，导绳孔朝前。",
+        "Seat the crosspiece with the guide facing forwards."
+      ],
+      [
+        "small big",
+        "左边接小皿，右边接大皿。",
+        "Fit the small cup on the left and the large one on the right."
+      ],
+      [
+        "line loop knot",
+        "从横梁中部引出两段球绳。",
+        "Fit the cord sections at the centre of the crosspiece."
+      ],
+      [
+        "ball",
+        "把红球接在绳端，落到大皿里。",
+        "Attach the ball and seat it in the large cup."
+      ]
+    ]
+  },
+  "keywords": "剑玉 皿 接球 轨迹 kendama string cup catch",
+  "scope": [
+    "剑身固定，用抛物线演示抛接，两段绳和前置导管便于观察。",
+    "A fixed handle and parabolic toss show the catches. The cord is drawn in two sections with an extended front guide."
+  ],
+  "poster": 0.052
+}

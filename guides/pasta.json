@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Hand-cranked pasta roller",
+    "action": "Roll",
+    "stages": [
+      "Feed",
+      "Grip",
+      "Flatten",
+      "Serve",
+      "Reset"
+    ],
+    "intro": "Turn the wooden handle and follow the dough through the rollers.",
+    "parts": {
+      "front": [
+        "Front roller and crank",
+        "The offset handle turns the front roller. Its surface moves down against the dough."
+      ],
+      "stand": [
+        "Roller stand",
+        "Two side plates hold both axles. The base projects forward to catch the pasta."
+      ],
+      "rear": [
+        "Rear roller",
+        "Two spur gears mesh at the left. Turn the front roller and the rear one turns the other way."
+      ],
+      "feed": [
+        "Dough",
+        "Friction between the rollers and the dough pulls it down into the gap."
+      ],
+      "strip": [
+        "Pasta sheet",
+        "A smaller gap makes a thinner sheet, so the same dough stretches farther."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "压面机",
+      "Pasta"
+    ],
+    "hint": [
+      "摇动木柄，看两根压辊怎样把面皮送出来。",
+      "Turn the wooden handle and follow the dough through the rollers."
+    ],
+    "paper": "#eee8df",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "左边的齿轮反向转动，缝隙里的两处辊面却都朝下走。面团被它们带进窄缝，压成一张薄片。",
+      "The gears turn opposite ways, yet both roller surfaces move down at the gap. They draw the dough in and squeeze it into a thin sheet."
+    ],
+    "steps": [
+      [
+        "stand",
+        "装好两块侧板，前方留出接面的位置。",
+        "Seat the side plates with room for the pasta in front."
+      ],
+      [
+        "rear",
+        "后压辊横穿机架，齿轮放在左边。",
+        "Pass the rear roller through the stand, gear to the left."
+      ],
+      [
+        "front",
+        "接好前压辊，两只齿轮对齿。",
+        "Fit the crank roller and mesh the gears."
+      ],
+      [
+        "feed",
+        "厚面片放在两辊之间。",
+        "Rest the thick sheet between the rollers."
+      ],
+      [
+        "strip",
+        "薄片从出面口搭到前面的托板上。",
+        "Guide the thin sheet over the front tray."
+      ]
+    ]
+  },
+  "keywords": "面条 擀面皮 压面机 滚轴 意大利面 pasta maker roller dough",
+  "scope": [
+    "固定辊距，用两段面片示意变薄和送出，末段倒带。",
+    "The gap is fixed. Two linked sections show the sheet thinning and feeding out before a rewind."
+  ],
+  "poster": 0.539
+}

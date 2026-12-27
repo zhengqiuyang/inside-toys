@@ -242,6 +242,71 @@ These original illustrations use authored motion and group parts for clarity. As
 | [螺旋提水器](examples/screw.inside.json) | 水团和叶片都简化绘制，水量不作计算。 | Simplified flights and water pockets illustrate travel without modelling flow rate. |
 | [浮球水位尺](examples/buoy.inside.json) | 浮球保持固定浸入深度，刻度为示意。 | The float has a fixed draft. The dial is illustrative. |
 
+### v0.11 · 原创模型和示意范围 · Model notes
+
+| 模型 · Model | 画法与省略 | Scope |
+| --- | --- | --- |
+| [推土机](examples/bulldozer.inside.json) | 双缸长度随铲角变化，底盘固定，省略液压油路。 | Rod extension follows blade angle. The chassis stays fixed and hydraulic lines are omitted. |
+| [骨牌](examples/domino.inside.json) | 倒下的角度和接触时间逐张指定，结束后整排自动立起。 | Tip angles and contact times are set individually. The row resets automatically. |
+| [木莲花](examples/lotus.inside.json) | 木制开花机关示意，省略底座里的连杆，花瓣角度按顺序预设。 | A wooden automaton with timed hinges. Linkages in the base are omitted. |
+| [甩干篮](examples/salad.inside.json) | 齿轮按三比一传动，水珠只标出甩出和收集的位置。 | Gears use a three-to-one ratio. Droplets mark where water leaves and collects. |
+| [压路机](examples/roadroller.inside.json) | 示意偏心块高速旋转，未模拟路面变形和车体振幅。 | A rotating offset weight illustrates vibration without calculating amplitude or road compression. |
+| [剑玉](examples/kendama.inside.json) | 剑身固定，用抛物线演示抛接，两段绳和前置导管便于观察。 | A fixed handle and parabolic toss show the catches. The cord is drawn in two sections with an extended front guide. |
+| [刨片机](examples/slicer.inside.json) | 进料和三片切屑依次复位，未模拟食材切断。 | The feed and slices reset. Cutting through the carrot is not simulated. |
+| [蒲公英](examples/dandelion.inside.json) | 用十八团冠毛示意，飘动轨迹预设。 | Eighteen tufts with preset paths stand in for a seed head. |
+| [扫路车](examples/sweeper.inside.json) | 刷毛不变形，落叶按预设路径汇入吸口。 | The bristles stay rigid and the leaves follow preset paths. |
+| [汉诺塔](examples/hanoi.inside.json) | 演示三层的最短解。结束时整叠归位，这一步不计入解法。 | The three-disc solution is optimal. The automatic reset is separate from the seven moves. |
+| [去核器](examples/cherry.inside.json) | 果肉只做轻微压缩，省略破口和汁液，每轮复原。 | The fruit compresses slightly and resets. Tearing and juice are omitted. |
+| [垃圾车](examples/garbage.inside.json) | 预设桶盖相对转角，省略垃圾、压缩机构和油路。 | Lid angle is preset. Contents, compactor and hydraulics are omitted. |
+| [捕蝇草](examples/flytrap.inside.json) | 用转动代替叶片变形，重新张开已加快。 | Hinge motion stands in for curvature changes. Reopening is sped up. |
+| [滚珠架](examples/marblerun.inside.json) | 用预设轨迹表现滚动、落下与折返，托盘的升降传动未展开。 | Rolling, drops and rebounds follow a fixed path. The lift drive is omitted. |
+| [压蒜器](examples/garlic.inside.json) | 用形变和短条示意压碎与出泥，未模拟纤维。 | Compression and strands illustrate the pulp without simulating fibres. |
+| [云梯车](examples/firetruck.inside.json) | 两段云梯按预设顺序运动，篮底直接保持水平，省略液压与调平机构。 | Ladder motion is preset and the basket stays level without hydraulic or levelling hardware. |
+| [翻板梯](examples/jacob.inside.json) | 板面色带标示走向，省去带子的连续弯折，用交替转轴演示翻落。 | Bands show ribbon positions. Alternating pivots illustrate the sequence without simulating ribbon flex. |
+| [长嘴洒水壶](examples/watering.inside.json) | 用一批水滴示意喷洒，省略壶内的自由液面变化。 | One group of droplets represents the spray. The internal surface is schematic. |
+| [胡桃钳](examples/nutcracker.inside.json) | 裂缝和果壳分离按关键帧示意，不模拟材料破裂。 | A scripted seam illustrates the split without calculating fracture. |
+| [自卸车](examples/dumptruck.inside.json) | 油缸按两端铰点计算伸长量，尾门保持竖直，省略物料流动。 | Ram length follows both pivots. The gate hangs upright and the bed is empty. |
+| [万花筒](examples/kaleido.inside.json) | 筒口把镜内图样放大展示，色块开合按预设变化，不计算实际光路。 | The viewing end displays an enlarged pattern. Its motion illustrates reflection without tracing light rays. |
+| [挖球勺](examples/icecream.inside.json) | 省略柄根齿轮组，刮片和落球动作按一轮复位。 | The handle gearing is omitted. The sweep and scoop reset together. |
+| [旋转喷头](examples/sprinkler.inside.json) | 水线表示喷射方向，未计算水滴离开喷头后的实际轨迹。 | Jet markers show direction. The trajectories of free drops are not simulated. |
+| [平板拖车](examples/towtruck.inside.json) | 按顺序演示收绳和滑板回位，未模拟轮胎滚动与液压机构。 | Winching and deck motion are sequenced. Tyre rotation and hydraulics are omitted. |
+| [七巧板](examples/tangram.inside.json) | 拼片按相同比例缩小一点以显出缝隙，演示一组方形与帆船的拼法。 | Small gaps separate the pieces. The sequence shows one arrangement for a square and a sailboat. |
+| [切蛋器](examples/egg.inside.json) | 八片蛋白预先分段，收尾时放大片间距以便观察。 | Eight prepared segments spread apart at the end to reveal the slices. |
+| [收割机](examples/harvester.inside.json) | 横杆保持固定姿态，螺旋按短段绘制，省略谷物流动与切割。 | The tines stay upright and short segments suggest the auger. Crop flow and cutting are omitted. |
+| [摇蜜机](examples/honey.inside.json) | 蜜滴按简化路径循环，省略实际黏度和出蜜阀机构。 | Drops loop on simplified paths. Viscosity and valve internals are omitted. |
+| [万花尺](examples/spiro.inside.json) | 红线预先画好，齿形和笔孔简化，按三比一的节圆比演示。 | A printed trace and simplified teeth and holes illustrate a three-to-one pitch ratio. |
+| [压面机](examples/pasta.inside.json) | 固定辊距，用两段面片示意变薄和送出，末段倒带。 | The gap is fixed. Two linked sections show the sheet thinning and feeding out before a rewind. |
+| [打捆机](examples/baler.inside.json) | 从成捆后开始，出捆距离与转角联动，松手倒放。 | The completed bale rolls according to its travel. Releasing rewinds the action. |
+| [走马筒](examples/zoetrope.inside.json) | 模型展示图带和狭缝的位置。屏幕帧率和视角会影响观看效果。 | The model shows the strip and slots. The illusion depends on viewing angle and display frame rate. |
+| [温室天窗](examples/greenhouse.inside.json) | 省略感温缸内部和复位弹簧，行程放大。 | The opener and return spring are simplified. Travel is exaggerated. |
+| [面粉筛](examples/sifter.inside.json) | 放大了网格和粉粒，用摆动示意连杆的作用。 | The mesh and particles are enlarged. The sweep stands in for the linkage. |
+| [抛雪机](examples/snowblower.inside.json) | 示意螺旋与叶轮的相对转速，雪团只标注出口方向。 | Rotor rates illustrate the two stages. The puffs only mark discharge direction. |
+| [陀螺仪](examples/gyroscope.inside.json) | 双环按预设角度摆动，展示转轴关系，不演算实际进动。 | Preset tilts show the three axes. Gyroscopic precession is not simulated. |
+| [卷纸架](examples/kitchenroll.inside.json) | 用伸长的纸边表示放卷，纸卷直径保持不变。 | The loose edge extends to show unwinding. The roll diameter stays fixed. |
+| [独轮手推车](examples/wheelbarrow.inside.json) | 只示意车架绕轴抬起，不计算装载与车轮滚动。 | The frame tips about the axle. Rolling and loose loads are omitted. |
+| [分拣带](examples/conveyor.inside.json) | 用预定行程示意扫码后的间歇分拣，支路滚筒与带面纹路静置。 | The sorter follows a preset stop-and-push sequence. The belt surface and side rollers stay static. |
+| [下楼弹簧](examples/springwalk.inside.json) | 用十段分色螺线表示连续弹簧，逐圈演示形变，最后自动回到起点。 | Ten coloured segments stand in for one continuous spring. Keyframes show the bend and automatic reset. |
+| [削苹果](examples/potato.inside.json) | 果皮缩短和垂落用两段几何体表示，刀臂按预设弧线贴近果面。 | Two surfaces stand in for the receding skin and hanging peel. The arm follows a preset arc. |
+| [石磨](examples/millstone.inside.json) | 磨眼和磨齿为表面示意，未模拟谷粒破碎与出粉。 | The eye and furrows are surface details. Kernel crushing and flour flow are omitted. |
+| [公鸡风向标](examples/weathercock.inside.json) | 用手转动代替风力，未模拟气流。 | Turn by hand to represent a change of wind direction. |
+| [倾斜迷宫](examples/ballmaze.inside.json) | 摇盘和滚珠沿预设路线同步演示，珠子在终点自动复位。 | Tilt and marble positions follow a fixed solution. The marble resets automatically. |
+| [弹盖水壶](examples/bottle.inside.json) | 省略内胆，弹簧随盖摆动，松手合盖便于重复观察。 | The liner is omitted. Spring motion is schematic and the lid closes on release for another cycle. |
+| [筒车](examples/waterwheel.inside.json) | 水面与水滴标出提水路径，省略水流和竹筒内液面的实际运动。 | Coloured markers trace water transfer without simulating the current or liquid surfaces. |
+| [套圈桩](examples/ringtoss.inside.json) | 三次抛投和擦碰按预设轨迹演示，绳圈保持圆形。 | Three preset flights illustrate the tosses and glancing contact. The rope stays circular. |
+| [翻斗雨量计](examples/rainmeter.inside.json) | 翻斗内部和计数开关未画出，翻转时刻固定。 | Preset tips omit the hollow interiors and counting switch. |
+| [鸣笛壶](examples/kettle.inside.json) | 浅蓝色表示气流方向，省去加热和声学模拟。 | Blue marks the flow path. Heating and acoustics are omitted. |
+| [抽油机](examples/oilpump.inside.json) | 示意地面连杆机构，悬绳长度简化，省略井下泵。 | The model follows the surface linkage with a simplified cable and no downhole pump. |
+| [桌上足球](examples/tablefootball.inside.json) | 四杆微型球台，传球、挡球和射门都按预设时序演示。 | This miniature four-rod table plays a fixed sequence of kicks, blocks and shots. |
+| [糖果机](examples/candy.inside.json) | 上层只展示备用糖，糖球沿预设轨迹移动和回位。 | The upper shelf displays spare sweets. The queue and drop follow set paths and reset together. |
+| [桌上日晷](examples/sundial.inside.json) | 简化为立杆测影，刻线没有按地理纬度标定。 | A vertical shadow rod illustrates the idea. Marks are not calibrated for latitude. |
+| [投球台](examples/trebuchet.inside.json) | 桌面投球玩具，采用预设弧线，松手回放。 | A desk toy with a preset arc that rewinds on release. |
+| [速叠杯](examples/cupstack.inside.json) | 杯子按预设顺序移位，用小圆点表示杯底通气孔。 | The sequence is preset. Dots mark the vents in the cup bases. |
+| [弹簧秤](examples/scale.inside.json) | 只演示压缩和读数的对应关系，不给出实际重量。 | The dial illustrates deflection without a calibrated weight reading. |
+| [辘轳](examples/drawell.inside.json) | 按单层定半径卷绳，省略绳子沿筒面移动和水桶摆动。 | A constant winding radius omits sideways rope travel and bucket sway. |
+| [玻璃风铃](examples/windchime.inside.json) | 摆动轨迹固定，铃音由单次敲击合成。 | Preset swings trigger synthetic glass impacts. |
+| [水压套圈](examples/quoit.inside.json) | 用小泡泡表示水流，彩圈沿设定轨迹移动，省略压钮后的水路。 | Bubbles mark the jets. The rings follow preset paths and internal plumbing is omitted. |
+| [计时器](examples/timer.inside.json) | 省略擒纵和脱扣零件，计时过程缩短至几秒。 | The escapement and latch are omitted. The countdown takes only a few seconds. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

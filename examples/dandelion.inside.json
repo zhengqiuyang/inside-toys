@@ -1,0 +1,3539 @@
+{
+  "version": 1,
+  "id": "dandelion",
+  "name": "蒲公英",
+  "intro": "逆着白色冠毛往下看，每一团伞下面各挂着一粒棕色的小果实。",
+  "motion": "slide",
+  "action": "吹口气",
+  "seconds": 2.89,
+  "stages": [
+    "聚拢",
+    "飘起",
+    "飞散"
+  ],
+  "span": 10.71,
+  "expandedSpan": 16.3863,
+  "view": [
+    0.44,
+    0.13,
+    1
+  ],
+  "parts": [
+    {
+      "id": "pot",
+      "name": "小花盆",
+      "note": "花盆固定花茎，风从左边吹来。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.28,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.47,
+            -3.353,
+            0
+          ],
+          "radius": 1.08825,
+          "height": 1.43,
+          "color": "#d66136",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 1.451
+        },
+        {
+          "type": "tube",
+          "at": [
+            -1.47,
+            -2.793,
+            0
+          ],
+          "radius": 1.58159,
+          "inner": 1.32041,
+          "height": 0.36,
+          "color": "#d66136",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.47,
+            -2.641,
+            0
+          ],
+          "radius": 1.32041,
+          "height": 0.093,
+          "color": "#ad4c28",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.47,
+            -4.073,
+            0
+          ],
+          "radius": 1.195624,
+          "height": 0.165,
+          "color": "#d66136",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plant",
+      "name": "花茎",
+      "note": "花茎顶端有一个小圆盘，小果实绕着它长。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.29,
+        0,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.49,
+            -0.7835,
+            0
+          ],
+          "radius": 0.099,
+          "height": 3.907,
+          "color": "#90c94e",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.49,
+            1.17,
+            0
+          ],
+          "radius": 0.373,
+          "color": "#15644d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -2.22,
+            1.02
+          ],
+          "radius": 1,
+          "scale": [
+            0.412,
+            0.195,
+            1.09
+          ],
+          "color": "#339361",
+          "material": "plastic",
+          "rotate": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.883346,
+            -2.22,
+            0.51
+          ],
+          "radius": 1,
+          "scale": [
+            0.412,
+            0.195,
+            1.09
+          ],
+          "color": "#339361",
+          "material": "plastic",
+          "rotate": [
+            -43.003072,
+            51.710096,
+            36.20399
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.883346,
+            -2.22,
+            -0.51
+          ],
+          "radius": 1,
+          "scale": [
+            0.412,
+            0.195,
+            1.09
+          ],
+          "color": "#339361",
+          "material": "plastic",
+          "rotate": [
+            -136.996928,
+            51.710096,
+            143.79601
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -2.22,
+            -1.02
+          ],
+          "radius": 1,
+          "scale": [
+            0.412,
+            0.195,
+            1.09
+          ],
+          "color": "#339361",
+          "material": "plastic",
+          "rotate": [
+            -155,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.883346,
+            -2.22,
+            -0.51
+          ],
+          "radius": 1,
+          "scale": [
+            0.412,
+            0.195,
+            1.09
+          ],
+          "color": "#339361",
+          "material": "plastic",
+          "rotate": [
+            -136.996928,
+            -51.710096,
+            -143.79601
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.883346,
+            -2.22,
+            0.51
+          ],
+          "radius": 1,
+          "scale": [
+            0.412,
+            0.195,
+            1.09
+          ],
+          "color": "#339361",
+          "material": "plastic",
+          "rotate": [
+            -43.003072,
+            -51.710096,
+            -36.20399
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seed0",
+      "name": "冠毛和果实 1",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.131256,
+        0.393682
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.49,
+        2.171111,
+        0.348391
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            19.188136,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.054,
+          "rotate": [
+            19.188136,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.569,
+          "rotate": [
+            11,
+            0,
+            -18
+          ],
+          "move": [
+            0.9546,
+            0.57,
+            0.58
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            2.22,
+            0.54,
+            0.9802
+          ],
+          "rotate": [
+            -16,
+            0,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed1",
+      "name": "冠毛和果实 2",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.447314,
+        0.998167,
+        -0.488158
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.094147,
+        2.053333,
+        -0.431998
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -26.061151,
+            0,
+            -21.928332
+          ]
+        },
+        {
+          "t": 0.081,
+          "rotate": [
+            -26.061151,
+            0,
+            -21.928332
+          ]
+        },
+        {
+          "t": 0.589,
+          "rotate": [
+            11,
+            42.625,
+            -18
+          ],
+          "move": [
+            1.5953,
+            0.84,
+            -0.68
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            3.71,
+            0.069,
+            -1.1492
+          ],
+          "rotate": [
+            -16,
+            24.75,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed2",
+      "name": "冠毛和果实 3",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.825319,
+        0.865078,
+        0.072206
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -2.220371,
+        1.935556,
+        0.063899
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            4.771288,
+            0,
+            43.553304
+          ]
+        },
+        {
+          "t": 0.108,
+          "rotate": [
+            4.771288,
+            0,
+            43.553304
+          ]
+        },
+        {
+          "t": 0.609,
+          "rotate": [
+            11,
+            85.25,
+            -18
+          ],
+          "move": [
+            2.236,
+            1.11,
+            0.58
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            5.2,
+            -0.402,
+            0.9802
+          ],
+          "rotate": [
+            -16,
+            49.5,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed3",
+      "name": "冠毛和果实 4",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.752188,
+        0.731989,
+        0.577174
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -0.824347,
+        1.817778,
+        0.510774
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            38.255828,
+            0,
+            -38.900859
+          ]
+        },
+        {
+          "t": 0.135,
+          "rotate": [
+            38.255828,
+            0,
+            -38.900859
+          ]
+        },
+        {
+          "t": 0.629,
+          "rotate": [
+            11,
+            16.275,
+            -18
+          ],
+          "move": [
+            0.9546,
+            1.38,
+            -0.68
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            2.22,
+            -0.873,
+            -1.1492
+          ],
+          "rotate": [
+            -16,
+            9.45,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed4",
+      "name": "冠毛和果实 5",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.18013,
+        0.5989,
+        -1.021566
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.649407,
+        1.7,
+        -0.904041
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -59.618745,
+            0,
+            8.649165
+          ]
+        },
+        {
+          "t": 0.162,
+          "rotate": [
+            -59.618745,
+            0,
+            8.649165
+          ]
+        },
+        {
+          "t": 0.649,
+          "rotate": [
+            11,
+            58.9,
+            -18
+          ],
+          "move": [
+            1.5953,
+            0.57,
+            0.58
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            3.71,
+            -1.344,
+            0.9802
+          ],
+          "rotate": [
+            -16,
+            34.2,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed5",
+      "name": "冠毛和果实 6",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.592918,
+        0.465811,
+        0.930695
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -2.014706,
+        1.582222,
+        0.823624
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            63.412119,
+            0,
+            29.670139
+          ]
+        },
+        {
+          "t": 0.189,
+          "rotate": [
+            63.412119,
+            0,
+            29.670139
+          ]
+        },
+        {
+          "t": 0.669,
+          "rotate": [
+            11,
+            101.525,
+            -18
+          ],
+          "move": [
+            2.236,
+            0.84,
+            -0.68
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            5.2,
+            0.54,
+            -1.1492
+          ],
+          "rotate": [
+            -16,
+            58.95,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed6",
+      "name": "冠毛和果实 7",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        1.111453,
+        0.332722,
+        -0.297813
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -0.506413,
+        1.464444,
+        -0.263551
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -41.831086,
+            0,
+            -68.111663
+          ]
+        },
+        {
+          "t": 0.216,
+          "rotate": [
+            -41.831086,
+            0,
+            -68.111663
+          ]
+        },
+        {
+          "t": 0.689,
+          "rotate": [
+            11,
+            32.55,
+            -18
+          ],
+          "move": [
+            0.9546,
+            1.11,
+            0.58
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            2.22,
+            0.069,
+            0.9802
+          ],
+          "rotate": [
+            -16,
+            18.9,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed7",
+      "name": "冠毛和果实 8",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.047601,
+        0.199633,
+        -0.545347
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -2.417081,
+        1.346667,
+        -0.482608
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -69.893998,
+            0,
+            60.9982
+          ]
+        },
+        {
+          "t": 0.243,
+          "rotate": [
+            -69.893998,
+            0,
+            60.9982
+          ]
+        },
+        {
+          "t": 0.709,
+          "rotate": [
+            11,
+            75.175,
+            -18
+          ],
+          "move": [
+            1.5953,
+            1.38,
+            -0.68
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            3.71,
+            -0.402,
+            -1.1492
+          ],
+          "rotate": [
+            -16,
+            43.65,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed8",
+      "name": "冠毛和果实 9",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.409039,
+        0.066544,
+        1.123825
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.128019,
+        1.228889,
+        0.994536
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            86.611334,
+            0,
+            -19.967796
+          ]
+        },
+        {
+          "t": 0.27,
+          "rotate": [
+            86.611334,
+            0,
+            -19.967796
+          ]
+        },
+        {
+          "t": 0.729,
+          "rotate": [
+            11,
+            6.2,
+            -18
+          ],
+          "move": [
+            2.236,
+            0.57,
+            0.58
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            5.2,
+            -0.873,
+            0.9802
+          ],
+          "rotate": [
+            -16,
+            3.6,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed9",
+      "name": "冠毛和果实 10",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.45767,
+        -0.066544,
+        -1.104914
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.084982,
+        1.111111,
+        -0.9778
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -93.446528,
+            0,
+            -22.463352
+          ]
+        },
+        {
+          "t": 0.297,
+          "rotate": [
+            -93.446528,
+            0,
+            -22.463352
+          ]
+        },
+        {
+          "t": 0.749,
+          "rotate": [
+            11,
+            48.825,
+            -18
+          ],
+          "move": [
+            0.9546,
+            0.84,
+            -0.68
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            2.22,
+            -1.344,
+            -1.1492
+          ],
+          "rotate": [
+            -16,
+            28.35,
+            6
+          ]
+        }
+      ],
+      "rotate": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "seed10",
+      "name": "冠毛和果实 11",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.070392,
+        -0.199633,
+        0.499132
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -2.437249,
+        0.993333,
+        0.44171
+      ],
+      "rotate": [
+        111.799486,
+        0,
+        63.333192
+      ]
+    },
+    {
+      "id": "seed11",
+      "name": "冠毛和果实 12",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        1.097405,
+        -0.332722,
+        0.34601
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -0.518845,
+        0.875556,
+        0.306204
+      ],
+      "rotate": [
+        133.878407,
+        0,
+        -66.3744
+      ]
+    },
+    {
+      "id": "seed12",
+      "name": "冠毛和果实 13",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.551757,
+        -0.465811,
+        -0.955672
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.978281,
+        0.757778,
+        -0.845727
+      ],
+      "rotate": [
+        -115.985411,
+        0,
+        27.428564
+      ]
+    },
+    {
+      "id": "seed13",
+      "name": "冠毛和果实 14",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.224518,
+        -0.5989,
+        1.012736
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.688689,
+        0.64,
+        0.896227
+      ],
+      "rotate": [
+        120.598714,
+        0,
+        10.803552
+      ]
+    },
+    {
+      "id": "seed14",
+      "name": "冠毛和果实 15",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.776648,
+        -0.731989,
+        -0.543815
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -0.802701,
+        0.522222,
+        -0.481252
+      ],
+      "rotate": [
+        -143.390315,
+        0,
+        -40.420743
+      ]
+    },
+    {
+      "id": "seed15",
+      "name": "冠毛和果实 16",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.821384,
+        -0.865078,
+        -0.108137
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -2.216888,
+        0.404444,
+        -0.095697
+      ],
+      "rotate": [
+        -172.874819,
+        0,
+        43.294133
+      ]
+    },
+    {
+      "id": "seed16",
+      "name": "冠毛和果实 17",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.425595,
+        -0.998167,
+        0.507205
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.113367,
+        0.286667,
+        0.448854
+      ],
+      "rotate": [
+        153.063219,
+        0,
+        -20.812703
+      ]
+    },
+    {
+      "id": "seed17",
+      "name": "冠毛和果实 18",
+      "note": "细小的果实挂在冠毛下面，冠毛让下落慢一些。",
+      "evidence": "illustrative",
+      "explode": [
+        0.017172,
+        -1.131256,
+        -0.393308
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.189,
+            0
+          ],
+          "radius": 0.031,
+          "height": 1.046,
+          "color": "#e6aa62",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.538,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.096,
+            0.197,
+            0.096
+          ],
+          "color": "#ad4c28",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.418,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.46,
+            0.109,
+            0.46
+          ],
+          "color": "#fff1c6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.3975,
+            0.171
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            58.815025,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            29.502373,
+            -69.203178
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            17.71947,
+            -148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.100511,
+            0.3975,
+            -0.138342
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            116.089521,
+            -17.71947,
+            148.136685
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.162631,
+            0.3975,
+            0.052842
+          ],
+          "radius": 0.024,
+          "height": 0.399766,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            79.405996,
+            -29.502373,
+            69.203178
+          ]
+        }
+      ],
+      "at": [
+        -1.474803,
+        0.168889,
+        -0.34806
+      ],
+      "rotate": [
+        -160.828793,
+        0,
+        -0.821445
+      ]
+    }
+  ]
+}

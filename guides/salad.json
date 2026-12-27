@@ -1,0 +1,105 @@
+{
+  "english": {
+    "name": "Salad spinner",
+    "action": "Spin",
+    "stages": [
+      "Crank",
+      "Spin",
+      "Shed",
+      "Drain",
+      "Repeat"
+    ],
+    "intro": "In Cutaway count basket turns per crank turn.",
+    "parts": {
+      "handle": [
+        "Crank gear",
+        "The 36-tooth driver takes the basket three turns the other way."
+      ],
+      "bowl": [
+        "Catch bowl",
+        "The outer bowl stays still. Water hits its wall and runs down."
+      ],
+      "basket": [
+        "Slotted basket",
+        "Long slots let water through while retaining leaves."
+      ],
+      "leaves": [
+        "Leaves",
+        "Follow the leaf tips against the wall to see how fast the basket spins."
+      ],
+      "drive": [
+        "Pinion",
+        "The small gear makes a full turn after twelve teeth pass."
+      ],
+      "lid": [
+        "Lid",
+        "The lid holds the gear shafts at a fixed spacing above the basket."
+      ],
+      "drops": [
+        "Droplets",
+        "Freed droplets continue along a tangent and pass through the slots."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "甩干篮",
+      "Spinner"
+    ],
+    "hint": [
+      "切到剖面，数数摇一圈内篮转几圈。",
+      "In Cutaway count basket turns per crank turn."
+    ],
+    "paper": "#e5ecda",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "篮壁一直推着菜叶改变方向。水滴一旦离开菜叶，就沿切线飞出，穿过长槽落进外盆。",
+      "The basket keeps turning the leaves. Detached drops travel tangentially through the slots and collect in the bowl."
+    ],
+    "steps": [
+      [
+        "bowl",
+        "把集水盆放平，支点朝上。",
+        "Place the bowl with the bearing up."
+      ],
+      [
+        "basket",
+        "让篮底的小窝对准中央支点。",
+        "Place the basket over the centre pin."
+      ],
+      [
+        "leaves",
+        "把叶片摆在长槽内侧。",
+        "Place leaves inside the slots."
+      ],
+      [
+        "drive",
+        "小轮套在篮轴上，出水方向朝外。",
+        "Seat the pinion on the basket shaft."
+      ],
+      [
+        "handle",
+        "让大轮的齿啮合小轮，再把住摇柄。",
+        "Mesh the larger gear with the pinion and fit the grip."
+      ],
+      [
+        "lid",
+        "盖口沿着盆边落座。",
+        "Lower the lid onto the rim."
+      ],
+      [
+        "drops",
+        "让水珠落在两层容器之间。",
+        "Place the drops in the gap outside the basket."
+      ]
+    ]
+  },
+  "keywords": "厨房 洗菜 生菜 甩水篮 蔬菜 沙拉 salad spinner rinse basket lettuce",
+  "scope": [
+    "齿轮按三比一传动，水珠只标出甩出和收集的位置。",
+    "Gears use a three-to-one ratio. Droplets mark where water leaves and collects."
+  ],
+  "poster": 0.114
+}

@@ -1,0 +1,91 @@
+{
+  "english": {
+    "name": "Nutcracker",
+    "action": "Crack",
+    "stages": [
+      "Ready",
+      "Squeeze",
+      "Crack",
+      "Part",
+      "Reset"
+    ],
+    "intro": "Squeeze the handles and watch the seam.",
+    "parts": {
+      "left": [
+        "Left arm",
+        "A curved jaw cradles the nut. The long wooden grip extends the lever."
+      ],
+      "pin": [
+        "Jaw pivot",
+        "The arms swing together on one short pin."
+      ],
+      "right": [
+        "Right arm",
+        "Teeth on both sides keep the nut from slipping out."
+      ],
+      "back": [
+        "Rear shell",
+        "The shell separates along a prepared seam."
+      ],
+      "front": [
+        "Front shell",
+        "A curved shell spreads force, with cracks starting at weaker spots."
+      ],
+      "kernel": [
+        "Kernel",
+        "The kernel stays intact to show how it sits inside the shell."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "胡桃钳",
+      "Nutcracker"
+    ],
+    "hint": [
+      "握紧长柄，看看核桃壳从哪里裂开。",
+      "Squeeze the handles and watch the seam."
+    ],
+    "paper": "#f1eadd",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "手握在长柄末端，核桃靠近转轴。握柄走过很长一段，钳口只合拢一点，果壳承受的力也随之放大。",
+      "The nut sits close to the pivot. A long stroke at the handle produces a short, stronger squeeze at the jaw."
+    ],
+    "steps": [
+      [
+        "pin",
+        "钳轴横放，铜帽朝前。",
+        "Place the pivot with the brass cap forward."
+      ],
+      [
+        "left",
+        "弯曲一侧朝向轴心，先套左臂。",
+        "Fit the left arm with the curve facing inward."
+      ],
+      [
+        "right",
+        "接上右臂，两排齿纹相对。",
+        "Fit the opposite row of teeth."
+      ],
+      [
+        "back front",
+        "两半果壳在钳口中间合拢。",
+        "Match the shell halves between the jaws."
+      ],
+      [
+        "kernel",
+        "把两瓣果仁合在壳里。",
+        "Fit the lobes into the hollow shell."
+      ]
+    ]
+  },
+  "keywords": "核桃 坚果 钳子 夹子 胡桃钳 nutcracker nut walnut shell",
+  "scope": [
+    "裂缝和果壳分离按关键帧示意，不模拟材料破裂。",
+    "A scripted seam illustrates the split without calculating fracture."
+  ],
+  "poster": 0.374
+}

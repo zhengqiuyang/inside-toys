@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Tomato timer",
+    "action": "Wind",
+    "stages": [
+      "Wind",
+      "Release",
+      "Count",
+      "Zero",
+      "Ring"
+    ],
+    "intro": "Twist the tomato. Watch the hammer when the dark mark reaches the triangle.",
+    "parts": {
+      "dome": [
+        "Setting dome",
+        "Turn the top to set the interval. Its marks travel back towards the fixed triangle."
+      ],
+      "bell": [
+        "Base and bell",
+        "The red base holds a thin steel bell that rings when struck."
+      ],
+      "spring": [
+        "Mainspring hub",
+        "Turning the upper shell winds the spring. On release the spring drives the hub back."
+      ],
+      "gong": [
+        "Steel gong",
+        "The hammer bounces clear so the bell can keep vibrating."
+      ],
+      "hammer": [
+        "Alarm hammer",
+        "At zero a catch releases the hammer arm to tap the gong."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "计时器",
+      "Timer"
+    ],
+    "hint": [
+      "转一下番茄上盖。黑色长刻度回到三角旁时，看看里面的小锤。",
+      "Twist the tomato. Watch the hammer when the dark mark reaches the triangle."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "拧上盖时卷簧储存能量。松手后，走时机构控制回转速度。刻度回到零，卡子释放小锤去敲钢铃。",
+      "Twisting the dome winds a spring. A timing mechanism governs the return. At zero a catch frees the hammer to strike the bell."
+    ],
+    "steps": [
+      [
+        "bell",
+        "装好底座，三角标记朝前。",
+        "Seat the base with the triangle facing front."
+      ],
+      [
+        "spring",
+        "卷簧中心接到计时轴上。",
+        "Fit the centre of the spring to the shaft."
+      ],
+      [
+        "gong",
+        "把钢铃固定在底座内部。",
+        "Seat the gong inside the red base."
+      ],
+      [
+        "hammer",
+        "锤臂放在铃罩里面，锤头靠近边沿。",
+        "Fit the hammer inside the bell near the rim."
+      ],
+      [
+        "dome",
+        "把上盖扣到计时轴上，长刻度对准三角。",
+        "Fit the dome with its long mark over the fixed triangle."
+      ]
+    ]
+  },
+  "keywords": "厨房计时器 发条 番茄钟 闹铃 kitchen timer tomato mechanical wind up",
+  "scope": [
+    "省略擒纵和脱扣零件，计时过程缩短至几秒。",
+    "The escapement and latch are omitted. The countdown takes only a few seconds."
+  ],
+  "poster": 0.294
+}

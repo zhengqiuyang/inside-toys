@@ -1,0 +1,108 @@
+{
+  "english": {
+    "name": "Watering can",
+    "intro": "Tilt the rose down and watch the water split into small streams over the pot.",
+    "action": "Pour",
+    "stages": [
+      "Ready",
+      "Pour",
+      "Lift"
+    ],
+    "parts": {
+      "can": [
+        "Tank",
+        "A low side opening supplies the spout."
+      ],
+      "grip": [
+        "Handle",
+        "Turning the rear handle dips the rose."
+      ],
+      "spout": [
+        "Spout",
+        "The long spout reaches over the plant."
+      ],
+      "pot": [
+        "Pot",
+        "Small holes in the rose spread the flow over the soil."
+      ],
+      "drop0": [
+        "Drop 1",
+        "Water falls after it leaves the rose."
+      ],
+      "drop1": [
+        "Drop 2",
+        "Water falls after it leaves the rose."
+      ],
+      "drop2": [
+        "Drop 3",
+        "Water falls after it leaves the rose."
+      ],
+      "drop3": [
+        "Drop 4",
+        "Water falls after it leaves the rose."
+      ],
+      "drop4": [
+        "Drop 5",
+        "Water falls after it leaves the rose."
+      ],
+      "drop5": [
+        "Drop 6",
+        "Water falls after it leaves the rose."
+      ],
+      "drop6": [
+        "Drop 7",
+        "Water falls after it leaves the rose."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "长嘴洒水壶",
+      "Watering can"
+    ],
+    "hint": [
+      "浇一浇",
+      "Pour"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "壶身倾斜，水面高过出水口，水就能沿着长嘴流出来。喷头上的许多小孔把水分成小股。",
+      "When the water surface rises above the outlet, water runs down the spout and through the many holes in the rose."
+    ],
+    "steps": [
+      [
+        "can",
+        "壶口向上，侧孔朝右。",
+        "Keep the tank upright with the outlet right."
+      ],
+      [
+        "grip",
+        "环柄装在左边。",
+        "Fit the loop at the left."
+      ],
+      [
+        "spout",
+        "壶嘴接到底部开口。",
+        "Attach the spout near the bottom."
+      ],
+      [
+        "pot",
+        "把花盆放在喷头下面。",
+        "Set the pot beneath the rose."
+      ],
+      [
+        "drop0 drop1 drop2 drop3 drop4 drop5 drop6",
+        "把水滴摆在喷头与花盆之间。",
+        "Place the drops between the rose and the pot."
+      ]
+    ]
+  },
+  "keywords": "园艺 花盆 喷壶 洒水 watering can rose garden",
+  "scope": [
+    "用一批水滴示意喷洒，省略壶内的自由液面变化。",
+    "One group of droplets represents the spray. The internal surface is schematic."
+  ],
+  "poster": 0.474
+}

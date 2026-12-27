@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Crank apple peeler",
+    "action": "Peel",
+    "stages": [
+      "Fork",
+      "Advance",
+      "Peel",
+      "Curl",
+      "Reset"
+    ],
+    "intro": "Turn the wooden crank and follow the curl below the blade.",
+    "parts": {
+      "thread": [
+        "Feed screw",
+        "Three turns move the fork by three thread pitches."
+      ],
+      "bench": [
+        "Suction stand",
+        "A fixed nut inside the upright forces the shaft to advance as it turns."
+      ],
+      "apple": [
+        "Apple",
+        "A fork holds the apple on axis. The pale surface beneath the skin is the exposed flesh."
+      ],
+      "skin": [
+        "Apple skin",
+        "Each pass cuts a narrow strip next to the last one."
+      ],
+      "knife": [
+        "Floating cutter",
+        "A spring biases the holder against the apple so the edge can follow its curve."
+      ],
+      "peel": [
+        "Ribbon of peel",
+        "The long peel hangs in a curl below the blade."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "削苹果",
+      "Peeler"
+    ],
+    "hint": [
+      "摇动木柄，看看刀口下的果皮能垂多长。",
+      "Turn the wooden crank and follow the curl below the blade."
+    ],
+    "paper": "#eeebd7",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "固定的螺母让螺杆在转动的同时前进。每转一圈，刀口就对准苹果旁边一条新果皮。",
+      "A fixed nut pushes the turning screw lengthwise. Every turn brings a fresh strip of skin to the blade."
+    ],
+    "steps": [
+      [
+        "bench",
+        "竖起机架，让螺母的孔朝左。",
+        "Fit the upright with the nut facing left."
+      ],
+      [
+        "thread",
+        "从右边穿入螺杆，左端接果叉。",
+        "Thread the shaft from the right and add the fork."
+      ],
+      [
+        "apple",
+        "将果心对准果叉中心。",
+        "Centre the apple on the fork."
+      ],
+      [
+        "skin",
+        "把果皮包回果肉表面。",
+        "Wrap the skin around the fruit."
+      ],
+      [
+        "knife",
+        "弯臂装到机架前面，刃口朝向果肉。",
+        "Fit the curved arm with its edge towards the fruit."
+      ],
+      [
+        "peel",
+        "把卷带的上端对上刀口。",
+        "Meet the top of the curl to the blade."
+      ]
+    ]
+  },
+  "keywords": "苹果削皮机 旋削 螺杆 苹果 peel apple peeler spiral potato",
+  "scope": [
+    "果皮缩短和垂落用两段几何体表示，刀臂按预设弧线贴近果面。",
+    "Two surfaces stand in for the receding skin and hanging peel. The arm follows a preset arc."
+  ],
+  "poster": 0.422
+}

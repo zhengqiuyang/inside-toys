@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Wind chime",
+    "intro": "The slip of paper catches a breeze and draws the bead towards the glass rim.",
+    "action": "Send a breeze",
+    "stages": [
+      "Breeze",
+      "Contact",
+      "Return"
+    ],
+    "parts": {
+      "loop": [
+        "Loop",
+        "The loop holds the bell clear of its surroundings."
+      ],
+      "bell": [
+        "Glass bell",
+        "The open lower rim is struck from inside."
+      ],
+      "clapper": [
+        "Clapper",
+        "The red bead rebounds quickly, leaving the glass free to vibrate."
+      ],
+      "paper": [
+        "Paper sail",
+        "The paper catches the wind and swings farther than the bead."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "玻璃风铃",
+      "Wind chime"
+    ],
+    "hint": [
+      "吹一阵风",
+      "Send a breeze"
+    ],
+    "paper": "#f1eadd"
+  },
+  "notes": {
+    "why": [
+      "纸签借风拉动吊线。红珠轻轻碰上铃罩又离开，玻璃在短暂的碰撞后仍会振动。",
+      "A breeze tugs the paper strip. The bead hits the rim and moves away, leaving the glass vibrating."
+    ],
+    "steps": [
+      [
+        "loop",
+        "先把挂绳套进吊环。",
+        "Thread the hanging cord through the loop."
+      ],
+      [
+        "bell",
+        "开口朝下，挂好玻璃罩。",
+        "Suspend the glass bell mouth down."
+      ],
+      [
+        "clapper",
+        "让红珠垂在铃口中央。",
+        "Hang the bead at the centre of the opening."
+      ],
+      [
+        "paper",
+        "把纸签系在红珠下方。",
+        "Tie the paper strip below the bead."
+      ]
+    ]
+  },
+  "keywords": "风铃 玻璃 吊铃 风吹 wind chime glass bell",
+  "scope": [
+    "摆动轨迹固定，铃音由单次敲击合成。",
+    "Preset swings trigger synthetic glass impacts."
+  ],
+  "poster": 0.317
+}

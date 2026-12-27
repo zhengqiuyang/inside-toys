@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Spirograph",
+    "intro": "Follow the pen around one circuit. The white dot spins the opposite way to the path of the small wheel.",
+    "action": "Trace",
+    "stages": [
+      "Start",
+      "Lobe one",
+      "Lobe two",
+      "Lobe three",
+      "Close"
+    ],
+    "parts": {
+      "pinion": [
+        "Inner wheel",
+        "The ring has forty-eight teeth. On one circuit of the centre, the small wheel spins twice the other way."
+      ],
+      "pen": [
+        "Pen",
+        "The pen sits off centre, tracing a small circle around the moving wheel centre."
+      ],
+      "ring": [
+        "Ring gear",
+        "The fixed ring has teeth on the inside. They turn the small wheel as its centre travels."
+      ],
+      "rack": [
+        "Teeth",
+        "The teeth point inwards towards the spaces on the small wheel. Rounded tabs mark the pitch."
+      ],
+      "paper": [
+        "Pattern sheet",
+        "A red template marks the three lobes. After one lap the pen returns to its exact starting point."
+      ],
+      "line": [
+        "Closing line",
+        "The valleys bring the pen closest to the centre. The rounded tips take it farthest away."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "万花尺",
+      "Spirograph"
+    ],
+    "hint": [
+      "跟着笔尖走一圈。小轮沿着大圈往前滚，轮上的白点却往反方向转。",
+      "Follow the pen around one circuit. The white dot spins the opposite way to the path of the small wheel."
+    ],
+    "paper": "#e5e6d8"
+  },
+  "notes": {
+    "why": [
+      "小轮沿内齿圈滚动。轮心走大圆，偏心笔孔又绕着轮心反着转。两种运动叠起来，笔尖就走出三瓣曲线。换一个笔孔，花瓣的胖瘦也会变。",
+      "The wheel centre follows a large circle while the pen hole turns backwards around it. Adding those two motions produces three lobes. A different hole changes their width."
+    ],
+    "steps": [
+      [
+        "paper line",
+        "铺好底纸，接齐三瓣红线。",
+        "Join the three red lobes on the template."
+      ],
+      [
+        "ring rack",
+        "把内齿条嵌进固定外圈。",
+        "Seat the teeth inside the fixed ring."
+      ],
+      [
+        "pinion",
+        "把小轮放进大圈，齿槽相扣。",
+        "Mesh the small wheel with the ring."
+      ],
+      [
+        "pen",
+        "把画笔插到小轮外侧的偏心孔。",
+        "Place the pen in the offset hole."
+      ]
+    ]
+  },
+  "keywords": "万花尺 内摆线 齿轮 描红 spirograph hypotrochoid gears",
+  "scope": [
+    "红线预先画好，齿形和笔孔简化，按三比一的节圆比演示。",
+    "A printed trace and simplified teeth and holes illustrate a three-to-one pitch ratio."
+  ],
+  "poster": 0.163
+}

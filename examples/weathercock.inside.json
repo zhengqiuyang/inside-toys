@@ -1,0 +1,626 @@
+{
+  "version": 1,
+  "id": "weathercock",
+  "name": "公鸡风向标",
+  "intro": "尾巴比箭头大，先被吹到下风侧。箭头便会指向风吹来的方向。",
+  "motion": "turn",
+  "action": "换风向",
+  "seconds": 3.381,
+  "stages": [
+    "迎风",
+    "换向",
+    "转回"
+  ],
+  "span": 8.69,
+  "expandedSpan": 13.2957,
+  "view": [
+    0.326,
+    0.22,
+    1
+  ],
+  "parts": [
+    {
+      "id": "mast",
+      "name": "立杆",
+      "note": "圆杆要直立，风向标才能绕着竖轴自由转动。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.48,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -2.965,
+            0
+          ],
+          "radius": 1.394,
+          "height": 0.66,
+          "color": "#11857b",
+          "material": "plastic",
+          "topRadius": 0.889
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.108,
+            0
+          ],
+          "radius": 0.121,
+          "height": 3.58,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.392,
+            0
+          ],
+          "radius": 0.243,
+          "height": 0.32,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "name": "方位架",
+      "note": "下面的四个标记固定不动。带红珠的一端代表北。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.13,
+        -0.39,
+        -1.392
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.752,
+            0
+          ],
+          "radius": 0.073,
+          "height": 4.38,
+          "color": "#c78029",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.752,
+            0
+          ],
+          "radius": 0.073,
+          "height": 4.38,
+          "color": "#c78029",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.752,
+            2.19
+          ],
+          "radius": 0.205,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.19,
+            -0.752,
+            0
+          ],
+          "radius": 0.205,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            -0.752,
+            -2.19
+          ],
+          "radius": 0.205,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.19,
+            -0.752,
+            0
+          ],
+          "radius": 0.205,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "arrow",
+      "name": "箭身",
+      "note": "尖头在前，转轴两侧的配重使箭身保持水平。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.84
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.891,
+            0
+          ],
+          "radius": 0.164,
+          "height": 0.702,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.897,
+            0
+          ],
+          "radius": 0.115,
+          "height": 5.925,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "profile",
+          "at": [
+            3.075,
+            0.902,
+            0
+          ],
+          "points": [
+            [
+              -0.466,
+              -0.535
+            ],
+            [
+              0.68,
+              0
+            ],
+            [
+              -0.466,
+              0.535
+            ]
+          ],
+          "depth": 0.194,
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "name": "尾翼",
+      "note": "尾翼接住侧风。它离轴远，风推起来更容易转动。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.4,
+        0.833,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            -2.684,
+            0.895,
+            0
+          ],
+          "points": [
+            [
+              -0.863,
+              0.651
+            ],
+            [
+              0.738,
+              0.216
+            ],
+            [
+              0.738,
+              -0.216
+            ],
+            [
+              -0.863,
+              -0.658
+            ],
+            [
+              -0.618,
+              0
+            ]
+          ],
+          "depth": 0.194,
+          "color": "#1477ad",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            -2.68,
+            0.89,
+            0.117
+          ],
+          "points": [
+            [
+              0,
+              0.252
+            ],
+            [
+              0.068136,
+              0.093781
+            ],
+            [
+              0.239666,
+              0.077872
+            ],
+            [
+              0.110246,
+              -0.035821
+            ],
+            [
+              0.148122,
+              -0.203872
+            ],
+            [
+              0,
+              -0.11592
+            ],
+            [
+              -0.148122,
+              -0.203872
+            ],
+            [
+              -0.110246,
+              -0.035821
+            ],
+            [
+              -0.239666,
+              0.077872
+            ],
+            [
+              -0.068136,
+              0.093781
+            ]
+          ],
+          "depth": 0.064,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "name": "铜公鸡",
+      "note": "鸡头和箭头同向。站得远时，看轮廓就能辨认。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.267,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.969,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            1.004,
+            0.745,
+            0.297
+          ],
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.744,
+            2.622,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.576,
+            0.632,
+            0.3
+          ],
+          "color": "#ffbd3d",
+          "material": "brass"
+        },
+        {
+          "type": "profile",
+          "at": [
+            1.411,
+            2.651,
+            0
+          ],
+          "points": [
+            [
+              0,
+              0.17
+            ],
+            [
+              0.431,
+              0
+            ],
+            [
+              -0.295,
+              -0.213
+            ]
+          ],
+          "depth": 0.19,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.461,
+            3.174,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.214,
+            0.246,
+            0.183
+          ],
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.718,
+            3.174,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.214,
+            0.246,
+            0.183
+          ],
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.975,
+            3.174,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.214,
+            0.246,
+            0.183
+          ],
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.075,
+            2.239,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.783,
+            0.154,
+            0.174
+          ],
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -7
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.075,
+            2.419,
+            -0.082
+          ],
+          "radius": 1,
+          "scale": [
+            0.783,
+            0.154,
+            0.174
+          ],
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -21
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.075,
+            2.599,
+            -0.164
+          ],
+          "radius": 1,
+          "scale": [
+            0.783,
+            0.154,
+            0.174
+          ],
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -35
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.948,
+            2.763,
+            -0.275
+          ],
+          "radius": 0.079,
+          "color": "#291f24",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.328,
+            1.18,
+            0
+          ],
+          "radius": 0.089,
+          "height": 0.527,
+          "color": "#c78029",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.948,
+            2.763,
+            0.275
+          ],
+          "radius": 0.079,
+          "color": "#291f24",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.328,
+            1.18,
+            0
+          ],
+          "radius": 0.089,
+          "height": 0.527,
+          "color": "#c78029",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

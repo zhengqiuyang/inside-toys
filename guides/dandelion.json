@@ -1,0 +1,139 @@
+{
+  "english": {
+    "name": "Dandelion",
+    "intro": "Follow a white tuft down to its single brown fruit.",
+    "action": "Blow",
+    "stages": [
+      "Head",
+      "Lift",
+      "Drift"
+    ],
+    "parts": {
+      "pot": [
+        "Pot",
+        "The pot holds the stem as air comes from the left."
+      ],
+      "plant": [
+        "Stem",
+        "Fruits sit on the round receptacle at the top."
+      ],
+      "seed0": [
+        "Tuft 1",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed1": [
+        "Tuft 2",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed2": [
+        "Tuft 3",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed3": [
+        "Tuft 4",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed4": [
+        "Tuft 5",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed5": [
+        "Tuft 6",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed6": [
+        "Tuft 7",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed7": [
+        "Tuft 8",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed8": [
+        "Tuft 9",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed9": [
+        "Tuft 10",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed10": [
+        "Tuft 11",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed11": [
+        "Tuft 12",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed12": [
+        "Tuft 13",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed13": [
+        "Tuft 14",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed14": [
+        "Tuft 15",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed15": [
+        "Tuft 16",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed16": [
+        "Tuft 17",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ],
+      "seed17": [
+        "Tuft 18",
+        "The small fruit hangs beneath a tuft that slows its fall."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "蒲公英",
+      "Dandelion"
+    ],
+    "hint": [
+      "吹口气",
+      "Blow"
+    ],
+    "paper": "#dbe8e0"
+  },
+  "notes": {
+    "why": [
+      "细丝摊成小伞，空气对它的阻力能让果实慢一些落地。横着吹来一阵风，它就可以飞到更远处。",
+      "Each fine parachute increases drag. A longer fall lets a crosswind carry the fruit farther."
+    ],
+    "steps": [
+      [
+        "pot",
+        "让盆沿朝上。",
+        "Set the pot upright."
+      ],
+      [
+        "plant",
+        "把花茎栽进中央，叶片向外。",
+        "Stand the stalk in the pot with its leaves spread."
+      ],
+      [
+        "seed0 seed1 seed2 seed3 seed4 seed5 seed6 seed7 seed8 seed9",
+        "把前排带冠毛的小果实接到花托上。",
+        "Place the front group on the receptacle."
+      ],
+      [
+        "seed10 seed11 seed12 seed13 seed14 seed15 seed16 seed17",
+        "补好后面一圈冠毛。",
+        "Complete the remaining tufts."
+      ]
+    ]
+  },
+  "keywords": "白绒毛 花盆 植物 种子 风 dandelion fruit seed wind",
+  "scope": [
+    "用十八团冠毛示意，飘动轨迹预设。",
+    "Eighteen tufts with preset paths stand in for a seed head."
+  ],
+  "poster": 0.17
+}

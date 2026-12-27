@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Drum slicer",
+    "action": "Slice",
+    "stages": [
+      "Feed",
+      "Slice",
+      "Exit",
+      "Drop",
+      "Reset"
+    ],
+    "intro": "Look into the opening and count the edges per turn.",
+    "parts": {
+      "handle": [
+        "Crank",
+        "Each crank turn takes every blade past the chute once."
+      ],
+      "frame": [
+        "Stand",
+        "A suction foot steadies the bearing at the left end of the drum."
+      ],
+      "barrel": [
+        "Slicing drum",
+        "Three raised edges shear thin slices through the slots into the drum."
+      ],
+      "chute": [
+        "Chute",
+        "A vertical chute steadies the carrot above the drum."
+      ],
+      "carrot": [
+        "Carrot",
+        "Watch the carrot step down as each cutting edge passes."
+      ],
+      "slices": [
+        "Slices",
+        "Slices slide out of the drum. Their spacing stands for the three cuts per turn."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "刨片机",
+      "Slicer"
+    ],
+    "hint": [
+      "从开口看进去，转一圈经过几片刀刃？",
+      "Look into the opening and count the edges per turn."
+    ],
+    "paper": "#ede3d6",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "刃口比筒面稍高，旋转时刮下薄薄一层。切下的片从长缝穿进滚筒，再由开口滑出来。",
+      "Each raised edge shears off a thin layer. Slices enter through the slots and slide out of the open end."
+    ],
+    "steps": [
+      [
+        "frame",
+        "吸盘朝下放好支架。",
+        "Place the stand on its suction foot."
+      ],
+      [
+        "barrel",
+        "开口朝右，筒底扣住转轴。",
+        "Fit the drum with the opening to the right."
+      ],
+      [
+        "handle",
+        "曲柄接到托架外侧的轴头。",
+        "Join the crank to the shaft."
+      ],
+      [
+        "chute",
+        "进料槽对准滚筒上方。",
+        "Centre the chute over the drum."
+      ],
+      [
+        "carrot",
+        "胡萝卜的窄端放进竖槽。",
+        "Place the narrower end in the chute."
+      ],
+      [
+        "slices",
+        "沿滚筒开口排好薄片。",
+        "Line the slices up with the outlet."
+      ]
+    ]
+  },
+  "keywords": "切片机 刨丝 萝卜 蔬菜 摇柄 厨房 rotary grater slicer carrot",
+  "scope": [
+    "进料和三片切屑依次复位，未模拟食材切断。",
+    "The feed and slices reset. Cutting through the carrot is not simulated."
+  ],
+  "poster": 0.263
+}

@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Angle dozer",
+    "action": "Angle",
+    "stages": [
+      "Left",
+      "Adjust",
+      "Straight",
+      "Adjust",
+      "Right"
+    ],
+    "intro": "Look down behind the blade. Do both rods extend when it turns?",
+    "parts": {
+      "blade": [
+        "Curved blade",
+        "The blade pivots about its middle. Its ends move opposite ways. The dark strip marks the cutting edge."
+      ],
+      "far-ram": [
+        "Far cylinder",
+        "The hinged foot lets the barrel follow the moving blade pin."
+      ],
+      "far-rod": [
+        "Far piston rod",
+        "The eye follows the blade. The farther it turns, the greater the difference in exposed lengths."
+      ],
+      "near-ram": [
+        "Near cylinder",
+        "The hinged foot lets the barrel follow the moving blade pin."
+      ],
+      "near-rod": [
+        "Near piston rod",
+        "The eye follows the blade. The farther it turns, the greater the difference in exposed lengths."
+      ],
+      "base": [
+        "Push frame",
+        "A central beam carries the blade pivot ahead of the two tracks."
+      ],
+      "cab": [
+        "Cab and hood",
+        "Use the hood as a fixed reference for the angle of the blade."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "推土机",
+      "Dozer"
+    ],
+    "hint": [
+      "转到车头上方，左右拖动铲刀。",
+      "Look down over the nose and angle the blade."
+    ],
+    "paper": "#eae4d8"
+  },
+  "keywords": "铲刀 推土 工地 液压 铲角 blade dozer tilt ram",
+  "poster": 0.809,
+  "scope": [
+    "双缸长度随铲角变化，底盘固定，省略液压油路。",
+    "Rod extension follows blade angle. The chassis stays fixed and hydraulic lines are omitted."
+  ],
+  "notes": {
+    "why": [
+      "铲刀绕中央竖轴摆动。一侧推杆伸出，另一侧缩回，推土机就能把土推向一旁。把铲刀调到正中，左右两根杆露出的长度正好一样。",
+      "The blade pivots on a vertical pin. One rod extends as the other retracts, angling the blade to push material aside. With the blade square, both rods show the same length."
+    ],
+    "steps": [
+      [
+        "base",
+        "把中央推架放到两条履带中间。",
+        "Centre the push frame between the tracks."
+      ],
+      [
+        "near-ram far-ram",
+        "让两只油缸分居推架两侧。",
+        "Fit the cylinders on either side."
+      ],
+      [
+        "near-rod far-rod",
+        "把两根推杆放进各自的缸筒。",
+        "Slide each rod into its barrel."
+      ],
+      [
+        "blade",
+        "对准中央竖轴，接好铲刀后方的两个销轴。",
+        "Join the blade to its pivot and both rod ends."
+      ],
+      [
+        "cab",
+        "把驾驶室放回履带上方。",
+        "Seat the cab over the tracks."
+      ]
+    ]
+  }
+}

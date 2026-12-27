@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Round baler",
+    "action": "Eject",
+    "stages": [
+      "Closed",
+      "Open",
+      "Eject",
+      "Rewind",
+      "Closed"
+    ],
+    "intro": "Watch the hatch lift before the bale rolls down the ramp. Release to rewind.",
+    "parts": {
+      "bale": [
+        "Round bale",
+        "The red end mark turns with the wrapped straw. Follow it to count the roll down the ramp."
+      ],
+      "gate": [
+        "Hinged tailgate",
+        "The rear housing swings clear about its upper pin before the bale moves."
+      ],
+      "rollers": [
+        "Forming rollers",
+        "Rollers form a round chamber. They turn the forage into a roll. This model starts with the finished bale."
+      ],
+      "ramp": [
+        "Ejection ramp",
+        "The bale rolls along the ramp. The angle of the end face follows the distance travelled."
+      ],
+      "shell": [
+        "Fixed housing",
+        "The drawbar points left. The fixed half of the chamber supports the top hinge."
+      ],
+      "axle": [
+        "Running axle",
+        "The axle sits beneath the chamber. The chassis stays still as the bale rolls out."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "打捆机",
+      "Baler"
+    ],
+    "hint": [
+      "按住出捆，看草捆上的红点怎样转。",
+      "Open the hatch and watch the bale roll down."
+    ],
+    "paper": "#ece9d8"
+  },
+  "keywords": "农机 打包 干草 稻草 牧场 round bale baler straw farm",
+  "poster": 0.416,
+  "scope": [
+    "从成捆后开始，出捆距离与转角联动，松手倒放。",
+    "The completed bale rolls according to its travel. Releasing rewinds the action."
+  ],
+  "notes": {
+    "why": [
+      "打捆机里的滚筒把草料卷成圆柱。草捆扎好后，后舱绕顶轴翻开，圆捆就能沿着斜板滚到地面。这里从成捆以后开始演示。",
+      "Rollers pack forage into a cylinder. Once wrapped, the bale leaves through the raised hatch and rolls down a ramp. This demonstration begins after wrapping."
+    ],
+    "steps": [
+      [
+        "axle shell",
+        "把固定舱安在轮轴上。",
+        "Fit the fixed chamber over the axle."
+      ],
+      [
+        "rollers gate",
+        "让后舱盖挂在成形辊上方的横轴上。",
+        "Hang the rear section above the rollers."
+      ],
+      [
+        "ramp",
+        "把斜板低的一端朝向右边。",
+        "Fit the ramp sloping down to the right."
+      ],
+      [
+        "bale",
+        "把扎好的圆草捆放回舱内。",
+        "Return the bale to the chamber."
+      ]
+    ]
+  }
+}

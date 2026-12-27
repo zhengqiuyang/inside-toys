@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Wheelbarrow",
+    "intro": "The wheel stays on the ground as the rear legs lift and the tray tips forward.",
+    "action": "Lift handles",
+    "stages": [
+      "Park",
+      "Lift",
+      "Tip"
+    ],
+    "parts": {
+      "wheel": [
+        "Wheel",
+        "The frame turns about this axle when the handles rise."
+      ],
+      "handles": [
+        "Handles",
+        "The load is in the middle and the hands are far from the axle. Longer handles provide more leverage."
+      ],
+      "legs": [
+        "Stands",
+        "Both feet and the wheel support the parked barrow."
+      ],
+      "bed": [
+        "Tray",
+        "The flared front helps material slide out as the handles rise."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "独轮手推车",
+      "Wheelbarrow"
+    ],
+    "hint": [
+      "抬把手",
+      "Lift handles"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "车轮是支点，货物夹在轮轴和手之间。同样重的一袋土，往车轮那边挪一点，把手就轻一些。",
+      "The load sits between the axle and the hands. Moving the same bag closer to the wheel reduces the force at the handles."
+    ],
+    "steps": [
+      [
+        "wheel",
+        "把轮轴穿进轮毂。",
+        "Insert the axle through the hub."
+      ],
+      [
+        "handles",
+        "把两根长把手接在轮轴两侧。",
+        "Fit the two handles around the axle."
+      ],
+      [
+        "legs",
+        "两只停车脚朝下。",
+        "Point the feet down."
+      ],
+      [
+        "bed",
+        "车斗较斜的一头对着独轮。",
+        "Face the sloping end towards the wheel."
+      ]
+    ]
+  },
+  "keywords": "小推车 花园 杠杆 独轮车 wheelbarrow yard lever",
+  "scope": [
+    "只示意车架绕轴抬起，不计算装载与车轮滚动。",
+    "The frame tips about the axle. Rolling and loose loads are omitted."
+  ],
+  "poster": 0.232
+}

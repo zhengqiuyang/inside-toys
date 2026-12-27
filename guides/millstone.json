@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Hand quern",
+    "action": "Grind",
+    "stages": [
+      "Start",
+      "Half turn",
+      "One turn",
+      "Half again",
+      "Two turns"
+    ],
+    "intro": "Turn the wooden handle. Separate the stones to inspect their slanting grooves.",
+    "parts": {
+      "tray": [
+        "Flour tray",
+        "A raised wooden rim catches flour falling all round the stones."
+      ],
+      "bed": [
+        "Bedstone",
+        "The lower stone stays put. Furrows between the ridges lead from the inner region out to the edge."
+      ],
+      "axis": [
+        "Spindle",
+        "The centre pin keeps the upper stone from sliding sideways."
+      ],
+      "runner": [
+        "Runner",
+        "The upper stone presses down and turns. Its underside has a second set of ridges crossing those below."
+      ],
+      "feed": [
+        "Feed eye",
+        "An opening beside the spindle feeds grain between the stones, opposite the handle."
+      ],
+      "grip": [
+        "Hand grip",
+        "The grip is near the rim. A longer lever arm gives more torque for the same push."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "石磨",
+      "Quern"
+    ],
+    "hint": [
+      "看看磨眼和木柄隔着多远。",
+      "Follow the feed hole around the spindle."
+    ],
+    "paper": "#e9e4db"
+  },
+  "keywords": "磨盘 磨豆 石磨 谷粒 millstone hand quern grain",
+  "poster": 0.103,
+  "scope": [
+    "磨眼和磨齿为表面示意，未模拟谷粒破碎与出粉。",
+    "The eye and furrows are surface details. Kernel crushing and flour flow are omitted."
+  ],
+  "notes": {
+    "why": [
+      "下盘不动，上盘绕磨心转。谷粒从轴旁的磨眼落进去，两面的磨齿交错碾过，压碎谷粒。粉末沿沟槽移向盘边，落进下面的木盘。",
+      "The runner turns over a fixed bedstone. Grain enters beside the spindle, where crossing ridges crush it. The grooves lead flour to the rim and into the wooden tray."
+    ],
+    "steps": [
+      [
+        "tray bed",
+        "把下磨盘搁在木盘中央，磨齿朝上。",
+        "Centre the bedstone in the tray, ridges up."
+      ],
+      [
+        "axis",
+        "把磨心轴竖在下磨盘中央。",
+        "Set the spindle in the centre."
+      ],
+      [
+        "runner",
+        "让上磨盘沿轴落下，两面磨齿相对。",
+        "Lower the runner with its ridges facing down."
+      ],
+      [
+        "feed grip",
+        "装上磨眼和木柄，分列磨心两侧。",
+        "Place the feed eye and handle on opposite sides."
+      ]
+    ]
+  }
+}

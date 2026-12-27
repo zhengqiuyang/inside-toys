@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Greenhouse",
+    "intro": "Watch the slim rod extend and tip the roof vent open. Warm air has a way out.",
+    "action": "Warm up",
+    "stages": [
+      "Closed",
+      "Warm",
+      "Open"
+    ],
+    "parts": {
+      "pots": [
+        "Seed bed",
+        "The bed supports three small plants."
+      ],
+      "frame": [
+        "Walls",
+        "Clear walls admit sunlight. A long hinge runs along the ridge."
+      ],
+      "fixed": [
+        "Fixed roof",
+        "This side stays in place. Both panes shed rain when shut."
+      ],
+      "vent": [
+        "Opening vent",
+        "The vent pivots at the ridge, lifting the outer edge."
+      ],
+      "piston": [
+        "Thermal opener",
+        "Wax inside expands as it warms, pushing out the rod."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "温室天窗",
+      "Greenhouse"
+    ],
+    "hint": [
+      "升温",
+      "Warm up"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "感温缸内的蜡受热膨胀，推动活塞。撑杆变长，玻璃天窗就沿着铰链向外翻。",
+      "Warming wax extends the piston. The longer strut pivots the glass panel outward."
+    ],
+    "steps": [
+      [
+        "pots",
+        "先把三盆苗安在苗床上。",
+        "Stand the three plants in the bed."
+      ],
+      [
+        "frame",
+        "把前后两个屋架立好，接上横梁。",
+        "Connect the two gables with the ridge bar."
+      ],
+      [
+        "fixed",
+        "先盖住右边一半。",
+        "Fit the fixed pane to the right."
+      ],
+      [
+        "vent",
+        "把左边的活动窗扇接到屋脊上。",
+        "Hinge the vent at the ridge."
+      ],
+      [
+        "piston",
+        "把撑杆下端装在横架上，上端抵住窗扇。",
+        "Pin the opener below and attach it to the vent."
+      ]
+    ]
+  },
+  "keywords": "暖房 花房 温室 热胀 自动开窗 greenhouse opener wax",
+  "scope": [
+    "省略感温缸内部和复位弹簧，行程放大。",
+    "The opener and return spring are simplified. Travel is exaggerated."
+  ],
+  "poster": 0.873
+}

@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Kaleidoscope",
+    "intro": "Turn the rim and follow an orange diamond. Watch the five copies move with it.",
+    "action": "Turn rim",
+    "stages": [
+      "Line up",
+      "Open",
+      "Overlap",
+      "Spread",
+      "Reset"
+    ],
+    "parts": {
+      "light": [
+        "Pattern",
+        "The enlarged pattern stands in for the view inside. Neighbouring sectors mirror one another."
+      ],
+      "shards": [
+        "Moving motifs",
+        "Two bright dots flank each orange diamond. Their distances from the centre change together."
+      ],
+      "cap": [
+        "Cell",
+        "The real chips sit at the far end. Turning the cell rearranges them and changes the reflected image."
+      ],
+      "mirrors": [
+        "Mirrors",
+        "Three long mirrors form an equilateral triangle. Images meet along edges where two mirrors stand sixty degrees apart."
+      ],
+      "case": [
+        "Barrel",
+        "The barrel holds the mirror angles steady. Remove it for a side view of the triangular passage."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "万花筒",
+      "Kaleidoscope"
+    ],
+    "hint": [
+      "转一下筒口。盯住一片橙色菱形，周围的五片也会跟着开合。",
+      "Turn the rim and follow an orange diamond. Watch the five copies move with it."
+    ],
+    "paper": "#e3dfed"
+  },
+  "notes": {
+    "why": [
+      "两面镜子夹成六十度时，一小片颜色经反复反射，就能在一圈里拼出六份。把三面镜子围起来，边上的图案还会继续往外排。",
+      "At an angle of sixty degrees, two mirrors repeat a sliver of colour in six sectors around a circle. A third mirror lets the pattern tile outwards."
+    ],
+    "steps": [
+      [
+        "mirrors",
+        "把三面长镜合成三角形。",
+        "Arrange the mirrors in a triangle."
+      ],
+      [
+        "case",
+        "套好外筒，固定镜面夹角。",
+        "Slide on the barrel to fix the mirror angles."
+      ],
+      [
+        "cap",
+        "把彩片盒扣在筒底。",
+        "Clip the chip cell onto the far end."
+      ],
+      [
+        "light shards",
+        "对齐筒口的两层图样，看六瓣怎样相接。",
+        "Align the two pattern layers at the viewing end."
+      ]
+    ]
+  },
+  "keywords": "万花筒 对称 光学 反射 镜像 kaleidoscope mirror symmetry",
+  "scope": [
+    "筒口把镜内图样放大展示，色块开合按预设变化，不计算实际光路。",
+    "The viewing end displays an enlarged pattern. Its motion illustrates reflection without tracing light rays."
+  ],
+  "poster": 0.178
+}

@@ -1,0 +1,653 @@
+{
+  "version": 1,
+  "id": "sprinkler",
+  "name": "旋转喷头",
+  "intro": "两个喷嘴都拐了弯。水往一边冲，横臂就朝另一边转。",
+  "motion": "turn",
+  "action": "喷水",
+  "seconds": 2.33,
+  "stages": [
+    "喷水",
+    "半圈",
+    "一周"
+  ],
+  "span": 10.35,
+  "expandedSpan": 15.8355,
+  "view": [
+    0.469,
+    0.7,
+    1
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "地座",
+      "note": "底座接在水管上，让水从中心向上走。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.46,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.342,
+            1.018
+          ],
+          "size": [
+            0.445,
+            0.25,
+            2.146
+          ],
+          "round": 0.109,
+          "color": "#15644d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.881614,
+            -1.342,
+            -0.509
+          ],
+          "size": [
+            0.445,
+            0.25,
+            2.146
+          ],
+          "round": 0.109,
+          "color": "#15644d",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            60,
+            -180
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.881614,
+            -1.342,
+            -0.509
+          ],
+          "size": [
+            0.445,
+            0.25,
+            2.146
+          ],
+          "round": 0.109,
+          "color": "#15644d",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -60,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.08,
+            0
+          ],
+          "radius": 0.616,
+          "height": 0.582,
+          "color": "#339361",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.078,
+            1.15
+          ],
+          "radius": 0.312,
+          "height": 1.683,
+          "color": "#f9be16",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            0,
+            -1.078,
+            1.954
+          ],
+          "radius": 0.357,
+          "inner": 0.179,
+          "height": 0.275,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joint",
+      "name": "旋转接头",
+      "note": "外管固定，内管带着横臂绕竖轴转动。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.154,
+        0.51,
+        0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.4,
+            0
+          ],
+          "radius": 0.294,
+          "height": 1.215,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "tube",
+          "at": [
+            0,
+            -0.659,
+            0
+          ],
+          "radius": 0.427,
+          "inner": 0.301,
+          "height": 0.328,
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "分水臂",
+      "note": "横管把水分到两端。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.513,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.389,
+            0
+          ],
+          "radius": 0.178,
+          "height": 5.216,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.473,
+            0
+          ],
+          "radius": 0.524,
+          "height": 0.741,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.86,
+            0
+          ],
+          "radius": 0.33,
+          "height": 0.128,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.53,
+            0.389,
+            0.33
+          ],
+          "radius": 0.229,
+          "height": 0.937,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.531,
+            0.389,
+            0
+          ],
+          "radius": 0.24,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.53,
+            0.389,
+            -0.33
+          ],
+          "radius": 0.229,
+          "height": 0.937,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.531,
+            0.389,
+            0
+          ],
+          "radius": 0.24,
+          "color": "#df3229",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            -360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "name": "左水线",
+      "note": "水流偏离中心，反作用力对转轴产生力矩。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.74,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.388,
+            0.86
+          ],
+          "radius": 0.121,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.526579,
+            1.102727
+          ],
+          "radius": 0.116909,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.610132,
+            1.345455
+          ],
+          "radius": 0.112818,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.638661,
+            1.588182
+          ],
+          "radius": 0.108727,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.612165,
+            1.830909
+          ],
+          "radius": 0.104636,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.530645,
+            2.073636
+          ],
+          "radius": 0.100545,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.394099,
+            2.316364
+          ],
+          "radius": 0.096455,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            0.202529,
+            2.559091
+          ],
+          "radius": 0.092364,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            -0.044066,
+            2.801818
+          ],
+          "radius": 0.088273,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            -0.345686,
+            3.044545
+          ],
+          "radius": 0.084182,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            -0.702331,
+            3.287273
+          ],
+          "radius": 0.080091,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.53,
+            -1.114,
+            3.53
+          ],
+          "radius": 0.076,
+          "color": "#32add6",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            -360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "name": "右水线",
+      "note": "水流偏离中心，反作用力对转轴产生力矩。",
+      "evidence": "illustrative",
+      "explode": [
+        1.74,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.388,
+            -0.86
+          ],
+          "radius": 0.121,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.526579,
+            -1.102727
+          ],
+          "radius": 0.116909,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.610132,
+            -1.345455
+          ],
+          "radius": 0.112818,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.638661,
+            -1.588182
+          ],
+          "radius": 0.108727,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.612165,
+            -1.830909
+          ],
+          "radius": 0.104636,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.530645,
+            -2.073636
+          ],
+          "radius": 0.100545,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.394099,
+            -2.316364
+          ],
+          "radius": 0.096455,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            0.202529,
+            -2.559091
+          ],
+          "radius": 0.092364,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            -0.044066,
+            -2.801818
+          ],
+          "radius": 0.088273,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            -0.345686,
+            -3.044545
+          ],
+          "radius": 0.084182,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            -0.702331,
+            -3.287273
+          ],
+          "radius": 0.080091,
+          "color": "#32add6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.53,
+            -1.114,
+            -3.53
+          ],
+          "radius": 0.076,
+          "color": "#32add6",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            -360,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

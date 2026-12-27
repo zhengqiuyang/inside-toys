@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Weather vane",
+    "intro": "The broad tail is pushed downwind. The point turns to face the wind.",
+    "action": "Shift wind",
+    "stages": [
+      "Aligned",
+      "Shift",
+      "Return"
+    ],
+    "parts": {
+      "mast": [
+        "Mast",
+        "The upright spindle lets the vane turn horizontally."
+      ],
+      "cross": [
+        "Compass arms",
+        "The four fixed points give a reference. The red bead marks north."
+      ],
+      "arrow": [
+        "Pointer",
+        "The bar is balanced about its vertical pivot."
+      ],
+      "tail": [
+        "Tail fin",
+        "A wide surface far from the axis gives the wind leverage."
+      ],
+      "bird": [
+        "Rooster",
+        "The rooster faces the point so the direction is easy to see from afar."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "公鸡风向标",
+      "Weather vane"
+    ],
+    "hint": [
+      "换风向",
+      "Shift wind"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "侧风推着大尾翼转，直到尾翼落在下风侧。箭头指向来风的一端，固定横杆用来认方位。",
+      "A crosswind pushes the broad fin downwind. The point faces the incoming air, and the stationary arms give a reference."
+    ],
+    "steps": [
+      [
+        "mast",
+        "把立杆插进圆座。",
+        "Set the post upright in the foot."
+      ],
+      [
+        "cross",
+        "对齐四根方位杆，把红珠朝北。",
+        "Align the compass arms with the red bead north."
+      ],
+      [
+        "arrow",
+        "把尖头横杆套在立杆顶部。",
+        "Mount the arrow on the spindle."
+      ],
+      [
+        "tail",
+        "尾翼装在尖头的另一端。",
+        "Fit the fin opposite the arrowhead."
+      ],
+      [
+        "bird",
+        "把公鸡立在箭杆中央，嘴朝尖头。",
+        "Fit the rooster with its beak towards the tip."
+      ]
+    ]
+  },
+  "keywords": "风向鸡 指南 风标 weather vane rooster wind",
+  "scope": [
+    "用手转动代替风力，未模拟气流。",
+    "Turn by hand to represent a change of wind direction."
+  ],
+  "poster": 0.032
+}

@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Spiral candy machine",
+    "action": "Vend",
+    "stages": [
+      "Crank",
+      "Advance",
+      "Clear",
+      "Drop",
+      "Reset"
+    ],
+    "intro": "Turn the crank and follow the green sweet on the right.",
+    "parts": {
+      "worm": [
+        "Feed helix",
+        "Each gap holds one sweet. One turn advances the pattern by one pitch."
+      ],
+      "base": [
+        "Hopper and chute",
+        "A clear trough guides the sweets towards an open drop at the end."
+      ],
+      "row": [
+        "Queue of sweets",
+        "A coil behind each sweet pushes it along without making it orbit the shaft."
+      ],
+      "drop": [
+        "Leading sweet",
+        "Once the leading sweet clears the trough it drops into the catch tray."
+      ],
+      "glazing": [
+        "Clear window",
+        "A clear panel holds the spare sweets in view above the conveyor."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "糖果机",
+      "Candy"
+    ],
+    "hint": [
+      "摇一圈，盯住最右边的绿糖球。",
+      "Turn the crank and follow the green sweet on the right."
+    ],
+    "paper": "#eeebd7",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "螺旋圈转了一周，看上去又回到了原位。夹在里面的糖球却已经往前挪了一格，最前面的一颗掉进托盘。",
+      "After one turn the helix looks the same, but each sweet has moved one pitch forward. The leading one drops into the tray."
+    ],
+    "steps": [
+      [
+        "base",
+        "糖管放平，开口朝右。",
+        "Fit the trough with the outlet on the right."
+      ],
+      [
+        "worm",
+        "从左侧把螺旋轴穿进糖管。",
+        "Feed the helix into the trough from the left."
+      ],
+      [
+        "row",
+        "从前向后把糖球逐个排进圈里。",
+        "Place one sweet inside each turn."
+      ],
+      [
+        "drop",
+        "最后一颗绿色糖球放在出口边上。",
+        "Set the green sweet next to the outlet."
+      ],
+      [
+        "glazing",
+        "装好上层糖架，最后合上透明面板。",
+        "Fit the top shelf and close the front window."
+      ]
+    ]
+  },
+  "keywords": "糖果 糖豆 扭糖机 螺旋 输送 candy machine spiral auger dispenser",
+  "scope": [
+    "上层只展示备用糖，糖球沿预设轨迹移动和回位。",
+    "The upper shelf displays spare sweets. The queue and drop follow set paths and reset together."
+  ],
+  "poster": 0.564
+}

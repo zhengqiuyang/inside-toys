@@ -1,7 +1,17 @@
 /* The history view uses the catalogue's existing links and still images. */
 (function (scope) {
   'use strict';
-  scope.InsideLogbook = function ({ $, t, icon, dialog, make, resource, catalogue, changePlayer }) {
+  scope.InsideLogbook = function ({
+    $,
+    t,
+    icon,
+    dialog,
+    make,
+    resource,
+    catalogue,
+    changePlayer,
+    historyUpdated,
+  }) {
     const objects = () => catalogue().filter((o) => o.id !== 'local');
     let store;
     try {
@@ -192,6 +202,7 @@
       if (!records) return;
       records.refresh();
       if (current) stat(records.read().counts[current.id] || 0);
+      historyUpdated?.();
     }
     addEventListener('storage', (e) => {
       if (!e.key || e.key.startsWith('inside.play.v1.')) refresh();
@@ -200,6 +211,6 @@
       if (document.hidden) records?.flush();
       else refresh();
     });
-    return { bind, sync, hit };
+    return { bind, sync, hit, counts: () => records?.read().counts ?? {} };
   };
 })(globalThis);

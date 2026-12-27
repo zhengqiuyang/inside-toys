@@ -1,0 +1,94 @@
+{
+  "english": {
+    "name": "Table football",
+    "intro": "Red shoots and blue blocks. Watch red slide across the pitch to set up another shot.",
+    "action": "Kick",
+    "stages": [
+      "Kick",
+      "Block",
+      "Rebound",
+      "Goal",
+      "Reset"
+    ],
+    "parts": {
+      "ball": [
+        "Ball",
+        "Blue reverses the ball. Red slides along the rod to meet the rebound."
+      ],
+      "rod0": [
+        "Red keeper",
+        "One player on a sliding rod covers either side of the red goal."
+      ],
+      "rod1": [
+        "Red attack",
+        "After the first shot is blocked, a sliding motion lines up the striker for a second kick."
+      ],
+      "rod2": [
+        "Blue defence",
+        "A blue player reaches out to block, then draws back. The second shot passes between the two defenders."
+      ],
+      "rod3": [
+        "Blue keeper",
+        "The keeper moves to one side and leaves a gap for red."
+      ],
+      "rails": [
+        "Walls and goals",
+        "Four pairs of bushings support the rods. Gaps in the end walls mark the two goals."
+      ],
+      "pitch": [
+        "Pitch",
+        "Painted lines mark midfield and the goal areas. The four rod paths stay fixed across the table."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "桌上足球",
+      "Foosball"
+    ],
+    "hint": [
+      "红队先起脚，蓝队把球挡回来。看红队怎样沿杆挪半步，再把球送进球门。",
+      "Red shoots and blue blocks. Watch red slide across the pitch to set up another shot."
+    ],
+    "paper": "#e7e7d7"
+  },
+  "notes": {
+    "why": [
+      "沿杆推拉，球员在场上横移。拧动握把，脚尖绕杆画弧。两种动作合起来，就能先移到回球路线上，再把球从后卫之间踢过去。",
+      "Sliding a rod moves the players across the pitch. Twisting it swings their feet in an arc. Together these movements line a player up with a rebound and drive a shot between defenders."
+    ],
+    "steps": [
+      [
+        "pitch",
+        "铺好绿台面，白色中线横过球场。",
+        "Set the pitch with its white halfway line across the table."
+      ],
+      [
+        "rails",
+        "装好边墙，两端留出球门。",
+        "Fit the walls with a goal at each end."
+      ],
+      [
+        "rod0 rod3",
+        "把两根单人杆装在球门前。",
+        "Fit the single-player rods in front of the goals."
+      ],
+      [
+        "rod1 rod2",
+        "中间装双人杆，握把左右错开。",
+        "Fit the double-player rods with handles on opposite sides."
+      ],
+      [
+        "ball",
+        "把球放在红队前锋脚边。",
+        "Place the ball by the red striker."
+      ]
+    ]
+  },
+  "keywords": "桌上足球 手足球 射门 传球 foosball table football soccer",
+  "scope": [
+    "四杆微型球台，传球、挡球和射门都按预设时序演示。",
+    "This miniature four-rod table plays a fixed sequence of kicks, blocks and shots."
+  ],
+  "poster": 0.376
+}

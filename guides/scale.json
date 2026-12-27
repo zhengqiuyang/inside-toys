@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Kitchen spring scale",
+    "action": "Weigh",
+    "stages": [
+      "Load",
+      "Compress",
+      "Settle",
+      "Unload",
+      "Return"
+    ],
+    "intro": "Set the fruit on the pan. Watch the needle overshoot before it settles.",
+    "parts": {
+      "needle": [
+        "Pinion and needle",
+        "A straight rack turns a pinion. A long pointer makes small changes in angle easier to see."
+      ],
+      "housing": [
+        "Housing and dial",
+        "The stand guides the tray up and down. The dial stays fixed."
+      ],
+      "spring": [
+        "Load spring",
+        "The spring bears on the base. More weight compresses it further."
+      ],
+      "pan": [
+        "Tray and rack",
+        "The tray stem pushes on the spring seat. A short rack moves down with it."
+      ],
+      "oranges": [
+        "Citrus fruit",
+        "When the fruit lands, the needle overshoots and settles after a small bounce."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "弹簧秤",
+      "Scale"
+    ],
+    "hint": [
+      "把橘子放上去，留意红针停下前多走的那一小段。",
+      "Set the fruit on the pan. Watch the needle overshoot before it settles."
+    ],
+    "paper": "#eeebd7",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "重量压低托盘，弹簧被压短。跟着托盘下降的齿条带动小齿轮，把这段位移变成表盘上指针的转角。",
+      "The load compresses the spring. A rack attached to the tray turns a pinion, converting that short stroke into a sweep of the needle."
+    ],
+    "steps": [
+      [
+        "housing",
+        "装好秤座，刻度盘朝前。",
+        "Fit the housing with the dial facing forward."
+      ],
+      [
+        "spring",
+        "把弹簧下端坐进底板上的圆槽。",
+        "Seat the spring against the base."
+      ],
+      [
+        "pan",
+        "接上托盘杆，齿条朝前。",
+        "Attach the tray stem with the rack in front."
+      ],
+      [
+        "needle",
+        "让小齿轮咬住齿条，指针放在刻度前。",
+        "Mesh the pinion with the rack, needle in front of the dial."
+      ],
+      [
+        "oranges",
+        "把柑橘放到托盘上方。",
+        "Centre the fruit over the pan."
+      ]
+    ]
+  },
+  "keywords": "称重 厨房秤 指针 弹簧秤 scales spring weighing dial",
+  "scope": [
+    "只演示压缩和读数的对应关系，不给出实际重量。",
+    "The dial illustrates deflection without a calibrated weight reading."
+  ],
+  "poster": 0.478
+}

@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Cherry pitter",
+    "action": "Pit",
+    "stages": [
+      "Align",
+      "Touch",
+      "Push",
+      "Drop",
+      "Reset"
+    ],
+    "intro": "Press the red cap and watch below the fruit.",
+    "parts": {
+      "punch": [
+        "Punch",
+        "The forked tip pushes the stone through the opening. The button and shaft rise together."
+      ],
+      "stand": [
+        "Frame",
+        "The guide and the opening below share an axis through the fruit."
+      ],
+      "cup": [
+        "Fruit seat",
+        "The hole passes the stone but supports the larger fruit."
+      ],
+      "tray": [
+        "Catch dish",
+        "The dish catches the stone. Lower the view to see it clear the seat."
+      ],
+      "fruit": [
+        "Cherry",
+        "The fruit flattens against its seat. Cutaway reveals the stone inside."
+      ],
+      "pit": [
+        "Stone",
+        "The punch drives the stone through the fruit, then gravity carries it into the dish."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "去核器",
+      "Pitter"
+    ],
+    "hint": [
+      "压下红钮，再从果托底下找找果核。",
+      "Press the red cap and watch below the fruit."
+    ],
+    "paper": "#efe4dc",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "果托和推针之间留着一条直通的路。孔口托住果肉，较小的果核被推过孔口，掉到下方的碟里。",
+      "The seat holds the flesh while the punch drives the smaller stone straight through the hole and into the dish."
+    ],
+    "steps": [
+      [
+        "stand",
+        "立起机架，导孔朝上。",
+        "Stand the frame with the guide up."
+      ],
+      [
+        "cup",
+        "把带孔果托放在针尖正下方。",
+        "Centre the perforated seat below the punch."
+      ],
+      [
+        "tray",
+        "接核碟放到底座中央。",
+        "Place the dish in the base."
+      ],
+      [
+        "fruit",
+        "让樱桃的凹口对准推针。",
+        "Align the dimple with the punch."
+      ],
+      [
+        "pit",
+        "剖面中把核放回果肉中央。",
+        "Centre the stone inside the fruit."
+      ],
+      [
+        "punch",
+        "推针穿入导孔，按钮朝上。",
+        "Slide the punch into the guide, button up."
+      ]
+    ]
+  },
+  "keywords": "去核器 樱桃 水果 果核 cherry pitter press pit",
+  "scope": [
+    "果肉只做轻微压缩，省略破口和汁液，每轮复原。",
+    "The fruit compresses slightly and resets. Tearing and juice are omitted."
+  ],
+  "poster": 0.047
+}

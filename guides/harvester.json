@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Combine harvester",
+    "action": "Reel",
+    "stages": [
+      "Ready",
+      "Down",
+      "Feed",
+      "Up",
+      "Turn"
+    ],
+    "intro": "Follow the red bar. It circles the shaft while its fingers keep pointing down.",
+    "parts": {
+      "reel": [
+        "Reel",
+        "Five spokes on each side carry the bars. At the bottom the bars move towards the machine."
+      ],
+      "bar-0": [
+        "Reel bat 1",
+        "The bat orbits the main shaft with its tines facing down. The eccentric linkage controlling the angle is omitted."
+      ],
+      "bar-1": [
+        "Reel bat 2",
+        "The bat orbits the main shaft with its tines facing down. The eccentric linkage controlling the angle is omitted."
+      ],
+      "bar-2": [
+        "Reel bat 3",
+        "The bat orbits the main shaft with its tines facing down. The eccentric linkage controlling the angle is omitted."
+      ],
+      "bar-3": [
+        "Reel bat 4",
+        "The bat orbits the main shaft with its tines facing down. The eccentric linkage controlling the angle is omitted."
+      ],
+      "bar-4": [
+        "Reel bat 5",
+        "The bat orbits the main shaft with its tines facing down. The eccentric linkage controlling the angle is omitted."
+      ],
+      "auger": [
+        "Auger",
+        "The flights wind in opposite directions so the two sides feed towards the centre."
+      ],
+      "header": [
+        "Header",
+        "The green tray receives the crop. Cut it away to expose the auger."
+      ],
+      "cab": [
+        "Cab and grain bin",
+        "The cab overlooks the header. A high green bin behind it holds grain."
+      ],
+      "wheels": [
+        "Running gear",
+        "Large front wheels sit behind the header. The machine stays stationary here."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "收割机",
+      "Harvester"
+    ],
+    "hint": [
+      "看细齿怎样把谷物拨向割台。",
+      "Watch the tines sweep back toward the header."
+    ],
+    "paper": "#e8eadc"
+  },
+  "keywords": "联合收割机 拨禾轮 收获 麦田 combine harvester reel farm",
+  "scope": [
+    "横杆保持固定姿态，螺旋按短段绘制，省略谷物流动与切割。",
+    "The tines stay upright and short segments suggest the auger. Crop flow and cutting are omitted."
+  ],
+  "notes": {
+    "why": [
+      "拨禾轮把作物从前上方拨向割台。横杆走到最低处时向后扫，接着抬起。后方横着的螺旋把割台两侧的谷物向中间送。",
+      "The rotating reel sweeps the crop towards the header. Its bars travel back at the bottom and lift clear. An auger behind the reel moves the crop inward from both sides."
+    ],
+    "steps": [
+      [
+        "wheels cab",
+        "把粮箱和驾驶室装在高底盘上。",
+        "Fit the cab and grain bin above the wheels."
+      ],
+      [
+        "header auger",
+        "把横向搅龙放进绿色割台。",
+        "Set the auger across the tray."
+      ],
+      [
+        "reel",
+        "把拨禾轮架到两根支臂上。",
+        "Seat the reel on its arms."
+      ],
+      [
+        "bar-0 bar-1 bar-2 bar-3 bar-4",
+        "五根横杆各占一个位置，细齿朝下。",
+        "Space the five bats around the reel, tines down."
+      ]
+    ]
+  }
+}

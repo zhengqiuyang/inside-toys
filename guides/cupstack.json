@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Cup stacking",
+    "intro": "Two stacks become a pyramid and nest again. Follow the yellow cup from the left stack to the middle of the bottom row.",
+    "action": "Stack",
+    "stages": [
+      "Two stacks",
+      "Base",
+      "Bridge",
+      "Peak",
+      "Nest"
+    ],
+    "parts": {
+      "cup0": [
+        "Left base",
+        "This cup stays on the mat. It starts under two nested cups and ends under the orange one."
+      ],
+      "cup1": [
+        "Right base",
+        "The right base stays put, its wide rim against the mat."
+      ],
+      "cup2": [
+        "Centre base",
+        "Yellow moves from the top of the left stack to support both middle cups."
+      ],
+      "cup3": [
+        "Right bridge",
+        "Its rim bridges two lower cups, one side resting on the yellow cup."
+      ],
+      "cup4": [
+        "Left bridge",
+        "Orange spans the left gap. Its top is level with the other bridge."
+      ],
+      "cup5": [
+        "Top",
+        "The final cup rises from the right to crown the bridge. It comes off first."
+      ],
+      "mat": [
+        "Stacking mat",
+        "Three marks set equal gaps in the bottom row for a level bridge."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "速叠杯",
+      "Cup stack"
+    ],
+    "hint": [
+      "两摞杯子搭成三层，再从顶上拆回来。盯住黄色那只，它从左边出来，留在最底层。",
+      "Two stacks become a pyramid and nest again. Follow the yellow cup from the left stack to the middle of the bottom row."
+    ],
+    "paper": "#e5e9e1"
+  },
+  "notes": {
+    "why": [
+      "杯壁上窄下宽，收起来能一只套一只。摞成塔时，上层杯口跨在两只杯底上。先把底层的空隙分匀，两只桥杯才会一样高。",
+      "Tapered walls let the cups nest. To build a tower, each upper rim bridges two smaller bases below. Equal gaps in the bottom row keep the bridge level."
+    ],
+    "steps": [
+      [
+        "mat",
+        "把计时垫铺平，三个浅圈横排。",
+        "Set the mat with the three marks in a row."
+      ],
+      [
+        "cup0 cup1",
+        "把青杯和蓝杯放在两侧浅圈上。",
+        "Place teal and blue over the outer marks."
+      ],
+      [
+        "cup4 cup5",
+        "左边套上橙杯，右边套上红杯。",
+        "Nest orange on the left and red on the right."
+      ],
+      [
+        "cup2 cup3",
+        "黄杯叠到左摞，浅蓝杯叠到右摞。",
+        "Finish with yellow on the left and sky blue on the right."
+      ]
+    ]
+  },
+  "keywords": "速叠杯 叠杯 金字塔 cup stacking pyramid cascade",
+  "scope": [
+    "杯子按预设顺序移位，用小圆点表示杯底通气孔。",
+    "The sequence is preset. Dots mark the vents in the cup bases."
+  ],
+  "poster": 0.497
+}

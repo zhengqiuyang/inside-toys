@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Bin-lift truck",
+    "action": "Tip",
+    "stages": [
+      "Hooked",
+      "Raise",
+      "Tip",
+      "Lower",
+      "Parked"
+    ],
+    "intro": "Watch the top of the bin. The lid swings on its own hinge as the bin tips.",
+    "parts": {
+      "bin": [
+        "Wheelie bin",
+        "The bin rests on the lift. Both small wheels leave the ground as the carrier turns."
+      ],
+      "lid": [
+        "Hinged lid",
+        "The lid turns on the rear hinge once the bin passes the tipping point."
+      ],
+      "lift": [
+        "Lift arms",
+        "Arms on one shaft flank the bin. Their hooks fit under the rim."
+      ],
+      "hopper": [
+        "Hopper",
+        "The rear hopper sits below the inverted bin. It stays empty to show the alignment."
+      ],
+      "box": [
+        "Body",
+        "The hopper opens into the body. The internal compactor is omitted."
+      ],
+      "truck": [
+        "Cab and chassis",
+        "The lift moves at the rear while the cab and wheels stay fixed."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "垃圾车",
+      "Bin lift"
+    ],
+    "hint": [
+      "按住翻起垃圾桶，松手把轮子放回地面。",
+      "Hold to tip the bin. Release to put its wheels back down."
+    ],
+    "paper": "#e6ece1"
+  },
+  "keywords": "环卫车 垃圾桶 举升 翻转 垃圾运输 bin lifter refuse truck recycling",
+  "poster": 0.291,
+  "scope": [
+    "预设桶盖相对转角，省略垃圾、压缩机构和油路。",
+    "Lid angle is preset. Contents, compactor and hydraulics are omitted."
+  ],
+  "notes": {
+    "why": [
+      "两根翻转臂绕车尾的横轴转动，把垃圾桶送到料斗上方。桶盖还有一根独立的轴，桶身倾斜时，盖子能绕这根轴翻开。",
+      "Two arms turn on the rear shaft to lift the bin over the hopper. A separate pivot lets the lid swing away as the bin tips."
+    ],
+    "steps": [
+      [
+        "truck box",
+        "把绿车厢放在后两排车轮上。",
+        "Fit the body above the rear axles."
+      ],
+      [
+        "hopper lift",
+        "在料斗两侧接上翻转臂。",
+        "Fit the arms on either side of the hopper."
+      ],
+      [
+        "bin",
+        "把桶沿挂到托钩上。",
+        "Set the rim on the carrier hooks."
+      ],
+      [
+        "lid",
+        "把黑色桶盖接到桶口后沿。",
+        "Hinge the lid at the rear rim."
+      ]
+    ]
+  }
+}
