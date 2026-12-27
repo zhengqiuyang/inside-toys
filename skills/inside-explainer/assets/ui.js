@@ -1608,6 +1608,8 @@
   });
   addEventListener('keyup', (e) => {
     if (e.code === 'Space' && space) {
+      // After a touch the button can still be active. Space already fired on keydown.
+      if (e.target === $('#act')) e.preventDefault();
       space = false;
       release();
     }

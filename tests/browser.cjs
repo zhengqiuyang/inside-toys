@@ -984,6 +984,26 @@ test('A burst of taps reaches the mallet and audio once per manual hit. Muting k
   assert.equal(await p.innerText('[data-stat=total]'), '29');
 });
 
+test('Touch followed immediately by Space counts once for each input, and Enter still works', async (t) => {
+  const p = await opened(t, pageUrl + '?lang=en', {
+    viewport: { width: 390, height: 844 },
+    isMobile: true,
+    hasTouch: true,
+  });
+  await p.tap('.tile[data-id="mokugyo"]');
+  await p.waitForSelector('#act[data-model=mokugyo]');
+  await p.tap('#act');
+  await waitForCount(p, '1');
+  await p.focus('#act');
+  for (let i = 0; i < 7; i++) await p.keyboard.press('Space');
+  await p.keyboard.press('Enter');
+  await phase(p, 1000);
+  assert.equal(await p.textContent('#toyClear b'), '9');
+  await p.tap('#pickAll');
+  await p.tap('#recordOpen');
+  assert.equal(await p.textContent('[data-stat=wood]'), '9');
+});
+
 test('Local player records persist. Auto, viewing and reset do not add plays.', async (t) => {
   const p = await opened(t, pageUrl, { viewport: { width: 320, height: 650 }, hasTouch: true });
   const stats = async (n, distinct, wood) => {
