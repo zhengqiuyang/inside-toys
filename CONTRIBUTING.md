@@ -1,0 +1,80 @@
+# 参与开发 · Contributing
+
+[挑一个想做的动作](ROADMAP.md)。请把一件玩具或一处操作问题放在一个 PR 里。先检查差异和附件，删去本机路径、凭据、照片定位和无关文件。截图只需包含问题所在的区域。
+
+See the [roadmap](ROADMAP.md#english). Keep each contribution focused. Review the diff and attachments for local paths, credentials, location metadata and unrelated files.
+
+报告问题时，请写下物件名、视图、浏览器、窗口宽度和复现操作。动作问题请注明进度位置。欢迎提供自己有权分享的照片、剖面图或零件表。
+
+Include the object, view, browser, viewport size and steps. For motion issues, include the position on the timeline. Only share material you have permission to contribute.
+
+## 开发入口 · Development
+
+直接打开 [index.html](index.html)。保留 `file://` 支持，尽量避免运行时依赖和远程请求。
+
+| 文件 | 责任 |
+| --- | --- |
+| [catalog.js](catalog.js) · [switches.js](switches.js) | 内置物件的双语介绍、参考资料和取景 |
+| [pen.js](pen.js) · [gears.js](gears.js) · [iris.js](iris.js) · [rocker.js](rocker.js) | 四套专用几何和运动关系 |
+| [example.inside.json](skills/inside-explainer/assets/example.inside.json) · [clothespin.inside.json](examples/clothespin.inside.json) | 键盘轴和木夹，用通用格式编写 |
+| [play/desk.js](play/desk.js) · [play/paint.js](play/paint.js) | 随手玩、零件配色和单件网页导出 |
+| [点头鸟](examples/bird.inside.json) · [摩天轮](examples/wheel.inside.json) · [前台铃](examples/bell.inside.json) | 机械关系由 [toys.cjs](tests/toys.cjs) 逐帧检查 |
+| [spec.js](skills/inside-explainer/assets/spec.js) | 校验声明式数据并构造模型 |
+| [stage.js](skills/inside-explainer/assets/stage.js) · [motion.js](skills/inside-explainer/assets/motion.js) | 三维视图、相机、动作与回弹 |
+| [ui.js](skills/inside-explainer/assets/ui.js) · [shell.js](skills/inside-explainer/assets/shell.js) · [style.css](skills/inside-explainer/assets/style.css) | 网站与独立技能共用的界面 |
+| [booklet.js](skills/inside-explainer/assets/booklet.js) · [print-notes.js](print-notes.js) | 生成 OneSheet v1 工程和可编辑图注 |
+| [build.cjs](skills/inside-explainer/scripts/build.cjs) | 把一份数据打包成离线单文件 |
+
+## 新物件 · New objects
+
+先写一份 [v1 模型](skills/inside-explainer/references/format.md)。给有动作的部件设置 `frames`，再拖入页面。常用的几何体无法表达运动关系时，可按 [iris.js](iris.js) 的例子提供 `build(THREE)`。返回的对象包含以下字段。
+
+- `root` 是 Three.js 场景节点。每个零件占一个独立的组。
+- `parts` 是 `{id, group, anchor}` 数组。标注以 `anchor` 的世界坐标为准。零件不可见时，请同时隐藏对应组。
+- `update({phase, spread, cut})` 根据绝对值摆放所有部件，参数范围均为 0 到 1。多次调用同一帧，结果应相同。测试至少包括起点、中间状态、终点、反向拖动和复位。
+
+Keep the model deterministic. Build once, then update the same meshes using absolute poses. Include Chinese and English labels for built-in objects, distinguish observation from inference and link sources in [SOURCES.md](SOURCES.md). Never place model text into raw markup. New interactions should have a keyboard equivalent.
+
+修改示例后，运行 `node tools/sync-model.cjs` 更新 [switch.js](switch.js) 和 [play/models.js](play/models.js)。这样双击打开页面也能读到所有数据。四件玩具的英文对照按零件 ID 写在 [english.js](play/english.js)。编辑图注时要核对 [print-notes.js](print-notes.js) 和小刊生成效果。
+
+修改技能播放器或样式后，用 `node tools/player.cjs` 更新 [play/player.js](play/player.js)，再试一次「配色 → 另存为 → 单件网页」。生成器把播放器压缩后内嵌，模型到导出时才填入。Chrome 需要支持 DecompressionStream 才能直接生成网页。若浏览器不支持，仍可保存 JSON 后用技能脚本打包。
+
+Regenerate embedded model data with `node tools/sync-model.cjs` and rebuild the shareable player with `node tools/player.cjs`. Both commands accept `--check` to detect stale files.
+
+Three.js 在 `vendor` 和技能中各有一份，测试会检查是否一致。
+
+## 验证 · Verification
+
+Node.js 18+ 的基础测试不需要 npm 包。运行 `node tools/check.cjs` 检查语法、内嵌副本和基础测试。装好 Playwright 后可用 `node tools/check.cjs --browser` 加测浏览器。
+
+Run `node tools/check.cjs` with Node.js 18+ for syntax, generated copies and unit tests. After installing Playwright and Chromium, add `--browser` for offline browser coverage.
+
+如需单独排查，可分步运行
+
+```sh
+node tools/sync-model.cjs --check
+node tools/player.cjs --check
+node --test tests/inspect.cjs tests/toys.cjs tests/desk.cjs tests/pen.cjs tests/rocker.cjs tests/gears.cjs tests/iris.cjs tests/spec.cjs tests/motion.cjs tests/builder.cjs
+```
+
+可选浏览器测试使用 Playwright。以下命令在空的开发副本中安装测试依赖，运行时断网。
+
+```sh
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+node --test tests/browser.cjs
+```
+
+设置 `CHROME_CHANNEL=chrome` 可以改用本机 Chrome。测试会在隔离的用户目录里打开本地文件。手动检查触控设备时，分别测试双指缩放、长按松手、拖动零件后切换视图、导入错误数据和键盘焦点。
+
+## 重建图片与视频 · Media
+
+- `node tools/standalone.cjs Inside.html` 把整个展览、字体、四件桌上玩具和纸样放入一个离线页面，只需 Node.js。
+- `node tools/gallery.cjs` 更新说明页截图和九张 WebGL 降级图。需要 Playwright。
+- `node tools/film.cjs frames --proof` 预览关键帧。把 `frames` 换成空文件夹路径。
+- `node tools/film.cjs preview.mp4` 渲染 36 秒、1920 × 1080、每秒 30 帧的无声短片。需要 Playwright 和能编码 H.264 的 FFmpeg。请指定新文件。
+- 字体变动请查看[子集构建说明](fonts/README.md)。
+
+Use a new output path for generated media. The film is rendered frame by frame from the project meshes. No network, music or external recordings are involved.
+
+提交时只包含相关源码、测试、必要的本地资源和引用说明，避免把个人草稿或系统文件放入仓库。

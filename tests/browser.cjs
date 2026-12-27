@@ -1,0 +1,472 @@
+/* Offline browser regression suite. Playwright is an optional developer dependency. */
+'use strict';
+const { chromium } = require('playwright');
+const { pathToFileURL } = require('node:url');
+const path = require('node:path');
+const fs = require('node:fs');
+const os = require('node:os');
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { build, load } = require('../skills/inside-explainer/scripts/build.cjs');
+const root = path.resolve(__dirname, '..');
+const pageUrl = pathToFileURL(path.join(root, 'index.html')).href;
+const example = path.join(root, 'examples', 'clothespin.inside.json');
+const channel = process.env.CHROME_CHANNEL || undefined;
+const ids = ['pen', 'gears', 'iris', 'switch', 'rocker'];
+let browser;
+test.before(async () => {
+  browser = await chromium.launch({ channel, args: ['--enable-unsafe-swiftshader'] });
+});
+test.after(async () => browser?.close());
+const opened = async (t, url = pageUrl, options = {}, app = browser) => {
+  const p = await app.newPage({ offline: true, viewport: { width: 1366, height: 810 }, ...options });
+  const errors = [];
+  p.setDefaultTimeout(9000);
+  p.on('pageerror', (e) => errors.push(e.message));
+  p.on('request', (r) => {
+    if (!/^(?:blob:|data:|file:)/.test(r.url())) errors.push(r.url());
+  });
+  p.on('requestfailed', (r) => errors.push(r.url()));
+  t.after(async () => {
+    await p.close();
+    assert.deepEqual(errors, []);
+  });
+  await p.goto(url);
+  await p.waitForSelector('h1');
+  await p.evaluate(() => document.fonts.ready);
+  return p;
+};
+const phase = (p, n) =>
+  p.waitForFunction((n) => document.getElementById('time').value === String(n), n);
+const centre = async (p, sel) => {
+  const b = await p.locator(sel).boundingBox();
+  assert.ok(b, sel);
+  return [b.x + b.width / 2, b.y + b.height / 2];
+};
+const current = (p, id) => p.locator('nav a[href="#' + id + '"][aria-current]').waitFor();
+
+test('A held press stops, release latches and the next click retracts', async (t) => {
+  const p = await opened(t);
+  await current(p, 'pen');
+  assert.equal(await p.getAttribute('#sound', 'aria-pressed'), 'false');
+  await p.mouse.move(...(await centre(p, '#act')));
+  await p.mouse.down();
+  await phase(p, 250);
+  await p.waitForTimeout(230);
+  assert.equal(await p.inputValue('#time'), '250');
+  await p.mouse.up();
+  await phase(p, 500);
+  await p.click('#act');
+  await phase(p, 1000);
+  await p.focus('#model');
+  await p.keyboard.down('Space');
+  await phase(p, 250);
+  await p.keyboard.up('Space');
+  await phase(p, 500);
+  await p.click('#sound');
+  assert.equal(await p.getAttribute('#sound', 'aria-pressed'), 'true');
+  await p.click('#sound');
+  await p.click('#paper');
+  assert.equal(await p.locator('#content a').count(), 3);
+});
+test('Switching exhibits, orbit, reset, loop, focus, language and parts', async (t) => {
+  const p = await opened(t);
+  for (const id of ids) {
+    await p.click('nav a[href="#' + id + '"]');
+    await current(p, id);
+    await p.waitForSelector('.callout');
+    await p.click('#auto');
+    await p.waitForTimeout(260);
+    await p.click('#auto');
+    assert.equal(await p.getAttribute('#auto', 'aria-pressed'), 'false');
+    await p.click('[data-mode="section"]');
+    await p.click('[data-mode="split"]');
+    await p.focus('#distance');
+    await p.keyboard.press('Home');
+    assert.equal(await p.inputValue('#distance'), '0');
+    await p.keyboard.press('End');
+    await p.click('#lang');
+    assert.equal(await p.inputValue('#distance'), '100');
+    await p.click('#parts');
+    await p.locator('#content .row').last().click();
+    await p.click('#closer');
+    await p.waitForSelector('#far');
+    await p.click('#far');
+    await p.click('#focus');
+    assert.equal(await p.locator('header').isVisible(), false);
+    await p.keyboard.press('Escape');
+    await p.focus('#model');
+    await p.keyboard.press('ArrowUp');
+    await p.keyboard.press('r');
+    assert.equal(await p.locator('canvas').count(), 1);
+  }
+});
+test('A pulled part springs back to the same location', async (t) => {
+  const p = await opened(t);
+  await p.click('[data-mode="split"]');
+  await p.waitForTimeout(950);
+  const marker = '.callout[data-part="refill"] b';
+  const [x, y] = await centre(p, marker);
+  await p.mouse.move(x, y);
+  await p.mouse.down();
+  await p.mouse.move(x + 40, y + 92, { steps: 8 });
+  await p.waitForTimeout(180);
+  const [a, b] = await centre(p, marker);
+  assert.ok(Math.hypot(a - x, b - y) > 65, 'part did not follow pointer');
+  await p.mouse.up();
+  await p.waitForTimeout(940);
+  const [c, d] = await centre(p, marker);
+  assert.ok(Math.hypot(c - x, d - y) < 2, 'part did not return');
+});
+test('The PNG export contains an actual, transparent full-size render', async (t) => {
+  const p = await opened(t);
+  const got = p.waitForEvent('download');
+  await p.click('#shot');
+  const dl = await got;
+  assert.equal(dl.suggestedFilename(), 'pen-section.png');
+  const img = fs.readFileSync(await dl.path());
+  assert.equal(img.toString('ascii', 1, 4), 'PNG');
+  assert.ok(img.readUInt32BE(16) > 1400);
+  assert.equal(img[25], 6);
+  await dl.delete();
+  await p.click('#act');
+  await phase(p, 500);
+});
+test('The full portable exhibition includes the real PDFs, examples, models and fonts', async (t) => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'inside-portable-')),
+    name = path.join(temp, 'Inside.html');
+  fs.writeFileSync(name, require('../tools/standalone.cjs').build());
+  t.after(() => {
+    fs.unlinkSync(name);
+    fs.rmdirSync(temp);
+  });
+  const p = await opened(t, pathToFileURL(name).href);
+  await p.waitForSelector('#model:visible');
+  assert.equal(
+    await p.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').length),
+    2
+  );
+  await p.click('#paper');
+  for (const a of await p.locator('#content a').all()) {
+    const dl = p.waitForEvent('download');
+    await a.click();
+    const file = await dl;
+    const original = path.join(root, 'print', file.suggestedFilename());
+    assert.deepEqual(fs.readFileSync(await file.path()), fs.readFileSync(original));
+    await file.delete();
+  }
+  await p.keyboard.press('Escape');
+  await p.click('#import');
+  await p.click('#content .row');
+  await current(p, 'local');
+  await p.click('#sources');
+  const dl = p.waitForEvent('download');
+  await p.click('#content a[download]');
+  const exportFile = await dl;
+  assert.deepEqual(JSON.parse(fs.readFileSync(await exportFile.path(), 'utf8')), load(example));
+  await exportFile.delete();
+  await p.keyboard.press('Escape');
+  for (const id of ids) {
+    await p.click('nav a[href="#' + id + '"]');
+    await current(p, id);
+  }
+});
+test('A booklet made from a local object preserves every image and can be made twice', async (t) => {
+  const p = await opened(t);
+  await p.setInputFiles('#file', example);
+  await current(p, 'local');
+  for (let i = 0; i < 2; i++) {
+    await p.click('#paper');
+    await p.click('#content .openModel');
+    const dl = p.waitForEvent('download');
+    await p.click('#content .saveBook');
+    const file = await dl;
+    const doc = JSON.parse(fs.readFileSync(await file.path(), 'utf8'));
+    assert.equal(doc.kind, 'OneSheet');
+    assert.equal(doc.version, 1);
+    assert.equal(doc.pages.length, 8);
+    assert.equal(doc.pages.filter((p) => p.image).length, 7);
+    assert.equal(doc.pages[3].title, '上夹臂');
+    for (const leaf of doc.pages.slice(0, 7))
+      assert(leaf.image.startsWith('data:image/jpeg;base64,/9j/'));
+    await file.delete();
+    await p.keyboard.press('Escape');
+    assert.equal(await p.locator('canvas').count(), 1);
+    await p.click('#act');
+    await phase(p, 1000);
+  }
+});
+test('A circular drag on a dial adjusts the mechanism without an extra click', async (t) => {
+  const p = await opened(t, pageUrl + '#iris');
+  const [x, y] = await centre(p, '#act');
+  await phase(p, 500);
+  await p.mouse.move(x, y - 25);
+  await p.mouse.down();
+  await p.mouse.move(x + 25, y, { steps: 7 });
+  await p.mouse.up();
+  await p.waitForTimeout(350);
+  const v = Number(await p.inputValue('#time'));
+  assert(v >= 840 && v <= 870, 'unexpected iris: ' + v);
+  await p.click('nav a[href="#gears"]');
+  await current(p, 'gears');
+  await p.click('[data-mode="section"]');
+  await p.click('#closer');
+  await p.click('#next');
+  await p.click('#next');
+  await p.waitForSelector('[data-mode="split"][aria-pressed="true"]');
+  await p.waitForSelector('[data-part="carrier"]:visible');
+});
+test('A local import never replaces the current object on a validation error', async (t) => {
+  const p = await opened(t);
+  await p.click('#import');
+  await p.click('#content .row');
+  await current(p, 'local');
+  assert.match(await p.innerText('h1'), /晾衣夹/);
+  await p.setInputFiles('#file', {
+    name: 'empty.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from('{}'),
+  });
+  await p.waitForSelector('dialog[open]');
+  assert.match(await p.innerText('h1'), /晾衣夹/);
+  await p.keyboard.press('Escape');
+  await p.setInputFiles(
+    '#file',
+    path.join(root, 'skills/inside-explainer/assets/example.inside.json')
+  );
+  await p.waitForFunction(() => document.querySelector('h1').textContent.includes('键盘轴'));
+  await p.reload();
+  await current(p, 'pen');
+});
+test('Standalone HTML works offline with no other files', async (t) => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'inside-html-')),
+    name = path.join(temp, 'model.html');
+  fs.writeFileSync(name, build(load(example)));
+  t.after(() => {
+    fs.unlinkSync(name);
+    fs.rmdirSync(temp);
+  });
+  const p = await opened(t, pathToFileURL(name).href, {
+    hasTouch: true,
+    isMobile: true,
+    viewport: { width: 360, height: 668 },
+  });
+  await p.waitForSelector('#model:visible');
+  await p.tap('#act');
+  await phase(p, 1000);
+  await p.click('[data-mode="split"]');
+  assert.equal(await p.isVisible('[data-mode="section"]'), false);
+  await p.click('#closer');
+  await p.waitForTimeout(600);
+  assert.ok((await p.locator('.stage').boundingBox()).y > -3);
+  await p.click('#parts');
+  assert.equal(await p.locator('.row').count(), 5);
+});
+test('Reduced motion steps desk toys and tracks changes to the OS preference', async (t) => {
+  const p = await opened(t, pageUrl + '#play-bird', { reducedMotion: 'reduce' });
+  for (const id of ['bird', 'wheel']) {
+    await p.goto(pageUrl + '#play-' + id);
+    await p.waitForSelector('.playing #act[data-model="' + id + '"]');
+    assert.equal(await p.getAttribute('#act', 'aria-label'), '转 ¼ 圈');
+    await p.click('#act');
+    await phase(p, 250);
+    await p.focus('#model');
+    await p.keyboard.press('Space');
+    await phase(p, 500);
+  }
+  await p.emulateMedia({ reducedMotion: 'no-preference' });
+  await p.waitForFunction(() => !document.querySelector('#verb').textContent.includes('¼'));
+  await p.emulateMedia({ reducedMotion: 'reduce' });
+  await p.waitForFunction(() => document.querySelector('#verb').textContent.includes('¼'));
+});
+test('Camera stays clear of the toy controls in short landscape windows', async (t) => {
+  const p = await opened(t, pageUrl + '#play-bird', { viewport: { width: 683, height: 384 } });
+  for (const width of [568, 683, 760]) {
+    await p.setViewportSize({ width, height: 384 });
+    await p.locator('#deskImage').scrollIntoViewIfNeeded();
+    assert.ok(
+      await p.locator('#deskImage').evaluate((button) => {
+        const b = button.getBoundingClientRect();
+        return button.contains(document.elementFromPoint(b.x + b.width / 2, b.bottom - 3));
+      })
+    );
+  }
+  const [photo] = await Promise.all([p.waitForEvent('download'), p.click('#deskImage')]);
+  assert.match(photo.suggestedFilename(), /\.png$/i);
+});
+test('Keyboard focus survives rebuilds and all six window sizes fit', async (t) => {
+  const p = await opened(t, pageUrl, { reducedMotion: 'reduce' });
+  await p.focus('nav a[href="#gears"]');
+  await p.keyboard.press('Enter');
+  await current(p, 'gears');
+  assert.equal(await p.evaluate(() => document.activeElement.getAttribute('href')), '#gears');
+  await p.focus('.callout[data-part="sun"]');
+  await p.keyboard.press('Enter');
+  assert.equal(await p.evaluate(() => document.activeElement.dataset.part), 'sun');
+  for (const width of [320, 390, 744, 768, 1024, 1720]) {
+    await p.setViewportSize({ width, height: 800 });
+    await p.waitForTimeout(100);
+    assert.ok(
+      await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+      'overflow ' + width
+    );
+  }
+});
+test('Without WebGL, every exhibit still has an accessible image and parts', async (t) => {
+  const flat = await chromium.launch({ channel, args: ['--disable-webgl'] });
+  const p = await opened(t, pageUrl, { viewport: { width: 744, height: 1133 } }, flat);
+  t.after(() => flat.close());
+  for (const id of ids) {
+    await p.click('nav a[href="#' + id + '"]');
+    await current(p, id);
+    await p.locator('#flat img').evaluate((e) => e.decode());
+    const frame = await p.locator('.stage').boundingBox();
+    const [x, y] = await centre(p, '#flat button');
+    assert.ok(x > 0 && y < frame.y + frame.height);
+    await p.keyboard.press('f');
+    assert.ok(await p.isVisible('header'));
+    await p.click('#flat button');
+    await p.locator('.row').first().click();
+  }
+});
+
+const toys = ['bird', 'wheel', 'bell', 'clothespin'];
+async function getDownload(p, selector) {
+  await p.waitForSelector(selector, { state: 'visible', timeout: 20000 });
+  const [file] = await Promise.all([p.waitForEvent('download'), p.click(selector)]);
+  const text = fs.readFileSync(await file.path(), 'utf8');
+  await file.delete();
+  return text;
+}
+
+test('Play toggles between an unlabelled stage and a fully exploded mechanism', async (t) => {
+  const p = await opened(t);
+  await p.click('#playOpen');
+  for (const id of toys) {
+    await p.click('#deskSwitch a[href="#play-' + id + '"]');
+    await p.waitForSelector('.playing #act[data-model="' + id + '"]');
+    assert.equal(await p.locator('#callouts button').count(), 0);
+    await p.click('#inspect');
+    await p.waitForSelector('[data-mode="split"][aria-pressed=true]');
+    await p.click('#sources');
+    const entry = JSON.parse(await getDownload(p, '#content a[download$=".json"]'));
+    assert.deepEqual(entry, load(path.join(root, 'examples', id + '.inside.json')));
+    await p.keyboard.press('Escape');
+    await p.click('#playOpen');
+    await p.waitForSelector('.playing #act[data-model="' + id + '"]');
+  }
+  await p.click('#playBack');
+  await current(p, 'clothespin');
+  await p.click('#brand');
+  await current(p, 'pen');
+});
+test('Release the bell from half travel and switch toys without a stuck press', async (t) => {
+  const p = await opened(t, pageUrl + '#play-bell');
+  await p.focus('#model');
+  await p.keyboard.down('Space');
+  await phase(p, 500);
+  await p.keyboard.up('Space');
+  await phase(p, 1000);
+  await p.click('#auto');
+  await p.keyboard.press('2');
+  await p.waitForSelector('.playing #act[data-model="wheel"]');
+  assert.equal(await p.getAttribute('#auto', 'aria-pressed'), 'false');
+  await p.focus('#deskSwitch a[aria-current]');
+  await p.keyboard.press('ArrowRight');
+  await p.waitForSelector('#deskSwitch a[href="#play-bell"][aria-current]:focus');
+  await p.keyboard.press('Escape');
+  await current(p, 'pen');
+});
+test('Paint persists through inspection and language changes, and can be reset', async (t) => {
+  const p = await opened(t, pageUrl + '#play-bird', {
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+  });
+  const color = '#295998';
+  await p.tap('#mix');
+  await p.selectOption('#inkPart', 'bird');
+  await p.tap('#palette button[data-color="' + color + '"]');
+  await p.tap('#paintDone');
+  await p.tap('#inspect');
+  await p.waitForSelector('#playOpen');
+  await p.tap('#lang');
+  await p.tap('#playOpen');
+  await p.tap('#mix');
+  await p.selectOption('#inkPart', 'bird');
+  assert.equal(await p.inputValue('#inkColor'), color);
+  await p.tap('#saveInk');
+  const entry = JSON.parse(await getDownload(p, '#content [download$=".inside.json"]'));
+  assert.equal(entry.name, 'Pecking bird');
+  assert(entry.parts.find((part) => part.id === 'bird').shapes.some((s) => s.color === color));
+  const page = await getDownload(p, '#content [download$=".html"]');
+  assert.equal(page.replace(/\r\n/g, '\n'), build(entry).replace(/\r\n/g, '\n'));
+  await p.keyboard.press('Escape');
+  await p.tap('#undoPaint');
+  assert(await p.isDisabled('#undoPaint'));
+  assert.notEqual(await p.inputValue('#inkColor'), color);
+});
+test('A local model makes an offline viewer without including script markup or other models', async (t) => {
+  const p = await opened(t);
+  const raw = load(example);
+  raw.name = 'Clip & bell ★';
+  raw.parts[0].note = 'A & B. Lines\u2028remain plain text.';
+  await p.setInputFiles('#file', {
+    name: 'clip.inside.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify(raw)),
+  });
+  await current(p, 'local');
+  await p.click('#playOpen');
+  await p.click('#mix');
+  await p.click('#saveInk');
+  const html = await getDownload(p, '#content a[download$=".html"]');
+  assert.equal(html.replace(/\r\n/g, '\n'), build(raw).replace(/\r\n/g, '\n'));
+  assert(!html.includes('window.InsideToys'));
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'inside-play-'));
+  const file = path.join(temp, 'toy.html');
+  fs.writeFileSync(file, html);
+  t.after(() => {
+    fs.unlinkSync(file);
+    fs.rmdirSync(temp);
+  });
+  const single = await opened(t, pathToFileURL(file).href);
+  assert.equal(await single.textContent('h1'), raw.name);
+  assert.equal(await single.locator('h1 b').count(), 0);
+  await single.click('#act');
+  await phase(single, 1000);
+});
+test('Manual paint and preview fit narrow and tablet widths in both languages', async (t) => {
+  const p = await opened(t, pageUrl + '#play-wheel');
+  for (const width of [320, 390, 760, 768, 1024, 1420]) {
+    await p.setViewportSize({ width, height: 780 });
+    await p.click('#lang');
+    await p.click('#mix');
+    await p.waitForFunction(
+      () => document.querySelector('#model').width === document.querySelector('#model').clientWidth
+    );
+    for (const selector of ['#paintDone', '#saveInk', '#inkColor', '#mix', '#inkPart']) {
+      const box = await p.locator(selector).boundingBox();
+      assert.ok(
+        box.x >= 0 && box.x + box.width <= width + 1 && box.y + box.height <= 781,
+        selector + ' ' + width
+      );
+    }
+    assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    await p.click('#paintDone');
+    assert(await p.isVisible('#deskSwitch'));
+  }
+});
+test('Without WebGL, Play offers labelled images and a working route to the parts list', async (t) => {
+  const flat = await chromium.launch({ channel, args: ['--disable-webgl'] });
+  const p = await opened(t, pageUrl + '#play-bird', { viewport: { width: 390, height: 844 } }, flat);
+  t.after(() => flat.close());
+  for (const id of toys) {
+    await p.click('#deskSwitch a[href="#play-' + id + '"]');
+    await p.locator('#flat img[src$="play-' + id + '.webp"]').evaluate((img) => img.decode());
+    assert.equal(await p.getAttribute('#flat img', 'alt'), await p.textContent('h1'));
+    assert.equal(await p.isVisible('#mix'), false);
+    await p.click('#flat button');
+    assert((await p.locator('.row').count()) >= 4);
+    await p.keyboard.press('Escape');
+  }
+});

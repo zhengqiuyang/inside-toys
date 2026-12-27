@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆开看 · Inside"
+  short_description: "把身边物件做成可旋转、拆分、反复操玩的立体结构图，注明观察依据。"
+  default_prompt: "用 $inside-explainer 把长尾夹做成可以反复按压的三维拆解页。"

@@ -1,0 +1,63 @@
+# 结构资料与简化范围 · Model notes
+
+零件的形状、材质和动画由本项目绘制。下面的链接用于核对动作和部件关系。尺寸、配色和时间轴为演示而设，未沿用图纸中的加工尺寸。
+
+Each object is an independently drawn mechanism. References inform how parts interact. Dimensions, clearances and timings are illustrative.
+
+| 页面标注 | 含义 |
+| --- | --- |
+| 实物可见 · Observed | 可从提供的物件、照片或图纸直接观察 |
+| 有资料可查 · Documented | 结构或运动方式有公开资料说明 |
+| 根据结构推测 · Inferred | 由外形和装配关系推断，需要进一步确认 |
+| 示意 · Illustrative | 教学用的几何、颜色或简化动作 |
+
+## 按动圆珠笔 · Click pen
+
+[US3288115A](https://patents.google.com/patent/US3288115A/en) 和 [EP0795423A1](https://patents.google.com/patent/EP0795423A1/en) 介绍了按动、转位与止挡的配合。这里把结构画成三道凸棱、六条交替排列的深浅槽，每按一次转过 60°。连续两次后，三重对称的凸轮回到外观相同的位置。材料、笔夹和握柄是本项目的设计。[图解小刊](print/README.md)的第 6、7 页把导套摊平，方便比较两次回程。
+
+This model uses three lugs and six alternating stops. The cited designs vary in tooth count. The booklet shows the slot walls unrolled in a plane.
+
+## 行星齿轮组 · Planetary gears
+
+按 [MathWorks 的行星齿轮运动关系](https://www.mathworks.com/help/sdl/ref/planetarygear.html) 和 [KHK 的内齿轮配对示意](https://khkgears.net/pdf/2025/internal-gears.pdf#page=2) 建模。固定外圈 54 齿，中央轮 18 齿，三个行星轮各 18 齿。中央轮输入、行星架输出，输入与输出的转速比是 `1 + 54 / 18 = 4`。金色小轮相对支架和相对桌面的转数不同。
+
+One full carrier turn corresponds to four input turns and two reverse spins of each planet in the stationary frame. The model omits friction, elastic deformation and tooth load.
+
+## 镜头光圈 · Lens iris
+
+[US5923913](https://patents.justia.com/patent/5923913) 和 [US5072249A](https://patents.google.com/patent/US5072249A/en) 说明了多片叶片、支点和驱动机构的关系。这里采用九片直边叶片。固定销与随动销分开建模，随动销沿拨环的径向槽滑动。每缩一整档，正九边形的内切圆半径变为原来的 `1 / √2`，面积减半。
+
+The f-numbers mark the relative area of the model opening. They do not model the entrance pupil, coatings or transmission of a particular lens.
+
+## 机械键盘轴 · Key switch
+
+[CHERRY MX RED 结构和行程](https://www.cherry.de/en-us/product/mx2a-red) 用作直线轴参考。图里用转动近似簧片弯曲，斜坡和触点经过放大。弹簧的缩短用轴向缩放表示。
+
+The demonstrator makes the contacts visible. The moving leaf pivots instead of flexing, and the spring is scaled along its axis. The drawing is not a copy of a manufacturer's CAD file.
+
+## 翘板开关 · Rocker switch
+
+[US5343007](https://patents.justia.com/patent/5343007) 介绍弹簧和顶杆，[US6600122](https://patents.justia.com/patent/6600122) 展示动触片、支点与触点的相对位置。演示采用两挡结构。按下右端，顶杆越过中间的支点，铜片左端落下。
+
+The illustrated mechanism has two stable positions. It shows the order of contact changes only. It supplies no wiring, voltage or load specification.
+
+## 木质晾衣夹 · Clothespin
+
+这是 [inside-explainer](skills/inside-explainer/SKILL.md) 按常见木夹外形做的示例，没有指定实物。两片木臂绕同一轴线转动。线圈和两个簧脚分开标注，实物上是同一根钢丝。省略线圈细微形变。
+
+The sample uses generic geometry. The three labelled spring elements represent a single bent wire.
+
+## 三件桌上玩具 · Desk toys
+
+[点头鸟](examples/bird.inside.json)、[摩天轮](examples/wheel.inside.json)和[前台按铃](examples/bell.inside.json)是本项目自绘的机构示意。轮廓和色彩均为原创，没有对应的市售型号。各件都可以用公开的 v1 格式修改。
+
+- 鸟尾压在推杆的小滚子上，偏心轮推着底下的平板走。凸轮、滚子和鸟嘴的接触由关键帧近似表示。
+- 摩天轮的吊舱随挂点移动并保持竖直。忽略了起停时的摆动，圆周轨迹分段插值。
+- 按铃的锤头在半程与敲击环接触。响声是短促的合成音，界面没有模拟钟罩表面的微小形变。
+
+The bird, wheel and desk bell are original illustrative designs. Motion follows keyframes. The cabins stay level, and the bell uses a synthesized impact. The repository tests in `tests/toys.cjs` sample contact and alignment across a full cycle.
+
+## 第三方文件 · Third-party files
+
+- [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。
+- [网页字体与构建脚本来源](fonts/README.md)。[纸样、图版与字体来源](print/README.md)。本项目未引入外部录音。短促机械声由浏览器实时合成。

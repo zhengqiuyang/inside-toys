@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.jpg binary
+*.woff2 binary
+*.pdf binary
+*.min.js -text
+**/three-LICENSE.txt -text
+fonts/OFL-*.txt -text
+print/ofl-*.txt -text
