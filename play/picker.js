@@ -9,7 +9,24 @@
     '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6M12 7v5l3 2"/></svg>';
   const die =
     '<svg viewBox="0 0 132 118" aria-hidden="true"><g transform="translate(66 60) rotate(12)"><path d="M-45-23q0-5 5-7l35-16q5-2 10 0l35 16q5 2 5 7v44q0 5-5 7L5 45q-5 2-10 0l-35-17q-5-2-5-7Z" fill="#fffdf0"/><path d="M0-3v49l5-1 35-17q5-2 5-7v-44Z" fill="#e4c594"/><path d="M0-3v49l-5-1-35-17q-5-2-5-7v-44Z" fill="#f8e5bd"/><ellipse cy="-25" rx="9" ry="5" fill="#eb4619"/><g fill="#352e2a" transform="skewY(26)"><ellipse cx="-34" cy="9" rx="4.3" ry="5"/><ellipse cx="-12" cy="33" rx="4.3" ry="5"/></g><g fill="#352e2a" transform="skewY(-26)"><ellipse cx="11" cy="9" rx="4" ry="5"/><ellipse cx="22" cy="21" rx="4" ry="5"/><ellipse cx="33" cy="33" rx="4" ry="5"/></g></g></svg>';
+  const fresh = [
+    'mokugyo',
+    'capsule',
+    'roly',
+    'camera',
+    'joystick',
+    'cradle',
+    'hourglass',
+    'stamp',
+    'planet',
+    'lock',
+    'lipstick',
+    'scissors',
+    'tape',
+    'punch',
+  ];
   const order = [
+    ...fresh,
     'dial',
     'pinwheel',
     'switches',
@@ -31,6 +48,20 @@
     rocker: '#eee8dc',
   };
   const terms = {
+    mokugyo: '解压 木鱼 敲敲 打击 连敲 空格 功德 木槌 wooden fish percussion temple block fidget',
+    capsule: '扭蛋机 糖果机 盲盒 gacha gumball',
+    camera: '复古相机 快门 camera shutter',
+    joystick: '街机游戏机 手柄 摇杆 joystick arcade',
+    roly: '熊猫 tumbler panda wobble',
+    stamp: '盖章 星星 印章 stamp',
+    punch: '打洞 打孔机 hole punch',
+    hourglass: '时间 计时器 沙子 sand timer',
+    tape: '尺子 拉一拉 卷簧 retract',
+    lipstick: '口红 唇膏',
+    scissors: '剪纸 剪子',
+    planet: '太阳系 行星 地球 月亮 solar system moon',
+    cradle: '碰撞 小球 牛顿摆 牛顿球 balance balls',
+    lock: '锁头 开锁 解锁 padlock',
     counter: '数字 tally',
     pop: '泡泡 pop it',
     bell: '铃铛 hotel',
@@ -44,8 +75,9 @@
     fan: '卡片 pantone',
   };
   function category(o) {
-    if (['switches', 'fan', 'rocker', 'iris'].includes(o.id)) return 'flip';
-    if (o.motion === 'turn' || o.id === 'dial') return 'turn';
+    if (['switches', 'fan', 'rocker', 'iris', 'joystick', 'tape', 'roly'].includes(o.id))
+      return 'flip';
+    if (o.motion === 'turn' || ['dial', 'lipstick'].includes(o.id)) return 'turn';
     return 'press';
   }
   function read(key) {
@@ -75,6 +107,7 @@
     const normalize = (s) => s.trim().normalize('NFKC').toLowerCase().replace(/\s/g, '');
     const buttons = () => [
       ['all', t('全部', 'All')],
+      ['new', t('上新', 'New')],
       ['press', t('按一按', 'Press')],
       ['turn', t('转一转', 'Spin')],
       ['flip', t('拨一拨', 'Flip')],
@@ -110,7 +143,8 @@
       view.setAttribute('aria-labelledby', 'pickTitle');
       view.innerHTML = `
     <div class="pickControls">
-      <h2 id="pickTitle">${t('选玩具', 'Pick a toy')}</h2>
+      <div class="pickIntro"><h2 id="pickTitle">${t('选玩具', 'Pick a toy')}</h2>
+      <button id="pickRandom" class="lucky" title="${t('随机玩一个', 'Surprise me')}" aria-label="${t('随机玩一个', 'Surprise me')}">${die}<span>${t('随机', 'Shuffle')}</span></button></div>
       <div id="pickTabs" role="group" aria-label="${t('筛选玩具', 'Filter toys')}"></div>
       <label class="pickFind">
       <svg viewBox="0 0 20 20" width="18" height="18" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.9"/><path d="m13 13 4 4"/></svg>
@@ -176,6 +210,7 @@
         return (
           mode === 'all' ||
           mode === category(o) ||
+          (mode === 'new' && fresh.includes(id)) ||
           (mode === 'stars' && stars.has(id)) ||
           (mode === 'recent' && recent.includes(id))
         );
@@ -208,7 +243,7 @@
           (scope.InsideAsset ? 'images/' : 'images/thumb/') + (o.toy ? 'play-' : '') + id + '.webp'
         );
         tile.append(image, make('span', t(o.name.length > 6 ? o.short : o.name, o.name), 'tileName'));
-        if (order.slice(0, 3).includes(id)) tile.append(make('small', t('新', 'NEW'), 'newToy'));
+        if (id === 'mokugyo') tile.append(make('small', t('敲一敲', 'TAP'), 'newToy'));
         const mark = make('button', '', 'saveStar');
         mark.innerHTML = star;
         const sync = () => {
@@ -234,18 +269,18 @@
         card.append(tile, mark);
         frag.append(card);
       });
-      if (cards.length > 1 && !normalized && shown.length < size) {
-        const random = make('button', '', 'sample lucky');
-        random.id = 'pickRandom';
-        random.innerHTML = die;
-        random.append(make('span', t('随机玩一个', 'Surprise me'), 'tileName'));
-        random.onclick = () => {
-          const pool = cards.filter((o) => href(o) !== last);
-          location.hash = href(pool[Math.floor(Math.random() * pool.length)]);
-        };
-        frag.append(random);
-      }
-      $('#pickGrid').replaceChildren(frag);
+      const random = $('#pickRandom');
+      random.disabled = cards.length < 2;
+      random.onclick = () => {
+        const pool = cards.filter((o) => href(o) !== last);
+        if (pool.length) location.hash = href(pool[Math.floor(Math.random() * pool.length)]);
+      };
+      const shelf = $('#pickGrid');
+      shelf.classList.toggle(
+        'featured',
+        !normalized && mode === 'all' && page === 0 && shown[0]?.id === 'mokugyo'
+      );
+      shelf.replaceChildren(frag);
       $('#pickCount').textContent = t(
         cards.length + ' 件玩具',
         cards.length + (cards.length === 1 ? ' toy' : ' toys')

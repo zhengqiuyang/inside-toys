@@ -1149,3 +1149,49 @@ dialog #content a.row {
 #app.playing.quiet #leaveQuiet:hover {
   background: white;
 }
+/* Use the same hit area as the two neighbouring links. */
+#timbre:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  gap: 5px;
+  font-weight: 650;
+  color: var(--burn);
+}
+#timbre::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-1px) rotate(-45deg);
+}
+.playing:has(#timbre:not([hidden])) #playLinks {
+  gap: clamp(9px, 1.3vw, 18px);
+  flex-wrap: wrap;
+}
+.playing:has(#act[data-model='mokugyo']) #model {
+  cursor: pointer;
+}
+.playing #act[data-model='mokugyo'] .cap {
+  transition: transform 110ms ease-out;
+}
+.playing #act[data-model='mokugyo'].down .cap {
+  transition-duration: 0s;
+}
+@media (max-width: 760px) {
+  #timbre {
+    font-size: 13px;
+  }
+  .playing:has(#timbre:not([hidden])) #playLinks {
+    gap: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .playing:has(#timbre:not([hidden])) #playLinks svg {
+    display: none;
+  }
+  .playing:has(#timbre:not([hidden])) #heading h1 {
+    font-size: 20px;
+  }
+}

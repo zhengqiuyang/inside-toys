@@ -10,6 +10,8 @@
       steps,
       flywheel,
       grip,
+      mallet,
+      impactFrame,
       rotary,
       windMode = null,
       limit = 0,
@@ -32,6 +34,8 @@
       steps = item.steps || 4;
       flywheel = !!item.flywheel;
       grip = !!item.grip;
+      mallet = !!item.mallet;
+      impactFrame = false;
       rotary = !!item.rotary;
       windMode = selected = null;
       phase = goal = item.start || 0;
@@ -67,6 +71,7 @@
     }
     function rest() {
       windMode = null;
+      impactFrame = false;
       selected = null;
       held = auto = pressure = paused = false;
       next = 0;
@@ -74,6 +79,15 @@
       goal = phase;
     }
     function begin(reduced = false) {
+      // A mallet can strike again during rebound. Never queue behind an earlier hit.
+      if (mallet) {
+        rest();
+        phase = 0.5;
+        goal = 1;
+        impactFrame = true;
+        cue('strike');
+        return;
+      }
       if (rotary) {
         wind(10, false);
         return;
@@ -128,6 +142,14 @@
       const step = Math.min(Math.max(dt, 0), 0.1) * rate;
       if (paused || !step) return false;
       const previous = phase;
+      if (impactFrame) {
+        impactFrame = false;
+        return true;
+      }
+      if (mallet && !auto) {
+        phase = reduced ? goal : Math.min(goal, phase + step / 0.32);
+        return phase !== previous;
+      }
       if (windMode) {
         if (windMode === 'drive') {
           if (phase < limit) {
@@ -157,7 +179,9 @@
           phase = wrap(phase + step / period);
           const n = kind === 'toggle' ? 4 : kind === 'press' ? 2 : turns * 9;
           if (Math.floor(previous * n) !== Math.floor(phase * n)) {
-            if (pressable()) cue(Math.floor(phase * n) % 2 ? 'down' : 'up');
+            if (mallet) {
+              if (previous < 0.5 && phase >= 0.5) cue('strike');
+            } else if (pressable()) cue(Math.floor(phase * n) % 2 ? 'down' : 'up');
             else cue('turn');
           }
         }
@@ -251,7 +275,7 @@
         return auto;
       },
       get pressed() {
-        return held || pressure;
+        return mallet ? phase === 0.5 : held || pressure;
       },
       get moving() {
         return (

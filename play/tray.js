@@ -73,6 +73,108 @@
       hint: ['沿着纸叶拨一圈，按住铆钉就停。', 'Flick the paper blades. Tap the rivet to stop.'],
       paper: '#e7ecdf',
     },
+    capsule: {
+      label: ['扭蛋机', 'Capsules'],
+      hint: ['转动把手，等黄球滚出来。', 'Turn the grip to roll a capsule into the cup.'],
+      paper: '#f4e5d9',
+    },
+    roly: {
+      label: ['不倒翁', 'Tumbler'],
+      hint: ['按住小熊猫，等它歪过来再松手。', 'Hold the panda until it leans over, then let go.'],
+      paper: '#eee7da',
+    },
+    camera: {
+      label: ['相机', 'Camera'],
+      hint: [
+        '按住红色快门，看镜头深处的六片叶片。',
+        'Press the red button and watch the six shutter blades.',
+      ],
+      paper: '#e9e7df',
+    },
+    joystick: {
+      label: ['摇杆', 'Joystick'],
+      hint: [
+        '转一圈摇杆，拆开底座看哪一边先被压下。',
+        'Turn the stick. Open the base to see which switch moves first.',
+      ],
+      paper: '#eee3d7',
+    },
+    hourglass: {
+      label: ['沙漏', 'Hourglass'],
+      hint: [
+        '翻转沙漏，等最后一缕沙落下。点循环，看它来回翻。',
+        'Turn the glass over. Follow the last trickle of sand, or loop it to keep it flowing.',
+      ],
+      paper: '#e8e7de',
+    },
+    cradle: {
+      label: ['牛顿摆', 'Cradle'],
+      hint: [
+        '点一下左边的球。哪一颗先从右边摆出去？',
+        'Tap the left ball and watch the far end swing out.',
+      ],
+      paper: '#e4eae6',
+    },
+    stamp: {
+      label: ['印章', 'Stamp'],
+      hint: [
+        '按住红顶，看星星翻面。松手，看看纸上。',
+        'Hold down the red top. Let go to see the star on the paper.',
+      ],
+      paper: '#e5ebe6',
+    },
+    planet: {
+      label: ['日地月仪', 'Orrery'],
+      hint: [
+        '盯住蓝色地球旁边的小月球。地球走一圈，月球绕它几圈？',
+        'Watch the little moon beside Earth. How many laps does it make in one trip around the Sun?',
+      ],
+      paper: '#e8ebe5',
+    },
+    lock: {
+      label: ['挂锁', 'Padlock'],
+      hint: [
+        '按住侧边按钮，看锁梁右端弹出。松手让它合上。',
+        'Hold the side button to pop the shackle up. Release to close.',
+      ],
+      paper: '#e8e8db',
+    },
+    lipstick: {
+      label: ['唇膏', 'Lipstick'],
+      hint: [
+        '拧一下底座，看金管里的膏体慢慢升起。',
+        'Twist the base and watch the colour rise above the brass sleeve.',
+      ],
+      paper: '#f1e6df',
+      start: 0.5,
+    },
+    scissors: {
+      label: ['剪刀', 'Scissors'],
+      hint: [
+        '捏拢两个指环，看看两条刃口从哪里开始相交。',
+        'Squeeze the handles. Where do the cutting edges meet first?',
+      ],
+      paper: '#e5ebe8',
+    },
+    tape: {
+      label: ['卷尺', 'Tape'],
+      hint: [
+        '向右拉出尺带，看看红色短线转到哪里。',
+        'Pull the tape to the right and follow the red mark on the reel.',
+      ],
+      paper: '#e0e9e7',
+      start: 0.75,
+    },
+    punch: {
+      label: ['打孔机', 'Punch'],
+      hint: ['压下手柄，看看圆纸屑从哪里落下。', 'Squeeze the handle and watch the paper dot fall.'],
+      paper: '#e6e8e1',
+    },
+    mokugyo: {
+      label: ['木鱼', 'Wooden fish'],
+      hint: ['点木鱼，或敲空格键。', 'Tap the fish or press Space.'],
+      paper: '#eee7da',
+    },
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = tray;
   else scope.InsideTray = tray;

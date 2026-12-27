@@ -9,6 +9,7 @@
     const ids = Object.keys(tray);
     const shortcuts = '1234567890[]';
     const picker = scope.InsidePicker(tools);
+    const logbook = scope.InsideLogbook(tools);
     const symbol = `<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 6-4h4l6 4-8 8zm6-4V3h4v3M4 10q8 3 16 0M12 18v2M6 19c-5 2 3 4 11 2 3-.8 3-2 1-2"/></svg>`;
     const palette = `<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M12 3a9 9 0 1 0 0 18c5 0-1-6 4-6h1q5 0 4-5A9 9 0 0 0 12 3Z"/><circle cx="7" cy="12" r=".7"/><circle cx="10" cy="8" r=".7"/><circle cx="15" cy="8" r=".7"/></svg>`;
     let back = 'all',
@@ -118,6 +119,7 @@
       };
       $('#deskReset').onclick = reset;
       $('#deskImage').onclick = savePicture;
+      logbook.bind();
       painter.bind();
       picker.bind();
     }
@@ -149,6 +151,7 @@
       $('#objectType').textContent =
         index < 0 ? t('本地模型', 'Local file') : t('桌上玩具', 'Desk toy');
       $('#intro').textContent = entry ? t(...entry.hint) : item.intro;
+      logbook.sync(item, playing, offline);
       const focused = shelf.contains(document.activeElement);
       // The tray is a small window into the shelf, even with many contributions.
       const start = Math.max(0, Math.min(index - 5, ids.length - 12));
@@ -226,6 +229,7 @@
     }
     return {
       toys,
+      logbook,
       picker,
       browse(items) {
         if (painter.isOpen()) painter.close();

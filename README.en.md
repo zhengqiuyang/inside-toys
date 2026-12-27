@@ -2,17 +2,22 @@
 
 **[Play in your browser](https://zhengqiuyang.github.io/inside-toys/?lang=en)** · [Take apart a pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#pen) · [Download for offline use](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) · [中文](README.md)
 
-Pick one of 17 objects. Try the rotary dial first. Drag the 0 hole clockwise to the finger stop, release and listen to the clicks on the way back.
+Tap the [wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo) with your mouse, finger or space bar. Tap **Warm** to cycle through Deep and Bright. The first knock makes a sound unless you mute it with the speaker button.
 
-[![Choose an object from the shelf](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en)
+[![Choose from 31 objects](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en)
 
-**New** · [Rotary dial](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dial) · [Toggle bank](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switches) · [Paper pinwheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pinwheel)
+## 26 desk toys
 
-**Play** · [Bubble board](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pop) · [Tally counter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-counter) · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder)
+| Pick a group | Open a toy |
+| --- | --- |
+| Tap and press | [Wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo) · [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Tally counter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-counter) · [Bubble board](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pop) |
+| Flick and flip | [Rotary dial](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dial) · [Toggle bank](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switches) · [Arcade stick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-joystick) · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Paper pinwheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pinwheel) |
+| Toy shelf | [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) · [Pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Panda tumbler](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-roly) · [Capsule machine](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-capsule) |
+| Desk curios | [Hourglass](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-hourglass) · [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle) · [Orrery](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-planet) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) |
+| Buttons and levers | [Rangefinder](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) · [Self-inking stamp](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-stamp) · [Hole punch](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-punch) · [Padlock](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lock) |
+| Everyday tools | [Tape measure](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-tape) · [Scissors](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-scissors) · [Lipstick](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-lipstick) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder) |
 
-[![Pecking bird with a hand crank and a tray of twelve toys](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
-
-[Pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) · [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin)
+[![Turn the crank to make the bird peck](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
 
 ## Inside the mechanism
 
@@ -30,7 +35,7 @@ Select **Explode** to pull a single part out of the assembly. Let go to return i
 
 ## Run locally
 
-Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All seventeen models work offline.
+Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All 31 models work offline.
 
 To work from source, open `index.html` in the extracted repository or clone it first.
 
@@ -47,14 +52,20 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8000/`.
 
-[Model skill](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/inside-explainer.zip) · [Roadmap](ROADMAP.md#english) · [Contributing](CONTRIBUTING.md)
+[Model skill](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/inside-explainer.zip) · [Model checks](docs/review-model.md) · [Roadmap](ROADMAP.md#english) · [Contributing](CONTRIBUTING.md)
 
 ## Play
 
 Press **G** for the shelf, **/** to search and **Enter** to open the first match. Select the star on a card to save it. Stars and recent toys stay in your browser. Use the toy box to back up painted copies.
 
-Open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Use 1–9, 0, [ and ] to switch toys, or swipe the tray on your phone.
+**My stats** lists each toy you played and how many times. Tap a row to play again. A shared device has four player slots with separate counts. Stars, recent toys and the toy box are shared. You can pause tracking or clear one player's counts. Clear on the wooden fish resets only the current run.
 
+Each manual press or drag counts once. A swipe counts each bubble or lever once. Autoplay, camera changes, tone previews and imported models are excluded. Counts stay in this browser and disappear if you clear site data. Single-toy exports contain no player history.
+
+Open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Keys 1–9, 0, `[` and `]` select the first twelve toys in the tray. Press **G** to browse the full collection.
+
+- **Rangefinder** · Hold the red button and watch six leaves open inside the lens.
+- **Self-inking stamp** · Slow the action down to see the star turn over before it touches the paper.
 - **Rotary dial** · Tap a number or drag its hole to the stop. Compare the return times for 1 and 0.
 - **Toggle bank** · Each lever has its own lamp. Swipe across the row to flip all four.
 - **Paper pinwheel** · Flick a blade and watch the wheel coast. Tap the rivet to stop.
@@ -94,7 +105,7 @@ Pick a new output filename. A standalone model also offers its JSON file under S
 
 - Focus the canvas with Tab. Use arrow keys to orbit, Shift + arrows to pull the selected part in Explode, and Space to operate.
 - Use + and − to zoom. R resets the view. F toggles Focus. Esc leaves Focus or closes a dialog.
-- Full interaction needs WebGL. Without WebGL, all seventeen exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
+- Full interaction needs WebGL. Without WebGL, all 31 exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
 
 ## Fold a paper copy
 

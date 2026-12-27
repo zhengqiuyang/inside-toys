@@ -33,9 +33,16 @@
     custom = null,
     viewer = null;
   const t = (cn, eng) => (en ? eng : cn);
+  let soundChoice,
+    hits = 0,
+    tone = 0;
+  const wantsSound = () => soundChoice ?? (!browsing && !!item?.mallet);
   const clicks = scope.InsideClick(),
     motion = scope.InsideMotion((kind) => {
-      if (!tactile?.levels) clicks.play(kind, item.originalId || item.id);
+      if (kind === 'strike') {
+        if (!motion.playing) hits++;
+        clicks.play(kind, 'mokugyo', tone);
+      } else if (!tactile?.levels) clicks.play(kind, item.originalId || item.id);
     });
   let mode = 'outer',
     labels = getPref('labels') !== 'off',
@@ -79,6 +86,11 @@
       dialog,
       paper,
       schedule,
+      catalogue: () => items,
+      changePlayer() {
+        hits = 0;
+        schedule();
+      },
       openToy(raw) {
         scope.InsideSpec.validate(raw);
         custom = raw;
@@ -116,6 +128,7 @@
       ...d,
       raw,
       // These profiles travel with the v1 examples in single-file exports too.
+      mallet: d.id === 'mokugyo' && d.motion === 'press',
       flywheel: ['spinner', 'pinwheel'].includes(d.id) && d.motion === 'turn',
       rotary:
         d.id === 'dial' &&
@@ -182,6 +195,7 @@
       }
       browsing = true;
       if (!item) item = items[0];
+      syncSound();
       desk.browse(items);
       return;
     }
@@ -256,8 +270,10 @@
       goalGap = spread = 0;
       $('#distance').value = '100';
     }
+    if (!next.mallet || !item?.mallet) hits = 0;
     item = next;
-    $('#toyClear').hidden = !tactile && !item.rotary;
+    syncSound();
+    $('#toyClear').hidden = !tactile && !item.rotary && !item.mallet;
     $('#toyClear span').textContent = item.rotary
       ? t('复位', 'Reset')
       : tactile?.levels
@@ -288,8 +304,9 @@
     const act = $('#act');
     act.className = item.rotary ? 'turn' : item.motion;
     act.dataset.model = item.id;
-    $('.cap').innerHTML =
-      item.id === 'rocker'
+    $('.cap').innerHTML = item.mallet
+      ? '<svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="13" cy="12" r="7" fill="currentColor"/><path d="M17 16l13 13M5 21l-3 3m8 0-1 4m-7-12 3-1" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>'
+      : item.id === 'rocker'
         ? '<i>Ⅰ</i><i>Ⅱ</i>'
         : item.rotary || item.motion === 'slide' || item.motion === 'turn'
           ? '<i class="index"></i><i class="spindle"></i>'
@@ -471,6 +488,8 @@
     s.setAttribute('aria-label', t('切换速度，当前 ', 'Change speed, currently ') + speed + '×');
   }
   function clearToy() {
+    hits = 0;
+    if (item.mallet) $('#model').focus({ preventScroll: true });
     tactile?.reset();
     scrub(0);
     previewMotion = false;
@@ -482,9 +501,20 @@
     updateAuto();
     schedule();
   }
+  function enableStrike() {
+    if (item.mallet && wantsSound() && !clicks.active && !clicks.set(true)) {
+      soundChoice = false;
+      syncSound();
+    }
+  }
+  function recordPlay() {
+    if (!offline && !browsing && !desk?.choosing) desk?.logbook?.hit(item.id);
+  }
   function begin() {
+    enableStrike();
     previewMotion = false;
     motion.begin(pref.matches);
+    recordPlay();
     updateAuto();
     schedule();
   }
@@ -493,6 +523,7 @@
     schedule();
   }
   function cycle() {
+    enableStrike();
     previewMotion = false;
     motion.play(!motion.playing);
     updateAuto();
@@ -601,6 +632,19 @@
     motion.tick(dt, pref.matches);
     if (tactile && previous < 0.5 && motion.phase >= 0.5) tactile.next();
     const settling = tactile?.tick(dt, pref.matches);
+    if (item.mallet && $('#toyClear b').textContent !== String(hits)) {
+      const badge = $('#toyClear b');
+      badge.textContent = String(hits);
+      if (hits && !pref.matches && !app.classList.contains('quiet')) {
+        badge.getAnimations().forEach((a) => a.cancel());
+        badge.animate(
+          [{ transform: 'scale(1.25)', color: 'var(--burn)' }, { transform: 'scale(1)' }],
+          { duration: 185, easing: 'ease-out' }
+        );
+      }
+    }
+    if ((item.originalId || item.id) === 'capsule' && previous < 0.72 && motion.phase >= 0.72)
+      clicks.play('drop', 'capsule');
     if (item.rotary) {
       const digit = String(motion.number ?? '–');
       if ($('#toyClear b').textContent !== digit) $('#toyClear b').textContent = digit;
@@ -695,13 +739,27 @@
     syncMode();
     schedule();
   }
-  function toggleSound() {
-    clicks.set(!clicks.active);
+  function syncSound() {
+    const on = wantsSound();
+    if (!on && clicks.active) clicks.set(false);
     const btn = $('#sound');
-    btn.innerHTML = icon(clicks.active ? 'sound' : 'muted', 19);
-    setButton(btn, clicks.active);
-    toast(clicks.active ? t('机械声已开启', 'Sound on') : t('机械声已关闭', 'Sound off'));
-    if (clicks.active) clicks.play('down', item.id);
+    btn.innerHTML = icon(on ? 'sound' : 'muted', 19);
+    setButton(btn, on);
+    const timbre = $('#timbre');
+    if (timbre) {
+      timbre.hidden = !item?.mallet || offline;
+      const name = [t('温润', 'Warm'), t('低沉', 'Deep'), t('清脆', 'Bright')][tone];
+      timbre.textContent = name;
+      timbre.title = t('切换音色，当前', 'Change tone, currently ') + name;
+      timbre.setAttribute('aria-label', timbre.title);
+    }
+  }
+  function toggleSound() {
+    soundChoice = !wantsSound() && clicks.set(true);
+    syncSound();
+    toast(soundChoice ? t('声音已开启', 'Sound on') : t('声音已关闭', 'Sound off'));
+    if (!browsing && mounted && !offline) $('#model').focus({ preventScroll: true });
+    if (soundChoice && !item?.mallet) clicks.play('down', item?.id);
   }
   function reset() {
     pull = null;
@@ -1148,6 +1206,7 @@
         if (digit >= 1 && digit <= 10) {
           drag = { rotary: true, angle: hole.angle, x0: x, y0: y, moved: false };
           motion.wind(digit);
+          recordPlay();
           updateAuto();
           schedule();
           return;
@@ -1161,6 +1220,7 @@
       previewMotion = false;
       drag = { bubbles: new Set([tactile.keyFor(hit)]), x, y };
       tactile.toggle(hit);
+      recordPlay();
       return;
     }
     if (tactile && !tactile.levels && hit === 'reset') {
@@ -1174,9 +1234,10 @@
     const press =
       hit &&
       !op &&
-      (item.builtin
-        ? ['plunger', 'rocker', 'stem'].includes(hit)
-        : !!item.parts.find((p) => p.id === hit)?.frames?.length);
+      (item.mallet ||
+        (item.builtin
+          ? ['plunger', 'rocker', 'stem'].includes(hit)
+          : !!item.parts.find((p) => p.id === hit)?.frames?.length));
     const brake =
       item.flywheel &&
       (motion.moving || disc?.radius < 0.9 || ['cap', 'inner', 'axle'].includes(hit));
@@ -1220,6 +1281,7 @@
         if (tactile?.levels?.has(key) && !d.bubbles.has(key)) {
           d.bubbles.add(key);
           tactile.toggle(key);
+          recordPlay();
           schedule();
         }
       }
@@ -1246,6 +1308,10 @@
       pull = { id: d.hit, x: dx * scale, y: dy * scale };
       schedule();
       return;
+    }
+    if (d.op && !d.counted) {
+      recordPlay();
+      d.counted = true;
     }
     if (d.op && item.motion === 'turn') {
       const cx = viewer.width * 0.5,
@@ -1311,7 +1377,20 @@
     schedule();
   }
   function bind() {
-    if (desk) desk.bind();
+    if (desk) {
+      desk.bind();
+      const timbre = make('button', '');
+      timbre.id = 'timbre';
+      timbre.hidden = true;
+      $('#playLinks').prepend(timbre);
+      timbre.onclick = () => {
+        tone = (tone + 1) % 3;
+        syncSound();
+        enableStrike();
+        if (wantsSound()) clicks.play('strike', 'mokugyo', tone);
+        $('#model').focus({ preventScroll: true });
+      };
+    }
     $('#toyClear').onclick = clearToy;
     const node = $('#model');
     if (!node.dataset.bound) {
@@ -1368,6 +1447,7 @@
         dx = x - d.x,
         dy = y - d.y;
       if (!d.moved && Math.hypot(dx, dy) < 3) return;
+      if (!d.moved) recordPlay();
       d.moved = true;
       const swing = item.motion === 'turn';
       let delta;
@@ -1413,6 +1493,7 @@
       updateAuto();
     };
     $('#time').oninput = (e) => scrub(+e.target.value / 1000);
+    $('#time').onchange = recordPlay;
     $('#distance').oninput = (e) => {
       goalGap = spread = +e.target.value / 100;
       schedule();
@@ -1468,7 +1549,7 @@
       bind();
       $('#distance').value = distance;
       select(prev, mounted && !loading);
-      if (clicks.active) $('#sound').innerHTML = icon('sound', 19);
+      syncSound();
       $('#lang').focus();
     };
     $('#import').onclick = single ? () => $('#file').click() : openShelf;
@@ -1500,7 +1581,7 @@
     }
     if (e.code === 'Space' && !offline && (!e.target.closest('button,a') || e.target === $('#act'))) {
       e.preventDefault();
-      if (!e.repeat) {
+      if (!e.repeat && !space) {
         space = true;
         begin();
       }

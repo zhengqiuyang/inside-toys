@@ -627,6 +627,463 @@
         ],
       },
     },
+    capsule: {
+      name: 'Capsule machine',
+      intro:
+        'Turn the white handle and watch the cup. Pull the machine apart to trace the yellow capsule back to the drum.',
+      action: 'Turn',
+      stages: ['Ready', 'Catch', 'Drop', 'In the cup', 'Next'],
+      parts: {
+        dome: [
+          'Globe',
+          'The neck of the globe narrows above the drum. The capsules queue up at the opening.',
+        ],
+        lid: ['Lid', 'The brass nut holds down the red lid. Lift the lid to refill the globe.'],
+        stock: [
+          'Capsules',
+          'The seam marks the join between two halves. The upper capsules stay still in this model so the exit is easy to follow.',
+        ],
+        housing: [
+          'Body',
+          'The red shell holds the globe over the drum. A shallow cup catches the capsule at the foot of the machine.',
+        ],
+        crank: [
+          'Handle and shaft',
+          'The grip drives the drum through the short steel shaft. Both make one full turn.',
+        ],
+        face: [
+          'Bezel',
+          'The ring stays fixed while the handle spins. The orange mark at the top gives you a reference point.',
+        ],
+        rotor: [
+          'Drum',
+          'The two pins leave room for one capsule. As the pocket turns downwards, the capsule drops into the chute.',
+        ],
+        chute: [
+          'Chute',
+          'The back of the chute sits higher than the front. The capsule rolls down the ramp into the cup.',
+        ],
+        prize: [
+          'Yellow capsule',
+          'Pause halfway to see the capsule leave the drum. The model replaces it after each turn.',
+        ],
+      },
+    },
+    roly: {
+      name: 'Panda tumbler',
+      intro: 'Hold the panda until it leans over, then let go.',
+      action: 'Push',
+      stages: ['Still', 'Tilt', 'Release', 'Swing', 'Still'],
+      parts: {
+        head: [
+          'Panda head',
+          'Hold the panda to one side. The ears and the patches round its eyes tilt with the head.',
+        ],
+        shell: [
+          'Round shell',
+          'As the body leans left, its point of contact rolls left along the desk.',
+        ],
+        weight: [
+          'Ballast',
+          'Leaning raises the heavy insert. Gravity brings it back down. Keyframes approximate the fading swings.',
+        ],
+        stand: ['Wooden tray', 'The tray stays still as the rounded shell rolls along the top.'],
+      },
+    },
+    camera: {
+      name: 'Rangefinder',
+      intro: 'Press the red button and watch the six shutter blades.',
+      action: 'Shoot',
+      stages: ['Ready', 'Press', 'Open', 'Close', 'Reset'],
+      parts: {
+        release: [
+          'Release',
+          'A short stem sits below the red cap. The spring lifts the button when you let go.',
+        ],
+        barrel: [
+          'Lens barrel',
+          'Fine ribs give the barrel grip. Lift it away to see how the blades overlap.',
+        ],
+        finder: [
+          'Finder',
+          'This window is offset from the lens. At close range the two views differ.',
+        ],
+        'blade-1': [
+          'Shutter blade 1',
+          'The opening admits light. Sliding and scaling stand in for pivoting leaves and their drive.',
+        ],
+        'blade-2': [
+          'Shutter blade 2',
+          'A slight offset between adjacent leaves lets their tips meet at the centre.',
+        ],
+        'blade-3': ['Shutter blade 3', 'Hold the release to see this leaf withdraw behind the rim.'],
+        'blade-4': ['Shutter blade 4', 'Look past the tip to see the blue glass behind the shutter.'],
+        'blade-5': [
+          'Shutter blade 5',
+          'The leaves slide towards the centre when you release the button.',
+        ],
+        'blade-6': [
+          'Shutter blade 6',
+          'Six leaves move together. The cycle is slowed down and the drive ring is omitted.',
+        ],
+        glass: ['Rear element', 'The two pale marks suggest reflections. Refraction is omitted.'],
+        spring: [
+          'Return spring',
+          'The lower coil is fixed to the top plate. The upper coil follows the release.',
+        ],
+        cover: [
+          'Top plate',
+          'The top plate holds the finder and the winding knob. A knurled rim gives your fingers a purchase.',
+        ],
+        body: ['Camera body', 'The ribbed grip places your index finger near the shutter button.'],
+      },
+    },
+    joystick: {
+      name: 'Arcade stick',
+      intro: 'Turn the stick. Open the base to see which switch moves first.',
+      action: 'Circle',
+      stages: ['Right', 'Front', 'Left', 'Back', 'Right'],
+      parts: {
+        stick: ['Ball top', 'Move the red ball right and the short arm below the pivot swings left.'],
+        'contact-1': [
+          'Right plunger',
+          'The white actuator slides into its housing when the short arm touches it.',
+        ],
+        'micro-1': ['Switch 1', 'Each switch faces the centre. Brass dots mark the mounting points.'],
+        'contact-2': ['Front plunger', 'At a diagonal two adjacent plungers move together.'],
+        'micro-2': ['Switch 2', 'Each switch faces the centre. Brass dots mark the mounting points.'],
+        'contact-3': ['Left plunger', 'Push the ball to the right to move this left plunger.'],
+        'micro-3': ['Switch 3', 'Each switch faces the centre. Brass dots mark the mounting points.'],
+        'contact-4': [
+          'Back plunger',
+          'The plunger returns along a straight path. The leaf spring inside is omitted.',
+        ],
+        'micro-4': ['Switch 4', 'Each switch faces the centre. Brass dots mark the mounting points.'],
+        plate: [
+          'Direction plate',
+          'Each arrow lines up with a switch. The shaft passes through the middle.',
+        ],
+        rim: ['Side wall', 'Switch to Cutaway to watch the bottom of the lever describe a circle.'],
+        base: ['Base', 'The base supports four switches and rests on a rubber ring.'],
+      },
+    },
+    hourglass: {
+      name: 'Brass hourglass',
+      intro: 'Turn the glass over. Follow the last trickle of sand, or loop it to keep it flowing.',
+      action: 'Flip',
+      stages: ['Ready', 'Flow', 'Turn', 'Flow', 'Return'],
+      parts: {
+        lid: [
+          'Upper plate',
+          'Three columns fasten to the plate. Turn the glass over and it becomes the base.',
+        ],
+        foot: [
+          'Lower plate',
+          'The two wooden plates are the same size so the glass stands on either end.',
+        ],
+        columns: [
+          'Columns',
+          'The three brass columns stand clear of the round bulbs. Look from the side to see the gap.',
+        ],
+        glass: [
+          'Glass neck',
+          'Both bulbs narrow to one opening. The sand has to pass through the neck.',
+        ],
+        'sand-a': [
+          'First pile',
+          'The rising pile is drawn as a cone. Its changing volume approximates the transfer of sand.',
+        ],
+        'sand-b': [
+          'Second pile',
+          'Turn the glass over and the piles swap roles. Individual grains are omitted.',
+        ],
+        stream: ['Sand stream', 'The stream gets shorter as the lower pile builds up.'],
+      },
+    },
+    cradle: {
+      name: 'Newton’s cradle',
+      intro: 'Tap the left ball and watch the far end swing out.',
+      action: 'Swing',
+      stages: ['Left', 'Impact', 'Right', 'Impact', 'Left'],
+      parts: {
+        'ball-1': ['Left ball', 'The right end waits until the left ball hits its neighbour.'],
+        'ball-2': [
+          'Second ball',
+          'Two angled strings meet at the brass cap. They keep each swing in one plane.',
+        ],
+        'ball-3': [
+          'Centre ball',
+          'Its neighbours touch both sides. The tiny compression at impact is omitted here.',
+        ],
+        'ball-4': [
+          'Fourth ball',
+          'During impact, force passes through the middle balls to the one at the end.',
+        ],
+        'ball-5': [
+          'Right ball',
+          'The right ball swings up, then comes back to start the next pass. The idealised swings keep the same height.',
+        ],
+        frame: [
+          'Brass frame',
+          'Each rail holds five strings. The two strings for a ball hang from opposite rails.',
+        ],
+        base: ['Base', 'Look from one side to see how much room there is under the row of balls.'],
+      },
+    },
+    stamp: {
+      name: 'Self-inking stamp',
+      intro: 'Hold down the red top. Let go to see the star on the paper.',
+      action: 'Stamp',
+      stages: ['Ink', 'Flip', 'Print', 'Lift', 'Ink'],
+      parts: {
+        handle: [
+          'Handle',
+          'The red handle pulls both side arms down. The pins at their ends carry the die.',
+        ],
+        die: [
+          'Turning die',
+          'At rest the die faces the ink pad. The pins carry it through half a turn. The curved guide slots are omitted.',
+        ],
+        pad: ['Ink pad', 'The raised star touches the ink pad every time the die returns.'],
+        frame: [
+          'Guide frame',
+          'The bridge holds the ink pad. Slots between the uprights leave room for the pins.',
+        ],
+        springs: [
+          'Return springs',
+          'Two springs compress under the handle. When released they lift the die back to the pad.',
+        ],
+        paper: [
+          'Paper',
+          'The star just meets the paper. The ink colour stays the same at every pressure.',
+        ],
+        mark: [
+          'Imprint',
+          'The rubber face leaves a star on the paper. The next cycle starts with a fresh sheet.',
+        ],
+      },
+    },
+    planet: {
+      name: 'Orrery',
+      intro:
+        'Watch the little moon beside Earth. How many laps does it make in one trip around the Sun?',
+      action: 'Orbit',
+      stages: ['Start', 'Quarter', 'Half', 'Three quarters', 'Orbit'],
+      parts: {
+        base: [
+          'Orbit scale',
+          'Every third dot on the stationary brass ring is red. Use them to follow Earth round the Sun.',
+        ],
+        sun: [
+          'Sun',
+          'The Sun sits on the fixed central post. Sizes and distances are adjusted to make all three bodies visible.',
+        ],
+        arm: [
+          'Long arm',
+          'Look underneath. The longer end carries Earth while the brass ball counterbalances the arm.',
+        ],
+        earth: [
+          'Earth',
+          'The two arms meet on the short post below Earth. The green patches are simple orientation marks.',
+        ],
+        moon: [
+          'Moon and short arm',
+          'The short arm makes four turns relative to the base in one year on this model. The ratio is illustrative and its drive gears are omitted.',
+        ],
+      },
+    },
+    lock: {
+      name: 'Spring padlock',
+      intro: 'Hold the side button to pop the shackle up. Release to close.',
+      action: 'Unlock',
+      stages: ['Latched', 'Release', 'Up', 'Lower', 'Latch'],
+      parts: {
+        shackle: [
+          'Shackle',
+          'The long leg stays in the left guide. The short leg lifts clear of the body.',
+        ],
+        button: [
+          'Release button',
+          'Press the red button. It pushes the slider to the left in this cutaway demonstrator.',
+        ],
+        spring: [
+          'Spring',
+          'The lower end rests on the plate. The top lifts the long leg. The return stroke stands in for a hand pushing down.',
+        ],
+        latch: [
+          'Latch',
+          'The tip sits in a groove in the right leg. It moves aside before the shackle rises.',
+        ],
+        guides: [
+          'Guides',
+          'The rings guide both legs. The collar at the end of the long leg stops below the left guide.',
+        ],
+        back: [
+          'Back plate',
+          'The side bushing supports the button rod. The spring rests on the brass floor.',
+        ],
+        case: [
+          'Brass case',
+          'The front badge shows the outline of a keyhole. The key and cylinder are omitted.',
+        ],
+      },
+    },
+    lipstick: {
+      name: 'Twist lipstick',
+      intro: 'Twist the base and watch the colour rise above the brass sleeve.',
+      action: 'Twist',
+      stages: ['Closed', 'Lift', 'Half', 'Turn', 'Open'],
+      parts: {
+        base: [
+          'Twist base',
+          'The fluted edge is easy to grip. The gold stripe marks the turning angle.',
+        ],
+        wax: [
+          'Lip colour',
+          'The bottom of the colour stick sits in the carrier. Both move together. The tip has a rounded taper.',
+        ],
+        sleeve: [
+          'Sleeve',
+          'The brass sleeve hides the lower section of the stick. A small gap keeps the colour clear of the rim.',
+        ],
+        carrier: [
+          'Carrier',
+          'The side pin follows a spiral track. A straight slot prevents the cup rotating. The slot walls are omitted here.',
+        ],
+        helix: [
+          'Spiral guide',
+          'One turn raises the cup by one pitch. The fine wire traces the centre of the helical groove.',
+        ],
+        lid: ['Cap', 'The cap stands beside the tube. Retract the colour before replacing it.'],
+      },
+    },
+    scissors: {
+      name: 'Blunt scissors',
+      intro: 'Squeeze the handles. Where do the cutting edges meet first?',
+      action: 'Snip',
+      stages: ['Open', 'Squeeze', 'Closed', 'Release', 'Open'],
+      parts: {
+        'upper-blade': [
+          'Front blade',
+          'The thick spine narrows towards the edge. The blades slide past each other.',
+        ],
+        'upper-grip': [
+          'Green grip',
+          'Lift this loop and the front tip on the other side swings down.',
+        ],
+        'lower-blade': [
+          'Back blade',
+          'The bright edges meet near the pivot first. Watch the crossing point travel towards the tips.',
+        ],
+        'lower-grip': [
+          'Orange grip',
+          'Follow the brass rivet towards the tip. Handle and blade turn together.',
+        ],
+        pivot: ['Pivot screw', 'The screw holds the blade pair together. Its thread is omitted.'],
+      },
+    },
+    tape: {
+      name: 'Tape measure',
+      intro: 'Pull the tape to the right and follow the red mark on the reel.',
+      action: 'Extend',
+      stages: ['Home', 'Extend', 'Half', 'More', 'Full'],
+      parts: {
+        hook: [
+          'End hook',
+          'The bent end catches the edge of a table. Two rivets secure the tab to the tape.',
+        ],
+        shell: [
+          'Case',
+          'Rubber protects the corners. Remove the front shell to see the roll around the axle.',
+        ],
+        reel: [
+          'Reel',
+          'The reel turns anticlockwise as the tape moves right. Its effective radius stays fixed in this illustration.',
+        ],
+        axle: [
+          'Axle',
+          'The centre post stays fixed to the case. The red line on the dial turns with the tape.',
+        ],
+        web: [
+          'Steel ribbon',
+          'The ticks travel with the end hook. A straight strip joins the roll. The scale is illustrative.',
+        ],
+        ticks: [
+          'Graduations',
+          'The ticks stay equally spaced. In cutaway view the concealed markings are shown laid out flat.',
+        ],
+        numbers: [
+          'Scale labels',
+          'The labels run back from the hook, with five small divisions per step.',
+        ],
+      },
+    },
+    punch: {
+      name: 'Hole punch',
+      intro: 'Squeeze the handle and watch the paper dot fall.',
+      action: 'Punch',
+      stages: ['Ready', 'Press', 'Punch', 'Lift', 'Rest'],
+      parts: {
+        handle: [
+          'Lever',
+          'The handle pivots on the right. Its underside bears down on the roller at the left.',
+        ],
+        piston: [
+          'Punch pin',
+          'A guided punch drives a paper disc through the die. Its cutting edge is shown flat.',
+        ],
+        base: [
+          'Base',
+          'The die hole below the pin is slightly wider than the cutter, leaving room for the paper dot to drop.',
+        ],
+        guide: [
+          'Guide sleeve',
+          'The sleeve keeps the punch vertical. Its support leaves a slot for the sheet.',
+        ],
+        spring: [
+          'Return spring',
+          'A spring between the collar and sleeve returns the pin when the handle is released.',
+        ],
+        sheet: [
+          'Sheet',
+          'The sheet slides in from the front. When the pin lifts you can see the die below through the hole.',
+        ],
+        dot: [
+          'Offcut',
+          'The dot separates near the bottom of the stroke. Its fall is illustrative. Each cycle starts with a fresh sheet.',
+        ],
+      },
+    },
+    mokugyo: {
+      name: 'Wooden fish',
+      intro:
+        'Tap the dome, then look from the front. A slot between two round holes opens into the hollow body.',
+      action: 'Knock',
+      stages: ['Lift', 'Drop', 'Tap', 'Bounce', 'Lift'],
+      parts: {
+        mallet: [
+          'Mallet',
+          'The rounded tip rebounds just after contact. Narrow grooves help the fingers grip the handle.',
+        ],
+        body: [
+          'Dome',
+          'The mallet strikes the curved wooden shell. Hide the dome to see the hollow space underneath.',
+        ],
+        belly: ['Belly', 'A small flat area under the belly rests on the centre of the cushion.'],
+        slot: [
+          'Sound slit',
+          'The lips of the opening are joined at the back. A dark inset represents the shadow inside the slot.',
+        ],
+        handle: [
+          'Handle',
+          'Look behind the dome to see the gap under the handle. The curved ends join the two sides of the body.',
+        ],
+        cushion: [
+          'Cushion',
+          'The cushion compresses under the blow. The movement is exaggerated so it is visible from the side.',
+        ],
+      },
+    },
   };
   scope.InsideToyEnglish = (id, model) => {
     const { parts, ...words } = copy[id];

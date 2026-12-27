@@ -215,8 +215,7 @@
   background: linear-gradient(145deg, #fff4, transparent 68%);
   pointer-events: none;
 }
-.tile,
-.lucky {
+.tile {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -231,8 +230,7 @@
   border-radius: inherit;
   position: relative;
 }
-.tile img,
-.lucky > svg {
+.tile img {
   display: block;
   width: 91%;
   min-height: 0;
@@ -282,16 +280,55 @@
   letter-spacing: 0.025em;
   line-height: 1.48;
 }
+.pickIntro {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
 .lucky {
-  --tint: #f45e2a;
+  background: #eb5324;
   color: white;
+  gap: 3px;
+  border-radius: 10px;
+  height: 37px;
+  font-size: 13px;
+  font-weight: 650;
+  white-space: nowrap;
+  padding: 0 12px 0 5px;
 }
 .lucky:hover {
+  background: #d64114;
   color: white;
-  background: #e64a1a;
+}
+.lucky:disabled {
+  opacity: 0.45;
+  cursor: default;
 }
 .lucky > svg {
-  max-width: 70%;
+  width: 32px;
+  height: 32px;
+}
+#pickGrid.featured .sample:first-child {
+  grid-column: span 2;
+  grid-row: span 2;
+  height: auto;
+}
+#pickGrid.featured .sample:first-child .tile {
+  position: absolute;
+  inset: 0;
+  padding-top: 9%;
+}
+#pickGrid.featured .sample:first-child .tileName {
+  font-size: clamp(16px, 1.45vw, 22px);
+}
+@media (min-width: 1011px) {
+  #pickGrid.featured .sample:has([data-id='pen']),
+  #pickGrid.featured .sample:has([data-id='clothespin']) {
+    grid-column: span 2;
+  }
+  #pickGrid.featured .sample:has([data-id='pen'], [data-id='clothespin']) .tile {
+    padding: 3% 6% 3%;
+  }
 }
 .pickFoot {
   display: flex;
@@ -498,8 +535,7 @@
   #pickTabs button svg {
     width: 15px;
   }
-  .tile,
-  .lucky {
+  .tile {
     padding: 14% 6% 8%;
     gap: 4%;
   }
@@ -602,7 +638,7 @@
   #app.browsing .sample {
     height: clamp(100px, min(32.2vw, calc((100svh - 207px) / 6)), 180px);
   }
-  #app.browsing :is(.tile, .lucky) {
+  #app.browsing .tile {
     padding: 13px 5px 6px;
     gap: 3px;
   }
@@ -648,4 +684,278 @@
   #app.playing:not(.coloring):has(#playBack[hidden]) #pickAll span {
     display: inline;
   }
+}
+@media (max-width: 1200px) {
+  .pickControls {
+    gap: 16px;
+  }
+  #pickTabs button {
+    padding-inline: 10px;
+  }
+}
+@media (min-width: 611px) and (max-width: 1010px) {
+  #pickGrid.featured .sample:first-child {
+    grid-row: span 1;
+    height: clamp(160px, 21vw, 213px);
+  }
+  #pickGrid.featured .sample:first-child .tile {
+    padding-block: 3%;
+  }
+}
+@media (max-width: 610px) {
+  .pickIntro {
+    gap: 9px;
+  }
+  .lucky {
+    height: 34px;
+  }
+  #pickTabs button {
+    padding-inline: 6px;
+    min-width: 0;
+  }
+  #pickGrid.featured .sample:first-child {
+    grid-row: span 1;
+    height: clamp(100px, min(32.2vw, calc((100svh - 207px) / 6)), 180px);
+  }
+  #pickGrid.featured .sample:first-child .tile {
+    padding: 4px 9px 6px;
+  }
+  #pickGrid.featured .sample:first-child .tileName {
+    font-size: 13px;
+  }
+  #pickGrid.featured .sample:has([data-id='pen']) {
+    grid-column: span 2;
+  }
+  #pickGrid.featured .sample:has([data-id='pen']) .tile {
+    padding-top: 5px;
+  }
+}
+@media (max-width: 495px) {
+  .lucky {
+    padding: 0 3px;
+  }
+  .lucky span {
+    display: none;
+  }
+  .pickControls {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  #pickTabs button {
+    padding-inline: 4px;
+  }
+}
+@media (max-width: 380px) {
+  #pickTabs button {
+    padding-inline: 5px;
+    min-width: 0;
+  }
+  #pickTitle {
+    font-size: 21px;
+  }
+  .pickIntro {
+    gap: 6px;
+  }
+}
+#app:not(.browsing) #recordOpen {
+  display: none;
+}
+#app.browsing .tools #recordOpen {
+  font-size: 14px;
+  font-weight: 640;
+  gap: 7px;
+  padding: 0 12px;
+  border-radius: 9px;
+}
+#recordHere {
+  font-size: 13px;
+  line-height: 1.2;
+  padding: 6px 0;
+  font-weight: 580;
+  font-variant-numeric: tabular-nums;
+}
+#recordHere:hover {
+  text-decoration: underline;
+}
+.logPlayers,
+.logSummary {
+  display: grid;
+  gap: 4px;
+}
+.logPlayers {
+  grid-template-columns: repeat(4, 1fr);
+  padding: 4px;
+  border-radius: 12px;
+  background: #e8eae6;
+}
+.logPlayers button {
+  font-size: 13px;
+  padding: 0;
+  min-height: 35px;
+  border-radius: 9px;
+  color: #55615c;
+}
+.logPlayers button[aria-pressed='true'] {
+  color: white;
+  background: #202824;
+  font-weight: 640;
+}
+.logSummary {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 24px 0;
+}
+.logSummary div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  font-size: 13px;
+}
+.logSummary strong {
+  color: var(--ink);
+  font-size: clamp(23px, 6vw, 32px);
+  font-weight: 740;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  text-align: center;
+  line-height: 1.1;
+}
+.logSummary [data-stat='total'] {
+  color: var(--burn);
+}
+#content .logNotice,
+#content .logFoot {
+  font-size: 13px;
+  color: var(--grey);
+  line-height: 1.6;
+}
+#content .logNotice.warning {
+  color: var(--burn);
+}
+#content .logToy {
+  display: grid;
+  grid-template-columns: 50px minmax(0, 1fr) auto 15px;
+  gap: 13px;
+  color: var(--ink);
+  font-size: 14px;
+  min-height: 64px;
+  border-top: 1px solid var(--rule);
+  margin: 0;
+  padding-block: 5px;
+}
+.logToy img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+.logToy b {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.logToy span {
+  display: block;
+  line-height: 1.35;
+}
+.logToy span::after {
+  content: '';
+  display: block;
+  margin-top: 7px;
+  border-radius: 6px;
+  height: 4px;
+  background: linear-gradient(90deg, #ec6b34 var(--part), #e6e9e4 var(--part));
+}
+#content .logToy:hover {
+  color: var(--burn);
+}
+.logButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  align-items: center;
+  font-size: 13px;
+  margin: 4px 0 14px;
+}
+.logButtons button {
+  min-height: 36px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.logButtons :is(#pauseRecord, #confirmClear) {
+  color: var(--burn);
+}
+.logButtons button:disabled {
+  opacity: 0.5;
+}
+.logButtons button:hover:not(:disabled) {
+  text-decoration: underline;
+}
+#content .logFoot {
+  margin-top: 16px;
+}
+.logEmpty {
+  text-align: center;
+  padding: 28px 6px;
+  border-radius: 10px;
+  background: #eeefec;
+}
+@media (max-width: 650px) {
+  #app.browsing .tools #recordOpen {
+    padding: 0;
+  }
+  #recordOpen span {
+    display: none;
+  }
+  #app.browsing .tools #boxOpen {
+    width: 34px;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    margin-right: 0;
+    padding: 0;
+  }
+  #app.browsing .tools #boxOpen span {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  #app.browsing .tools button,
+  #app.browsing .tools #boxOpen {
+    width: 31px;
+    min-width: 31px;
+  }
+  dialog:has(.logbook) form {
+    padding-inline: 15px;
+  }
+  .logPlayers button {
+    font-size: 12px;
+  }
+  .logSummary {
+    gap: 2px;
+  }
+  .logSummary div {
+    font-size: 12px;
+  }
+  #content .logToy {
+    gap: 8px;
+  }
+}
+@media (min-width: 380px) and (max-width: 650px) {
+  #app.browsing .tools #recordOpen {
+    width: auto;
+    padding-inline: 6px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  #recordOpen span {
+    display: inline;
+  }
+}
+.playing:has(#act[data-model='mokugyo']) #toyClear b {
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--burn);
+}
+.playing:has(#act[data-model='mokugyo']) .action {
+  flex-direction: column;
+  gap: 2px;
 }

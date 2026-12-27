@@ -1,0 +1,1306 @@
+{
+  "version": 1,
+  "id": "lipstick",
+  "name": "旋转唇膏",
+  "intro": "拧一下底座，看金管里的膏体慢慢升起。",
+  "motion": "slide",
+  "action": "拧一下",
+  "seconds": 2.3,
+  "stages": [
+    "收回",
+    "升起",
+    "一半",
+    "继续",
+    "伸出"
+  ],
+  "span": 7.31,
+  "expandedSpan": 10.56,
+  "view": [
+    0.318,
+    0.266,
+    1
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "旋转底座",
+      "note": "底座外沿的竖纹便于手指捏住。金色短线指示已经转过的角度。",
+      "explode": [
+        -0.736,
+        -1.256,
+        0.355
+      ],
+      "anchor": [
+        -0.849,
+        -2.375,
+        0.712
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            -0.849,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.001,
+              -2.82
+            ],
+            [
+              0.612,
+              -2.82
+            ],
+            [
+              0.689,
+              -2.79
+            ],
+            [
+              0.723,
+              -2.715
+            ],
+            [
+              0.723,
+              -1.979
+            ],
+            [
+              0.686,
+              -1.924
+            ],
+            [
+              0.57,
+              -1.924
+            ],
+            [
+              0.57,
+              -2.63
+            ],
+            [
+              0.001,
+              -2.633
+            ]
+          ],
+          "color": "#22232a",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.127,
+            -2.35,
+            0
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.140873,
+            -2.35,
+            0.140855
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.181959,
+            -2.35,
+            0.276297
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.248679,
+            -2.35,
+            0.401122
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.338469,
+            -2.35,
+            0.510531
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.447878,
+            -2.35,
+            0.600321
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.572703,
+            -2.35,
+            0.667041
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.708145,
+            -2.35,
+            0.708127
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.849,
+            -2.35,
+            0.722
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.989855,
+            -2.35,
+            0.708127
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.125297,
+            -2.35,
+            0.667041
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.250122,
+            -2.35,
+            0.600321
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.359531,
+            -2.35,
+            0.510531
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.449321,
+            -2.35,
+            0.401122
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.516041,
+            -2.35,
+            0.276297
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.557127,
+            -2.35,
+            0.140855
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.571,
+            -2.35,
+            0
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.557127,
+            -2.35,
+            -0.140855
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.516041,
+            -2.35,
+            -0.276297
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.449321,
+            -2.35,
+            -0.401122
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.359531,
+            -2.35,
+            -0.510531
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.250122,
+            -2.35,
+            -0.600321
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.125297,
+            -2.35,
+            -0.667041
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.989855,
+            -2.35,
+            -0.708127
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.849,
+            -2.35,
+            -0.722
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.708145,
+            -2.35,
+            -0.708127
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.572703,
+            -2.35,
+            -0.667041
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.447878,
+            -2.35,
+            -0.600321
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.338469,
+            -2.35,
+            -0.510531
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.248679,
+            -2.35,
+            -0.401122
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.181959,
+            -2.35,
+            -0.276297
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.140873,
+            -2.35,
+            -0.140855
+          ],
+          "radius": 0.019,
+          "height": 0.576,
+          "color": "#443640",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            -0.849,
+            -2.724,
+            0
+          ],
+          "radius": 0.723,
+          "wire": 0.018,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            -0.849,
+            -1.994,
+            0
+          ],
+          "radius": 0.725,
+          "wire": 0.024,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ],
+      "shell": false,
+      "pivot": [
+        -0.849,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "wax",
+      "name": "膏体",
+      "note": "膏体下端嵌在托杯里，和杯子一起升降。尖端做成了圆弧。",
+      "explode": [
+        -0.98,
+        1.206,
+        0.808
+      ],
+      "anchor": [
+        -0.849,
+        0.71,
+        0.297
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            -0.849,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.001,
+              -1.289
+            ],
+            [
+              0.407,
+              -1.289
+            ],
+            [
+              0.41,
+              0.338
+            ],
+            [
+              0.402,
+              0.476
+            ],
+            [
+              0.376,
+              0.596
+            ],
+            [
+              0.315,
+              0.791
+            ],
+            [
+              0.218,
+              0.944
+            ],
+            [
+              0.147,
+              1.002
+            ],
+            [
+              0.071,
+              1.031
+            ],
+            [
+              0.001,
+              1.041
+            ]
+          ],
+          "color": "#bc2544",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            1.841,
+            0
+          ]
+        }
+      ],
+      "shell": false
+    },
+    {
+      "id": "sleeve",
+      "name": "金属套管",
+      "note": "套管遮住下半段的膏体。管口比膏体宽一点，旋转时二者不会蹭在一起。",
+      "explode": [
+        1.279,
+        0.923,
+        1.8
+      ],
+      "anchor": [
+        -0.849,
+        0.766,
+        0.558
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            -0.849,
+            -0.32,
+            0
+          ],
+          "inner": 0.536,
+          "radius": 0.589,
+          "height": 2.54,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            -0.849,
+            0.95,
+            0
+          ],
+          "radius": 0.564,
+          "wire": 0.026,
+          "color": "#ffdf94",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            -0.849,
+            -1.702,
+            0
+          ],
+          "inner": 0.561,
+          "radius": 0.718,
+          "height": 0.466,
+          "color": "#22232a",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            -0.849,
+            -1.509,
+            0
+          ],
+          "radius": 0.716,
+          "wire": 0.032,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            -0.849,
+            -1.884,
+            0
+          ],
+          "inner": 0.609,
+          "radius": 0.72,
+          "height": 0.134,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            -0.849,
+            -1.834,
+            0
+          ],
+          "inner": 0.713,
+          "radius": 0.729,
+          "height": 0.047,
+          "color": "#ce3c23",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "carrier",
+      "name": "托杯",
+      "note": "托杯旁边的短销随螺旋导槽上移。轴向直槽用来限制托杯自转，图中省略了槽壁。",
+      "explode": [
+        -2.303,
+        0.393,
+        -0.83
+      ],
+      "anchor": [
+        -0.849,
+        -1.28,
+        0.463
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -0.849,
+            -1.39,
+            0
+          ],
+          "radius": 0.479,
+          "height": 0.206,
+          "color": "#852844",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            -0.849,
+            -1.17,
+            0
+          ],
+          "inner": 0.416,
+          "radius": 0.47,
+          "height": 0.258,
+          "color": "#852844",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.849,
+            -1.365,
+            0.493
+          ],
+          "radius": 0.057,
+          "height": 0.078,
+          "color": "#cbd1ce",
+          "material": "steel",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            1.841,
+            0
+          ]
+        }
+      ],
+      "shell": false
+    },
+    {
+      "id": "helix",
+      "name": "螺旋导轨",
+      "note": "底座带着螺旋导轨旋转一圈，托杯上移一个螺距。这里用细线标出导槽的位置。",
+      "explode": [
+        -1.063,
+        0.088,
+        -1.439
+      ],
+      "anchor": [
+        -0.849,
+        -0.934,
+        0.524
+      ],
+      "shapes": [
+        {
+          "type": "spring",
+          "at": [
+            -0.849,
+            -0.4445,
+            0
+          ],
+          "radius": 0.514,
+          "wire": 0.014,
+          "height": 2.7615,
+          "turns": 1.5,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.335,
+            -1.922,
+            0
+          ],
+          "radius": 0.021,
+          "height": 0.196,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            -0.849,
+            -2.021,
+            0
+          ],
+          "inner": 0.46,
+          "radius": 0.558,
+          "height": 0.066,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ],
+      "shell": false,
+      "pivot": [
+        -0.849,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "lid",
+      "name": "外盖",
+      "note": "取下的外盖放在一旁。盖内留出空间，收回膏体后才能盖严。",
+      "explode": [
+        1.634,
+        0,
+        -0.182
+      ],
+      "anchor": [
+        1.105,
+        -0.844,
+        0.665
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "at": [
+            1.051,
+            0,
+            0
+          ],
+          "points": [
+            [
+              0.69,
+              -2.817
+            ],
+            [
+              0.791,
+              -2.817
+            ],
+            [
+              0.801,
+              -2.694
+            ],
+            [
+              0.801,
+              0.41
+            ],
+            [
+              0.776,
+              0.508
+            ],
+            [
+              0.7,
+              0.557
+            ],
+            [
+              0.001,
+              0.561
+            ],
+            [
+              0.001,
+              0.474
+            ],
+            [
+              0.654,
+              0.464
+            ],
+            [
+              0.689,
+              0.429
+            ]
+          ],
+          "color": "#37262f",
+          "material": "plastic"
+        },
+        {
+          "type": "tube",
+          "at": [
+            1.051,
+            -2.636,
+            0
+          ],
+          "inner": 0.793,
+          "radius": 0.809,
+          "height": 0.138,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            1.051,
+            -2.48,
+            0
+          ],
+          "radius": 0.802,
+          "wire": 0.014,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.051,
+            -1.203,
+            0.808
+          ],
+          "size": [
+            0.14,
+            0.05,
+            0.049
+          ],
+          "color": "#e6b764",
+          "round": 0.019,
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.051,
+            -1.058,
+            0.808
+          ],
+          "size": [
+            0.288,
+            0.05,
+            0.049
+          ],
+          "color": "#e6b764",
+          "round": 0.019,
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.051,
+            -0.913,
+            0.808
+          ],
+          "size": [
+            0.436,
+            0.05,
+            0.049
+          ],
+          "color": "#e6b764",
+          "round": 0.019,
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.051,
+            -0.73,
+            0.82
+          ],
+          "radius": 0.053,
+          "height": 0.027,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            1.051,
+            0.561,
+            0
+          ],
+          "radius": 0.527,
+          "wire": 0.027,
+          "color": "#e6b764",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.051,
+            0.581,
+            0
+          ],
+          "radius": 0.382,
+          "height": 0.055,
+          "color": "#852844",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "shell": false
+    }
+  ]
+}

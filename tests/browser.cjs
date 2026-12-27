@@ -517,7 +517,8 @@ test('The tray keeps the active toy visible on narrow screens, including after r
     );
   };
   for (const [i, id] of toys.entries()) {
-    await p.keyboard.press('1234567890[]'[i]);
+    if (i < 12) await p.keyboard.press('1234567890[]'[i]);
+    else await p.tap('#toyNext');
     await visible(id);
   }
   await p.tap('#toyNext');
@@ -763,7 +764,7 @@ test('A painted toy survives reload, undo and a backup round trip', async (t) =>
   await p.selectOption('#inkPart', 'bird');
   assert.equal(await p.inputValue('#inkColor'), '#295998');
 });
-test('All 17 objects are reachable in one tap at phone size. Stars and recent survive a reload', async (t) => {
+test('The full shelf works at phone size. Stars and recent survive a reload', async (t) => {
   const p = await opened(t, pageUrl, {
     hasTouch: true,
     viewport: { width: 390, height: 844 },
@@ -772,7 +773,11 @@ test('All 17 objects are reachable in one tap at phone size. Stars and recent su
   const tile = '#pickGrid a';
   assert.equal(await p.locator(tile).count(), toys.length + ids.length);
   assert.equal(await p.evaluate(() => !!window.THREE), false);
-  for (const target of await p.locator(tile).all()) {
+  await p.tap('[data-group="new"]');
+  assert.equal(await p.locator(tile).count(), 14);
+  await p.tap('[data-group="all"]');
+  for (const [i, target] of (await p.locator(tile).all()).entries()) {
+    if (i >= 12) await target.scrollIntoViewIfNeeded();
     assert(
       await target.evaluate((a) => {
         const r = a.getBoundingClientRect();
@@ -937,4 +942,111 @@ test('Remote mode requests only chosen models. An old response cannot replace a 
     ]
   );
   assert.deepEqual(errors, []);
+});
+test('A burst of taps reaches the mallet and audio once per manual hit. Muting keeps the count.', async (t) => {
+  const p = await opened(t, pageUrl + '#play-mokugyo', {
+    hasTouch: true,
+    viewport: { width: 390, height: 844 },
+  });
+  await p.evaluate(() => {
+    window.strikes = [];
+    const start = AudioBufferSourceNode.prototype.start;
+    AudioBufferSourceNode.prototype.start = function (...args) {
+      window.strikes.push(this.buffer);
+      return start.apply(this, args);
+    };
+  });
+  const voices = () => p.evaluate(() => window.strikes.length);
+  assert.equal(await voices(), 0);
+  const [x, y] = await centre(p, '#model');
+  for (let i = 0; i < 12; i++) await p.mouse.click(x, y);
+  for (let i = 0; i < 12; i++) await p.keyboard.press('Space');
+  await p.touchscreen.tap(x, y);
+  await p.tap('#act');
+  await waitForCount(p, '26');
+  assert.equal(await voices(), 26);
+  await p.click('#timbre');
+  await p.keyboard.press('Space');
+  await p.click('#timbre');
+  await p.keyboard.press('Space');
+  await waitForCount(p, '28');
+  assert.equal(await p.evaluate(() => new Set(strikes).size), 3);
+  assert.equal(await voices(), 30);
+  await p.click('#sound');
+  await p.keyboard.press('Space');
+  await waitForCount(p, '29');
+  assert.equal(await voices(), 30);
+  await p.click('#toyClear');
+  await waitForCount(p, '0');
+  await p.click('#pickAll');
+  await p.click('#recordOpen');
+  assert.equal(await p.innerText('[data-stat=wood]'), '29');
+  assert.equal(await p.innerText('[data-stat=total]'), '29');
+});
+
+test('Local player records persist. Auto, viewing and reset do not add plays.', async (t) => {
+  const p = await opened(t, pageUrl, { viewport: { width: 320, height: 650 }, hasTouch: true });
+  const stats = async (n, distinct, wood) => {
+    await p.tap('#recordOpen');
+    assert.deepEqual(
+      await p.locator('[data-stat]').allTextContents(),
+      [n, distinct, wood].map(String)
+    );
+    assert(
+      await p.evaluate(
+        () =>
+          document.documentElement.scrollWidth <= innerWidth &&
+          document.querySelector('dialog').scrollWidth <=
+            document.querySelector('dialog').clientWidth + 1
+      )
+    );
+  };
+  const back = async () => {
+    await p.tap('#pickAll');
+    await p.waitForSelector('#pickGrid .tile');
+  };
+  const toy = async (id) => {
+    await p.tap('.tile[data-id="' + id + '"]');
+    await p.waitForSelector('#act[data-model="' + id + '"]');
+  };
+  await stats(0, 0, 0);
+  await p.tap('#close');
+  await toy('mokugyo');
+  await p.keyboard.press('Space');
+  await p.tap('#act');
+  await waitForCount(p, '2');
+  await p.tap('#auto');
+  await p.waitForTimeout(740);
+  await p.tap('#auto');
+  await p.tap('#toyClear');
+  await back();
+  await toy('capsule');
+  await p.tap('#act');
+  await back();
+  await toy('camera');
+  await back();
+  await p.reload();
+  await stats(3, 2, 2);
+  await p.tap('[data-player="1"]');
+  await p.tap('#close');
+  await toy('stamp');
+  await p.tap('#act');
+  await back();
+  await stats(1, 1, 0);
+  await p.tap('#pauseRecord');
+  await p.tap('#close');
+  await toy('roly');
+  await p.tap('#act');
+  await back();
+  await stats(1, 1, 0);
+  await p.tap('#pauseRecord');
+  await p.tap('#clearRecord');
+  await p.tap('#confirmClear');
+  assert.equal(await p.textContent('[data-stat=total]'), '0');
+  await p.tap('[data-player="0"]');
+  await p.tap('.logToy[href="#play-mokugyo"]');
+  await p.waitForSelector('#act[data-model=mokugyo]');
+  await p.tap('#act');
+  await back();
+  await stats(4, 2, 3);
 });

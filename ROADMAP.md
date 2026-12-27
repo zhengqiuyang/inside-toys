@@ -1,10 +1,18 @@
-# 拆开看 · 从 17 件到 1000 件
+# 拆开看 · 开发计划
 
 [在线试玩](https://zhengqiuyang.github.io/inside-toys/) · [怎么贡献](CONTRIBUTING.md) · [模型格式](skills/inside-explainer/references/format.md) · [English](#english)
 
-图鉴里已有 **17 件**小物。长远想收录 **1000 件**。每添一件，都要有个值得上手试的动作，拆开后能看清这个动作是怎么发生的。只换颜色、材质或外壳的版本，放在原物件的配色或变体里，仍算一件。
+图鉴里有 **26 件桌上玩具和 5 件日常机械**。每件都能试一个动作，拆开看它由哪些零件带动。同一件玩具的配色和外壳变体共用一个入口。
 
 ## 已经可以玩
+
+### v0.6 · 木鱼和十三件新物件
+
+「我的记录」会按玩家保存每件物品的手动操作次数。四个编号共用一台设备，记录可以暂停或清除。
+
+- [木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo)　用鼠标连点，或反复按空格。点「温润」切换音色。
+- [沙漏](https://zhengqiuyang.github.io/inside-toys/#play-hourglass)、[牛顿摆](https://zhengqiuyang.github.io/inside-toys/#play-cradle)和[日地月仪](https://zhengqiuyang.github.io/inside-toys/#play-planet)可以开着循环看。试试把播放速度调到四分之一。
+- 想找动作很快的零件，可以看[相机快门](https://zhengqiuyang.github.io/inside-toys/#play-camera)里的六片叶片，或者[回墨印章](https://zhengqiuyang.github.io/inside-toys/#play-stamp)里翻面的印板。其余新物件见[试玩清单](README.md)。
 
 ### v0.5 · 图鉴和三件新玩具
 
@@ -29,38 +37,25 @@ node tools/review-model.cjs examples/pinwheel.inside.json
 - [玩具盒](play/collection.js)可另存模型、改名、移除、撤销和备份。恢复前逐件检查，保留已有作品。见[收藏测试](tests/collection.cjs)。
 - [按泡板测试](tests/pop.cjs)检查每个孔的正反面，[计数器测试](tests/counter.cjs)逐个检查数字轮进位。[浏览器测试](tests/browser.cjs)覆盖手势、保存和离线重开。
 
-## 接下来的 13 件候选
+## 接下来可以做什么
 
 想做其中一件，先在 [Issues](https://github.com/zhengqiuyang/inside-toys/issues) 里搜一下名字，看看有没有人正在做。也欢迎提别的物件。下面每行最后一格都可以直接用作第一条测试。
 
 | 物件 | 试试这个动作 | 拆开看哪里 | 怎么验收 |
 | --- | --- | --- | --- |
 | 拉链 | 拉到一半，再往回拉 | 拉头里的 Y 形通道让两排链牙分开或咬合 | 在同一处来回拉，合上的齿数应相同 |
-| 旋转唇膏管 | 拧出一截，反向拧到底 | 托杯的小销同时穿过直槽和螺旋槽 | 换向时托杯不跳动，两端都不能拧出槽 |
-| 单孔打孔机 | 压下手柄，松手看纸屑 | 冲头穿过纸面，落入底座圆孔 | 半按不出纸屑，压到底只落一片 |
-| 回墨印章 | 缓缓下压，在半途停住 | 印面沿导槽翻转，离开印台后朝向纸面 | 翻转完成后才落印，回程不重复盖章 |
-| 钢卷尺 | 拉出一段，锁住，再解锁 | 锁片压住尺带，卷簧带动卷盘回收 | 锁住松手后读数不变，收到底时尺钩停在壳外 |
 | 棘轮扳手 | 来回扳几下，再拨换向钮 | 棘爪沿齿背滑过，反向时抵住齿面 | 回程不带动螺母，换向后驱动方向相反 |
 | 手摇卷笔刀 | 插入铅笔，慢慢摇柄 | 螺旋滚刀绕铅笔转，同时沿内齿圈自转 | 摇一整圈，检查滚刀转数与齿数比是否相符 |
 | 翻页钟 | 拨过 09:59，再慢慢倒回去 | 挡片依次放开数字页，带动小时进位 | 10:00 时上下半页对齐，倒拨不丢页 |
 | 剪式千斤顶 | 转动丝杆，升起小平台 | 两侧螺母座靠拢，四根连杆撑开 | 全程检查铰点相接、杆长不变、平台保持水平 |
 | 弹簧门挡 | 把橡胶头拨向一侧再放手 | 弹簧根部固定，末端左右摆动 | 轻拨和重拨的初始振幅不同，最后都停在中线上 |
-| 不倒翁 | 推倒一点，趁它回来时再推一下 | 底部配重让重心落在球心下方 | 换个方向推，底座仍贴着桌面，松手后逐渐站稳 |
-| 牛顿摆 | 拉起一颗球松手，再试两颗 | 两根悬线约束每颗球的摆动方向 | 理想模型里放开几颗，对端就摆起几颗，球之间不穿透 |
-| 沙漏 | 翻转半圈，流到一半再翻回来 | 细颈下方的沙堆逐渐升高 | 上下两端和流动中的沙量合计不变，翻面时不凭空补满 |
 
-## 物件多了以后
+## 接下来要改进的地方
 
-这是一组阶段目标，不设完成日期。每到一站，先检查已有物件是否还好找、好玩、能离线打开。
-
-| 规模 | 下一步 | 完成的判断 |
-| --- | --- | --- |
-| 17 → 30 | 补齐不同手势，走通社区投稿 | 贡献者只看文档就能从干净目录预览、自检、打包一件模型。每件能查到作者、许可和简化说明 |
-| 30 → 100 | 给物件补俗名、动作和机构索引 | 用「卷尺」「拉一拉」或「卷簧」都能找到同一件。旧链接、星标和最近记录继续有效 |
-| 100 → 300 | 按需载入缩略图和模型，支持分组离线下载 | 在低性能设备上连续切换物件，离开的模型释放资源。断网后能浏览已下载的分组 |
-| 300 → 1000 | 分门类维护，请不同贡献者交叉复核 | 每件都有稳定链接、双语说明和可复现的操作测试。相似投稿能看出结构差别，旧版自制模型仍能打开 |
-
-小场景先从沙漏这样的连续动作试起。切到后台时暂停计算，回来后不跳帧。单件在低性能设备上跑稳了，再尝试把几件放到同一张桌子上。
+- **更好找。** 比如搜「卷尺」「拉一拉」或「卷盘」都能找到同一件。改名字时保留旧链接、星标和最近记录。
+- **离线按需下载。** 先试一个小分组。断网后能打开所有选中的模型，重新联网时只更新有改动的文件。
+- **检查连续动作。** 用沙漏、牛顿摆和日地月仪测试切走再回来的表现。切换玩具后检查旧模型有没有释放资源。
+- **让第一次投稿更顺手。** 请一位新贡献者只按文档完成预览、检查和打包，记下每个看不懂的步骤。复核时对照动作、来源和许可。
 
 ## 每次发布都要过的几关
 
@@ -77,8 +72,8 @@ node tools/review-model.cjs examples/pinwheel.inside.json
 <a id="english"></a>
 ## English
 
-**17 objects are playable.** In v0.5 the gallery adds search, gesture filters, stars and recent picks. Models load on selection. Try the [rotary dial](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dial), [four levers](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switches) or [pinwheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pinwheel). The v0.4 toy box keeps local copies and portable backups. Press F to hide the controls.
+**31 objects are playable.** Version 0.6 adds fourteen, including the [wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo). Click repeatedly or tap Space. Try the [camera](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) in slow motion, or follow the swinging balls in [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle).
 
-**17 → 30 → 100 → 300 → 1000** is a long-term goal with no deadlines. Each entry needs a distinct interaction and a mechanism worth inspecting. Colour variants count once. The next thirteen ideas above range from a zipper to an hourglass. Later milestones cover better search, smaller offline packs and community review.
+The six open ideas above are a zipper, ratchet wrench, pencil sharpener, flip clock, scissor jack and spring doorstop. Planned improvements include searching by part or gesture, smaller offline downloads, background playback checks and a clearer first contribution guide. Colour variants share one entry.
 
-To contribute, pick one action and explain how to test it. Run the model checker shown above, then try the object offline with touch, mouse and keyboard. Include Chinese and English notes, credit, permission to share and any simplifications. Keep sound and looping off at launch. See [Contributing](CONTRIBUTING.md) for the full checks.
+To contribute, pick one action and explain how to test it. Run the model checker shown above, then try the object offline with touch, mouse and keyboard. Include Chinese and English notes, credit, permission to share and any simplifications. Start silently and wait for input. See [Contributing](CONTRIBUTING.md) for the full checks.

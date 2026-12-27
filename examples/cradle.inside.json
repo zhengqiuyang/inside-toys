@@ -1,0 +1,1698 @@
+{
+  "version": 1,
+  "id": "cradle",
+  "name": "牛顿摆",
+  "intro": "点一下左边的球。哪一颗先从右边摆出去？",
+  "motion": "turn",
+  "action": "摆一下",
+  "seconds": 3.8,
+  "stages": [
+    "左端",
+    "碰撞",
+    "右端",
+    "碰撞",
+    "左端"
+  ],
+  "view": [
+    0.22,
+    0.2,
+    1
+  ],
+  "span": 8.48,
+  "expandedSpan": 11.5,
+  "parts": [
+    {
+      "id": "ball-1",
+      "name": "左端钢球",
+      "note": "从左端松手。碰到第二颗之前，右端还贴着旁边的球。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.21536,
+        0.38,
+        1.25
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.422,
+          "at": [
+            0,
+            -2.72,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "steel",
+          "color": "#c7d7da",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.109,
+          "at": [
+            0,
+            -2.262,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.092
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            -0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            -157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        }
+      ],
+      "at": [
+        -1.688,
+        1.86,
+        0
+      ],
+      "anchor": [
+        0,
+        -2.69,
+        0.35
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            -36
+          ]
+        },
+        {
+          "t": 0.03125,
+          "rotate": [
+            0,
+            0,
+            -35.3082701
+          ]
+        },
+        {
+          "t": 0.0625,
+          "rotate": [
+            0,
+            0,
+            -33.2596632
+          ]
+        },
+        {
+          "t": 0.09375,
+          "rotate": [
+            0,
+            0,
+            -29.932906
+          ]
+        },
+        {
+          "t": 0.125,
+          "rotate": [
+            0,
+            0,
+            -25.4558441
+          ]
+        },
+        {
+          "t": 0.15625,
+          "rotate": [
+            0,
+            0,
+            -20.0005284
+          ]
+        },
+        {
+          "t": 0.1875,
+          "rotate": [
+            0,
+            0,
+            -13.7766036
+          ]
+        },
+        {
+          "t": 0.21875,
+          "rotate": [
+            0,
+            0,
+            -7.0232516
+          ]
+        },
+        {
+          "t": 0.25,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.28125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.3125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.34375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.40625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.4375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.46875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.53125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.59375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.65625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.6875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.71875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.75,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.78125,
+          "rotate": [
+            0,
+            0,
+            -7.0232516
+          ]
+        },
+        {
+          "t": 0.8125,
+          "rotate": [
+            0,
+            0,
+            -13.7766036
+          ]
+        },
+        {
+          "t": 0.84375,
+          "rotate": [
+            0,
+            0,
+            -20.0005284
+          ]
+        },
+        {
+          "t": 0.875,
+          "rotate": [
+            0,
+            0,
+            -25.4558441
+          ]
+        },
+        {
+          "t": 0.90625,
+          "rotate": [
+            0,
+            0,
+            -29.932906
+          ]
+        },
+        {
+          "t": 0.9375,
+          "rotate": [
+            0,
+            0,
+            -33.2596632
+          ]
+        },
+        {
+          "t": 0.96875,
+          "rotate": [
+            0,
+            0,
+            -35.3082701
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ball-2",
+      "name": "第二颗球",
+      "note": "靠近一点看。球顶的小铜帽接着两根斜线，让球沿着同一个平面摆动。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.60768,
+        0.38,
+        1.25
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.422,
+          "at": [
+            0,
+            -2.72,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "steel",
+          "color": "#c7d7da",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.109,
+          "at": [
+            0,
+            -2.262,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.092
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            -0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            -157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        }
+      ],
+      "at": [
+        -0.844,
+        1.86,
+        0
+      ],
+      "anchor": [
+        0,
+        -2.69,
+        0.35
+      ]
+    },
+    {
+      "id": "ball-3",
+      "name": "中间钢球",
+      "note": "左右两边的球都挨着它。为看清碰撞顺序，模型省略了钢球接触时极小的形变。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0.38,
+        1.25
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.422,
+          "at": [
+            0,
+            -2.72,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "steel",
+          "color": "#c7d7da",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.109,
+          "at": [
+            0,
+            -2.262,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.092
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            -0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            -157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        }
+      ],
+      "at": [
+        0,
+        1.86,
+        0
+      ],
+      "anchor": [
+        0,
+        -2.69,
+        0.35
+      ]
+    },
+    {
+      "id": "ball-4",
+      "name": "第四颗球",
+      "note": "碰撞时，推力经过中间几颗钢球，一直传到最外面那颗。",
+      "evidence": "illustrative",
+      "explode": [
+        0.60768,
+        0.38,
+        1.25
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.422,
+          "at": [
+            0,
+            -2.72,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "steel",
+          "color": "#c7d7da",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.109,
+          "at": [
+            0,
+            -2.262,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.092
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            -0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            -157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        }
+      ],
+      "at": [
+        0.844,
+        1.86,
+        0
+      ],
+      "anchor": [
+        0,
+        -2.69,
+        0.35
+      ]
+    },
+    {
+      "id": "ball-5",
+      "name": "右端钢球",
+      "note": "右端升高后又落下，下一次轮到左边。这里演示理想的等高摆动，实物会慢慢停。",
+      "evidence": "illustrative",
+      "explode": [
+        1.21536,
+        0.38,
+        1.25
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.422,
+          "at": [
+            0,
+            -2.72,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "steel",
+          "color": "#c7d7da",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.092,
+          "height": 0.109,
+          "at": [
+            0,
+            -2.262,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.092
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            -0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.0155,
+          "height": 2.4150091,
+          "at": [
+            0,
+            -1.1185,
+            0.455
+          ],
+          "material": "steel",
+          "color": "#54565a",
+          "rotate": [
+            -157.8637632,
+            0,
+            0
+          ],
+          "topRadius": 0.0155
+        }
+      ],
+      "at": [
+        1.688,
+        1.86,
+        0
+      ],
+      "anchor": [
+        0,
+        -2.69,
+        0.35
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.03125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.0625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.09375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.15625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.1875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.21875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.25,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.28125,
+          "rotate": [
+            0,
+            0,
+            7.0232516
+          ]
+        },
+        {
+          "t": 0.3125,
+          "rotate": [
+            0,
+            0,
+            13.7766036
+          ]
+        },
+        {
+          "t": 0.34375,
+          "rotate": [
+            0,
+            0,
+            20.0005284
+          ]
+        },
+        {
+          "t": 0.375,
+          "rotate": [
+            0,
+            0,
+            25.4558441
+          ]
+        },
+        {
+          "t": 0.40625,
+          "rotate": [
+            0,
+            0,
+            29.932906
+          ]
+        },
+        {
+          "t": 0.4375,
+          "rotate": [
+            0,
+            0,
+            33.2596632
+          ]
+        },
+        {
+          "t": 0.46875,
+          "rotate": [
+            0,
+            0,
+            35.3082701
+          ]
+        },
+        {
+          "t": 0.5,
+          "rotate": [
+            0,
+            0,
+            36
+          ]
+        },
+        {
+          "t": 0.53125,
+          "rotate": [
+            0,
+            0,
+            35.3082701
+          ]
+        },
+        {
+          "t": 0.5625,
+          "rotate": [
+            0,
+            0,
+            33.2596632
+          ]
+        },
+        {
+          "t": 0.59375,
+          "rotate": [
+            0,
+            0,
+            29.932906
+          ]
+        },
+        {
+          "t": 0.625,
+          "rotate": [
+            0,
+            0,
+            25.4558441
+          ]
+        },
+        {
+          "t": 0.65625,
+          "rotate": [
+            0,
+            0,
+            20.0005284
+          ]
+        },
+        {
+          "t": 0.6875,
+          "rotate": [
+            0,
+            0,
+            13.7766036
+          ]
+        },
+        {
+          "t": 0.71875,
+          "rotate": [
+            0,
+            0,
+            7.0232516
+          ]
+        },
+        {
+          "t": 0.75,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.78125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.8125,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.84375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.90625,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.9375,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.96875,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "name": "双横梁",
+      "note": "前后两道横梁各挂五根线。同一颗球的两处挂点一前一后。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0.88,
+        -2.26
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.072,
+          "height": 4.74,
+          "at": [
+            0,
+            1.86,
+            -0.91
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "topRadius": 0.072
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.085,
+          "height": 3.64,
+          "at": [
+            -2.37,
+            0.04,
+            -0.91
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.085
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -2.37,
+            1.86,
+            -0.91
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "gold",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.17,
+          "height": 0.14,
+          "at": [
+            -2.37,
+            -1.646,
+            -0.91
+          ],
+          "material": "steel",
+          "color": "#263833",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.17
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.085,
+          "height": 3.64,
+          "at": [
+            2.37,
+            0.04,
+            -0.91
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.085
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            2.37,
+            1.86,
+            -0.91
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "gold",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.17,
+          "height": 0.14,
+          "at": [
+            2.37,
+            -1.646,
+            -0.91
+          ],
+          "material": "steel",
+          "color": "#263833",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.17
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            -1.688,
+            1.86,
+            -0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            -0.844,
+            1.86,
+            -0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            0,
+            1.86,
+            -0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            0.844,
+            1.86,
+            -0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            1.688,
+            1.86,
+            -0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.072,
+          "height": 4.74,
+          "at": [
+            0,
+            1.86,
+            0.91
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "topRadius": 0.072
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.085,
+          "height": 3.64,
+          "at": [
+            -2.37,
+            0.04,
+            0.91
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.085
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -2.37,
+            1.86,
+            0.91
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "gold",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.17,
+          "height": 0.14,
+          "at": [
+            -2.37,
+            -1.646,
+            0.91
+          ],
+          "material": "steel",
+          "color": "#263833",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.17
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.085,
+          "height": 3.64,
+          "at": [
+            2.37,
+            0.04,
+            0.91
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.085
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            2.37,
+            1.86,
+            0.91
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "material": "gold",
+          "color": "#e8ab50",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.17,
+          "height": 0.14,
+          "at": [
+            2.37,
+            -1.646,
+            0.91
+          ],
+          "material": "steel",
+          "color": "#263833",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.17
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            -1.688,
+            1.86,
+            0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            -0.844,
+            1.86,
+            0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            0,
+            1.86,
+            0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            0.844,
+            1.86,
+            0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.1,
+          "height": 0.118,
+          "at": [
+            1.688,
+            1.86,
+            0.91
+          ],
+          "material": "plastic",
+          "color": "#157b74",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 0.1
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.068,
+          "height": 1.82,
+          "at": [
+            -2.37,
+            1.86,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "topRadius": 0.068
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.068,
+          "height": 1.82,
+          "at": [
+            2.37,
+            1.86,
+            0
+          ],
+          "material": "brass",
+          "color": "#e8ab50",
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "topRadius": 0.068
+        }
+      ],
+      "anchor": [
+        1.96,
+        1.86,
+        0.91
+      ]
+    },
+    {
+      "id": "base",
+      "name": "底座",
+      "note": "移到侧面，看看球底到托板还留着多大的空隙。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            5.28,
+            0.36,
+            2.43
+          ],
+          "at": [
+            0,
+            -1.91,
+            0
+          ],
+          "color": "#263833",
+          "round": 0.093,
+          "material": "ivory",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            5.17,
+            0.061,
+            2.3
+          ],
+          "at": [
+            0,
+            -1.75,
+            0
+          ],
+          "color": "#157b74",
+          "round": 0.026,
+          "material": "ivory",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            5.17,
+            0.042,
+            2.32
+          ],
+          "at": [
+            0,
+            -2.09,
+            0
+          ],
+          "color": "#e8ab50",
+          "round": 0.015,
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.18,
+          "height": 0.13,
+          "at": [
+            -2.17,
+            -2.161,
+            -0.83
+          ],
+          "material": "rubber",
+          "color": "#172329",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.18,
+          "height": 0.13,
+          "at": [
+            -2.17,
+            -2.161,
+            0.83
+          ],
+          "material": "rubber",
+          "color": "#172329",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.18,
+          "height": 0.13,
+          "at": [
+            2.17,
+            -2.161,
+            -0.83
+          ],
+          "material": "rubber",
+          "color": "#172329",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.18,
+          "height": 0.13,
+          "at": [
+            2.17,
+            -2.161,
+            0.83
+          ],
+          "material": "rubber",
+          "color": "#172329",
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "topRadius": 0.18
+        }
+      ],
+      "anchor": [
+        -1.87,
+        -1.8,
+        1.16
+      ]
+    }
+  ]
+}

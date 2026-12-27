@@ -77,6 +77,104 @@ window.InsideManifest = {
     ],
     "motion": "turn"
   },
+  "capsule": {
+    "name": [
+      "扭蛋机",
+      "Capsule machine"
+    ],
+    "motion": "turn"
+  },
+  "roly": {
+    "name": [
+      "熊猫不倒翁",
+      "Panda tumbler"
+    ],
+    "motion": "press"
+  },
+  "camera": {
+    "name": [
+      "旁轴相机",
+      "Rangefinder"
+    ],
+    "motion": "press"
+  },
+  "joystick": {
+    "name": [
+      "街机摇杆",
+      "Arcade stick"
+    ],
+    "motion": "turn"
+  },
+  "hourglass": {
+    "name": [
+      "黄铜沙漏",
+      "Brass hourglass"
+    ],
+    "motion": "turn"
+  },
+  "cradle": {
+    "name": [
+      "牛顿摆",
+      "Newton’s cradle"
+    ],
+    "motion": "turn"
+  },
+  "stamp": {
+    "name": [
+      "回墨印章",
+      "Self-inking stamp"
+    ],
+    "motion": "press"
+  },
+  "planet": {
+    "name": [
+      "日地月仪",
+      "Orrery"
+    ],
+    "motion": "turn"
+  },
+  "lock": {
+    "name": [
+      "弹簧挂锁",
+      "Spring padlock"
+    ],
+    "motion": "press"
+  },
+  "lipstick": {
+    "name": [
+      "旋转唇膏",
+      "Twist lipstick"
+    ],
+    "motion": "slide"
+  },
+  "scissors": {
+    "name": [
+      "圆头剪刀",
+      "Blunt scissors"
+    ],
+    "motion": "press"
+  },
+  "tape": {
+    "name": [
+      "钢卷尺",
+      "Tape measure"
+    ],
+    "motion": "slide"
+  },
+  "punch": {
+    "name": [
+      "单孔打孔机",
+      "Hole punch"
+    ],
+    "motion": "press"
+  },
+  "mokugyo": {
+    "name": [
+      "木鱼",
+      "Wooden fish"
+    ],
+    "motion": "press"
+  },
   "clothespin": {
     "name": [
       "木质晾衣夹",

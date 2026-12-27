@@ -76,6 +76,29 @@ The bubble board and tally counter are original MIT-licensed designs. Flattening
 
 The swatch fan, spinner and binder clip are original MIT-licensed illustrations. The cards move in unison. Numbers indicate their order only. The spinner uses a simplified friction model and stationary bearing balls. Two pivots approximate the flex of a single folded sheet of steel in the clip.
 
+### v0.6 · 14 件新物件
+
+下列模型、配色和动作由项目原创，按 [MIT](LICENSE) 许可发布。尺寸和速度用于演示。模型文件里的 `illustrative` 表示原理示意。
+
+These fourteen original models and their animations are released under the [MIT licence](LICENSE). Their dimensions and speeds are illustrative.
+
+| 模型 | 做了哪些简化 | Model notes |
+| --- | --- | --- |
+| [木鱼](examples/mokugyo.inside.json) | 音缝深处的阴影用暗色衬面表示，绣垫的回弹幅度略有放大。敲击声和落槌动作同步。 | A dark lining suggests the slit’s shadow. The cushion’s rebound is exaggerated. Sound follows the mallet strike. |
+| [扭蛋机](examples/capsule.inside.json) | 只跟踪分球轮带走的一颗球，仓内其他球留在原位。 | One capsule follows the wheel. The rest stay in the hopper. |
+| [熊猫不倒翁](examples/roly.inside.json) | 画出底部配重，回摆角度由关键帧指定。 | The weight is shown. Keyframes set the rocking angles. |
+| [旁轴相机](examples/camera.inside.json) | 六片快门叶片用平移和缩放表示开合，省略驱动环和光学折射。 | Six leaves slide and scale. The drive ring and refraction are omitted. |
+| [街机摇杆](examples/joystick.inside.json) | 球头绕行时，杆尾推动四向触头。省略开关内的簧片和接线。 | The lower arm presses the plungers. Internal springs and wiring are omitted. |
+| [黄铜沙漏](examples/hourglass.inside.json) | 沙量变化用两个锥形沙堆和一条沙线表示。 | Conical piles and a narrow stream stand in for individual grains. |
+| [牛顿摆](examples/cradle.inside.json) | 两端钢球等高摆动，忽略能量损失和碰撞形变。 | Equal swings at both ends assume no losses or visible deformation. |
+| [回墨印章](examples/stamp.inside.json) | 印板沿预设轨迹翻转，省略曲线导槽。印迹深浅固定。 | The pad turns along a preset path. The guide curves are omitted and ink density is fixed. |
+| [日地月仪](examples/planet.inside.json) | 球体大小、间距和转速均为演示设定，省略驱动短臂的齿轮。 | Body sizes, distances and speeds are illustrative. The short arm’s gears are omitted. |
+| [弹簧挂锁](examples/lock.inside.json) | 侧面按钮直接推开滑闩，回程代替手动压下锁梁。未画出锁芯内部。 | A side button retracts the latch. A preset return closes the shackle. The cylinder is omitted. |
+| [旋转唇膏](examples/lipstick.inside.json) | 细线标出螺旋槽的路径，省略直槽的槽壁。 | A line marks the helical path. The straight guide walls are omitted. |
+| [圆头剪刀](examples/scissors.inside.json) | 两片刀身绕同一轴转动，省略螺纹和材料被剪断的过程。 | The two blades share a pivot. Screw threads and cutting a material are omitted. |
+| [钢卷尺](examples/tape.inside.json) | 卷盘按固定半径转动，忽略每层尺带的厚度。 | The reel uses a constant radius and ignores tape thickness. |
+| [单孔打孔机](examples/punch.inside.json) | 冲头下端画成平面。圆纸片沿预设路径落下，每轮换一张纸。 | A flat punch releases a disc along a fixed path. Each cycle starts with fresh paper. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

@@ -1,0 +1,1267 @@
+{
+  "version": 1,
+  "id": "lock",
+  "name": "弹簧挂锁",
+  "intro": "按住侧边按钮，看锁梁右端弹出。松手让它合上。",
+  "motion": "press",
+  "action": "开锁",
+  "seconds": 1.775,
+  "stages": [
+    "扣住",
+    "退闩",
+    "弹起",
+    "压回",
+    "扣住"
+  ],
+  "span": 7.749,
+  "expandedSpan": 13.05,
+  "view": [
+    0.333,
+    0.179,
+    1
+  ],
+  "parts": [
+    {
+      "id": "shackle",
+      "name": "锁梁",
+      "note": "长腿留在左边的导孔里。右边的短腿升出锁体后，留下一个缺口。",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        0.421,
+        1.514,
+        0.343
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 0.186
+        },
+        {
+          "t": 0.389,
+          "move": [
+            0,
+            1.011,
+            0
+          ]
+        },
+        {
+          "t": 0.587,
+          "move": [
+            0,
+            1.011,
+            0
+          ]
+        },
+        {
+          "t": 0.824
+        },
+        {
+          "t": 1
+        }
+      ],
+      "anchor": [
+        0.66,
+        1.995,
+        -0.066
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 2.539,
+          "at": [
+            -1.015,
+            -0.03,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 1.571,
+          "at": [
+            1.015,
+            0.454,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.269,
+          "height": 0.12,
+          "at": [
+            -1.015,
+            -1.327,
+            -0.066
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            1.00729,
+            1.327626,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            5
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            1.015,
+            1.2395,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.976684,
+            1.501202,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            15
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.99958,
+            1.415753,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.916402,
+            1.666825,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            25
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.953788,
+            1.58665,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.828275,
+            1.819465,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            35
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.879016,
+            1.747,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.714982,
+            1.954482,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            45
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.777535,
+            1.891929,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.579965,
+            2.067775,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            55
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.652429,
+            2.017035,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.427325,
+            2.155902,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            65
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.5075,
+            2.118516,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.261702,
+            2.216184,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            75
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.34715,
+            2.193288,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            0.088126,
+            2.24679,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            85
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0.176253,
+            2.23908,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.088126,
+            2.24679,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            95
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            0,
+            2.2545,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.261702,
+            2.216184,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            105
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.176253,
+            2.23908,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.427325,
+            2.155902,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            115
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.34715,
+            2.193288,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.579965,
+            2.067775,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            125
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.5075,
+            2.118516,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.714982,
+            1.954482,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            135
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.652429,
+            2.017035,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.828275,
+            1.819465,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            145
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.777535,
+            1.891929,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.916402,
+            1.666825,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            155
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.879016,
+            1.747,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -0.976684,
+            1.501202,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            165
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.953788,
+            1.58665,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.176926,
+          "at": [
+            -1.00729,
+            1.327626,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            175
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -0.99958,
+            1.415753,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.224,
+          "at": [
+            -1.015,
+            1.2395,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.157,
+          "height": 0.185,
+          "at": [
+            1.015,
+            -0.397,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#232d31"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.224,
+          "height": 0.169,
+          "at": [
+            1.015,
+            -0.561,
+            -0.066
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        }
+      ]
+    },
+    {
+      "id": "button",
+      "name": "开锁按钮",
+      "note": "按住红色按钮，内部的滑板跟着左移。这里用手动按钮演示退闩。",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        -0.038,
+        1.915,
+        0.297
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 0.158,
+          "move": [
+            -0.417,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.855,
+          "move": [
+            -0.417,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1
+        }
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.178,
+          "height": 2.125,
+          "at": [
+            1.453,
+            -1.286,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.28,
+            0.724,
+            0.789
+          ],
+          "round": 0.125,
+          "at": [
+            2.514,
+            -1.286,
+            -0.066
+          ],
+          "material": "red",
+          "color": "#c73927"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.038,
+            0.067,
+            0.457
+          ],
+          "round": 0.018,
+          "at": [
+            2.658,
+            -1.45,
+            -0.066
+          ],
+          "material": "red",
+          "color": "#c73927"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.038,
+            0.067,
+            0.457
+          ],
+          "round": 0.018,
+          "at": [
+            2.658,
+            -1.286,
+            -0.066
+          ],
+          "material": "red",
+          "color": "#c73927"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.038,
+            0.067,
+            0.457
+          ],
+          "round": 0.018,
+          "at": [
+            2.658,
+            -1.122,
+            -0.066
+          ],
+          "material": "red",
+          "color": "#c73927"
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "name": "弹簧",
+      "note": "弹簧底端抵住底板，上端推着锁梁长腿。合锁时需要从上面施力，演示中自动压回。",
+      "at": [
+        -1.015,
+        -2.296,
+        -0.066
+      ],
+      "explode": [
+        -2.24,
+        -0.261,
+        0.37
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.186,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.389,
+          "scale": [
+            1,
+            2.112211,
+            1
+          ]
+        },
+        {
+          "t": 0.587,
+          "scale": [
+            1,
+            2.112211,
+            1
+          ]
+        },
+        {
+          "t": 0.824,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "shapes": [
+        {
+          "type": "spring",
+          "radius": 0.156,
+          "height": 0.909,
+          "turns": 7,
+          "wire": 0.038,
+          "at": [
+            0,
+            0.4545,
+            0
+          ],
+          "material": "steel",
+          "color": "#edb24e"
+        }
+      ]
+    },
+    {
+      "id": "latch",
+      "name": "滑闩",
+      "note": "滑闩右上角卡在锁梁的凹槽里。先向左退开，锁梁才有空间上升。",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        -0.978,
+        -1.413,
+        0.901
+      ],
+      "frames": [
+        {
+          "t": 0
+        },
+        {
+          "t": 0.158,
+          "move": [
+            -0.417,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.855,
+          "move": [
+            -0.417,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1
+        }
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.269,
+            1.038,
+            0.25
+          ],
+          "round": 0.048,
+          "at": [
+            0.489,
+            -0.84,
+            -0.066
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.381,
+            0.116,
+            0.211
+          ],
+          "round": 0.034,
+          "at": [
+            0.644,
+            -0.404,
+            -0.066
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "name": "导孔",
+      "note": "两只导圈限制锁梁横向晃动。长腿末端的凸缘会被左圈挡住。",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        0.35,
+        0.43,
+        -0.838
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.399,
+          "inner": 0.244,
+          "height": 0.237,
+          "at": [
+            -1.015,
+            0.097,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#232d31"
+        },
+        {
+          "type": "tube",
+          "radius": 0.399,
+          "inner": 0.244,
+          "height": 0.237,
+          "at": [
+            1.015,
+            0.097,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#232d31"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "后盖",
+      "note": "侧边的深色衬套托住按钮杆，铜色底板抵住压簧。",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        -2.506,
+        -0.686,
+        -1.887
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            3.754,
+            2.542,
+            0.318
+          ],
+          "round": 0.136,
+          "at": [
+            0,
+            -1.141,
+            -0.705
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "box",
+          "size": [
+            3.775,
+            0.211,
+            1.528
+          ],
+          "round": 0.103,
+          "at": [
+            0,
+            -2.44,
+            0
+          ],
+          "material": "dark",
+          "color": "#232d31"
+        },
+        {
+          "type": "box",
+          "size": [
+            3.374,
+            0.121,
+            1.308
+          ],
+          "round": 0.057,
+          "at": [
+            0,
+            -2.394,
+            0
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "tube",
+          "radius": 0.32,
+          "inner": 0.186,
+          "height": 0.456,
+          "at": [
+            1.626,
+            -1.286,
+            -0.066
+          ],
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "material": "dark",
+          "color": "#232d31"
+        }
+      ]
+    },
+    {
+      "id": "case",
+      "name": "黄铜锁体",
+      "note": "正面的小窗能看见钥匙孔轮廓。锁芯和钥匙齿形没有展开。",
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        2.428,
+        -0.36,
+        2.18
+      ],
+      "shell": true,
+      "anchor": [
+        1.481,
+        -1,
+        0.733
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            3.745,
+            2.546,
+            1.428
+          ],
+          "round": 0.289,
+          "at": [
+            0,
+            -1.131,
+            0
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "box",
+          "size": [
+            3.761,
+            1.935,
+            1.457
+          ],
+          "round": 0.192,
+          "at": [
+            0,
+            -1.153,
+            0
+          ],
+          "material": "plastic",
+          "color": "#e7ad4d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.653,
+          "height": 0.103,
+          "at": [
+            0,
+            -1.138,
+            0.723
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#232d31"
+        },
+        {
+          "type": "torus",
+          "radius": 0.597,
+          "wire": 0.037,
+          "at": [
+            0,
+            -1.138,
+            0.78
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "aluminum",
+          "color": "#f5e9cc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.222,
+          "height": 0.035,
+          "at": [
+            0,
+            -1.009,
+            0.782
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              -0.096,
+              0
+            ],
+            [
+              -0.168,
+              -0.432
+            ],
+            [
+              0.168,
+              -0.432
+            ],
+            [
+              0.096,
+              0
+            ]
+          ],
+          "depth": 0.034,
+          "at": [
+            0,
+            -1.101,
+            0.785
+          ],
+          "material": "brass",
+          "color": "#edb24e"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.073,
+          "height": 0.024,
+          "at": [
+            -1.488,
+            -1.808,
+            0.733
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.073,
+          "height": 0.024,
+          "at": [
+            -1.488,
+            -0.452,
+            0.733
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.073,
+          "height": 0.024,
+          "at": [
+            1.488,
+            -1.808,
+            0.733
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.073,
+          "height": 0.024,
+          "at": [
+            1.488,
+            -0.452,
+            0.733
+          ],
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "material": "steel",
+          "color": "#bcc5c2"
+        }
+      ]
+    }
+  ]
+}

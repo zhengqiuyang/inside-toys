@@ -7,6 +7,62 @@
       buffer,
       last = -1;
     let output;
+    const resonances = [513, 384, 683];
+    const samples = new Map();
+    const voices = new Set();
+    let previousHit = -1;
+    // A soft beater knocks the shell. The low cavity mode outlasts the short rim click.
+    // Render each timbre once, then retrigger it directly on the audio clock.
+    function wood(tone) {
+      if (samples.has(tone)) return samples.get(tone);
+      const rate = context.sampleRate;
+      const sample = context.createBuffer(1, Math.ceil(rate * 0.43), rate);
+      const data = sample.getChannelData(0);
+      const hz = resonances[tone] || resonances[0];
+      const turn = 2 * Math.PI * hz;
+      let noise = 0;
+      for (let i = 0; i < data.length; i++) {
+        const t = i / rate;
+        const a = turn * (t + 0.00065 * (1 - Math.exp(-t * 118)));
+        const attack = Math.min(1, t * 1400);
+        noise += 0.36 * (Math.random() * 2 - 1 - noise);
+        data[i] =
+          attack *
+          (0.129 * Math.sin(a) * Math.exp(-18.5 * t) +
+            0.074 * Math.sin(1.51 * a) * Math.exp(-37 * t) +
+            0.048 * Math.sin(2.74 * a) * Math.exp(-79 * t) +
+            0.019 * Math.sin(4.18 * a) * Math.exp(-141 * t) +
+            0.034 * Math.sin(0.49 * a) * Math.exp(-52 * t) +
+            0.083 * noise * Math.exp(-280 * t)) *
+          Math.min(1, (data.length - 1 - i) / (rate * 0.004));
+      }
+      samples.set(tone, sample);
+      return sample;
+    }
+    function knock(t, tone) {
+      const source = context.createBufferSource();
+      const level = context.createGain();
+      source.buffer = wood(tone);
+      source.playbackRate.value = 0.986 + Math.random() * 0.028;
+      level.gain.value = (t - previousHit < 0.065 ? 0.76 : 0.97) + Math.random() * 0.045;
+      previousHit = t;
+      // Retire the oldest tail with a short fade, even on multi-touch bursts.
+      if (voices.size >= 4) {
+        const oldest = voices.values().next().value;
+        voices.delete(oldest);
+        oldest.level.gain.setTargetAtTime(0, t, 0.002);
+        oldest.source.stop(t + 0.012);
+      }
+      const voice = { source, level };
+      voices.add(voice);
+      source.onended = () => {
+        voices.delete(voice);
+        source.disconnect();
+        level.disconnect();
+      };
+      source.connect(level).connect(output);
+      source.start(t);
+    }
     function set(on) {
       if (!on) {
         active = false;
@@ -15,7 +71,7 @@
       }
       try {
         if (!context) {
-          context = new AudioContext();
+          context = new AudioContext({ latencyHint: 'interactive' });
           output = context.createGain();
           output.connect(context.destination);
           buffer = context.createBuffer(1, Math.ceil(context.sampleRate * 0.065), context.sampleRate);
@@ -23,7 +79,7 @@
           for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
         }
         output.gain.setTargetAtTime(1, context.currentTime, 0.005);
-        if (context.state === 'suspended')
+        if (context.state === 'suspended' || context.state === 'interrupted')
           context.resume().catch(() => {
             active = false;
           });
@@ -47,8 +103,13 @@
       source.start(time);
       source.stop(time + duration);
     }
-    function play(kind, material) {
-      if (!active || document.hidden || context.state !== 'running') return;
+    function play(kind, material, tone = 0) {
+      if (!active || document.hidden || context.state === 'closed') return;
+      // Schedule even while resume() is pending, otherwise the very first tap gets lost.
+      if (material === 'mokugyo') {
+        if (kind === 'strike') knock(context.currentTime, tone);
+        return;
+      }
       const t = context.currentTime;
       // The same single strike excites several inharmonic modes of the bell.
       if (kind === 'chime') {
@@ -71,8 +132,24 @@
         last = t;
         return;
       }
-      if (t - last < 0.043) return;
+      if (kind === 'turn' && t - last < 0.043) return;
       last = t;
+      if (material === 'camera') {
+        impact(t, kind === 'up' ? 1100 : 1840, 2.3, 0.24, 0.051);
+        if (kind !== 'up') impact(t + 0.032, 605, 2.7, 0.26, 0.048);
+        return;
+      }
+      if (['stamp', 'punch', 'lock'].includes(material)) {
+        impact(t, kind === 'up' ? 1270 : 455, 2.6, 0.28, 0.051);
+        impact(t + 0.008, material === 'stamp' ? 291 : 1980, 2.1, 0.16, 0.047);
+        return;
+      }
+      if (material === 'capsule' && kind === 'drop') {
+        impact(t, 1130, 4, 0.31, 0.054);
+        impact(t + 0.013, 504, 3.1, 0.29, 0.051);
+        impact(t + 0.074, 1290, 4, 0.18, 0.04);
+        return;
+      }
       if (material === 'fan') {
         impact(t, 2210, 0.7, 0.026, 0.058);
         impact(t + 0.008, 980, 1.1, 0.022, 0.042);
