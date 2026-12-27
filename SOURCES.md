@@ -99,6 +99,24 @@ These fourteen original models and their animations are released under the [MIT 
 | [钢卷尺](examples/tape.inside.json) | 卷盘按固定半径转动，忽略每层尺带的厚度。 | The reel uses a constant radius and ignores tape thickness. |
 | [单孔打孔机](examples/punch.inside.json) | 冲头下端画成平面。圆纸片沿预设路径落下，每轮换一张纸。 | A flat punch releases a disc along a fixed path. Each cycle starts with fresh paper. |
 
+### v0.7 · 九件新玩具
+
+以下均为原创示意。装配次序按图中的零件分组，便于观察配合关系。模型使用预设行程，不是实物的维修步骤。小游戏用浏览器的本地时钟计时，成绩受屏幕刷新和输入延迟影响。
+
+These original illustrations use authored motion and group parts for clarity. Assembly is a model exercise. Timing games use the browser clock and include input and display latency.
+
+| 模型 · Model | 画法与省略 | Scope |
+| --- | --- | --- |
+| [招财猫](examples/lucky.inside.json) | 爪子绕肩轴转，省略驱动电路。 | The paw pivots at the shoulder. The drive circuit is omitted. |
+| [小黄鸭](examples/duck.inside.json) | 弹簧和鸭身的回弹节奏预先设定。 | The spring and duck follow a preset rebound. |
+| [弹跳熊](examples/jack.inside.json) | 盒盖与小熊分段运动，合盖时自动复位。 | The lid opens before the bear rises. Closing resets the toy. |
+| [街机大按钮](examples/smash.inside.json) | 两根弹簧托住键帽，导电压杆把触点接通。 | Contact travel shows the switch action. |
+| [桌面小鼓](examples/drum.inside.json) | 夸大鼓皮的下陷，声音由浏览器合成。 | Membrane travel is exaggerated. The tap is synthesized. |
+| [烤面包机](examples/toaster.inside.json) | 省去加热等待、锁扣和前侧加热丝，主要展示托盘升降。 | The carriage and toast move without simulating heat or a thermostat. |
+| [旋转舞偶](examples/dancer.inside.json) | 展示旋转传动，省略发条、发音机构和曲目。 | The model illustrates the drive, omitting the mainspring, sound mechanism and music. |
+| [小火箭](examples/rocket.inside.json) | 用预设的套筒行程展示升降。 | The sliding sleeve uses a preset travel. |
+| [跷跷板](examples/seesaw.inside.json) | 两端绕同一轴转动，未模拟配重。 | The beam uses one pivot. Counterweights are not simulated. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

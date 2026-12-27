@@ -167,7 +167,8 @@
       if (!model || r.getContext().isContextLost()) return;
       resize();
       restorePart();
-      model.update(state);
+      if (state.bench) state.bench.pose(model, state);
+      else model.update(state);
       model.root.updateMatrixWorld(true);
       const s = state.spread,
         a = w / h;
@@ -225,6 +226,7 @@
           lifted.position.add(offset);
         }
       }
+      state.bench?.guide(anchor, cam, w, h);
       r.render(scene, cam);
     }
     function pick(x, y) {

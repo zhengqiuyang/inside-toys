@@ -111,6 +111,18 @@
         return;
       }
       const t = context.currentTime;
+      if (material === 'drum' && kind === 'strike') {
+        impact(t, 214, 17, 0.53, 0.21);
+        impact(t, 362, 12, 0.19, 0.14);
+        impact(t, 1760, 1.8, 0.18, 0.034);
+        return;
+      }
+      if (material === 'smash' && kind === 'strike') {
+        impact(t, 475, 5, 0.5, 0.07);
+        impact(t, 2415, 3.2, 0.33, 0.032);
+        impact(t + 0.039, 840, 4, 0.18, 0.052);
+        return;
+      }
       // The same single strike excites several inharmonic modes of the bell.
       if (kind === 'chime') {
         for (const [hz, level, decay] of [

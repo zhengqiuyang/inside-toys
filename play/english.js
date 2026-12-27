@@ -2,6 +2,345 @@
 (function (scope) {
   'use strict';
   const copy = {
+    duck: {
+      name: 'Spring duck',
+      intro: 'Press the duck and let go. The beak keeps nodding after the first bounce.',
+      action: 'Bounce',
+      stages: ['Up', 'Down', 'Compressed', 'Rebound', 'Up'],
+      parts: {
+        head: [
+          'Head',
+          'Follow the two black eyes. The head turns slightly on the way down and swings back on the rebound. The wobble follows a set of keyframes.',
+        ],
+        beak: [
+          'Beak',
+          'Two nostrils sit on the upper bill. The tip is farther from the neck joint than the ring, so its swing is easier to see.',
+        ],
+        joint: [
+          'Neck joint',
+          'The ball supports the head as its socket rides with the body. Only the ball and seat are shown. The travel stops are omitted.',
+        ],
+        body: [
+          'Body and tail',
+          'The belly sits on the spring plate. The tail follows it up and down while the neck can turn independently.',
+        ],
+        wings: [
+          'Wings',
+          'The longer ends of the wings point towards the tail. All three raised feathers ride with each wing.',
+        ],
+        plate: [
+          'Spring plate',
+          'The plate under the belly passes the load to the coil. A short boss sits inside the upper turns.',
+        ],
+        spring: [
+          'Support spring',
+          'The six turns close up under pressure. On release the spring pushes the duck up before it drops again. Only the spacing of the turns changes here.',
+        ],
+        pond: [
+          'Ripple base',
+          'The lower coil sits over the central boss. Use the two fixed ripples to gauge the bounce.',
+        ],
+      },
+    },
+    lucky: {
+      name: 'Lucky cat',
+      intro: 'Hold the raised paw and follow the pink pads as they turn.',
+      action: 'Wave',
+      stages: ['Raised', 'Bending', 'Beckon', 'Return', 'Raised'],
+      parts: {
+        paw: [
+          'Waving paw',
+          'From the side, the pink pads trace an arc about the shoulder. The toe tips travel farthest from the axle.',
+        ],
+        shaft: [
+          'Shoulder axle',
+          'The short axle projects from the shoulder. Press the paw and watch the centre stay level.',
+        ],
+        coil: [
+          'Torsion spring',
+          'One end bears on the shoulder and the other on the paw. The slight twist of the coil is omitted.',
+        ],
+        head: [
+          'Cat head',
+          'Follow the whiskers up to the orange and charcoal ears. The head stays put when the paw moves.',
+        ],
+        bell: [
+          'Bell collar',
+          'The bell hangs at the centre of the collar. Look for the sound slit below its rim. The clapper is omitted.',
+        ],
+        body: [
+          'Seated body',
+          'A round boss on the side carries the axle. Cut away the body to see the spring behind the paw.',
+        ],
+        coin: [
+          'Square-hole coin',
+          'Four straight edges form the square hole inside the round rim. The coin rests against the belly, clear of the moving paw.',
+        ],
+        cushion: [
+          'Scarlet cushion',
+          'Turn the cushion over to follow the gold piping. Its oval footprint extends beyond both feet on the raised side.',
+        ],
+      },
+    },
+    drum: {
+      name: 'Tabletop drum',
+      action: 'Strike',
+      stages: ['Up', 'Down', 'Strike', 'Vibration', 'Up'],
+      intro:
+        'Lower the view to the edge of the drum. After the mallet lifts off, the skin keeps moving.',
+      parts: {
+        beater: [
+          'Felt mallet',
+          'The ball touches the head, then pushes the skin down a little. It bounces clear while the skin is still moving.',
+        ],
+        skin: [
+          'Drumhead',
+          'The edge stays fixed under the hoop. The centre moves up and down. The dip is enlarged so you can see it from the side.',
+        ],
+        rim: [
+          'Top hoop',
+          'The hoop holds the edge of the skin. Count the eight lugs around its blue rim, one for each rod.',
+        ],
+        shell: [
+          'Red shell',
+          'The head sets the air inside the drum in motion. Choose Cutaway to look into the hollow shell.',
+        ],
+        rods: [
+          'Tension rods',
+          'Eight rods pull the hoops together. On a real drum the top nuts let you adjust the tension of the head.',
+        ],
+        base: [
+          'Bottom hoop and feet',
+          'The bottom hoop supports the open shell. Three small feet leave a gap between the drum and the table.',
+        ],
+      },
+    },
+    rocket: {
+      name: 'Toy rocket launcher',
+      action: 'Launch',
+      stages: ['Ready', 'Rising', 'At the top', 'Landing', 'Ready'],
+      intro:
+        'Hold the red button. Look underneath and follow the blue pipe to the lift beneath the rocket.',
+      parts: {
+        body: [
+          'Ivory hull',
+          'Watch the star below the window. It points straight up throughout the ride.',
+        ],
+        cone: [
+          'Red nose',
+          'The bead tops the red cap. Look underneath to find the lip matching the hull.',
+        ],
+        window: ['Porthole', 'Eight rivets ring the glass. The white spots are painted reflections.'],
+        fins: [
+          'Tail fins',
+          'The three fins sit at equal intervals. All three golden feet meet the pad together.',
+        ],
+        platform: [
+          'Lift head',
+          'A blue head supports the rocket. Use the cutaway to follow the telescoping lift.',
+        ],
+        'tube-1': [
+          'Lower sleeve',
+          'A short section of the wide sleeve stays below the pad at full height.',
+        ],
+        'tube-2': [
+          'Upper sleeve',
+          'The middle sleeve runs in the wide sleeve. The brass rod extends from its centre.',
+        ],
+        button: [
+          'Launch button',
+          'A piston under the red button pushes air into the blue pipe when pressed.',
+        ],
+        pump: [
+          'Pump and pipe',
+          'The blue pipe joins the pump to the lift. Seals and the return mechanism are omitted.',
+        ],
+        deck: ['Launch deck', 'Inside the striped border, the three landing points form a triangle.'],
+        base: ['Base plate', 'Four black feet support the deck and pump.'],
+      },
+    },
+    smash: {
+      name: 'Arcade button',
+      action: 'Press',
+      stages: ['Rest', 'Down', 'Contact', 'Rebound', 'Rest'],
+      intro:
+        'Press the red button in Cutaway. Watch for the moment when the copper disc touches both contacts.',
+      parts: {
+        cap: [
+          'Lightning cap',
+          'The lip at the bottom is wider than the opening. It catches under the bezel so the cap stays in place when released.',
+        ],
+        bezel: [
+          'Clear bezel',
+          'The black inner ring guides the red cap. A narrow gap lets the cap slide up and down.',
+        ],
+        plunger: [
+          'Plunger',
+          'The crossbar rests on the two springs. A copper disc under the stem bridges the two contacts when pressed.',
+        ],
+        spring: [
+          'Return springs',
+          'The two springs sit on the base under the crossbar. Watch the gaps between coils close as you press and open again on release.',
+        ],
+        contact: [
+          'Fixed contacts',
+          'The copper disc lands on these two pads to close the circuit. The gap between them is exaggerated.',
+        ],
+        barrel: [
+          'Housing',
+          'The bezel sits on the ledge. In Cutaway, the cap and housing disappear to reveal the copper disc.',
+        ],
+        foot: [
+          'Base',
+          'The base holds the contact board in the centre. Look underneath to find the rubber feet.',
+        ],
+      },
+    },
+    jack: {
+      name: 'Pop-up bear',
+      intro:
+        'Press the star to pop up the bear. Let go and watch it duck back inside before the lid closes.',
+      action: 'Pop up',
+      stages: ['Shut', 'Open', 'Peek', 'Tuck in', 'Shut'],
+      parts: {
+        button: [
+          'Star button',
+          'Push the gold star. The red button slides in and the lid starts to lift. The latch linkage is omitted.',
+        ],
+        lid: [
+          'Hinged lid',
+          'A star marks the outside of the lid. The rear hinge carries it a little past a right angle behind the bear.',
+        ],
+        hinge: [
+          'Rear hinge',
+          'Two brackets support the long pin. The lid sleeves turn about it, carrying the front edge along a broad arc.',
+        ],
+        bear: [
+          'Toy bear',
+          'Follow the round ears. The lid swings down only after both tips clear the rim. The bear moves as one piece, with its fur omitted.',
+        ],
+        seat: [
+          'Bear platform',
+          'A small disc joins the bear to the top coil. Hold the star and the disc comes up past the rim.',
+        ],
+        spring: [
+          'Pop-up spring',
+          'The spring sits compressed under the closed lid. Once the lid clears, the turns spread out and push up the disc. The reset mechanism is omitted.',
+        ],
+        walls: [
+          'Box walls',
+          'Four walls surround the spring. The button sits at the front and the hinge at the back. Use the cutaway to see where the bear hides.',
+        ],
+        base: [
+          'Red base',
+          'A metal seat on the red base locates the bottom of the spring. Turn the box over to see its four feet.',
+        ],
+      },
+    },
+    dancer: {
+      name: 'Ballerina music box',
+      action: 'Turn',
+      stages: ['Start', 'Profile', 'Back', 'Profile', 'Start'],
+      intro:
+        'Turn the gold key. Which way does the little disc under the toe spin? This model shows the movement only.',
+      parts: {
+        figure: [
+          'Porcelain dancer',
+          'One toe stays on the disc. The skirt and free foot sweep around it.',
+        ],
+        tutu: [
+          'Petal skirt',
+          'Twelve petals flare out from the waist, alternating two shades of pink.',
+        ],
+        stage: [
+          'Turntable',
+          'The platform shares its axle with the gear below. Follow the red dot to count turns.',
+        ],
+        driven: ['Dancer gear', 'Six dots mark the rotation. Each wheel has twelve teeth.'],
+        driver: [
+          'Key gear',
+          'Each tooth nudges the next wheel along. The teeth have straight sides in this illustration.',
+        ],
+        key: [
+          'Twin-loop key',
+          'The key shares its shaft with the green gear. The wind-up spring and sound mechanism are omitted.',
+        ],
+        case: [
+          'Teal drum',
+          'The gilt stars stay in place as the dancer turns. Cut away the drum to see the gears.',
+        ],
+        base: ['Gilt base', 'The distance between the two sockets sets the spacing of the gears.'],
+      },
+    },
+    toaster: {
+      name: 'Pop-up toaster',
+      action: 'Press lever',
+      stages: ['Up', 'Lower', 'Hold', 'Pop', 'Land'],
+      intro: 'Let go of the lever on the right. The carriage stops first. The toast keeps going up.',
+      parts: {
+        bread: [
+          'Thick slice',
+          'Slow down the action. Watch the gap open between the toast and the tray as the carriage stops at the top.',
+        ],
+        lift: [
+          'Lever and carriage',
+          'The right handle is attached to the metal tray. Slide it down the post to lower the bread.',
+        ],
+        spring: [
+          'Lift spring',
+          'The spring surrounds the post on the right. Press to compress it. Let go and it pushes the carriage back up.',
+        ],
+        heater: [
+          'Back and heater',
+          'The heating wire runs back and forth on an insulating panel. Only the rear heater is shown so you can see the carriage.',
+        ],
+        case: [
+          'Enamel cover',
+          'A gap separates the case from the heater. Follow the lever arm down the vertical slot at the right end.',
+        ],
+        frame: [
+          'Base and post',
+          'The sleeve runs along the upright post on the right, helping to keep the tray level.',
+        ],
+      },
+    },
+    seesaw: {
+      name: 'Pony seesaw',
+      action: 'Rock',
+      stages: ['Red up', 'Level', 'Blue up', 'Level', 'Red up'],
+      intro: 'Hold to lower the red pony. Follow the tip of the blue unicorn’s horn as it rises.',
+      parts: {
+        pony: [
+          'Red pony',
+          'All four hooves are fixed to the plank. The star on the saddle marks the pony’s position.',
+        ],
+        unicorn: [
+          'Blue unicorn',
+          'The horn is farther from the axle than the front hoof. Its tip sweeps a longer arc as the plank tilts.',
+        ],
+        plank: [
+          'Rocking plank',
+          'Both ponies stand equally far from the centre. Each end rises as far as the other one falls.',
+        ],
+        bearing: [
+          'Axle sleeve',
+          'The brass sleeve turns with the plank. Remove the front support and watch the red mark on the rim.',
+        ],
+        axle: [
+          'Axle',
+          'Both ends of the axle rest in the supports. The centre stays put as the sleeve turns.',
+        ],
+        rear: [
+          'Rear support',
+          'From behind you can see the axle end below the rounded crown. Both supports hold the axle at the same height.',
+        ],
+        front: [
+          'Front support',
+          'The cutaway hides this support to reveal the brass sleeve in the centre of the plank.',
+        ],
+        base: ['Beech base', 'Pads at both ends meet the plank at the limits of its swing.'],
+      },
+    },
     bird: {
       name: 'Pecking bird',
       action: 'Turn',

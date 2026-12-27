@@ -41,7 +41,7 @@
     motion = scope.InsideMotion((kind) => {
       if (kind === 'strike') {
         if (!motion.playing) hits++;
-        clicks.play(kind, 'mokugyo', tone);
+        clicks.play(kind, item.originalId || item.id, tone);
       } else if (!tactile?.levels) clicks.play(kind, item.originalId || item.id);
     });
   let mode = 'outer',
@@ -104,6 +104,48 @@
         schedule();
       },
     });
+  const rounds = desk
+    ? scope.InsideRounds?.({
+        $,
+        t,
+        icon,
+        stopLoop() {
+          motion.play(false);
+          updateAuto();
+          schedule();
+        },
+      })
+    : null;
+  const bench = desk
+    ? scope.InsideBench?.({
+        $,
+        app,
+        t,
+        icon,
+        schedule,
+        reduced: () => pref.matches,
+        enter() {
+          cancelInput();
+          scrub(0);
+          if (focus) toggleFocus();
+          viewer.reset();
+          mode = 'split';
+          spread = goalGap = 1;
+          cut = goalCut = 0;
+          pull = null;
+          syncMode();
+        },
+        leave() {
+          cancelInput();
+          spread = +$('#distance').value / 100;
+          modeChange('split');
+        },
+        sound(done) {
+          enableStrike();
+          clicks.play(done ? 'up' : 'turn', item.id);
+        },
+      })
+    : null;
   function setButton(btn, enabled) {
     btn.setAttribute('aria-pressed', String(enabled));
   }
@@ -118,7 +160,10 @@
     items = single ? [] : scope.InsideLibrary(en);
     if (scope.InsideExample && !single) items.push({ ...scope.InsideExample(en), builtin: true });
     if (scope.InsideRockerData && !single) items.push(scope.InsideRockerData(en));
-    if (desk) items.push(...desk.toys(fromData));
+    if (desk) {
+      items.push(...desk.toys(fromData));
+      items.sort(desk.picker.compare);
+    }
     const data = custom || scope.InsideData;
     if (data) items.push({ ...fromData(data), id: 'local', originalId: data.id });
   }
@@ -128,7 +173,7 @@
       ...d,
       raw,
       // These profiles travel with the v1 examples in single-file exports too.
-      mallet: d.id === 'mokugyo' && d.motion === 'press',
+      mallet: ['mokugyo', 'smash', 'drum'].includes(d.id) && d.motion === 'press',
       flywheel: ['spinner', 'pinwheel'].includes(d.id) && d.motion === 'turn',
       rotary:
         d.id === 'dial' &&
@@ -148,10 +193,17 @@
       wasFocused = nav.contains(document.activeElement);
     nav.replaceChildren();
     for (const o of items) {
-      if (o.toy && o !== item) continue;
       const a = document.createElement('a');
-      a.href = '#' + o.id;
-      a.innerHTML = icon(o.id, 18);
+      a.href = o.id === 'local' ? '#local' : '#inspect-' + o.id;
+      if (desk && o.id !== 'local') {
+        const thumb = new Image();
+        thumb.alt = '';
+        thumb.loading = 'lazy';
+        thumb.src = resource(
+          (scope.InsideAsset ? 'images/' : 'images/thumb/') + (o.toy ? 'play-' : '') + o.id + '.webp'
+        );
+        a.append(thumb);
+      } else a.innerHTML = icon(o.id, 18);
       a.append(make('span', o.short));
       a.title = o.name;
       if (o === item) a.setAttribute('aria-current', 'page');
@@ -184,6 +236,8 @@
   let request = 0;
   async function select(id, keep = false) {
     const token = ++request;
+    rounds?.cancel();
+    if (!keep && bench?.active()) bench.stop(true);
     app.removeAttribute('aria-busy');
     $('#toast').hidden = true;
     if (desk && (!id || id === 'all')) {
@@ -194,14 +248,14 @@
         updateAuto();
       }
       browsing = true;
-      if (!item) item = items[0];
+      if (!item) item = items.find((o) => o.id === 'pen') || items[0];
       syncSound();
       desk.browse(items);
       return;
     }
-    const key = desk ? id.replace(/^play-/, '') : id;
+    const key = desk ? id.replace(/^(?:play|inspect)-/, '') : id;
     if (desk && !scope.InsideLoader.ready(key, en)) {
-      if (!item) item = items[0];
+      if (!item) item = items.find((o) => o.id === 'pen') || items[0];
       app.setAttribute('aria-busy', 'true');
       const delay = setTimeout(() => {
         if (token === request) toast(t('正在打开…', 'Opening…'));
@@ -235,9 +289,13 @@
         console.warn('3D viewer:', e.message);
       }
     }
-    const next = items.find((o) => o.id === key) || items[0];
+    const next = items.find((o) => o.id === key) || items.find((o) => o.id === 'pen') || items[0];
     if (next.hydrate && !next.raw) Object.assign(next, next.hydrate());
-    const play = !!(desk && next.raw && id.startsWith('play-'));
+    const play = !!(
+      desk &&
+      next.id === key &&
+      (id.startsWith('play-') || (key !== 'local' && id === key))
+    );
     if (!keep) desk?.picker?.remember(next);
     if (mounted && item === next && playing === play) {
       if (fromPicker) {
@@ -270,7 +328,7 @@
       goalGap = spread = 0;
       $('#distance').value = '100';
     }
-    if (!next.mallet || !item?.mallet) hits = 0;
+    if (!next.mallet || item?.id !== next.id || item?.raw?.id !== next.raw?.id) hits = 0;
     item = next;
     syncSound();
     $('#toyClear').hidden = !tactile && !item.rotary && !item.mallet;
@@ -304,13 +362,14 @@
     const act = $('#act');
     act.className = item.rotary ? 'turn' : item.motion;
     act.dataset.model = item.id;
-    $('.cap').innerHTML = item.mallet
-      ? '<svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="13" cy="12" r="7" fill="currentColor"/><path d="M17 16l13 13M5 21l-3 3m8 0-1 4m-7-12 3-1" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>'
-      : item.id === 'rocker'
-        ? '<i>Ⅰ</i><i>Ⅱ</i>'
-        : item.rotary || item.motion === 'slide' || item.motion === 'turn'
-          ? '<i class="index"></i><i class="spindle"></i>'
-          : icon(item.motion === 'toggle' ? 'press' : item.motion, 30);
+    $('.cap').innerHTML =
+      item.mallet && (item.originalId || item.id) !== 'smash'
+        ? '<svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="13" cy="12" r="7" fill="currentColor"/><path d="M17 16l13 13M5 21l-3 3m8 0-1 4m-7-12 3-1" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>'
+        : item.id === 'rocker'
+          ? '<i>Ⅰ</i><i>Ⅱ</i>'
+          : item.rotary || item.motion === 'slide' || item.motion === 'turn'
+            ? '<i class="index"></i><i class="spindle"></i>'
+            : icon(item.motion === 'toggle' ? 'press' : item.motion, 30);
     const stops = $('#stops');
     stops.replaceChildren();
     lastStop = -1;
@@ -514,6 +573,7 @@
     enableStrike();
     previewMotion = false;
     motion.begin(pref.matches);
+    if (playing) rounds?.hit();
     recordPlay();
     updateAuto();
     schedule();
@@ -523,6 +583,7 @@
     schedule();
   }
   function cycle() {
+    rounds?.cancel();
     enableStrike();
     previewMotion = false;
     motion.play(!motion.playing);
@@ -621,13 +682,15 @@
     }
   }
   function schedule() {
-    if (!browsing && !frame && !document.hidden) frame = requestAnimationFrame(render);
+    if (mounted && !browsing && !frame && !document.hidden) frame = requestAnimationFrame(render);
   }
   function render(now) {
     frame = 0;
     if (browsing) return;
     const dt = clock ? clamp((now - clock) / 1000, 0, 0.08) : 0.016;
     clock = now;
+    bench?.tick(dt);
+    if (bench?.active()) goalGap = bench.done ? 0 : 1;
     const previous = motion.phase;
     motion.tick(dt, pref.matches);
     if (tactile && previous < 0.5 && motion.phase >= 0.5) tactile.next();
@@ -658,11 +721,15 @@
       clicks.play('chime', 'bell');
     const approach = (a, b) =>
       Math.abs(a - b) < 0.002 || pref.matches ? b : a + (b - a) * (1 - Math.exp(-dt * 11));
-    spread = approach(spread, goalGap);
+    if (!pref.matches && !playing && goalGap === 1 && spread < 1 && !bench?.active()) {
+      const speed = 1 / 0.84;
+      spread = Math.min(1, spread + dt * speed);
+    } else spread = approach(spread, goalGap);
     cut = approach(cut, goalCut);
     if (viewer && !offline) {
       stepPart(dt);
       viewer.draw({
+        bench: !playing && (bench?.active() || mode === 'split') ? bench : null,
         phase: motion.phase,
         tactile: previewMotion ? null : tactile,
         spread,
@@ -672,10 +739,11 @@
         playing,
         reduced: pref.matches,
       });
-      placeLabels();
+      if (!bench?.active()) placeLabels();
     }
     tickReadout();
     if (
+      bench?.moving ||
       settling ||
       motion.moving ||
       spread !== goalGap ||
@@ -687,6 +755,9 @@
   }
   function setupFallback() {
     desk?.sync?.(item, playing, offline);
+    bench?.show(item, playing, offline);
+    rounds?.sync(item, playing, offline);
+    if (rounds) $('#recordHere')?.addEventListener('click', rounds.cancel);
     const flat = $('#flat');
     flat.hidden = !offline;
     $('#focus').hidden = offline;
@@ -713,6 +784,7 @@
     flat.append(text, b);
   }
   function onContext(available) {
+    if (!available) bench?.stop(true);
     offline = !available;
     if (offline && focus) toggleFocus();
     setupFallback();
@@ -723,6 +795,7 @@
   }
   function toggleFocus() {
     if (playing) {
+      rounds?.cancel();
       desk.quiet();
       return;
     }
@@ -747,7 +820,7 @@
     setButton(btn, on);
     const timbre = $('#timbre');
     if (timbre) {
-      timbre.hidden = !item?.mallet || offline;
+      timbre.hidden = item?.id !== 'mokugyo' || offline;
       const name = [t('温润', 'Warm'), t('低沉', 'Deep'), t('清脆', 'Bright')][tone];
       timbre.textContent = name;
       timbre.title = t('切换音色，当前', 'Change tone, currently ') + name;
@@ -1172,12 +1245,17 @@
     const { x, y } = point(e);
     pointers.set(e.pointerId, { x, y });
     if (pointers.size > 1) {
+      if (drag?.fit) bench.up(true);
       if (drag?.press || drag?.rotary) release();
       releasePart();
       drag = { pinch: pinchDist() };
       return;
     }
     let hit = viewer.pick(x, y);
+    if (bench?.active()) {
+      drag = { fit: bench.down(hit, x, y), x, y, x0: x, y0: y, moved: false };
+      return;
+    }
     const disc = item.flywheel && viewer.onDisc(x, y, item.hubY);
     if (playing && !hit && !desk.choosing) {
       // The open centres of the weights are part of the spinner's grip.
@@ -1235,6 +1313,7 @@
       hit &&
       !op &&
       (item.mallet ||
+        (playing && item.builtin) ||
         (item.builtin
           ? ['plunger', 'rocker', 'stem'].includes(hit)
           : !!item.parts.find((p) => p.id === hit)?.frames?.length));
@@ -1258,6 +1337,7 @@
       return;
     }
     const d = drag;
+    if (d.fit) return bench.drag(x, y);
     if (d.zero) return;
     if (d.rotary) {
       if (!d.moved && Math.hypot(x - d.x0, y - d.y0) < 4) return;
@@ -1361,6 +1441,7 @@
       schedule();
       return;
     }
+    if (d.fit) return bench.up(e.type !== 'pointerup');
     if (d.zero || d.bubbles) return;
     if (d.pickColor) {
       if (!d.moved && e.type === 'pointerup') desk.pick(d.hit);
@@ -1379,6 +1460,8 @@
   function bind() {
     if (desk) {
       desk.bind();
+      bench?.bind();
+      rounds?.bind();
       const timbre = make('button', '');
       timbre.id = 'timbre';
       timbre.hidden = true;
@@ -1392,6 +1475,9 @@
       };
     }
     $('#toyClear').onclick = clearToy;
+    if (rounds)
+      for (const sel of ['#quietPlay', '#mix', '#boxOpen', '#import', '#help'])
+        $(sel)?.addEventListener('click', rounds.cancel);
     const node = $('#model');
     if (!node.dataset.bound) {
       node.dataset.bound = 'true';
@@ -1538,7 +1624,7 @@
         ? location.hash.slice(1)
         : browsing
           ? 'all'
-          : (playing ? 'play-' : '') + item.id;
+          : (playing ? 'play-' : item.id === 'local' ? '' : 'inspect-') + item.id;
       library();
       document.documentElement.lang = en ? 'en' : 'zh-CN';
       const tmp = document.createElement('div');
@@ -1573,13 +1659,32 @@
     if (e.ctrlKey || e.metaKey || e.altKey || $('dialog').open) return;
     if (desk?.picker?.key(e)) return;
     if (!mounted) return;
-    if (playing && desk.key(e)) return;
+    if (playing && (rounds?.escape(e) || desk.key(e))) return;
     if (e.target.matches('select,input')) return;
+    if (bench?.active()) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        bench.stop(true);
+        return;
+      }
+      if ((e.code === 'Space' || e.key === 'Enter') && !e.target.closest('button,a')) {
+        e.preventDefault();
+        if (!e.repeat) bench.next();
+        return;
+      }
+      if (e.key.toLowerCase() === 'f' || e.shiftKey) return;
+    }
     if (e.key === 'Escape' && focus) {
       toggleFocus();
       return;
     }
-    if (e.code === 'Space' && !offline && (!e.target.closest('button,a') || e.target === $('#act'))) {
+    if (
+      e.code === 'Space' &&
+      !offline &&
+      (!e.target.closest('button,a') ||
+        e.target === $('#act') ||
+        (playing && e.target.closest('#deskSwitch a')))
+    ) {
       e.preventDefault();
       if (!e.repeat && !space) {
         space = true;
@@ -1615,6 +1720,7 @@
     }
   });
   function cancelInput() {
+    bench?.up(true);
     space = false;
     release();
     if (item.flywheel) scrub(motion.phase);

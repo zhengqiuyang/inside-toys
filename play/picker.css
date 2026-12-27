@@ -49,7 +49,7 @@
 #app.browsing header {
   display: flex;
   position: static;
-  height: 72px;
+  height: 64px;
   min-height: 0;
   align-items: center;
   justify-content: space-between;
@@ -101,13 +101,14 @@
 }
 .pickControls {
   display: flex;
-  gap: clamp(18px, 3vw, 58px);
+  gap: clamp(16px, 2vw, 42px);
   align-items: center;
   border-top: 1px solid var(--line);
-  padding: clamp(22px, 3.5svh, 40px) 0 clamp(18px, 2.8svh, 34px);
+  padding: 16px 0;
 }
 #pickTitle {
-  font-size: clamp(25px, 2.1vw, 38px);
+  margin: 0;
+  font-size: clamp(25px, 2.1vw, 33px);
   font-weight: 820;
   letter-spacing: -0.045em;
   line-height: 1.18;
@@ -195,16 +196,22 @@
 }
 #pickGrid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: clamp(11px, 1.12vw, 22px);
+  /* Budget for the header, filters and footer, then share the rest between rows. */
+  --columns: 8;
+  --rows: 4;
+  --surround: 184px;
+  --gap: clamp(8px, 0.85vw, 14px);
+  --row-height: calc((100svh - var(--surround) - (var(--rows) - 1) * var(--gap)) / var(--rows));
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  gap: var(--gap);
 }
 .sample {
   position: relative;
   min-width: 0;
   isolation: isolate;
-  border-radius: clamp(14px, 1.35vw, 24px);
+  border-radius: clamp(11px, 1.05vw, 18px);
   background: var(--tint);
-  height: clamp(168px, min(16.7vw, calc((100svh - 244px) / 3)), 274px);
+  height: clamp(108px, var(--row-height), min(14vw, 240px));
   box-shadow: inset 0 0 0 1px #18383105;
 }
 .sample::before {
@@ -220,11 +227,9 @@
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  gap: 4%;
-  padding: 6% 8% 7%;
+  gap: 3px;
+  padding: 9px 5px 10px;
   color: #182421;
-}
-.tile {
   width: 100%;
   height: 100%;
   border-radius: inherit;
@@ -240,21 +245,24 @@
 }
 .tileName {
   display: block;
-  font-size: clamp(14px, 1.08vw, 18px);
+  font-size: clamp(13px, 1.02vw, 17px);
   font-weight: 640;
-  line-height: 1.4;
+  line-height: 1.23;
   text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
 .tile:hover {
   color: #131916;
 }
 .saveStar {
   position: absolute;
-  right: 5px;
-  top: 5px;
-  width: 37px;
-  height: 37px;
-  color: #4e5954c4;
+  right: 0;
+  top: 0;
+  width: 33px;
+  height: 33px;
+  color: #4e5954b8;
+  padding: 0 0 2px 2px;
   border-radius: 50%;
 }
 .saveStar:hover {
@@ -268,17 +276,7 @@
   fill: #ff6828;
 }
 .newToy {
-  position: absolute;
-  left: 14px;
-  top: 13px;
-  background: #fffdf7;
-  color: #ab3509;
-  font-size: 11px;
-  font-weight: 780;
-  padding: 2px 7px;
-  border-radius: 6px;
-  letter-spacing: 0.025em;
-  line-height: 1.48;
+  display: none;
 }
 .pickIntro {
   display: flex;
@@ -308,33 +306,16 @@
   width: 32px;
   height: 32px;
 }
-#pickGrid.featured .sample:first-child {
-  grid-column: span 2;
-  grid-row: span 2;
-  height: auto;
-}
-#pickGrid.featured .sample:first-child .tile {
-  position: absolute;
-  inset: 0;
-  padding-top: 9%;
-}
-#pickGrid.featured .sample:first-child .tileName {
-  font-size: clamp(16px, 1.45vw, 22px);
-}
-@media (min-width: 1011px) {
-  #pickGrid.featured .sample:has([data-id='pen']),
-  #pickGrid.featured .sample:has([data-id='clothespin']) {
-    grid-column: span 2;
-  }
-  #pickGrid.featured .sample:has([data-id='pen'], [data-id='clothespin']) .tile {
-    padding: 3% 6% 3%;
-  }
+/* This landscape model occupies only the middle third of its square thumbnail. */
+#pickGrid .tile[data-id='clothespin'] img {
+  width: 78%;
+  scale: 1.2;
 }
 .pickFoot {
   display: flex;
   justify-content: space-between;
   gap: 8px;
-  padding: 18px 2px 22px;
+  padding: 12px 2px;
   font-size: 13px;
   line-height: 1.5;
   color: #57625f;
@@ -403,7 +384,7 @@
     max-width: 1540px;
   }
   #deskSwitch a {
-    flex: 1 0 60px;
+    flex: 0 0 clamp(74px, 6.25vw, 114px);
     font-size: clamp(11px, 0.95vw, 14px);
     min-width: 0;
   }
@@ -427,16 +408,13 @@
 }
 @media (max-width: 1010px) {
   #pickGrid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  .sample {
-    height: clamp(160px, 21vw, 213px);
+    --surround: 216px;
   }
   .pickControls {
     display: grid;
     grid-template-columns: 1fr minmax(170px, 30%);
-    gap: 14px;
-    padding: 18px 0;
+    gap: 8px;
+    padding: 10px 0;
   }
   #pickTabs {
     grid-row: 2;
@@ -444,6 +422,16 @@
   }
   .pickFind {
     width: 100%;
+  }
+}
+@media (max-width: 670px), (max-width: 1010px) and (orientation: portrait) {
+  #pickGrid {
+    --columns: 4;
+    --rows: 8;
+    --gap: 8px;
+  }
+  .sample {
+    height: clamp(88px, var(--row-height), 24vw);
   }
 }
 @media (max-width: 760px) {
@@ -476,7 +464,7 @@
     font-size: 13px;
   }
   #pickGrid {
-    gap: 10px;
+    --surround: 210px;
   }
   #pickTabs button {
     font-size: 13px;
@@ -492,10 +480,6 @@
   .tileName {
     font-size: 13px;
   }
-  .newToy {
-    top: 9px;
-    left: 9px;
-  }
   .saveStar {
     width: 34px;
     height: 34px;
@@ -504,17 +488,23 @@
   }
 }
 @media (max-width: 610px) {
+  #app.browsing {
+    --edge: clamp(8px, 3vw, 16px);
+  }
+  #app.browsing header {
+    height: 50px;
+  }
   #pickGrid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8px;
+    --gap: 6px;
+    --surround: 178px;
   }
   .sample {
-    height: clamp(112px, 32.2vw, 180px);
-    border-radius: 13px;
+    height: clamp(72px, var(--row-height), 23vw);
+    border-radius: 10px;
   }
   .pickControls {
-    padding: 13px 0;
-    gap: 12px;
+    padding: 7px 0;
+    gap: 8px;
     grid-template-columns: 1fr minmax(140px, 43%);
   }
   #pickTabs {
@@ -530,31 +520,11 @@
   #pickTabs button {
     padding: 0 9px;
     font-size: 13px;
+    height: 32px;
     gap: 4px;
   }
   #pickTabs button svg {
     width: 15px;
-  }
-  .tile {
-    padding: 14% 6% 8%;
-    gap: 4%;
-  }
-  .tileName {
-    font-size: clamp(12px, 3.05vw, 14px);
-    line-height: 1.24;
-  }
-  .saveStar {
-    top: 0;
-    right: 0;
-  }
-  .saveStar svg {
-    width: 16px;
-  }
-  .newToy {
-    font-size: 10px;
-    left: 6px;
-    top: 7px;
-    padding: 1px 5px;
   }
   #pickTitle {
     font-size: 23px;
@@ -571,6 +541,7 @@
     font-size: 13px;
   }
   .pickFoot {
+    padding: 9px 0;
     font-size: 11px;
   }
   .playing #pickAll {
@@ -579,6 +550,43 @@
   }
   .playing header {
     gap: 2px;
+  }
+}
+@media (max-width: 610px), (max-width: 900px) and (orientation: landscape) {
+  .tile {
+    padding: 4px 3px 5px;
+    gap: 1px;
+  }
+  .tile[data-id='pen'] img {
+    padding-block: 3px;
+    padding-right: 6px;
+  }
+  .tileName {
+    font-size: clamp(11px, 3.04vw, 13px);
+    line-height: 1.2;
+  }
+  :lang(en) .tileName {
+    font-size: clamp(10.5px, 2.85vw, 13px);
+  }
+  .saveStar {
+    width: 27px;
+    height: 27px;
+    top: 0;
+    right: 0;
+    padding: 0 0 4px 4px;
+  }
+  .saveStar svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+@media (min-width: 671px) and (max-width: 900px) and (orientation: landscape) {
+  .sample {
+    height: clamp(82px, var(--row-height), 13vw);
+  }
+  .tileName,
+  :lang(en) .tileName {
+    font-size: clamp(10.5px, 1.5vw, 12px);
   }
 }
 @media (max-width: 495px) {
@@ -627,31 +635,28 @@
     gap: 0;
   }
 }
-@media (max-width: 610px) {
-  #app.browsing header {
-    height: 54px;
+/* A full page after the collection grows beyond the first 32 slots. */
+#pickGrid:has(> .sample:nth-child(33)) {
+  --rows: 5;
+}
+@media (max-width: 670px), (max-width: 1010px) and (orientation: portrait) {
+  #pickGrid:has(> .sample:nth-child(33)) {
+    --rows: 10;
   }
-  #app.browsing .pickControls {
-    padding: 10px 0;
-    gap: 8px;
-  }
-  #app.browsing .sample {
-    height: clamp(100px, min(32.2vw, calc((100svh - 207px) / 6)), 180px);
-  }
-  #app.browsing .tile {
-    padding: 13px 5px 6px;
-    gap: 3px;
-  }
-  #app.browsing .pickFoot {
-    padding-block: 12px;
-  }
-  #pickTabs button {
-    min-width: 36px;
+  #pickGrid:has(> .sample:nth-child(33)) .sample {
+    height: clamp(70px, var(--row-height), 23vw);
   }
 }
-@media (min-width: 1011px) {
-  .sample {
-    height: clamp(145px, min(16.7vw, calc((100svh - 246px) / 3)), 274px);
+@media (max-width: 610px) {
+  #pickGrid:has(> .sample:nth-child(33)) {
+    --gap: 5px;
+  }
+  #pickGrid:has(> .sample:nth-child(33)) .sample {
+    height: clamp(62px, var(--row-height), 23vw);
+  }
+  #pickGrid:has(> .sample:nth-child(33)) .tile {
+    padding-block: 2px 4px;
+    gap: 0;
   }
 }
 #app[aria-busy='true'] {
@@ -685,21 +690,12 @@
     display: inline;
   }
 }
-@media (max-width: 1200px) {
+@media (min-width: 1011px) and (max-width: 1200px) {
   .pickControls {
     gap: 16px;
   }
   #pickTabs button {
     padding-inline: 10px;
-  }
-}
-@media (min-width: 611px) and (max-width: 1010px) {
-  #pickGrid.featured .sample:first-child {
-    grid-row: span 1;
-    height: clamp(160px, 21vw, 213px);
-  }
-  #pickGrid.featured .sample:first-child .tile {
-    padding-block: 3%;
   }
 }
 @media (max-width: 610px) {
@@ -712,22 +708,6 @@
   #pickTabs button {
     padding-inline: 6px;
     min-width: 0;
-  }
-  #pickGrid.featured .sample:first-child {
-    grid-row: span 1;
-    height: clamp(100px, min(32.2vw, calc((100svh - 207px) / 6)), 180px);
-  }
-  #pickGrid.featured .sample:first-child .tile {
-    padding: 4px 9px 6px;
-  }
-  #pickGrid.featured .sample:first-child .tileName {
-    font-size: 13px;
-  }
-  #pickGrid.featured .sample:has([data-id='pen']) {
-    grid-column: span 2;
-  }
-  #pickGrid.featured .sample:has([data-id='pen']) .tile {
-    padding-top: 5px;
   }
 }
 @media (max-width: 495px) {
@@ -760,6 +740,8 @@
   display: none;
 }
 #app.browsing .tools #recordOpen {
+  width: auto;
+  white-space: nowrap;
   font-size: 14px;
   font-weight: 640;
   gap: 7px;
@@ -958,4 +940,40 @@
 .playing:has(#act[data-model='mokugyo']) .action {
   flex-direction: column;
   gap: 2px;
+}
+#app nav {
+  min-width: 0;
+}
+#app nav a {
+  flex: none;
+}
+#app nav a img {
+  height: 32px;
+  width: 32px;
+  object-fit: contain;
+}
+#app nav a[aria-current] {
+  color: var(--burn);
+}
+@media (max-width: 1150px) {
+  #app nav a img {
+    display: none;
+  }
+}
+@media (min-width: 761px) {
+  #app.playing .rack > button {
+    display: flex;
+  }
+  #deskSwitch {
+    scrollbar-width: none;
+  }
+  #deskSwitch::-webkit-scrollbar {
+    display: none;
+  }
+}
+#app.playing #deskSwitch a span {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }

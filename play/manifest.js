@@ -175,6 +175,69 @@ window.InsideManifest = {
     ],
     "motion": "press"
   },
+  "duck": {
+    "name": [
+      "弹簧小黄鸭",
+      "Spring duck"
+    ],
+    "motion": "press"
+  },
+  "lucky": {
+    "name": [
+      "招财猫",
+      "Lucky cat"
+    ],
+    "motion": "press"
+  },
+  "drum": {
+    "name": [
+      "桌面小鼓",
+      "Tabletop drum"
+    ],
+    "motion": "press"
+  },
+  "rocket": {
+    "name": [
+      "小火箭发射台",
+      "Toy rocket launcher"
+    ],
+    "motion": "press"
+  },
+  "smash": {
+    "name": [
+      "街机大按钮",
+      "Arcade button"
+    ],
+    "motion": "press"
+  },
+  "jack": {
+    "name": [
+      "弹跳小熊盒",
+      "Pop-up bear"
+    ],
+    "motion": "press"
+  },
+  "dancer": {
+    "name": [
+      "芭蕾舞偶八音盒",
+      "Ballerina music box"
+    ],
+    "motion": "turn"
+  },
+  "toaster": {
+    "name": [
+      "复古烤面包机",
+      "Pop-up toaster"
+    ],
+    "motion": "press"
+  },
+  "seesaw": {
+    "name": [
+      "木马跷跷板",
+      "Pony seesaw"
+    ],
+    "motion": "press"
+  },
   "clothespin": {
     "name": [
       "木质晾衣夹",

@@ -162,7 +162,7 @@
       for (const o of played) {
         const link = make('a', '', 'logToy'),
           img = new Image();
-        link.href = '#' + (o.toy ? 'play-' : '') + o.id;
+        link.href = '#play-' + o.id;
         link.onclick = () => $('dialog').close();
         img.alt = '';
         img.loading = 'lazy';

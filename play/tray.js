@@ -1,4 +1,4 @@
-/* Order here sets the tray, number keys, offline images and gallery. */
+/* Preserve the original number shortcuts. The full shelf order lives in picker.js. */
 (function (scope) {
   'use strict';
   const tray = {
@@ -174,6 +174,63 @@
       label: ['木鱼', 'Wooden fish'],
       hint: ['点木鱼，或敲空格键。', 'Tap the fish or press Space.'],
       paper: '#eee7da',
+    },
+    duck: {
+      label: ['小黄鸭', 'Duck'],
+      hint: ['按下小鸭，松手看看它点几次头。', 'Press the duck, then count the nods as it bounces.'],
+      paper: '#dff0ed',
+    },
+    lucky: {
+      label: ['招财猫', 'Lucky cat'],
+      hint: ['按住举起的爪子，松手看它招回来。', 'Hold the raised paw, then let go to wave.'],
+      paper: '#f4e8dc',
+    },
+    drum: {
+      label: ['小鼓', 'Drum'],
+      hint: [
+        '敲一下，看看槌头弹开后鼓皮怎么动。',
+        'Strike the drum. Watch the skin after the mallet bounces clear.',
+      ],
+      paper: '#e5e9e3',
+    },
+    rocket: {
+      label: ['小火箭', 'Rocket'],
+      hint: ['按住红钮升空，松手让小火箭落回台面。', 'Hold to lift off. Release to land on the pad.'],
+      paper: '#e0edf4',
+    },
+    smash: {
+      label: ['大按钮', 'Button'],
+      hint: [
+        '按到底再松开，红帽会轻轻跳一下。',
+        'Press all the way down. Let go and watch the cap bounce.',
+      ],
+      paper: '#ece5db',
+    },
+    jack: {
+      label: ['小熊盒', 'Bear box'],
+      hint: ['点一下金星，等小熊弹出来。', 'Tap the gold star to pop up the bear.'],
+      paper: '#ebe5d7',
+    },
+    dancer: {
+      label: ['舞偶八音盒', 'Ballerina'],
+      hint: [
+        '拧一圈金钥匙，舞偶跟着反转一圈。',
+        'Turn the key once. The dancer spins once the other way.',
+      ],
+      paper: '#f3e7e1',
+    },
+    toaster: {
+      label: ['吐司机', 'Toaster'],
+      hint: ['按住滑杆，松手让吐司跳出来。', 'Hold the lever down. Release to pop the toast up.'],
+      paper: '#f2e6d9',
+    },
+    seesaw: {
+      label: ['木马跷跷板', 'Seesaw'],
+      hint: [
+        '按住红马这头，松手换蓝马下来。',
+        'Hold to lower the red pony. Release to lower the blue one.',
+      ],
+      paper: '#f4e9d8',
     },
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = tray;

@@ -1,0 +1,2294 @@
+{
+  "version": 1,
+  "id": "drum",
+  "name": "桌面小鼓",
+  "intro": "看准槌头落下的那一刻。把视角转低一点，松开后还能看到鼓皮颤几下。",
+  "motion": "press",
+  "action": "敲一下",
+  "seconds": 0.47,
+  "stages": [
+    "抬槌",
+    "落槌",
+    "敲响",
+    "余振",
+    "抬槌"
+  ],
+  "view": [
+    0.298,
+    0.462,
+    1
+  ],
+  "span": 6.89,
+  "expandedSpan": 12.1,
+  "parts": [
+    {
+      "id": "beater",
+      "name": "毛毡鼓槌",
+      "note": "毛毡球先碰到鼓面，再把鼓皮压低一点。松手时，球头先弹开，鼓面还会颤几下。",
+      "evidence": "illustrative",
+      "anchor": [
+        0,
+        0,
+        0
+      ],
+      "explode": [
+        0.69,
+        2.38,
+        0.63
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 0.387,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#b53025"
+        },
+        {
+          "type": "torus",
+          "radius": 0.38,
+          "wire": 0.016,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.377,
+          "wire": 0.011,
+          "at": [
+            0.059,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.139,
+          "height": 0.353,
+          "at": [
+            0.513,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.091,
+          "height": 2.21,
+          "at": [
+            1.748,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#edb36d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ],
+          "topRadius": 0.121
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.133,
+          "height": 0.989,
+          "at": [
+            2.59,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#0e6172",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "sphere",
+          "radius": 0.133,
+          "at": [
+            3.078,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#0e6172"
+        },
+        {
+          "type": "torus",
+          "radius": 0.129,
+          "wire": 0.013,
+          "at": [
+            2.162,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.129,
+          "wire": 0.013,
+          "at": [
+            2.233,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.129,
+          "wire": 0.013,
+          "at": [
+            2.304,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.129,
+          "wire": 0.013,
+          "at": [
+            2.375,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.132,
+          "wire": 0.016,
+          "at": [
+            2.985,
+            0,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.136,
+          "wire": 0.022,
+          "at": [
+            0.437,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#0e6172",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.136,
+          "wire": 0.022,
+          "at": [
+            0.621,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#0e6172",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "at": [
+        0,
+        0.988,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0.91,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            8
+          ]
+        },
+        {
+          "t": 0.11,
+          "move": [
+            0,
+            0.85,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            9
+          ]
+        },
+        {
+          "t": 0.29,
+          "move": [
+            0,
+            0.48,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            11
+          ]
+        },
+        {
+          "t": 0.43,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            12
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -0.125,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            14
+          ]
+        },
+        {
+          "t": 0.562,
+          "move": [
+            0,
+            0.019,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            13
+          ]
+        },
+        {
+          "t": 0.68,
+          "move": [
+            0,
+            0.633,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            10
+          ]
+        },
+        {
+          "t": 0.81,
+          "move": [
+            0,
+            0.979,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            7
+          ]
+        },
+        {
+          "t": 0.905,
+          "move": [
+            0,
+            0.897,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            8
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0.91,
+            0
+          ],
+          "rotate": [
+            0,
+            -15,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skin",
+      "name": "鼓皮",
+      "note": "鼓皮的边缘固定在鼓圈下，中心可以上下振动。这里把下陷的幅度放大了，方便从侧面看。",
+      "evidence": "illustrative",
+      "anchor": [
+        -0.52,
+        0.606,
+        0.54
+      ],
+      "explode": [
+        -1.12,
+        2.08,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "lathe",
+          "points": [
+            [
+              0,
+              -0.014
+            ],
+            [
+              0.39,
+              -0.0133
+            ],
+            [
+              0.9,
+              -0.0105
+            ],
+            [
+              1.48,
+              -0.006
+            ],
+            [
+              2.013,
+              -0.003
+            ],
+            [
+              2.013,
+              0
+            ],
+            [
+              1.48,
+              -0.003
+            ],
+            [
+              0.9,
+              -0.0065
+            ],
+            [
+              0.39,
+              -0.0085
+            ],
+            [
+              0,
+              -0.009
+            ]
+          ],
+          "at": [
+            0,
+            0.61,
+            0
+          ],
+          "material": "ivory",
+          "color": "#d4ac82"
+        }
+      ],
+      "pivot": [
+        0,
+        0.61,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.43,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            1,
+            14.8888889,
+            1
+          ]
+        },
+        {
+          "t": 0.562,
+          "scale": [
+            1,
+            0.1111111,
+            1
+          ]
+        },
+        {
+          "t": 0.611,
+          "scale": [
+            1,
+            7.3333333,
+            1
+          ]
+        },
+        {
+          "t": 0.67,
+          "scale": [
+            1,
+            0.2222222,
+            1
+          ]
+        },
+        {
+          "t": 0.73,
+          "scale": [
+            1,
+            4.4444444,
+            1
+          ]
+        },
+        {
+          "t": 0.786,
+          "scale": [
+            1,
+            0.4444444,
+            1
+          ]
+        },
+        {
+          "t": 0.835,
+          "scale": [
+            1,
+            2.3333333,
+            1
+          ]
+        },
+        {
+          "t": 0.89,
+          "scale": [
+            1,
+            0.6666667,
+            1
+          ]
+        },
+        {
+          "t": 0.944,
+          "scale": [
+            1,
+            1.4444444,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rim",
+      "name": "上鼓圈",
+      "note": "上鼓圈压住鼓皮的外缘。沿着蓝圈数一数，周围有八个小耳，给拉杆留了位置。",
+      "evidence": "illustrative",
+      "anchor": [
+        1.38,
+        0.69,
+        1.42
+      ],
+      "explode": [
+        1.93,
+        0.735,
+        -0.49
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 2.162,
+          "inner": 1.998,
+          "height": 0.328,
+          "at": [
+            0,
+            0.541,
+            0
+          ],
+          "material": "red",
+          "color": "#0e6172"
+        },
+        {
+          "type": "torus",
+          "radius": 2.077,
+          "wire": 0.077,
+          "at": [
+            0,
+            0.708,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "torus",
+          "radius": 2.132,
+          "wire": 0.037,
+          "at": [
+            0,
+            0.41,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            0.8361633,
+            0.49,
+            2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            22.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            2.0186768,
+            0.49,
+            0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            67.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            2.0186768,
+            0.49,
+            -0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            112.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            0.8361633,
+            0.49,
+            -2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            157.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            -0.8361633,
+            0.49,
+            -2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            202.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            -2.0186768,
+            0.49,
+            -0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            247.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            -2.0186768,
+            0.49,
+            0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            292.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.117,
+            0.354
+          ],
+          "round": 0.055,
+          "at": [
+            -0.8361633,
+            0.49,
+            2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            337.5,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shell",
+      "name": "朱红鼓腔",
+      "note": "敲鼓时，鼓皮带动筒里的空气振动。剖面里隐去红色筒身，就能看到中间是空的。",
+      "evidence": "illustrative",
+      "anchor": [
+        0.44,
+        -0.24,
+        1.97
+      ],
+      "explode": [
+        -2.53,
+        -0.61,
+        -0.91
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 2.022,
+          "inner": 1.903,
+          "height": 1.718,
+          "at": [
+            0,
+            -0.26,
+            0
+          ],
+          "material": "red",
+          "color": "#b53025"
+        },
+        {
+          "type": "tube",
+          "radius": 2.029,
+          "inner": 2.007,
+          "height": 1.04,
+          "at": [
+            0,
+            -0.25,
+            0
+          ],
+          "material": "red",
+          "color": "#e94923"
+        },
+        {
+          "type": "torus",
+          "radius": 2.016,
+          "wire": 0.02,
+          "at": [
+            0,
+            0.281,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "torus",
+          "radius": 2.016,
+          "wire": 0.02,
+          "at": [
+            0,
+            -0.824,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            0,
+            -0.241,
+            2.035
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            0,
+            -0.26,
+            2.055
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            1.4389623,
+            -0.241,
+            1.4389623
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -45
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            1.4531044,
+            -0.26,
+            1.4531044
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            45,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            2.035,
+            -0.241,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            2.055,
+            -0.26,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            1.4389623,
+            -0.241,
+            -1.4389623
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -135
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            1.4531044,
+            -0.26,
+            -1.4531044
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            135,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            0,
+            -0.241,
+            -2.035
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -180
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            0,
+            -0.26,
+            -2.055
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            180,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            -1.4389623,
+            -0.241,
+            -1.4389623
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -225
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            -1.4531044,
+            -0.26,
+            -1.4531044
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            225,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            -2.035,
+            -0.241,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -270
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            -2.055,
+            -0.26,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            270,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.12,
+          "height": 0.036,
+          "at": [
+            -1.4389623,
+            -0.241,
+            1.4389623
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            90,
+            0,
+            -315
+          ]
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              0,
+              0.222
+            ],
+            [
+              0.117,
+              0.015
+            ],
+            [
+              0,
+              -0.203
+            ],
+            [
+              -0.117,
+              0.015
+            ]
+          ],
+          "depth": 0.022,
+          "at": [
+            -1.4531044,
+            -0.26,
+            1.4531044
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            0,
+            315,
+            0
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "rods",
+      "name": "拉杆",
+      "note": "八根黄铜杆把上下鼓圈拉在一起。真鼓可以拧紧顶部的螺帽，调节鼓皮的松紧。",
+      "evidence": "illustrative",
+      "anchor": [
+        0.88,
+        -0.17,
+        2.06
+      ],
+      "explode": [
+        2.61,
+        -0.72,
+        0.31
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            0.8591243,
+            -0.29,
+            2.0741096
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            0.8591243,
+            -0.288,
+            2.0741096
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            0.8591243,
+            0.594,
+            2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            0.8591243,
+            -1.172,
+            2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            2.0741096,
+            -0.29,
+            0.8591243
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            2.0741096,
+            -0.288,
+            0.8591243
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            2.0741096,
+            0.594,
+            0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            2.0741096,
+            -1.172,
+            0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            2.0741096,
+            -0.29,
+            -0.8591243
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            2.0741096,
+            -0.288,
+            -0.8591243
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            2.0741096,
+            0.594,
+            -0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            2.0741096,
+            -1.172,
+            -0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            0.8591243,
+            -0.29,
+            -2.0741096
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            0.8591243,
+            -0.288,
+            -2.0741096
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            0.8591243,
+            0.594,
+            -2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            0.8591243,
+            -1.172,
+            -2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            -0.8591243,
+            -0.29,
+            -2.0741096
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            -0.8591243,
+            -0.288,
+            -2.0741096
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            -0.8591243,
+            0.594,
+            -2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            -0.8591243,
+            -1.172,
+            -2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            -2.0741096,
+            -0.29,
+            -0.8591243
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            -2.0741096,
+            -0.288,
+            -0.8591243
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            -2.0741096,
+            0.594,
+            -0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            -2.0741096,
+            -1.172,
+            -0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            -2.0741096,
+            -0.29,
+            0.8591243
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            -2.0741096,
+            -0.288,
+            0.8591243
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            -2.0741096,
+            0.594,
+            0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            -2.0741096,
+            -1.172,
+            0.8591243
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.051,
+          "height": 1.846,
+          "at": [
+            -0.8591243,
+            -0.29,
+            2.0741096
+          ],
+          "material": "steel",
+          "color": "#d4e0ec"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.51,
+          "at": [
+            -0.8591243,
+            -0.288,
+            2.0741096
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.123,
+          "at": [
+            -0.8591243,
+            0.594,
+            2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.107,
+          "height": 0.12,
+          "at": [
+            -0.8591243,
+            -1.172,
+            2.0741096
+          ],
+          "material": "steel",
+          "color": "#f6f5f2",
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -0.4309015,
+            -0.272,
+            2.1367884
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            175.0874708,
+            0,
+            -33.2829195
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            0.4309015,
+            -0.272,
+            2.1367884
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -4.9125292,
+            0,
+            -33.2829195
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            1.2062441,
+            -0.272,
+            1.8156309
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -157.9463502,
+            0,
+            -26.0185466
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            1.8156309,
+            -0.272,
+            1.2062441
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -27.7743526,
+            0,
+            -19.7198281
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            2.1367884,
+            -0.272,
+            0.4309015
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -146.6202768,
+            0,
+            -4.1052137
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            2.1367884,
+            -0.272,
+            -0.4309015
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -33.3797232,
+            0,
+            4.1052137
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            1.8156309,
+            -0.272,
+            -1.2062441
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -152.2256474,
+            0,
+            19.7198281
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            1.2062441,
+            -0.272,
+            -1.8156309
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -22.0536498,
+            0,
+            26.0185466
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            0.4309015,
+            -0.272,
+            -2.1367884
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            -175.0874708,
+            0,
+            33.2829195
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -0.4309015,
+            -0.272,
+            -2.1367884
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            4.9125292,
+            0,
+            33.2829195
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -1.2062441,
+            -0.272,
+            -1.8156309
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            157.9463502,
+            0,
+            26.0185466
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -1.8156309,
+            -0.272,
+            -1.2062441
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            27.7743526,
+            0,
+            19.7198281
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -2.1367884,
+            -0.272,
+            -0.4309015
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            146.6202768,
+            0,
+            4.1052137
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -2.1367884,
+            -0.272,
+            0.4309015
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            33.3797232,
+            0,
+            -4.1052137
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -1.8156309,
+            -0.272,
+            1.2062441
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            152.2256474,
+            0,
+            -19.7198281
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.031,
+          "height": 1.5704164,
+          "at": [
+            -1.2062441,
+            -0.272,
+            1.8156309
+          ],
+          "material": "ivory",
+          "color": "#ffe6ad",
+          "rotate": [
+            22.0536498,
+            0,
+            -26.0185466
+          ],
+          "sides": 18
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "name": "底圈和鼓脚",
+      "note": "底圈撑住筒身，底下留着开口。三只小脚让鼓腔和桌面之间隔开一段距离。",
+      "evidence": "illustrative",
+      "anchor": [
+        0.28,
+        -1.25,
+        2.08
+      ],
+      "explode": [
+        -0.12,
+        -2.2,
+        0.11
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 2.159,
+          "inner": 1.91,
+          "height": 0.336,
+          "at": [
+            0,
+            -1.1,
+            0
+          ],
+          "material": "red",
+          "color": "#0e6172"
+        },
+        {
+          "type": "torus",
+          "radius": 2.056,
+          "wire": 0.102,
+          "at": [
+            0,
+            -1.253,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "torus",
+          "radius": 2.126,
+          "wire": 0.041,
+          "at": [
+            0,
+            -0.956,
+            0
+          ],
+          "material": "gold",
+          "color": "#f8bc61"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            0.8361633,
+            -1.058,
+            2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            22.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            2.0186768,
+            -1.058,
+            0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            67.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            2.0186768,
+            -1.058,
+            -0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            112.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            0.8361633,
+            -1.058,
+            -2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            157.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            -0.8361633,
+            -1.058,
+            -2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            202.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            -2.0186768,
+            -1.058,
+            -0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            247.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            -2.0186768,
+            -1.058,
+            0.8361633
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            292.5,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.24,
+            0.11,
+            0.354
+          ],
+          "round": 0.05,
+          "at": [
+            -0.8361633,
+            -1.058,
+            2.0186768
+          ],
+          "material": "gold",
+          "color": "#f8bc61",
+          "rotate": [
+            0,
+            337.5,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.167,
+          "height": 0.188,
+          "at": [
+            1.7640937,
+            -1.371,
+            1.0185
+          ],
+          "material": "red",
+          "color": "#0e6172"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.171,
+          "at": [
+            1.7640937,
+            -1.48,
+            1.0185
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "scale": [
+            1,
+            0.48,
+            1
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.167,
+          "height": 0.188,
+          "at": [
+            0,
+            -1.371,
+            -2.037
+          ],
+          "material": "red",
+          "color": "#0e6172"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.171,
+          "at": [
+            0,
+            -1.48,
+            -2.037
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "scale": [
+            1,
+            0.48,
+            1
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.167,
+          "height": 0.188,
+          "at": [
+            -1.7640937,
+            -1.371,
+            1.0185
+          ],
+          "material": "red",
+          "color": "#0e6172"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.171,
+          "at": [
+            -1.7640937,
+            -1.48,
+            1.0185
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "scale": [
+            1,
+            0.48,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

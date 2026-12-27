@@ -39,15 +39,19 @@ Keep the model deterministic. Build once, then update the same meshes using abso
 
 [图鉴](play/picker.js)从[目录](play/manifest.js)读取名字和动作。在线点开玩具后，[加载器](play/load.js)只向本站请求已登记的模型，直接打开本地文件则使用内置副本。
 
-修改示例后，运行 `node tools/sync-model.cjs` 更新 [switch.js](switch.js)、[play/models.js](play/models.js) 和 [play/manifest.js](play/manifest.js)。这样双击打开页面也能读到所有数据。在 [tray.js](play/tray.js) 里登记新玩具的 ID、简称、提示和底色。保留已有顺序，数字键和离线缩略图共用这份目录。把英文介绍和按零件 ID 对应的译文写在 [english.js](play/english.js)。编辑图注时要核对 [print-notes.js](print-notes.js) 和小刊生成效果。
+修改示例后，运行 `node tools/sync-model.cjs` 更新 [switch.js](switch.js)、[play/models.js](play/models.js) 和 [play/manifest.js](play/manifest.js)。这样双击打开页面也能读到所有数据。在 [tray.js](play/tray.js) 里登记新玩具的 ID、简称、提示和底色。保留原有顺序，前十二项对应固定快捷键。图鉴、试玩底栏和结构页的显示顺序在 [picker.js](play/picker.js) 的 `order` 中设置。把英文介绍和按零件 ID 对应的译文写在 [english.js](play/english.js)。编辑图注时要核对 [print-notes.js](print-notes.js) 和小刊生成效果。
 
 [色卡扇](examples/fan.inside.json)、[指尖陀螺](examples/spinner.inside.json)和[长尾夹](examples/binder.inside.json)均使用 v1 格式。铆杆、轴承、折角的采样检查分别见 [fan.cjs](tests/fan.cjs)、[spinner.cjs](tests/spinner.cjs) 和 [binder.cjs](tests/binder.cjs)。这些示例在播放器里按模型 ID 和动作类型匹配手感。新 ID 仍用标准的滑动、旋转或按压。
 
-新增玩具后，请在 [README.md](README.md) 和 [README.en.md](README.en.md) 各加一条试玩链接。中文用 `/#play-camera`，英文用 `/?lang=en#play-camera`，把 `camera` 换成你的模型 ID。运行 `node --test tests/desk.cjs` 检查链接、图片和双语词条。[相机、摇杆、剪刀和挂锁的测试](tests/arcade.cjs)分别演示了镜头遮挡、两处联动、共轴和动作时序的检查方法。
+给每件内置玩具写一段原理说明，再按装回顺序列出零件组。每个零件 ID 恰好出现一次。中英文提示都要写清这一步把什么装到哪里。拖动和按钮各试一遍，最后点「试一试」检查动作。
 
-Add a direct play link to both READMEs. Use `/#play-camera` for Chinese and `/?lang=en#play-camera` for English, replacing `camera` with your ID. Run `node --test tests/desk.cjs` to check links, artwork and translations. See [the camera and joystick tests](tests/arcade.cjs) for examples of optical and mechanical checks.
+For each built-in toy, explain the mechanism and group the parts in assembly order. Include each part ID exactly once. Describe where each group fits in both languages. Try dragging the parts into place, repeat with the button, then select **Try it** to check the motion.
 
-Add the model to `examples/`, register it in [tray.js](play/tray.js) and supply the translation in [english.js](play/english.js). Keep the existing tray order to preserve shortcuts. Run `node tools/sync-model.cjs` and [review your model](docs/review-model.md). Regenerate the gallery with `node tools/gallery.cjs --play`.
+新增玩具后，请在 [README.md](README.md) 和 [README.en.md](README.en.md) 各加一条试玩链接。中文用 `/#play-camera`，英文用 `/?lang=en#play-camera`，把 `camera` 换成你的模型 ID。分享结构页用 `#inspect-camera`。旧链接 `#pen`、`#gears`、`#iris`、`#switch` 和 `#rocker` 会直接打开试玩。运行 `node --test tests/desk.cjs` 检查链接、图片和双语词条。[相机、摇杆、剪刀和挂锁的测试](tests/arcade.cjs)分别演示了镜头遮挡、两处联动、共轴和动作时序的检查方法。
+
+Add a direct play link to both READMEs. Use `/#play-camera` for Chinese and `/?lang=en#play-camera` for English, replacing `camera` with your ID. Link to the inspection view with `#inspect-camera`. Older links such as `#gears` open in Play. Run `node --test tests/desk.cjs` to check links, artwork and translations. See [the camera and joystick tests](tests/arcade.cjs) for examples of optical and mechanical checks.
+
+Add the model to `examples/`, register it in [tray.js](play/tray.js) and supply the translation in [english.js](play/english.js). The first twelve entries in `tray.js` keep their original shortcuts. Use `order` in [picker.js](play/picker.js) for the shelf, play tray and inspection view. Run `node tools/sync-model.cjs` and [review your model](docs/review-model.md). Regenerate the gallery with `node tools/gallery.cjs --play`.
 
 修改技能播放器或样式后，用 `node tools/player.cjs` 更新 [play/player.js](play/player.js)，再试一次「配色 → 另存为 → 单件网页」。生成器把播放器压缩后内嵌，模型到导出时才填入。Chrome 需要支持 DecompressionStream 才能直接生成网页。若浏览器不支持，仍可保存 JSON 后用技能脚本打包。
 
@@ -81,8 +85,8 @@ node --test tests/browser.cjs
 
 ## 重建图片与视频 · Media
 
-- `node tools/standalone.cjs Inside.html` 把整个展览、字体、26 件桌上玩具和纸样放入一个离线页面，只需 Node.js。
-- `node tools/gallery.cjs` 更新说明页截图和31 件物品的静态图和图鉴缩略图。需要 Playwright。
+- `node tools/standalone.cjs Inside.html` 把 40 件玩具、组装说明、字体和纸样放入一个离线页面，只需 Node.js。
+- `node tools/gallery.cjs` 更新说明页截图以及 40 件玩具的静态图和图鉴缩略图。需要 Playwright。
 - `node tools/film.cjs frames --proof` 预览关键帧。把 `frames` 换成空文件夹路径。
 - `node tools/film.cjs preview.mp4` 渲染 36 秒、1920 × 1080、每秒 30 帧的无声短片。需要 Playwright 和能编码 H.264 的 FFmpeg。请指定新文件。
 - 字体变动请查看[子集构建说明](fonts/README.md)。

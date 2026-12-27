@@ -1,0 +1,373 @@
+/* The tray keeps an unfiltered route back, even after a search. */
+#trayAll {
+  display: flex;
+  flex: 0 0 52px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 56px;
+  font-size: 12px;
+  font-weight: 650;
+  background: #fff9;
+  border: 1px solid #15251e1c;
+  border-radius: 12px;
+}
+#trayAll:hover {
+  background: white;
+  color: var(--burn);
+}
+#trayAll svg {
+  width: 21px;
+  height: 21px;
+}
+@media (max-width: 760px) {
+  #trayAll {
+    flex-basis: 42px;
+    gap: 3px;
+  }
+}
+#app:not(.playing, .focused, .browsing) .eyebrow:has(#assemble:not([hidden])) {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 10px;
+}
+#app:not(.playing) .eyebrow:has(#assemble:not([hidden])) small {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#app:not(.playing) .eyebrow:has(#assemble:not([hidden])) span {
+  width: 18px;
+}
+#assemble {
+  margin-left: auto;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9px;
+  font-weight: 650;
+  background: #192824;
+  color: #fff;
+  font-size: 14px;
+  min-height: 39px;
+  padding: 0 14px;
+  letter-spacing: 0;
+}
+#assemble:hover,
+#fit:hover {
+  background: var(--burn);
+}
+#app.playing #kit,
+#app.building :is(#console, #info, #gap, #stageBottom, .viewTools, #callouts, #far, #assemble) {
+  display: none;
+}
+#kit {
+  display: grid;
+  gap: 20px;
+  padding-top: 22px;
+  border-top: 1px solid var(--rule);
+}
+#kit .kitTop,
+.buildActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.kitTop b {
+  color: var(--burn);
+  letter-spacing: 0.025em;
+  white-space: pre;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+#buildTrack {
+  display: flex;
+  gap: 5px;
+  margin-top: -13px;
+}
+#buildTrack i {
+  height: 4px;
+  border-radius: 2px;
+  background: #e1e5e1;
+  flex: 1;
+}
+#buildTrack .in {
+  background: #263d33;
+}
+#buildTrack .now {
+  background: var(--accent);
+}
+#kit button {
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  font-weight: 630;
+}
+#kit #quitBuild {
+  font-size: 13px;
+  color: var(--grey);
+}
+#kit #fit {
+  background: #192824;
+  color: white;
+  min-height: 48px;
+  justify-content: center;
+  min-width: 52%;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+#kit #fit:hover {
+  background: var(--burn);
+}
+#buildNote {
+  line-height: 1.65;
+  min-height: 3.3em;
+}
+#buildName {
+  font-size: clamp(21px, 2vw, 29px);
+  line-height: 1.25;
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+#undoFit:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+#fitGuide {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+#handle,
+#socket {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  top: var(--fy);
+  left: var(--fx);
+  transform: translate(-50%, -50%);
+  width: 35px;
+  height: 35px;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px #19282450;
+}
+#handle {
+  background: #c83b0a;
+  color: white;
+  font-size: 16px;
+  font-weight: 740;
+}
+#socket {
+  top: var(--ty);
+  left: var(--tx);
+  border: 3px dashed #263f33;
+  background: #ffffff9e;
+  width: 42px;
+  height: 42px;
+  box-shadow: 0 0 0 2px white;
+}
+#fitLine {
+  position: absolute;
+  top: var(--fy);
+  left: var(--fx);
+  transform-origin: 0 0;
+  border-top: 3px dashed #b73812;
+  filter: drop-shadow(0 1px 1px white);
+}
+#fitGuide.close #socket {
+  background: #fff;
+  border-color: #203f31;
+  border-style: solid;
+  width: 47px;
+  height: 47px;
+}
+#fitHint {
+  position: absolute;
+  bottom: 20px;
+  background: #ffffffe8;
+  border-radius: 9px;
+  pointer-events: none;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 9px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  white-space: nowrap;
+}
+@media (min-width: 761px) and (max-height: 880px) {
+  #app:not(.playing, .focused) aside:has(#assemble:not([hidden])) {
+    gap: 20px;
+    padding-block: 24px;
+  }
+  #app:not(.playing, .focused, .building) #heading:has(#assemble:not([hidden])) h1 {
+    margin: 10px 0;
+  }
+  #app:not(.playing, .focused, .building) #heading:has(#assemble:not([hidden])) #intro {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+}
+@media (max-width: 760px) {
+  #app:not(.playing, .focused, .building) #heading:has(#assemble:not([hidden])) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+  }
+  #app:not(.playing, .focused, .building) #heading:has(#assemble:not([hidden])) #intro {
+    grid-column: 1/-1;
+    line-height: 1.65;
+  }
+  #app:not(.playing) .eyebrow:has(#assemble:not([hidden])) :is(b, span, small) {
+    display: none;
+  }
+  #app:not(.playing) #heading:has(#assemble:not([hidden])) h1 {
+    font-size: 26px;
+  }
+  #app.building #heading {
+    display: none;
+  }
+  #app.building .stage {
+    height: clamp(268px, 52svh, 550px);
+  }
+  #app.building aside {
+    padding-block: 8px 16px;
+  }
+  #kit {
+    border: 0;
+    padding: 0;
+    gap: 12px;
+  }
+  #kit #buildTrack {
+    margin-top: -7px;
+  }
+  #buildNote {
+    min-height: 0;
+    font-size: 14px;
+  }
+  #buildName {
+    margin: 0 0 6px;
+  }
+  #fitHint {
+    font-size: 12px;
+    padding: 7px 12px;
+    bottom: 10px;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  #app.building main {
+    display: grid;
+    grid-template-columns: 1fr 45%;
+    min-height: 0;
+  }
+  #app.building .stage {
+    height: calc(100svh - var(--header));
+    min-height: 260px;
+  }
+  #app.building #heading {
+    display: none;
+  }
+  #fitHint {
+    font-size: 11px;
+  }
+}
+/* Play never blocks the tray or opens a start dialog. */
+#rounds {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 100%;
+  border: 1px solid #182d2226;
+  border-radius: 18px;
+  background: #fffdf8e8;
+  z-index: 2;
+  font-size: 13px;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+#app:not(.playing) #rounds,
+#app:is(.quiet, .coloring, .desk-flat) #rounds {
+  display: none;
+}
+#rounds button {
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 36px;
+  white-space: nowrap;
+  font-size: inherit;
+  font-weight: 610;
+  border-radius: 18px;
+}
+#rounds button:hover {
+  background: #fff;
+  color: var(--burn);
+}
+#rounds #roundExit {
+  padding: 0;
+  width: 36px;
+}
+#rounds #changeRound {
+  color: var(--grey);
+}
+#score {
+  padding: 7px 12px;
+  font-size: 15px;
+  border-radius: 15px;
+  white-space: nowrap;
+}
+#rounds[data-state='go'] #score {
+  background: #146141;
+  color: white;
+}
+#rounds[data-state='wait'] #score {
+  background: #f8dfd1;
+  color: #952a0b;
+}
+#rounds[data-state='end'] #score {
+  color: var(--burn);
+}
+#app.playing #model:focus:not(:focus-visible) {
+  outline: none;
+}
+@media (max-width: 760px) {
+  #rounds {
+    top: 6px;
+    font-size: 12px;
+  }
+  #rounds button {
+    padding: 0 9px;
+  }
+  #score {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 360px), (max-height: 500px) {
+  #rounds {
+    top: 2px;
+    font-size: 11px;
+  }
+  #rounds button {
+    padding: 0 6px;
+    min-height: 32px;
+  }
+  #score {
+    font-size: 13px;
+  }
+}

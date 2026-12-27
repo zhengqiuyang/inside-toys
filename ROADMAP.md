@@ -2,9 +2,16 @@
 
 [在线试玩](https://zhengqiuyang.github.io/inside-toys/) · [怎么贡献](CONTRIBUTING.md) · [模型格式](skills/inside-explainer/references/format.md) · [English](#english)
 
-图鉴里有 **26 件桌上玩具和 5 件日常机械**。每件都能试一个动作，拆开看它由哪些零件带动。同一件玩具的配色和外壳变体共用一个入口。
+图鉴里有 **40 件玩具**，每一件都能玩、拆开、装回去。同一件玩具的配色和外壳变体共用一个入口。
 
 ## 已经可以玩
+
+### v0.7.0 · 装回去
+
+[按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#play-pen)和[行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#play-gears)也在试玩底栏里了。图鉴、底栏和结构页共用一套顺序，原来的快捷键不变。
+
+- 点「看结构」，对照旁边的原理说明找零件。比如[前台铃](https://zhengqiuyang.github.io/inside-toys/#inspect-bell)的按钮往下走，锤头却往上敲。
+- 点「装回去」，照提示把一组零件拖到位，也可以用按钮操作。装完点「试一试」，回到同一件玩具。
 
 ### v0.6 · 木鱼和十三件新物件
 
@@ -61,7 +68,7 @@ node tools/review-model.cjs examples/pinwheel.inside.json
 
 - 能从本地文件打开。启动时安静，循环由人开启，随时可以停。减少动态效果时，按一下也能看出位置变了。
 - 用鼠标、触摸和键盘操作。拖到一半松手，切换物件再回来，检查有没有卡住或跳动。小屏检查按钮能否真正按到。
-- 新模型附中英文说明。把从实物看到的、按常见结构推测的和为演示简化的地方分开写。给关键接触点加测试。
+- 新模型附中英文说明。把从实物看到的、按常见结构推测的和为演示简化的地方分开写。给关键接触点加测试。按提示装一遍，确认没有漏掉或重复装入的零件。
 - 用一份旧模型验证导入、配色、导出和重开。下载的单件网页只能带当前模型和播放器。
 - 保留素材授权说明。提交截图前关掉私人窗口、裁掉地址栏，清除照片定位和文件里的个人信息。
 
@@ -72,7 +79,9 @@ node tools/review-model.cjs examples/pinwheel.inside.json
 <a id="english"></a>
 ## English
 
-**31 objects are playable.** Version 0.6 adds fourteen, including the [wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo). Click repeatedly or tap Space. Try the [camera](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) in slow motion, or follow the swinging balls in [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle).
+**v0.7.0** puts all 40 toys in the same order on the shelf, in the play tray and in the inspection view. Previous shortcuts still work. Choose **Explode** on the [desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) to find out why pushing down lifts the hammer. Choose **Assemble** to drag each group of parts into place or fit it with a button. Select **Try it** to ring the bell again.
+
+Version 0.6 added fourteen toys, including the [wooden fish](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-mokugyo). Click repeatedly or tap Space. Try the [camera](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-camera) in slow motion, or follow the swinging balls in [Newton’s cradle](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-cradle).
 
 The six open ideas above are a zipper, ratchet wrench, pencil sharpener, flip clock, scissor jack and spring doorstop. Planned improvements include searching by part or gesture, smaller offline downloads, background playback checks and a clearer first contribution guide. Colour variants share one entry.
 

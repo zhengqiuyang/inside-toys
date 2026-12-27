@@ -18,7 +18,7 @@ test.before(async () => {
   browser = await chromium.launch({ channel, args: ['--enable-unsafe-swiftshader'] });
 });
 test.after(async () => browser?.close());
-const opened = async (t, url = pageUrl + '#pen', options = {}, app = browser) => {
+const opened = async (t, url = pageUrl + '#inspect-pen', options = {}, app = browser) => {
   const p = await app.newPage({ offline: true, viewport: { width: 1366, height: 810 }, ...options });
   const errors = [];
   p.setDefaultTimeout(9000);
@@ -44,7 +44,8 @@ const centre = async (p, sel) => {
   assert.ok(b, sel);
   return [b.x + b.width / 2, b.y + b.height / 2];
 };
-const current = (p, id) => p.locator('nav a[href="#' + id + '"][aria-current]').waitFor();
+const current = (p, id) =>
+  p.locator('nav a[href="#' + (id === 'local' ? '' : 'inspect-') + id + '"][aria-current]').waitFor();
 
 test('Shared links open the requested toy and language without changing saved preferences', async (t) => {
   const p = await opened(t, pageUrl + '?lang=en#play-bird');
@@ -55,7 +56,7 @@ test('Shared links open the requested toy and language without changing saved pr
   assert.equal(await p.getAttribute('html', 'lang'), 'zh-CN');
   assert.ok(await p.isVisible('.playing #act[data-model="wheel"]'));
   await p.click('#lang');
-  await p.goto(pageUrl + '?lang=unknown#rocker');
+  await p.goto(pageUrl + '?lang=unknown#inspect-rocker');
   assert.equal(await p.getAttribute('html', 'lang'), 'en');
   await current(p, 'rocker');
 });
@@ -87,7 +88,7 @@ test('A held press stops, release latches and the next click retracts', async (t
 test('Switching exhibits, orbit, reset, loop, focus, language and parts', async (t) => {
   const p = await opened(t);
   for (const id of ids) {
-    await p.click('nav a[href="#' + id + '"]');
+    await p.click('nav a[href="#inspect-' + id + '"]');
     await current(p, id);
     await p.waitForSelector('.callout');
     await p.click('#auto');
@@ -156,7 +157,10 @@ test('The full portable exhibition includes the real PDFs, examples, models and 
     fs.rmdirSync(temp);
   });
   const p = await opened(t, pathToFileURL(name).href);
-  await p.click('.tile[href="#pen"]');
+  await p.click('.tile[href="#play-pen"]');
+  await p.waitForSelector('#act[data-model="pen"]');
+  await p.click('#inspect');
+  await current(p, 'pen');
   await p.waitForSelector('#model:visible');
   assert.equal(
     await p.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').length),
@@ -183,7 +187,7 @@ test('The full portable exhibition includes the real PDFs, examples, models and 
   await exportFile.delete();
   await p.keyboard.press('Escape');
   for (const id of ids) {
-    await p.click('nav a[href="#' + id + '"]');
+    await p.click('nav a[href="#inspect-' + id + '"]');
     await current(p, id);
   }
 });
@@ -213,7 +217,7 @@ test('A booklet made from a local object preserves every image and can be made t
   }
 });
 test('A circular drag on a dial adjusts the mechanism without an extra click', async (t) => {
-  const p = await opened(t, pageUrl + '#iris');
+  const p = await opened(t, pageUrl + '#inspect-iris');
   const [x, y] = await centre(p, '#act');
   await phase(p, 500);
   await p.mouse.move(x, y - 25);
@@ -223,7 +227,7 @@ test('A circular drag on a dial adjusts the mechanism without an extra click', a
   await p.waitForTimeout(350);
   const v = Number(await p.inputValue('#time'));
   assert(v >= 840 && v <= 870, 'unexpected iris: ' + v);
-  await p.click('nav a[href="#gears"]');
+  await p.click('nav a[href="#inspect-gears"]');
   await current(p, 'gears');
   await p.click('[data-mode="section"]');
   await p.click('#closer');
@@ -311,11 +315,11 @@ test('Camera stays clear of the toy controls in short landscape windows', async 
   assert.match(photo.suggestedFilename(), /\.png$/i);
 });
 test('Keyboard focus survives rebuilds and all six window sizes fit', async (t) => {
-  const p = await opened(t, pageUrl + '#pen', { reducedMotion: 'reduce' });
-  await p.focus('nav a[href="#gears"]');
+  const p = await opened(t, pageUrl + '#inspect-pen', { reducedMotion: 'reduce' });
+  await p.focus('nav a[href="#inspect-gears"]');
   await p.keyboard.press('Enter');
   await current(p, 'gears');
-  assert.equal(await p.evaluate(() => document.activeElement.getAttribute('href')), '#gears');
+  assert.equal(await p.evaluate(() => document.activeElement.getAttribute('href')), '#inspect-gears');
   await p.focus('.callout[data-part="sun"]');
   await p.keyboard.press('Enter');
   assert.equal(await p.evaluate(() => document.activeElement.dataset.part), 'sun');
@@ -330,10 +334,15 @@ test('Keyboard focus survives rebuilds and all six window sizes fit', async (t) 
 });
 test('Without WebGL, every exhibit still has an accessible image and parts', async (t) => {
   const flat = await chromium.launch({ channel, args: ['--disable-webgl'] });
-  const p = await opened(t, pageUrl + '#pen', { viewport: { width: 744, height: 1133 } }, flat);
+  const p = await opened(
+    t,
+    pageUrl + '#inspect-pen',
+    { viewport: { width: 744, height: 1133 } },
+    flat
+  );
   t.after(() => flat.close());
   for (const id of ids) {
-    await p.click('nav a[href="#' + id + '"]');
+    await p.click('nav a[href="#inspect-' + id + '"]');
     await current(p, id);
     await p.locator('#flat img').evaluate((e) => e.decode());
     const frame = await p.locator('.stage').boundingBox();
@@ -375,7 +384,10 @@ test('Play toggles between an unlabelled stage and a fully exploded mechanism', 
   await current(p, toys.at(-1));
   await p.click('#brand');
   await p.waitForSelector('#pickGrid a');
-  await p.click('.tile[href="#pen"]');
+  await p.click('.tile[href="#play-pen"]');
+  await p.waitForSelector('#act[data-model="pen"]');
+  await p.click('#inspect');
+  await current(p, 'pen');
   await current(p, 'pen');
 });
 test('Release the bell from half travel and switch toys without a stuck press', async (t) => {
@@ -516,20 +528,30 @@ test('The tray keeps the active toy visible on narrow screens, including after r
       )
     );
   };
-  for (const [i, id] of toys.entries()) {
-    if (i < 12) await p.keyboard.press('1234567890[]'[i]);
-    else await p.tap('#toyNext');
+  const order = await p
+    .locator('#deskSwitch a')
+    .evaluateAll((els) => els.map((a) => a.hash.slice(6)));
+  assert.deepEqual([...order].sort(), [...toys, ...ids].sort());
+  for (const [i, id] of toys.slice(0, 12).entries()) {
+    await p.keyboard.press('1234567890[]'[i]);
+    await visible(id);
+  }
+  await p.focus('#deskSwitch [aria-current]');
+  await p.keyboard.press('Home');
+  await visible(order[0]);
+  for (const id of order.slice(1)) {
+    await p.tap('#toyNext');
     await visible(id);
   }
   await p.tap('#toyNext');
-  await visible('bird');
+  await visible(order[0]);
   await p.tap('#toyPrev');
-  await visible(toys.at(-1));
+  await visible(order.at(-1));
   await p.focus('#deskSwitch [aria-current]');
   await p.keyboard.press('Home');
-  await visible('bird');
+  await visible(order[0]);
   await p.keyboard.press('End');
-  await visible(toys.at(-1));
+  await visible(order.at(-1));
   await p.tap('#lang');
   for (const [width, height] of [
     [568, 320],
@@ -539,7 +561,7 @@ test('The tray keeps the active toy visible on narrow screens, including after r
     [1280, 720],
   ]) {
     await p.setViewportSize({ width, height });
-    await visible(toys.at(-1));
+    await visible(order.at(-1));
   }
 });
 
@@ -615,7 +637,7 @@ test('Touch opens and closes the fan, and cancelling a squeeze releases the clip
   await phase(p, 1000);
   await touch('touchStart', ...(await centre(p, '#act')));
   await phase(p, 500);
-  await p.evaluate(() => (location.hash = 'binder'));
+  await p.evaluate(() => (location.hash = 'inspect-binder'));
   await current(p, 'binder');
   await touch('touchEnd');
   await phase(p, 0);
@@ -774,7 +796,7 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
   assert.equal(await p.locator(tile).count(), toys.length + ids.length);
   assert.equal(await p.evaluate(() => !!window.THREE), false);
   await p.tap('[data-group="new"]');
-  assert.equal(await p.locator(tile).count(), 14);
+  assert.equal(await p.locator(tile).count(), 9);
   await p.tap('[data-group="all"]');
   for (const [i, target] of (await p.locator(tile).all()).entries()) {
     if (i >= 12) await target.scrollIntoViewIfNeeded();
@@ -827,7 +849,7 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
   await p.waitForSelector('[data-group="turn"][aria-pressed=true]');
 });
 test('Bilingual search, slash shortcut and direct navigation from a mechanical view', async (t) => {
-  const p = await opened(t, pageUrl + '#gears');
+  const p = await opened(t, pageUrl + '#inspect-gears');
   await p.keyboard.press('/');
   await p.waitForSelector('#pickSearch:focus');
   await p.keyboard.type('dial');
@@ -883,7 +905,7 @@ test('A thousand catalogue records are searchable without constructing a thousan
     $('#pickSearch').dispatchEvent(new Event('input'));
     return { shown, next, results: count(), id: $('#pickGrid a').dataset.id, engine: !!window.THREE };
   });
-  assert.deepEqual(stats, { shown: 36, next: 'part36', results: 1, id: 'part999', engine: false });
+  assert.deepEqual(stats, { shown: 40, next: 'part40', results: 1, id: 'part999', engine: false });
 });
 test('Remote mode requests only chosen models. An old response cannot replace a newer choice', async (t) => {
   const p = await browser.newPage({ offline: true });
@@ -1069,4 +1091,147 @@ test('Local player records persist. Auto, viewing and reset do not add plays.', 
   await p.tap('#act');
   await back();
   await stats(4, 2, 3);
+});
+test('All 40 share the shelf, tray, inspection links and local totals, including old deep links', async (t) => {
+  const p = await opened(t, pageUrl);
+  const cards = await p.locator('.tile').evaluateAll((tiles) => tiles.map((a) => a.hash));
+  assert.equal(new Set(cards).size, 40);
+  assert(cards.every((h) => h.startsWith('#play-')));
+  await p.click('.tile[data-id=pen]');
+  await p.waitForSelector('.playing #act[data-model="pen"]');
+  assert.deepEqual(
+    await p.locator('#deskSwitch a').evaluateAll((links) => links.map((a) => a.hash)),
+    cards
+  );
+  for (const id of ids) {
+    await p.goto(pageUrl + '#' + id);
+    await p.waitForSelector('.playing #act[data-model="' + id + '"]');
+    assert.equal(await p.getAttribute('#deskSwitch [aria-current]', 'href'), '#play-' + id);
+    assert.match(await p.innerText('#number'), /\/ 40$/);
+    assert(
+      await p.locator('#deskSwitch [aria-current] img').evaluate(async (img) => {
+        await img.decode();
+        return img.naturalWidth > 0;
+      })
+    );
+    await p.click('#act');
+    await p.click('#inspect');
+    await current(p, id);
+    assert.equal(await p.locator('nav a').count(), cards.length);
+    assert.equal(await p.getAttribute('#playOpen', 'href'), '#play-' + id);
+    await p.click('#playOpen');
+    await p.waitForSelector('.playing #act[data-model="' + id + '"]');
+  }
+  await p.click('#pickAll');
+  await p.click('#recordOpen');
+  assert.equal(await p.innerText('[data-stat=distinct]'), '5');
+  assert.equal(await p.innerText('[data-stat=total]'), '5');
+  await p.click('.logToy[href="#play-gears"]');
+  await p.waitForSelector('.playing #act[data-model="gears"]');
+});
+test('The all-toys shortcut clears a filter. Direct hits drive all three rounds', async (t) => {
+  const p = await opened(t, pageUrl, {
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  await p.fill('#pickSearch', '木鱼');
+  await p.tap('.tile[data-id=mokugyo]');
+  await p.tap('#roundOpen');
+  await p.tap('[data-game="0"]');
+  await p.tap('#act');
+  assert.equal(await p.textContent('#score'), '抢跑了');
+  await p.tap('#roundAgain');
+  await p.waitForSelector('#rounds[data-state="go"]');
+  await p.keyboard.press('Space');
+  assert.match(await p.innerText('#score'), /ms$/);
+  await p.tap('#changeRound');
+  await p.tap('[data-game="1"]');
+  await p.keyboard.press('Space');
+  await p.keyboard.press('Space');
+  assert.match(await p.innerText('#score'), /^早了/);
+  await p.tap('#changeRound');
+  await p.tap('[data-game="2"]');
+  for (let i = 0; i < 5; i++) await p.keyboard.press('Space');
+  assert.equal(await p.innerText('#score'), '5 下');
+  await p.tap('#trayAll');
+  await p.waitForSelector('.tile[data-id=clothespin]');
+  assert.equal(await p.inputValue('#pickSearch'), '');
+  const last = await p.locator('.tile').last().boundingBox();
+  assert(last.y + last.height <= 844);
+  await p.tap('.tile[data-id=clothespin]');
+  await p.waitForSelector('.playing #act[data-model=clothespin]');
+  assert.equal(await p.isVisible('#rounds'), false);
+  await p.click('#deskSwitch a[href="#play-drum"]');
+  await p.waitForSelector('#deskSwitch a[href="#play-drum"][aria-current]');
+  await p.focus('#deskSwitch [aria-current]');
+  await p.keyboard.press('Space');
+  await waitForCount(p, '1');
+});
+test('A guided assembly seats each part, allows undo and returns to the same toy', async (t) => {
+  const p = await opened(t, pageUrl + '#play-mokugyo', {
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  await p.click('#inspect');
+  await p.click('#assemble');
+  await p.waitForSelector('#fitGuide:not([hidden])');
+  const [x, y] = await centre(p, '#handle'),
+    [tx, ty] = await centre(p, '#socket');
+  await p.mouse.move(x, y);
+  await p.mouse.down();
+  await p.mouse.move(tx, ty, { steps: 5 });
+  await p.mouse.up();
+  await p.waitForSelector('#kit[data-step="1"]');
+  await p.click('#undoFit');
+  await p.waitForSelector('#kit[data-step="0"]');
+  await p.waitForFunction(
+    () => document.querySelector('#fitLine').getBoundingClientRect().height > 35
+  );
+  await p.touchscreen.tap(x, y);
+  await p.waitForSelector('#kit[data-step="1"]');
+  await p.click('#lang');
+  await p.waitForSelector('html[lang="en"] #kit[data-step="1"]');
+  const n = await p.locator('#buildTrack i').count();
+  for (let i = 1; i < n; i++) {
+    await p.click('#fit');
+    await p.waitForSelector('#kit[data-step="' + (i + 1) + '"]');
+  }
+  assert.equal(await p.innerText('#fit'), 'Try it');
+  await p.click('#fit');
+  await p.waitForSelector('.playing #act[data-model=mokugyo]');
+  await p.click('#pickAll');
+  await p.click('#recordOpen');
+  assert.equal(await p.innerText('[data-stat=total]'), '0');
+});
+test('Every assembly guide covers the real parts exactly once in both languages', async (t) => {
+  const p = await opened(t, pageUrl, { reducedMotion: 'reduce' });
+  const result = await p.evaluate(async () => {
+    const notes = window.InsideBenchNotes;
+    const data = [...InsideLibrary(false), InsideExample(false), InsideRockerData(false)];
+    for (const id of Object.keys(InsideTray)) {
+      await InsideLoader.prepare(id, true);
+      data.push({ ...InsideLoader.model(id), id });
+    }
+    return data.map(({ id, parts }) => {
+      const guide = notes[id];
+      return {
+        id,
+        actual: parts.map((p) => p.id).sort(),
+        groups: guide.steps.flatMap((row) => row[0].split(' ')).sort(),
+        text: [guide.why, ...guide.steps.map((s) => s.slice(1))],
+      };
+    });
+  });
+  assert.equal(result.length, 40);
+  for (const { id, actual, groups, text } of result) {
+    assert.deepEqual(groups, actual, id);
+    assert.ok(text.length >= 4, id);
+    for (const [cn, en] of text) {
+      assert.match(cn, /[\u3400-\u9fff]/, id);
+      assert.match(en, /[a-z]/i, id);
+      assert.doesNotMatch(en, /[\u3400-\u9fff]/, id);
+    }
+  }
 });

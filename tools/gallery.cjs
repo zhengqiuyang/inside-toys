@@ -18,7 +18,7 @@ async function gallery() {
       offline: true,
       reducedMotion: 'reduce',
     });
-    await p.goto(pathToFileURL(resolve(root, 'index.html')).href + '#pen');
+    await p.goto(pathToFileURL(resolve(root, 'index.html')).href + '#inspect-pen');
     await p.evaluate(() => document.fonts.ready);
     await p.waitForSelector('#model:visible', { timeout: 10000 });
     await p.waitForTimeout(250);
@@ -44,7 +44,8 @@ async function gallery() {
         const raw = key === 'clothespin' ? InsideClip : InsideToys[key];
         const o = InsideSpec.validate(raw);
         view.mount({ ...o, build: (T) => InsideSpec.create(T, raw) });
-        view.draw({ phase: entry.start || 0, spread: 0, cut: 0 });
+        // Show the bear on the shelf. The lid starts closed during play.
+        view.draw({ phase: key === 'jack' ? 0.5 : entry.start || 0, spread: 0, cut: 0 });
         pictures['play-' + key] = plate.toDataURL('image/webp', 0.935).split(',')[1];
       }
       view.destroy();

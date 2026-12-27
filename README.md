@@ -1,42 +1,54 @@
 # 拆开看 · Inside
 
-**[在线试玩](https://zhengqiuyang.github.io/inside-toys/)**　·　[拆一支圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen)　·　[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)　·　[English](README.en.md)
+**[在线试玩](https://zhengqiuyang.github.io/inside-toys/)**　·　[拆一支圆珠笔](https://zhengqiuyang.github.io/inside-toys/#inspect-pen)　·　[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)　·　[English](README.en.md)
 
 点开[木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo)，试着连敲几下空格。也可以用鼠标点，或直接用手指敲。点「温润」换成「低沉」或「清脆」。想安静玩，点右上角的小喇叭。
 
-[![从图鉴里挑一件，31 件物品都能直接打开](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/)
+[![从图鉴里挑一件，40 件物品都能直接打开](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/)
 
-## 26 件桌上玩具
+## 40 件玩具
 
-| 想玩什么 | 点名字直接打开 |
+图鉴和底栏的顺序相同。选一件玩，点「看结构」就能拆开它。旁边有原理说明，点零件能看它在做什么。点「随手玩」回到这件玩具。
+
+| 编号 | 点名字直接玩 |
 | --- | --- |
-| 敲敲按按 | [木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo) · [前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell) · [机械计数器](https://zhengqiuyang.github.io/inside-toys/#play-counter) · [按泡板](https://zhengqiuyang.github.io/inside-toys/#play-pop) |
-| 拨一拨 | [旋转拨号盘](https://zhengqiuyang.github.io/inside-toys/#play-dial) · [四联拨杆](https://zhengqiuyang.github.io/inside-toys/#play-switches) · [街机摇杆](https://zhengqiuyang.github.io/inside-toys/#play-joystick) · [指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner) · [纸风车](https://zhengqiuyang.github.io/inside-toys/#play-pinwheel) |
-| 玩具架 | [摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel) · [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird) · [熊猫不倒翁](https://zhengqiuyang.github.io/inside-toys/#play-roly) · [扭蛋机](https://zhengqiuyang.github.io/inside-toys/#play-capsule) |
-| 桌上摆件 | [沙漏](https://zhengqiuyang.github.io/inside-toys/#play-hourglass) · [牛顿摆](https://zhengqiuyang.github.io/inside-toys/#play-cradle) · [日地月仪](https://zhengqiuyang.github.io/inside-toys/#play-planet) · [色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan) |
-| 按钮和压柄 | [旁轴相机](https://zhengqiuyang.github.io/inside-toys/#play-camera) · [回墨印章](https://zhengqiuyang.github.io/inside-toys/#play-stamp) · [单孔打孔机](https://zhengqiuyang.github.io/inside-toys/#play-punch) · [弹簧挂锁](https://zhengqiuyang.github.io/inside-toys/#play-lock) |
-| 随手小物 | [钢卷尺](https://zhengqiuyang.github.io/inside-toys/#play-tape) · [圆头剪刀](https://zhengqiuyang.github.io/inside-toys/#play-scissors) · [旋转唇膏](https://zhengqiuyang.github.io/inside-toys/#play-lipstick) · [晾衣夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin) · [长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder) |
+| 01–05 | [木鱼](https://zhengqiuyang.github.io/inside-toys/#play-mokugyo) · [弹簧小黄鸭](https://zhengqiuyang.github.io/inside-toys/#play-duck) · [扭蛋机](https://zhengqiuyang.github.io/inside-toys/#play-capsule) · [招财猫](https://zhengqiuyang.github.io/inside-toys/#play-lucky) · [旁轴相机](https://zhengqiuyang.github.io/inside-toys/#play-camera) |
+| 06–10 | [桌面小鼓](https://zhengqiuyang.github.io/inside-toys/#play-drum) · [行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#play-gears) · [小火箭发射台](https://zhengqiuyang.github.io/inside-toys/#play-rocket) · [熊猫不倒翁](https://zhengqiuyang.github.io/inside-toys/#play-roly) · [街机摇杆](https://zhengqiuyang.github.io/inside-toys/#play-joystick) |
+| 11–15 | [街机大按钮](https://zhengqiuyang.github.io/inside-toys/#play-smash) · [牛顿摆](https://zhengqiuyang.github.io/inside-toys/#play-cradle) · [机械键盘轴](https://zhengqiuyang.github.io/inside-toys/#play-switch) · [沙漏](https://zhengqiuyang.github.io/inside-toys/#play-hourglass) · [按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#play-pen) |
+| 16–20 | [弹跳小熊盒](https://zhengqiuyang.github.io/inside-toys/#play-jack) · [回墨印章](https://zhengqiuyang.github.io/inside-toys/#play-stamp) · [日地月仪](https://zhengqiuyang.github.io/inside-toys/#play-planet) · [镜头光圈](https://zhengqiuyang.github.io/inside-toys/#play-iris) · [芭蕾舞偶八音盒](https://zhengqiuyang.github.io/inside-toys/#play-dancer) |
+| 21–25 | [弹簧挂锁](https://zhengqiuyang.github.io/inside-toys/#play-lock) · [翘板开关](https://zhengqiuyang.github.io/inside-toys/#play-rocker) · [复古烤面包机](https://zhengqiuyang.github.io/inside-toys/#play-toaster) · [旋转唇膏](https://zhengqiuyang.github.io/inside-toys/#play-lipstick) · [圆头剪刀](https://zhengqiuyang.github.io/inside-toys/#play-scissors) |
+| 26–30 | [钢卷尺](https://zhengqiuyang.github.io/inside-toys/#play-tape) · [单孔打孔机](https://zhengqiuyang.github.io/inside-toys/#play-punch) · [木马跷跷板](https://zhengqiuyang.github.io/inside-toys/#play-seesaw) · [旋转拨号盘](https://zhengqiuyang.github.io/inside-toys/#play-dial) · [纸风车](https://zhengqiuyang.github.io/inside-toys/#play-pinwheel) |
+| 31–35 | [四联拨杆](https://zhengqiuyang.github.io/inside-toys/#play-switches) · [按泡板](https://zhengqiuyang.github.io/inside-toys/#play-pop) · [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird) · [机械计数器](https://zhengqiuyang.github.io/inside-toys/#play-counter) · [摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel) |
+| 36–40 | [前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell) · [色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan) · [指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner) · [长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder) · [晾衣夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin) |
+
+底栏点「全部」，可以直接换到任意一件，也会清掉上次的筛选。木鱼、大按钮和小鼓旁边有「玩一局」。等灯变绿再按，凭感觉敲出三秒的间隔，或者试试五秒能敲几下。自动播放不计分。
 
 [![点开手摇点头鸟，转动摇柄看它啄蘑菇](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
 
-## 拆开看里面
+## 拆开，再装回去
 
-| 物件 | 试试看 |
+打开[前台铃](https://zhengqiuyang.github.io/inside-toys/#inspect-bell)，切到「剖面」。把橙色按钮往下按，右边的小锤怎么反而往上走？看看连着它的短臂和圆销。
+
+点「装回去」，按提示把零件一组组拖回原位，也可以用按钮一步步装。装好后点「试一试」，再按一次铃。40 件玩具都有各自的步骤。模型按工作原理分组，实物的装配顺序可能不同。
+
+| 看结构 | 注意看哪里 |
 | --- | --- |
-| [按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen) | 点「看近处」，调到 0.25×。比较两次松手后凸轮停的位置。 |
-| [行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#gears) | 沿着橙色旋钮转，盯住金色齿轮上的黑点。 |
-| [镜头光圈](https://zhengqiuyang.github.io/inside-toys/#iris) | 把开口收小一档，再选「剖面」看小销钉。 |
-| [机械键盘轴](https://zhengqiuyang.github.io/inside-toys/#switch) | 慢慢拖动动作刻度，看看红轴落到底之前，两个金色触点有没有碰到。 |
-| [翘板开关](https://zhengqiuyang.github.io/inside-toys/#rocker) | 按一下，在铜片刚翻过去时停住。 |
+| [按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#inspect-pen) | 点「看近处」，调到 0.25×。比较两次松手后凸轮停的位置。 |
+| [行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#inspect-gears) | 转动旋钮，盯住金色齿轮上的黑点。它自转和绕中心转的方向相同吗？ |
+| [木鱼](https://zhengqiuyang.github.io/inside-toys/#inspect-mokugyo) | 切到「剖面」看空腔。转到背后，看看音缝有没有开到底。 |
+| [镜头光圈](https://zhengqiuyang.github.io/inside-toys/#inspect-iris) | 把开口收小一档，再选「剖面」看小销钉。 |
+| [机械键盘轴](https://zhengqiuyang.github.io/inside-toys/#inspect-switch) | 慢慢拖动动作刻度，看看红轴落到底之前，两个金色触点有没有碰到。 |
+| [点头鸟](https://zhengqiuyang.github.io/inside-toys/#inspect-bird) | 慢慢转一圈摇柄，看鸟嘴什么时候碰到蘑菇上的铜钉。 |
+| [翘板开关](https://zhengqiuyang.github.io/inside-toys/#inspect-rocker) | 按一下，在铜片刚翻过去时停住。 |
 
-点「拆开」，可以拖走单个零件，放开它就归位。切到「专注」会收起说明，留下模型和控制钮。点相机保存当前角度的透明底 PNG。每件物品的「资料与说明」里标出了哪些结构有文献依据，哪些出于演示需要做了简化。
+想单独看一个零件，在「拆开」视图里拖动它，松手就会弹回。切到「专注」会收起说明，留下模型和控制钮。点相机保存当前角度的透明底 PNG。每件物品的「资料与说明」里标出了哪些结构有文献依据，哪些出于演示需要做了简化。
 
-[![点开圆珠笔剖面，笔头的弹簧与笔尾的凸轮同时可见](images/inside.png)](https://zhengqiuyang.github.io/inside-toys/#pen)
+[![点开圆珠笔剖面，笔头的弹簧与笔尾的凸轮同时可见](images/inside.png)](https://zhengqiuyang.github.io/inside-toys/#inspect-pen)
 
 <a id="start"></a>
 ## 离线玩
 
-下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。31 件物品都在这个文件里。
+下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。40 件物品都在这个文件里。
 
 也可以下载源码，解压后双击根目录的 `index.html`。用 Git 的话，先运行
 
@@ -66,7 +78,7 @@ python -m http.server 8000 --bind 127.0.0.1
 - 手动按、拨、拖各算一次。划过一排泡泡或拨杆，每个拨动的算一次。自动循环、切换视角、预听音色和导入的模型都不计。
 - 计数留在当前浏览器，可以暂停。换设备不会同步，清除网站数据后记录也会清除。单件导出的网页不带个人记录。
 
-打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。用数字键 1 到 9 切换底栏前九件玩具。手机上左右滑动底栏，也可以点两边的箭头。
+打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。底栏上标着快捷键，比如按 **1** 回到点头鸟，按 **8** 切到按泡板。手机上左右滑动底栏，也可以点两边的箭头。
 
 - **旁轴相机**　按住红色快门，镜头里的六片叶片会同时打开。
 - **回墨印章**　调慢一点，看星形印板怎样翻过来，落到纸上。
@@ -81,15 +93,13 @@ python -m http.server 8000 --bind 127.0.0.1
 
 按 **F** 或点右上角的四角图标，暂时收起工具栏。按 **Esc** 回来。
 
-试试[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)。点「看结构」，切到「剖面」，再按住铃顶，就能看见小锤敲在哪儿。想听铃声，打开声音。
-
-**配色** 里点一下鸟身或吊舱，再选要改的色块。同一个零件里，有几处用了同一种颜色就会一起变。导入自己的模型也能这么改。
+有「配色」按钮的玩具可以改颜色、存进玩具盒或导出单件网页和 JSON。试试点「配色」，选中鸟身或吊舱，再选要改的色块。同一个零件里，有几处用了同一种颜色就会一起变。导入自己的模型也能这么改。
 
 **玩具盒**能存下名字、模型和配色。打开盒子，点「存入当前玩具」。换浏览器前请下载整盒备份。重新导入会追加副本，重名自动编号。最近一次移除可以在关盒前撤销。每盒上限 100 件、16 MiB。浏览器不允许本地存储时，关闭页面前请先导出。按泡和计数进度不写入备份。
 
 在「配色 → 另存为」里也能存进玩具盒，或者挑一种格式带走。
 
-- **单件网页** 可以直接发给朋友。对方打开 HTML 就能转动、拆开和看零件。文件只带这一件和播放器。
+- **单件网页** 可以直接发给朋友。对方打开 HTML 就能转动、拆开和看零件。文件只带这一件和播放器。分步组装说明保留在完整版。
 - **可编辑模型** 保存成 `.inside.json`。拖回主页面能接着改。同一零件里换成一样颜色的色块，重新打开后会合在一起。
 - **八页小刊** 用当前配色出图，下载后在「一纸小刊」里加标题、排版和打印。
 
@@ -112,7 +122,7 @@ node skills/inside-explainer/scripts/build.cjs examples/clothespin.inside.json c
 
 `inspect.cjs` 会采样检查取景和首尾姿态。零件能否确实对上，还得结合实物或图纸来判断。
 
-独立页面的「资料与说明」里可以重新下载模型。输出文件名请选一个还没用过的。模型数据上限 512 KiB，最多 32 件零件、180 个图元。导入的模型只在当前页面保留。界面可换成英文，自制内容保留原文。
+独立页面的「资料与说明」里可以重新下载模型。输出文件名请选一个还没用过的。模型数据上限 512 KiB，最多 32 件零件、180 个图元。导入的模型只在当前页面保留，可以拆开看零件，暂时没有分步组装说明。界面可换成英文，自制内容保留原文。
 
 <a id="paper"></a>
 ## 折一本《按动圆珠笔》
@@ -130,13 +140,13 @@ node skills/inside-explainer/scripts/build.cjs examples/clothespin.inside.json c
 | --- | --- |
 | 空格 | 模型区域或动作按钮获得焦点时，操作当前物件。例如按住长尾夹，松开回弹 |
 | G 和 / | 返回图鉴、搜索玩具 |
-| 1 到 9，0，\[，\] | 按底栏顺序选择前十二件玩具，其余按 G 回图鉴查找 |
+| 1 到 9，0，\[，\] | 在「随手玩」里切换到标有对应快捷键的玩具。按键与玩具编号无关 |
 | 方向键 | 聚焦模型时转动视角，聚焦滑杆时调整数值 |
 | Shift + 方向键 | 在拆开的模型上拉动当前零件 |
 | + / − / R | 放大、缩小、视角复位 |
 | F / Esc | 切换专注、退出专注或关闭弹窗 |
 
-完整操作需要 WebGL。无法创建三维视图时，31 件物品都有静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
+三维拆解和分步组装需要 WebGL。无法创建三维视图时，40 件物品都有静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
 
 <a id="license"></a>
 ## 许可

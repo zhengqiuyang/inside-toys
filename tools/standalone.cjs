@@ -47,6 +47,7 @@ function build() {
   })();`);
   const scripts = [payload];
   const template = text('index.html')
+    .replace(/\?v=\d+(?=")/g, '')
     .replace(
       /<meta http-equiv="Content-Security-Policy"[^>]+>/,
       `<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">`
