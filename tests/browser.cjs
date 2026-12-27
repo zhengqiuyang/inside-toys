@@ -18,7 +18,7 @@ test.before(async () => {
   browser = await chromium.launch({ channel, args: ['--enable-unsafe-swiftshader'] });
 });
 test.after(async () => browser?.close());
-const opened = async (t, url = pageUrl, options = {}, app = browser) => {
+const opened = async (t, url = pageUrl + '#pen', options = {}, app = browser) => {
   const p = await app.newPage({ offline: true, viewport: { width: 1366, height: 810 }, ...options });
   const errors = [];
   p.setDefaultTimeout(9000);
@@ -32,7 +32,8 @@ const opened = async (t, url = pageUrl, options = {}, app = browser) => {
     assert.deepEqual(errors, []);
   });
   await p.goto(url);
-  await p.waitForSelector('h1');
+  await p.waitForSelector('#picker:visible, main h1:visible');
+  await p.waitForFunction(() => !document.querySelector('#app').hasAttribute('aria-busy'));
   await p.evaluate(() => document.fonts.ready);
   return p;
 };
@@ -155,6 +156,7 @@ test('The full portable exhibition includes the real PDFs, examples, models and 
     fs.rmdirSync(temp);
   });
   const p = await opened(t, pathToFileURL(name).href);
+  await p.click('.tile[href="#pen"]');
   await p.waitForSelector('#model:visible');
   assert.equal(
     await p.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').length),
@@ -309,7 +311,7 @@ test('Camera stays clear of the toy controls in short landscape windows', async 
   assert.match(photo.suggestedFilename(), /\.png$/i);
 });
 test('Keyboard focus survives rebuilds and all six window sizes fit', async (t) => {
-  const p = await opened(t, pageUrl, { reducedMotion: 'reduce' });
+  const p = await opened(t, pageUrl + '#pen', { reducedMotion: 'reduce' });
   await p.focus('nav a[href="#gears"]');
   await p.keyboard.press('Enter');
   await current(p, 'gears');
@@ -328,7 +330,7 @@ test('Keyboard focus survives rebuilds and all six window sizes fit', async (t) 
 });
 test('Without WebGL, every exhibit still has an accessible image and parts', async (t) => {
   const flat = await chromium.launch({ channel, args: ['--disable-webgl'] });
-  const p = await opened(t, pageUrl, { viewport: { width: 744, height: 1133 } }, flat);
+  const p = await opened(t, pageUrl + '#pen', { viewport: { width: 744, height: 1133 } }, flat);
   t.after(() => flat.close());
   for (const id of ids) {
     await p.click('nav a[href="#' + id + '"]');
@@ -372,6 +374,8 @@ test('Play toggles between an unlabelled stage and a fully exploded mechanism', 
   await p.click('#playBack');
   await current(p, toys.at(-1));
   await p.click('#brand');
+  await p.waitForSelector('#pickGrid a');
+  await p.click('.tile[href="#pen"]');
   await current(p, 'pen');
 });
 test('Release the bell from half travel and switch toys without a stuck press', async (t) => {
@@ -389,7 +393,7 @@ test('Release the bell from half travel and switch toys without a stuck press', 
   await p.keyboard.press('ArrowRight');
   await p.waitForSelector('#deskSwitch a[href="#play-bell"][aria-current]:focus');
   await p.keyboard.press('Escape');
-  await current(p, 'pen');
+  await p.waitForSelector('#pickGrid a');
 });
 test('Paint persists through inspection and language changes, and can be reset', async (t) => {
   const p = await opened(t, pageUrl + '#play-bird', {
@@ -513,7 +517,7 @@ test('The tray keeps the active toy visible on narrow screens, including after r
     );
   };
   for (const [i, id] of toys.entries()) {
-    await p.keyboard.press(String(i + 1));
+    await p.keyboard.press('1234567890[]'[i]);
     await visible(id);
   }
   await p.tap('#toyNext');
@@ -629,6 +633,9 @@ test('Each new toy keeps its controls after saving and reopening a single HTML f
     ['binder', 0, 1000],
     ['pop', 0, 1000],
     ['counter', 0, 1000],
+    ['pinwheel', 0, 250],
+    ['switches', 0, 1000],
+    ['dial', 0, 1000],
   ]) {
     await p.goto(pageUrl + '#play-' + id);
     await p.waitForSelector('#act[data-model="' + id + '"]');
@@ -755,4 +762,179 @@ test('A painted toy survives reload, undo and a backup round trip', async (t) =>
   await p.click('#mix');
   await p.selectOption('#inkPart', 'bird');
   assert.equal(await p.inputValue('#inkColor'), '#295998');
+});
+test('All 17 objects are reachable in one tap at phone size. Stars and recent survive a reload', async (t) => {
+  const p = await opened(t, pageUrl, {
+    hasTouch: true,
+    viewport: { width: 390, height: 844 },
+    reducedMotion: 'reduce',
+  });
+  const tile = '#pickGrid a';
+  assert.equal(await p.locator(tile).count(), toys.length + ids.length);
+  assert.equal(await p.evaluate(() => !!window.THREE), false);
+  for (const target of await p.locator(tile).all()) {
+    assert(
+      await target.evaluate((a) => {
+        const r = a.getBoundingClientRect();
+        return (
+          r.bottom <= innerHeight + 1 &&
+          r.top >= 0 &&
+          a.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2))
+        );
+      })
+    );
+  }
+  await p.tap('.sample:has([data-id="switches"]) .saveStar');
+  await p.tap('.tile[data-id="switches"]');
+  await waitForCount(p, '0/4');
+  await p.touchscreen.tap(96, 377);
+  await waitForCount(p, '1/4');
+  await p.touchscreen.tap(105, 333);
+  await waitForCount(p, '0/4');
+  await p.mouse.move(96, 377);
+  await p.mouse.down();
+  await p.mouse.move(273, 386);
+  await p.mouse.up();
+  await waitForCount(p, '4/4');
+  await p.tap('#pickAll');
+  await p.waitForSelector(tile);
+  await p.tap('.tile[data-id="dial"]');
+  await p.waitForSelector('#act[data-model="dial"]');
+  await p.tap('#pickAll');
+  await p.reload();
+  await p.tap('[data-group="recent"]');
+  assert.deepEqual(await p.locator(tile).evaluateAll((els) => els.map((a) => a.dataset.id)), [
+    'dial',
+    'switches',
+  ]);
+  await p.tap('[data-group="stars"]');
+  assert.equal(await p.locator(tile).count(), 1);
+  await p.tap('.saveStar');
+  await p.waitForSelector('#pickEmpty');
+  await p.tap('#pickEmpty button');
+  await p.tap('[data-group="turn"]');
+  assert.equal(await p.locator('.tile[data-id="switches"]').count(), 0);
+  await p.tap('.tile[data-id="pinwheel"]');
+  await p.waitForSelector('#act[data-model="pinwheel"]');
+  await p.tap('#act');
+  await phase(p, 250);
+  await p.tap('#pickAll');
+  await p.waitForSelector('[data-group="turn"][aria-pressed=true]');
+});
+test('Bilingual search, slash shortcut and direct navigation from a mechanical view', async (t) => {
+  const p = await opened(t, pageUrl + '#gears');
+  await p.keyboard.press('/');
+  await p.waitForSelector('#pickSearch:focus');
+  await p.keyboard.type('dial');
+  assert.equal(await p.locator('#pickGrid a').count(), 1);
+  await p.keyboard.press('Enter');
+  await p.waitForSelector('#act[data-model="dial"]');
+  await p.keyboard.press('g');
+  await p.waitForSelector('#pickSearch');
+  await p.click('#lang');
+  await p.waitForSelector('html[lang="en"] #pickSearch');
+  await p.fill('#pickSearch', '风车');
+  await p.keyboard.press('Enter');
+  await p.waitForSelector('#act[data-model="pinwheel"]');
+  assert.match(await p.innerText('h1'), /pinwheel/i);
+  await p.click('#pickAll');
+  await p.waitForSelector('#pickSearch');
+  await p.click('[data-group=all]');
+  await p.click('#pickRandom');
+  await p.waitForSelector('#model:visible');
+  assert(!p.url().endsWith('play-pinwheel'));
+});
+test('A thousand catalogue records are searchable without constructing a thousand cards', async (t) => {
+  const p = await opened(t, pageUrl);
+  const stats = await p.evaluate(() => {
+    const app = document.getElementById('app');
+    const $ = (s) => document.querySelector(s);
+    const make = (tag, text, cls = '') =>
+      Object.assign(document.createElement(tag), { className: cls, textContent: text });
+    $('#picker').remove();
+    $('#pickAll').remove();
+    const picker = InsidePicker({
+      app,
+      $,
+      make,
+      resource: () => 'images/thumb/pen.webp',
+      icon: () => '',
+      t: (zh) => zh,
+    });
+    picker.bind();
+    const entries = Array.from({ length: 1000 }, (_, i) => ({
+      id: 'part' + i,
+      name: '件' + i,
+      short: '件' + i,
+      toy: true,
+      motion: 'press',
+    }));
+    picker.open(entries);
+    const count = () => document.querySelectorAll('#pickGrid a').length;
+    const shown = count();
+    $('#pickNext').click();
+    const next = $('#pickGrid a').dataset.id;
+    $('#pickSearch').value = '件999';
+    $('#pickSearch').dispatchEvent(new Event('input'));
+    return { shown, next, results: count(), id: $('#pickGrid a').dataset.id, engine: !!window.THREE };
+  });
+  assert.deepEqual(stats, { shown: 36, next: 'part36', results: 1, id: 'part999', engine: false });
+});
+test('Remote mode requests only chosen models. An old response cannot replace a newer choice', async (t) => {
+  const p = await browser.newPage({ offline: true });
+  t.after(() => p.close());
+  p.setDefaultTimeout(5500);
+  const errors = [],
+    urls = [];
+  p.on('pageerror', (e) => errors.push(e.message));
+  let release;
+  const gate = new Promise((resolve) => {
+    release = resolve;
+  });
+  let fail = true;
+  await p.route('**/*', async (route) => {
+    const u = new URL(route.request().url());
+    if (u.hostname !== 'inside.test') return route.abort();
+    const id = u.pathname.slice(1) || 'index.html';
+    urls.push(id);
+    if (id === 'examples/dial.inside.json') await gate;
+    if (id === 'examples/bell.inside.json' && fail) {
+      fail = false;
+      return route.fulfill({ status: 503, body: '' });
+    }
+    const file = path.resolve(root, id);
+    if (!file.startsWith(root + path.sep) || !fs.existsSync(file))
+      return route.fulfill({ status: 404, body: '' });
+    return route.fulfill({ path: file });
+  });
+  await p.goto('https://inside.test/');
+  await p.waitForSelector('#pickGrid a');
+  assert(!urls.some((s) => s.startsWith('examples/') || /three.min|models.js|player.js/.test(s)));
+  const loading = p.waitForRequest('**/examples/dial.inside.json');
+  await p.click('.tile[data-id=dial]');
+  await loading;
+  await p.click('.tile[data-id=pop]');
+  await waitForCount(p, '0/16');
+  release();
+  await p.waitForFunction(() => !!InsideLoader.model('dial'));
+  assert.equal(await p.getAttribute('#act', 'data-model'), 'pop');
+  await p.click('#pickAll');
+  await p.click('.tile[data-id=dial]');
+  await p.waitForSelector('#act[data-model=dial]');
+  assert.equal(urls.filter((s) => s === 'examples/dial.inside.json').length, 1);
+  await p.click('#pickAll');
+  await p.click('.tile[data-id=bell]');
+  await p.waitForSelector('#toast:not([hidden])');
+  await p.click('.tile[data-id=bell]');
+  await p.waitForSelector('#act[data-model=bell]');
+  assert.deepEqual(
+    urls.filter((s) => s.startsWith('examples/')),
+    [
+      'examples/dial.inside.json',
+      'examples/pop.inside.json',
+      'examples/bell.inside.json',
+      'examples/bell.inside.json',
+    ]
+  );
+  assert.deepEqual(errors, []);
 });

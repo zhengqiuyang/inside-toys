@@ -353,3 +353,43 @@ test('The clip springs shut faster than it opens and accepts another squeeze', (
   settle(m);
   near(m.phase, 1);
 });
+test('Dial holes have separate stops, matching return angles and one pulse per detent', () => {
+  for (let n = 1; n <= 10; n++) {
+    const { m, cues } = make('press', { rotary: true });
+    m.wind(n);
+    m.pullDial(-0.1);
+    near(m.phase, 0);
+    m.pullDial(0.6);
+    near(m.phase, n / 20);
+    assert.equal(m.number, n % 10);
+    const travel = m.phase;
+    m.returnDial();
+    near(m.phase, 1 - travel);
+    for (let i = 0; i < 90 && m.moving; i++) m.tick(1 / 60);
+    near(m.phase, 1);
+    assert.equal(m.moving, false);
+    assert.equal(cues.filter((c) => c === 'turn').length, n);
+  }
+});
+test('Release a partly wound dial, tap another number or interrupt a return', () => {
+  const { m } = make('press', { rotary: true });
+  m.wind(10);
+  m.pullDial(0.31);
+  m.release();
+  near(m.phase, 0.69);
+  m.tick(0.016);
+  assert(m.phase > 0.69);
+  m.wind(3);
+  m.returnDial(true);
+  m.tick(0.016, true);
+  near(m.phase, 0.15);
+  m.tick(0.016, true);
+  m.tick(0.016, true);
+  near(m.phase, 1);
+  m.wind(6);
+  m.pullDial(0.24);
+  m.load({ motion: 'press', seconds: 2 });
+  assert.equal(m.number, null);
+  assert(!m.moving);
+  near(m.phase, 0);
+});

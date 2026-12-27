@@ -51,7 +51,9 @@
     offline = false,
     lastStop = -1,
     toastTimer;
-  let playing = false;
+  let playing = false,
+    browsing = false,
+    mounted = false;
   let pointers = new Map(),
     drag = null,
     space = false,
@@ -114,8 +116,13 @@
       ...d,
       raw,
       // These profiles travel with the v1 examples in single-file exports too.
-      flywheel: d.id === 'spinner' && d.motion === 'turn',
-      grip: ['binder', 'pop', 'counter'].includes(d.id) && d.motion === 'press',
+      flywheel: ['spinner', 'pinwheel'].includes(d.id) && d.motion === 'turn',
+      rotary:
+        d.id === 'dial' &&
+        d.motion === 'press' &&
+        ['finger', 'digits', 'stop'].every((key) => d.parts.some((p) => p.id === key)),
+      hubY: d.id === 'pinwheel' ? 0.95 : 0,
+      grip: ['binder', 'pop', 'counter', 'switches'].includes(d.id) && d.motion === 'press',
       start: d.id === 'fan' && d.motion === 'slide' ? 0.75 : 0,
       short: d.name,
       latin: t('本地模型', 'Local file'),
@@ -161,12 +168,74 @@
       act.title = t('拖动微调，点一下' + label, 'Drag to adjust. Click to move one step.');
     } else act.title = label;
   }
-  function select(id, keep = false) {
+  let request = 0;
+  async function select(id, keep = false) {
+    const token = ++request;
+    app.removeAttribute('aria-busy');
+    $('#toast').hidden = true;
+    if (desk && (!id || id === 'all')) {
+      if (focus) toggleFocus();
+      if (mounted) {
+        cancelInput();
+        motion.play(false);
+        updateAuto();
+      }
+      browsing = true;
+      if (!item) item = items[0];
+      desk.browse(items);
+      return;
+    }
     const key = desk ? id.replace(/^play-/, '') : id;
+    if (desk && !scope.InsideLoader.ready(key, en)) {
+      if (!item) item = items[0];
+      app.setAttribute('aria-busy', 'true');
+      const delay = setTimeout(() => {
+        if (token === request) toast(t('正在打开…', 'Opening…'));
+      }, 220);
+      try {
+        await scope.InsideLoader.prepare(key, en);
+      } catch {
+        if (token === request) {
+          select('all');
+          if (location.hash !== '#all') history.replaceState(history.state, '', '#all');
+          toast(t('这件没能打开，请再试一次。', 'Could not open this toy. Please try again.'));
+        }
+        return;
+      } finally {
+        clearTimeout(delay);
+      }
+      if (token !== request) return;
+      app.removeAttribute('aria-busy');
+      $('#toast').hidden = true;
+    }
+    const fromPicker = browsing;
+    if (fromPicker) {
+      browsing = false;
+      desk.picker.leave();
+    }
+    if (!mounted) {
+      try {
+        viewer = scope.InsideStage($('#model'), onContext);
+      } catch (e) {
+        offline = true;
+        console.warn('3D viewer:', e.message);
+      }
+    }
     const next = items.find((o) => o.id === key) || items[0];
+    if (next.hydrate && !next.raw) Object.assign(next, next.hydrate());
     const play = !!(desk && next.raw && id.startsWith('play-'));
-    if (item === next && playing === play) return;
-    const inspect = playing && item?.id === next.id && !play;
+    if (!keep) desk?.picker?.remember(next);
+    if (mounted && item === next && playing === play) {
+      if (fromPicker) {
+        document.title = item.name + ' · ' + t('拆开看', 'Inside');
+        app.classList.toggle('playing', playing);
+        setupFallback();
+        schedule();
+      }
+      return;
+    }
+    mounted = true;
+    const inspect = !fromPicker && playing && item?.id === next.id && !play;
     if (focus && play) toggleFocus();
     playing = play;
     app.classList.toggle('playing', playing);
@@ -188,8 +257,12 @@
       $('#distance').value = '100';
     }
     item = next;
-    $('#toyClear').hidden = !tactile;
-    $('#toyClear span').textContent = tactile?.levels ? t('复位', 'Reset') : t('归零', 'Clear');
+    $('#toyClear').hidden = !tactile && !item.rotary;
+    $('#toyClear span').textContent = item.rotary
+      ? t('复位', 'Reset')
+      : tactile?.levels
+        ? t('复位', 'Reset')
+        : t('归零', 'Clear');
     document.title = item.name + ' · ' + t('拆开看', 'Inside');
     renderNav();
     $('#model').setAttribute(
@@ -213,12 +286,12 @@
           ? t('左右拖动 · 拖空白处换角度', 'Slide across · Drag outside to orbit')
           : t('拖动旋转 · 点按操作', 'Drag to rotate · Tap to press');
     const act = $('#act');
-    act.className = item.motion;
+    act.className = item.rotary ? 'turn' : item.motion;
     act.dataset.model = item.id;
     $('.cap').innerHTML =
       item.id === 'rocker'
         ? '<i>Ⅰ</i><i>Ⅱ</i>'
-        : item.motion === 'slide' || item.motion === 'turn'
+        : item.rotary || item.motion === 'slide' || item.motion === 'turn'
           ? '<i class="index"></i><i class="spindle"></i>'
           : icon(item.motion === 'toggle' ? 'press' : item.motion, 30);
     const stops = $('#stops');
@@ -517,16 +590,21 @@
     }
   }
   function schedule() {
-    if (!frame && !document.hidden) frame = requestAnimationFrame(render);
+    if (!browsing && !frame && !document.hidden) frame = requestAnimationFrame(render);
   }
   function render(now) {
     frame = 0;
+    if (browsing) return;
     const dt = clock ? clamp((now - clock) / 1000, 0, 0.08) : 0.016;
     clock = now;
     const previous = motion.phase;
     motion.tick(dt, pref.matches);
     if (tactile && previous < 0.5 && motion.phase >= 0.5) tactile.next();
     const settling = tactile?.tick(dt, pref.matches);
+    if (item.rotary) {
+      const digit = String(motion.number ?? '–');
+      if ($('#toyClear b').textContent !== digit) $('#toyClear b').textContent = digit;
+    }
     if (tactile) {
       const label = $('#toyClear b'),
         value = previewMotion ? '—' : tactile.display;
@@ -763,6 +841,12 @@
   function showHelp() {
     const c = dialog(t('操作说明', 'Controls'));
     const entries = [
+      ...(desk
+        ? [
+            [t('选玩具', 'All toys'), 'G'],
+            [t('搜索玩具', 'Find a toy'), '/'],
+          ]
+        : []),
       [t('按住再松开', 'Hold and release'), t('橙色按钮或空格键', 'Orange button or Space')],
       [t('旋转视角', 'Orbit'), t('拖动空白处或按方向键', 'Drag the background or use arrow keys')],
       [
@@ -1030,16 +1114,16 @@
     const { x, y } = point(e);
     pointers.set(e.pointerId, { x, y });
     if (pointers.size > 1) {
-      if (drag?.press) release();
+      if (drag?.press || drag?.rotary) release();
       releasePart();
       drag = { pinch: pinchDist() };
       return;
     }
     let hit = viewer.pick(x, y);
-    const disc = item.flywheel && viewer.onDisc(x, y);
+    const disc = item.flywheel && viewer.onDisc(x, y, item.hubY);
     if (playing && !hit && !desk.choosing) {
       // The open centres of the weights are part of the spinner's grip.
-      if (disc && disc.radius < 3.25) hit = 'rotor';
+      if (disc && !item.hubY && disc.radius < 3.25) hit = 'rotor';
       // A fingertip is wider than a wire handle.
       if (item.grip) {
         const radius = e.pointerType === 'touch' ? 13 : 6;
@@ -1057,10 +1141,25 @@
       drag = { hit, pluck: true, x0: x, y0: y, moved: false };
       return;
     }
-    if (tactile?.levels?.has(hit)) {
+    if (item.rotary && mode !== 'split' && !viewer.detail && !desk?.choosing) {
+      const hole = viewer.onDisc(x, y);
+      if (hole && hole.radius >= 1.48 && hole.radius <= 2.66 && hit !== 'stop') {
+        const digit = Math.round(((370 - (hole.angle * 180) / Math.PI) % 360) / 30);
+        if (digit >= 1 && digit <= 10) {
+          drag = { rotary: true, angle: hole.angle, x0: x, y0: y, moved: false };
+          motion.wind(digit);
+          updateAuto();
+          schedule();
+          return;
+        }
+      }
+      // Orbit from the fixed rim, centre or stop instead of actuating the dial.
+      hit = null;
+    }
+    if (tactile?.levels?.has(tactile.keyFor(hit))) {
       scrub(0);
       previewMotion = false;
-      drag = { bubbles: new Set([hit]), x, y };
+      drag = { bubbles: new Set([tactile.keyFor(hit)]), x, y };
       tactile.toggle(hit);
       return;
     }
@@ -1069,6 +1168,8 @@
       clearToy();
       return;
     }
+    if (tactile?.levels && !desk?.choosing) hit = null;
+    if (item.hubY && hit === 'stick') hit = null;
     const op = hit && ['turn', 'slide'].includes(item.motion);
     const press =
       hit &&
@@ -1097,11 +1198,25 @@
     }
     const d = drag;
     if (d.zero) return;
+    if (d.rotary) {
+      if (!d.moved && Math.hypot(x - d.x0, y - d.y0) < 4) return;
+      d.moved = true;
+      const hole = viewer.onDisc(x, y);
+      if (!hole || hole.radius < 0.72) return;
+      const diff = hole.angle - d.angle;
+      d.angle = hole.angle;
+      const turn = Math.atan2(Math.sin(diff), Math.cos(diff));
+      motion.pullDial((turn * 3) / (10 * Math.PI));
+      schedule();
+      return;
+    }
     if (d.bubbles) {
       // Sample along the stroke so a fast swipe does not skip holes.
       const count = Math.min(48, Math.max(1, Math.ceil(Math.hypot(x - d.x, y - d.y) / 12)));
       for (let i = 1; i <= count; i++) {
-        const key = viewer.pick(d.x + ((x - d.x) * i) / count, d.y + ((y - d.y) * i) / count);
+        const key = tactile?.keyFor(
+          viewer.pick(d.x + ((x - d.x) * i) / count, d.y + ((y - d.y) * i) / count)
+        );
         if (tactile?.levels?.has(key) && !d.bubbles.has(key)) {
           d.bubbles.add(key);
           tactile.toggle(key);
@@ -1135,7 +1250,7 @@
     if (d.op && item.motion === 'turn') {
       const cx = viewer.width * 0.5,
         cy = viewer.height * 0.5;
-      const disc = item.flywheel && viewer.onDisc(x, y);
+      const disc = item.flywheel && viewer.onDisc(x, y, item.hubY);
       const theta =
         disc && d.disc
           ? disc.angle - d.disc.angle
@@ -1175,6 +1290,11 @@
     const d = drag;
     drag = null;
     app.classList.remove('dragging');
+    if (d.rotary) {
+      motion.returnDial(e.type === 'pointerup' && !d.moved);
+      schedule();
+      return;
+    }
     if (d.zero || d.bubbles) return;
     if (d.pickColor) {
       if (!d.moved && e.type === 'pointerup') desk.pick(d.hit);
@@ -1332,7 +1452,12 @@
         url.searchParams.set('lang', en ? 'en' : 'zh');
         history.replaceState(history.state, '', url);
       }
-      const prev = (playing ? 'play-' : '') + item.id;
+      const loading = app.hasAttribute('aria-busy');
+      const prev = loading
+        ? location.hash.slice(1)
+        : browsing
+          ? 'all'
+          : (playing ? 'play-' : '') + item.id;
       library();
       document.documentElement.lang = en ? 'en' : 'zh-CN';
       const tmp = document.createElement('div');
@@ -1342,7 +1467,7 @@
       app.replaceChildren(...tmp.childNodes);
       bind();
       $('#distance').value = distance;
-      select(prev, true);
+      select(prev, mounted && !loading);
       if (clicks.active) $('#sound').innerHTML = icon('sound', 19);
       $('#lang').focus();
     };
@@ -1356,12 +1481,17 @@
         custom = null;
         library();
         select('local');
+      } else if (desk) {
+        location.hash = 'all';
+        return;
       } else if (!single) location.hash = items[0].id;
       reset();
     };
   }
   addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey || $('dialog').open) return;
+    if (desk?.picker?.key(e)) return;
+    if (!mounted) return;
     if (playing && desk.key(e)) return;
     if (e.target.matches('select,input')) return;
     if (e.key === 'Escape' && focus) {
@@ -1412,9 +1542,17 @@
   }
   addEventListener('blur', cancelInput);
   addEventListener('resize', schedule);
-  addEventListener('hashchange', () => {
+  addEventListener('hashchange', async () => {
     if (!single) {
-      select(location.hash.slice(1));
+      const fromPicker = browsing;
+      await select(location.hash.slice(1));
+      if (browsing) return;
+      if (
+        fromPicker &&
+        !offline &&
+        document.activeElement?.matches('.tile,#pickSearch,#pickRandom,body')
+      )
+        $('#model').focus({ preventScroll: true });
       if (compact.matches || playing) scrollTo(0, 0);
       if (playing && document.activeElement === $('#playOpen'))
         $('#model').focus({ preventScroll: true });
@@ -1438,12 +1576,6 @@
   document.documentElement.lang = en ? 'en' : 'zh-CN';
   app.innerHTML = shell(t);
   library();
-  try {
-    viewer = scope.InsideStage($('#model'), onContext);
-  } catch (e) {
-    offline = true;
-    console.warn('3D viewer:', e.message);
-  }
   bind();
   select(location.hash.slice(1));
   pref.addEventListener('change', labelAction);

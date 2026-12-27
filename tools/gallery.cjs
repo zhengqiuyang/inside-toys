@@ -1,7 +1,7 @@
 /* Recreate WebGL fallback plates, thumbnails and the README pictures from the real site. */
 'use strict';
 const { chromium } = require('playwright');
-const { writeFileSync, mkdirSync } = require('node:fs');
+const { writeFileSync, mkdirSync, readFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { pathToFileURL } = require('node:url');
 const root = resolve(__dirname, '..');
@@ -18,12 +18,13 @@ async function gallery() {
       offline: true,
       reducedMotion: 'reduce',
     });
-    await p.goto(pathToFileURL(resolve(root, 'index.html')).href);
+    await p.goto(pathToFileURL(resolve(root, 'index.html')).href + '#pen');
     await p.evaluate(() => document.fonts.ready);
     await p.waitForSelector('#model:visible', { timeout: 10000 });
     await p.waitForTimeout(250);
     const onlyDesk = process.argv.includes('--play');
     if (!onlyDesk) await p.screenshot({ path: resolve(out, 'inside.png') });
+    await p.evaluate(() => InsideLoader.prepare('bird', false));
     const result = await p.evaluate((onlyDesk) => {
       const plate = document.createElement('canvas');
       plate.style = 'position:absolute;width:1220px;height:910px;left:-2000px;top:0';
@@ -57,8 +58,46 @@ async function gallery() {
       writeFileSync(resolve(out, id + '.webp'), data);
       console.log(id, data.length);
     }
+    // Small shelf views use the same projection as the large fallback plates.
+    const thumbs = resolve(out, 'thumb');
+    mkdirSync(thumbs, { recursive: true });
+    const originals = {};
+    for (const id of [
+      'pen',
+      'gears',
+      'iris',
+      'switch',
+      'rocker',
+      ...Object.keys(require('../play/tray.js')).map((k) => 'play-' + k),
+    ])
+      originals[id] = readFileSync(resolve(out, id + '.webp')).toString('base64');
+    const preview = await p.evaluate(async (originals) => {
+      const canvas = document.createElement('canvas'),
+        ctx = canvas.getContext('2d'),
+        data = {};
+      for (const id of Object.keys(originals)) {
+        const im = new Image();
+        im.src = 'data:image/webp;base64,' + originals[id];
+        await im.decode();
+        canvas.width = 320;
+        canvas.height = Math.round((im.height * 320) / im.width);
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(im, 0, 0, canvas.width, canvas.height);
+        data[id] = canvas.toDataURL('image/webp', 0.89).split(',')[1];
+      }
+      return data;
+    }, originals);
+    for (const [id, b64] of Object.entries(preview))
+      writeFileSync(resolve(thumbs, id + '.webp'), Buffer.from(b64, 'base64'));
     if (!process.argv.includes('--plates')) {
+      await p.goto(pathToFileURL(resolve(root, 'index.html')).href + '#all');
       await p.reload();
+      await p.waitForSelector('#pickGrid a');
+      await p.evaluate(async () => {
+        await document.fonts.ready;
+        await Promise.all(Array.from(document.querySelectorAll('#picker img'), (im) => im.decode()));
+      });
+      await p.screenshot({ path: resolve(out, 'picker.png'), fullPage: true });
       await p.goto(pathToFileURL(resolve(root, 'index.html')).href + '#play-bird');
       await p.waitForSelector('.playing #act');
       await p.evaluate(() => document.fonts.ready);

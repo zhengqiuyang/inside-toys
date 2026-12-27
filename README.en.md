@@ -1,12 +1,16 @@
 # Inside · 拆开看
 
-**[Play in your browser](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)** · [Take apart a pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#pen) · [Download for offline use](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) · [中文](README.md)
+**[Play in your browser](https://zhengqiuyang.github.io/inside-toys/?lang=en)** · [Take apart a pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#pen) · [Download for offline use](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) · [中文](README.md)
 
-Turn the orange crank to make the wooden bird peck at the mushroom. Choose **Explode** to see the little roller under its tail.
+Pick one of 17 objects. Try the rotary dial first. Drag the 0 hole clockwise to the finger stop, release and listen to the clicks on the way back.
+
+[![Choose an object from the shelf](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en)
+
+**New** · [Rotary dial](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-dial) · [Toggle bank](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-switches) · [Paper pinwheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pinwheel)
 
 **Play** · [Bubble board](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pop) · [Tally counter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-counter) · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder)
 
-[![Pecking bird with a hand crank and a tray of nine toys](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
+[![Pecking bird with a hand crank and a tray of twelve toys](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
 
 [Pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) · [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin)
 
@@ -26,7 +30,7 @@ Select **Explode** to pull a single part out of the assembly. Let go to return i
 
 ## Run locally
 
-Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All fourteen models work offline.
+Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All seventeen models work offline.
 
 To work from source, open `index.html` in the extracted repository or clone it first.
 
@@ -47,8 +51,13 @@ Open `http://127.0.0.1:8000/`.
 
 ## Play
 
-Click the spinning top in the header or open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Use 1–9 to switch toys, or swipe the tray on your phone.
+Press **G** for the shelf, **/** to search and **Enter** to open the first match. Select the star on a card to save it. Stars and recent toys stay in your browser. Use the toy box to back up painted copies.
 
+Open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Use 1–9, 0, [ and ] to switch toys, or swipe the tray on your phone.
+
+- **Rotary dial** · Tap a number or drag its hole to the stop. Compare the return times for 1 and 0.
+- **Toggle bank** · Each lever has its own lamp. Swipe across the row to flip all four.
+- **Paper pinwheel** · Flick a blade and watch the wheel coast. Tap the rivet to stop.
 - **Bubble board** · Swipe a row. Each bubble flips once per gesture. Lift and swipe again to reverse it. Space pops the next bubble and resets a full board.
 - **Tally counter** · Hold the red button to count once. After 99 the drums roll to 00. Tap the brass knob to clear.
 - **Swatch fan** · Slide right to spread the twelve cards, left to read the numbered tabs. Drag the background to see the colour wheel on the back.
@@ -85,7 +94,7 @@ Pick a new output filename. A standalone model also offers its JSON file under S
 
 - Focus the canvas with Tab. Use arrow keys to orbit, Shift + arrows to pull the selected part in Explode, and Space to operate.
 - Use + and − to zoom. R resets the view. F toggles Focus. Esc leaves Focus or closes a dialog.
-- Full interaction needs WebGL. Without WebGL, all fourteen exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
+- Full interaction needs WebGL. Without WebGL, all seventeen exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
 
 ## Fold a paper copy
 

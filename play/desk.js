@@ -7,10 +7,11 @@
     const painter = scope.InsidePaint({ ...tools, collection });
     const tray = scope.InsideTray;
     const ids = Object.keys(tray);
-    const models = JSON.parse(JSON.stringify({ ...scope.InsideToys, clothespin: scope.InsideClip }));
+    const shortcuts = '1234567890[]';
+    const picker = scope.InsidePicker(tools);
     const symbol = `<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 6-4h4l6 4-8 8zm6-4V3h4v3M4 10q8 3 16 0M12 18v2M6 19c-5 2 3 4 11 2 3-.8 3-2 1-2"/></svg>`;
     const palette = `<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M12 3a9 9 0 1 0 0 18c5 0-1-6 4-6h1q5 0 4-5A9 9 0 0 0 12 3Z"/><circle cx="7" cy="12" r=".7"/><circle cx="10" cy="8" r=".7"/><circle cx="15" cy="8" r=".7"/></svg>`;
-    let back = 'pen',
+    let back = 'all',
       last = 'bird',
       index = 0,
       local = null,
@@ -23,9 +24,23 @@
     }
     function toys(fromData) {
       return ids.map((id) => {
-        const data = t(true, false) ? models[id] : scope.InsideToyEnglish(id, models[id]);
+        const summary = scope.InsideManifest[id];
         return {
-          ...fromData(data),
+          name: t(...summary.name),
+          motion: summary.motion,
+          hydrate() {
+            const raw = scope.InsideLoader.model(id);
+            const data = t(true, false) ? raw : scope.InsideToyEnglish(id, raw);
+            // fromData exposes the full editorial name and native model ID.
+            const spec = fromData(data);
+            return {
+              ...spec,
+              id,
+              short: t(...tray[id].label),
+              start: tray[id].start || 0,
+              latin: t('桌上玩具', 'Desk toy'),
+            };
+          },
           id,
           toy: true,
           short: t(...tray[id].label),
@@ -42,11 +57,13 @@
       if (delta < 0 || delta + current.offsetWidth > shelf.clientWidth)
         shelf.scrollLeft += delta + (current.offsetWidth - shelf.clientWidth) / 2;
     }
+    const total = () => ids.length + (local ? 1 : 0);
+    const jump = (at) => {
+      location.hash = 'play-' + (ids[at] || 'local');
+    };
     function step(by) {
-      const shelf = $('#deskSwitch');
-      const pos = Array.from(shelf.children).indexOf(shelf.querySelector('[aria-current]'));
-      const count = shelf.children.length;
-      if (count) shelf.children[(pos + by + count) % count].click();
+      const pos = index < 0 ? ids.length : index;
+      jump((pos + by + total()) % total());
     }
     const resize = new ResizeObserver(reveal);
     function bind() {
@@ -92,7 +109,8 @@
       resize.observe($('#deskSwitch'));
       $('#toyPrev').onclick = () => step(-1);
       $('#toyNext').onclick = () => step(1);
-      $('#boxOpen').onclick = () => collection.show(active?.raw);
+      $('#boxOpen').onclick = () =>
+        collection.show(app.classList.contains('browsing') ? null : active?.raw);
       $('#quietPlay').onclick = () => quiet(true);
       $('#leaveQuiet').onclick = () => {
         quiet(false);
@@ -101,6 +119,7 @@
       $('#deskReset').onclick = reset;
       $('#deskImage').onclick = savePicture;
       painter.bind();
+      picker.bind();
     }
     function sync(item, playing, offline) {
       active = item;
@@ -121,24 +140,32 @@
       const entry = tray[item.id];
       app.style.setProperty('--desk-bg', entry?.paper || '#ecebe4');
       $('#playBack').href = '#' + back;
+      $('#playBack').hidden = back === 'all';
       $('#inspect').href = '#' + item.id;
       $('#number').textContent =
-        index < 0 ? 'JSON' : '0' + (index + 1) + ' / ' + String(ids.length).padStart(2, '0');
+        index < 0
+          ? 'JSON'
+          : String(index + 1).padStart(2, '0') + ' / ' + String(ids.length).padStart(2, '0');
       $('#objectType').textContent =
         index < 0 ? t('本地模型', 'Local file') : t('桌上玩具', 'Desk toy');
       $('#intro').textContent = entry ? t(...entry.hint) : item.intro;
       const focused = shelf.contains(document.activeElement);
-      const links = local ? [...ids, 'local'] : ids;
-      if (shelf.childElementCount !== links.length) {
+      // The tray is a small window into the shelf, even with many contributions.
+      const start = Math.max(0, Math.min(index - 5, ids.length - 12));
+      const links = ids.slice(start, start + 12);
+      if (local) links.push('local');
+      if (shelf.childElementCount !== links.length || Number(shelf.dataset.start) !== start) {
+        shelf.dataset.start = start;
         shelf.replaceChildren(
-          ...links.map((key, i) => {
+          ...links.map((key, offset) => {
+            const i = start + offset;
             const a = make('a', '');
             a.href = '#play-' + key;
             const label = tray[key] ? t(...tray[key].label) : t('我的', 'Mine');
-            if (i < 9) {
-              a.dataset.key = String(i + 1);
-              a.setAttribute('aria-keyshortcuts', String(i + 1));
-              a.title = label + ' · ' + (i + 1);
+            if (i < shortcuts.length && key !== 'local') {
+              a.dataset.key = shortcuts[i];
+              a.setAttribute('aria-keyshortcuts', shortcuts[i]);
+              a.title = label + ' · ' + shortcuts[i];
             }
             if (key === 'local') {
               a.innerHTML = icon('file', 30);
@@ -147,7 +174,10 @@
               const img = new Image();
               img.alt = '';
               img.draggable = false;
-              img.src = resource('images/play-' + key + '.webp');
+              img.loading = 'lazy';
+              img.src = resource(
+                (scope.InsideAsset ? 'images/play-' : 'images/thumb/play-') + key + '.webp'
+              );
               a.append(img);
             }
             a.append(make('span', label));
@@ -171,22 +201,24 @@
       }
       if (e.target.matches('input,select') || painter.isOpen()) return false;
       const shelf = $('#deskSwitch');
-      if (/^[1-9]$/.test(e.key) && shelf.children[Number(e.key) - 1]) {
-        shelf.children[Number(e.key) - 1].click();
+      const pos = shortcuts.indexOf(e.key);
+      if (pos >= 0 && ids[pos]) {
+        jump(pos);
         return true;
       }
       if (shelf.contains(e.target)) {
-        const links = shelf.children;
-        const pos = Array.from(links).indexOf(e.target.closest('a'));
+        const link = e.target.closest('a');
+        const pos = link?.hash === '#play-local' ? ids.length : ids.indexOf(link?.hash.slice(6));
+        if (pos < 0) return false;
         const keys = {
-          ArrowLeft: (pos - 1 + links.length) % links.length,
-          ArrowRight: (pos + 1) % links.length,
+          ArrowLeft: (pos - 1 + total()) % total(),
+          ArrowRight: (pos + 1) % total(),
           Home: 0,
-          End: links.length - 1,
+          End: total() - 1,
         };
         if (Object.hasOwn(keys, e.key)) {
           e.preventDefault();
-          links[keys[e.key]].click();
+          jump(keys[e.key]);
           return true;
         }
       }
@@ -194,6 +226,13 @@
     }
     return {
       toys,
+      picker,
+      browse(items) {
+        if (painter.isOpen()) painter.close();
+        back = 'all';
+        app.classList.remove('quiet', 'playing');
+        picker.open(items);
+      },
       bind,
       quiet,
       sync,

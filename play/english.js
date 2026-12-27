@@ -456,6 +456,177 @@
         ],
       },
     },
+    dial: {
+      name: 'Rotary dial',
+      intro:
+        'Pick a number, turn the dial clockwise to the stop and let go. Compare how long 1 and 0 take to return.',
+      action: 'Dial',
+      stages: ['Ready', 'Turn', 'Stop', 'Return', 'Rest'],
+      parts: {
+        finger: [
+          'Finger wheel',
+          'The holes are 30 degrees apart. A finger in hole 1 moves one pitch before it reaches the stop. In hole 0 it travels ten pitches.',
+        ],
+        stop: [
+          'Finger stop',
+          'This metal strip is fixed to the housing. It catches your finger. Once you lift it, the wheel turns freely under the strip.',
+        ],
+        plate: [
+          'Number plate',
+          'The plate is fixed. As the finger wheel turns, its rim briefly covers the numbers underneath.',
+        ],
+        digits: [
+          'Raised numerals',
+          'Zero comes after nine. On a pulse dial, each digit is sent as a series of brief interruptions. Zero calls for ten.',
+        ],
+        badge: [
+          'Centre cap',
+          'The brass bezel holds the paper label. Follow the little handset to see how quickly the wheel returns.',
+        ],
+        body: [
+          'Bakelite housing',
+          'The rim supports the number plate. A rubber ring grips the table, and the recess in the middle leaves room for the spring and cam.',
+        ],
+        shaft: [
+          'Spindle',
+          'The wheel and cam turn on the same axis. The spindle passes through the centre of the spring into a bearing in the housing.',
+        ],
+        spring: [
+          'Return spring',
+          'The outer end catches on the housing and the inner end on the spindle. Turning the dial winds the spring. The illustration keeps its resting outline and omits the speed governor.',
+        ],
+        cam: [
+          'Pulse cam',
+          'On the way back, each 30-degree step lifts the contact spring once. The evenly spaced lobes illustrate the pulse spacing.',
+        ],
+        contact: [
+          'Moving contact',
+          'Pulses occur on the return stroke. Scrub the second half of the timeline to count the breaks. The leaf slides sideways to illustrate flexing.',
+        ],
+        roller: [
+          'Follower',
+          'Each returning lobe pushes the roller and opens the contacts. On the outward stroke this model lifts the roller clear in place of a one-way clutch.',
+        ],
+        pins: [
+          'Contact supports',
+          'Insulators hold the two leaves at their roots. Their tips move apart and back together during the return. The wiring below is omitted.',
+        ],
+      },
+    },
+    switches: {
+      name: 'Toggle bank',
+      intro:
+        'Flip a lever down and check the lamp above it. Remove the panel to see the contact at the other end meet a metal tab.',
+      action: 'Flip',
+      stages: ['Up', 'Centre', 'Down', 'Centre', 'Up'],
+      parts: {
+        'lever-1': [
+          'Red lever',
+          'Push the wide end down. The red cap swings in a short arc around the cross pin.',
+        ],
+        'lever-2': [
+          'Orange lever',
+          'Three ribs run across the cap. They give your finger a grip as you push the lever past the centre.',
+        ],
+        'lever-3': [
+          'Green lever',
+          'Follow the copper contact inside the case. The green cap goes down while the contact on the other side of the pin goes up.',
+        ],
+        'lever-4': [
+          'Blue lever',
+          'The blue cap stays where you leave it. Two fixed angles stand in for the detent. Its spring is omitted.',
+        ],
+        'lamp-1': [
+          'First lamp',
+          'When the lever reaches the lower stop, the contact touches the upper tab and the first lamp lights.',
+        ],
+        'lamp-2': [
+          'Second lamp',
+          'Flip the second switch back. Its contact leaves the upper tab and the second lamp goes dark.',
+        ],
+        'lamp-3': [
+          'Third lamp',
+          'Each lamp follows just one lever. With the green cap down, the third lamp stays on while its neighbours change.',
+        ],
+        'lamp-4': [
+          'Fourth lamp',
+          'Two colours indicate the state of the lamp. The wiring is omitted and the model does not cast light.',
+        ],
+        collars: [
+          'Trim rings',
+          'The large rings surround the hinges. The small ones protect the lamps. Look inside a large ring to find the two supports for a pin.',
+        ],
+        pins: [
+          'Pins and supports',
+          'A pin passes through two supports and the barrel in each lever. A little clearance inside the bores lets the barrel turn.',
+        ],
+        contacts: [
+          'Fixed contacts',
+          'Each short arm can reach two brass tabs. Halfway through the stroke the contact has left one tab but has yet to meet the other.',
+        ],
+        board: [
+          'Contact board',
+          'The four sets of supports and tabs share this board. The short copper tracks show the routes to the lamps.',
+        ],
+        panel: [
+          'Ivory panel',
+          'Each round opening lines up with a lever. The dark strip groups the lamps in a row. Two short dashes mark each position.',
+        ],
+        body: [
+          'Side rails',
+          'The dark rails stand proud of the panel. Each opening clears the hinge so the whole faceplate can lift off.',
+        ],
+        tray: [
+          'Base and feet',
+          'Turn the box over. The soft feet keep the screws clear of the table. The four coloured bars match the lever caps.',
+        ],
+      },
+    },
+    pinwheel: {
+      name: 'Pinwheel',
+      intro:
+        'Give a blade a flick. As the colours go round, see which pieces in the centre stay still.',
+      action: 'Flick',
+      stages: ['Start', '¼ turn', 'Half turn', '¾ turn', 'Full turn'],
+      parts: {
+        'blade-1': [
+          'Vermilion blade',
+          'Follow the long edge of the red sheet. Its corner folds back and tucks under the round washer.',
+        ],
+        'blade-2': [
+          'Marigold blade',
+          'Look from the side to see the curve. There is a pocket of air between the two layers of paper.',
+        ],
+        'blade-3': [
+          'Jade blade',
+          'All four sheets curl the same way. Air from the front pushes each curve in the same direction around the pin.',
+        ],
+        'blade-4': [
+          'Indigo blade',
+          'This wheel uses four separate sheets. Another way to make one at home is to cut in from the corners of a single square.',
+        ],
+        rotor: [
+          'Hub',
+          'The inner corners of the sheets sit between two round washers. Both washers turn with the centre sleeve.',
+        ],
+        cap: [
+          'Pin head',
+          'The head is wider than the hub opening. It holds the hub on the pin with a little space to spin.',
+        ],
+        axle: [
+          'Pin',
+          'The pin stays fixed to the handle. A little clearance inside the hub lets it turn.',
+        ],
+        spacer: [
+          'Bead',
+          'The bead spaces the wheel away from the stick. Watch the lowermost tip sweep past the wood.',
+        ],
+        stick: [
+          'Handle',
+          'The pin passes through a hole across the top of the stick. Hold the green end and turn the paper towards the breeze.',
+        ],
+      },
+    },
   };
   scope.InsideToyEnglish = (id, model) => {
     const { parts, ...words } = copy[id];

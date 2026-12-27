@@ -57,7 +57,7 @@ The sample uses generic geometry. The three labelled spring elements represent a
 
 The bird, wheel and desk bell are original illustrative designs. Motion follows keyframes. The cabins stay level, and the bell uses a synthesized impact. The repository tests in `tests/toys.cjs` sample contact and alignment across a full cycle.
 
-以下五件是本项目为交互绘制的原创示意，使用与代码相同的 MIT 许可。几何尺寸、配色和时间参数均为演示设定。
+以下八件是本项目为交互绘制的原创示意，使用与代码相同的 MIT 许可。几何尺寸、配色和时间参数均为演示设定。
 
 - [色卡扇](examples/fan.inside.json)的纸片共用一根铆杆，按固定比例同时转动。实物可逐片翻开。十二组色样用于屏幕展示，编号只表示顺序。
 - [指尖陀螺](examples/spinner.inside.json)的三只配重等距布置。轴承钢珠固定展示，省略保持架和滚道的曲面。松手后的转速按简化的摩擦模型衰减。
@@ -65,6 +65,12 @@ The bird, wheel and desk bell are original illustrative designs. Motion follows 
 
 - [按泡板](examples/pop.inside.json)的圆泡先沿轴向压扁，再翻面鼓起。每颗位置独立保留。没有计算硅胶的拉伸和褶皱。
 - [机械计数器](examples/counter.inside.json)用两只十面轮显示数字。按钮、弹簧和拨爪随按压移动，进位和归零由程序驱动，省略两轮间的进位齿和复位连杆。
+
+- [旋转拨号盘](examples/dial.inside.json)回拨时，凸齿依次推动滚轮和动触片。卷簧按静止轮廓绘制，滚轮抬起代替单向离合器。省略调速器和接线。
+- [四联拨杆](examples/switches.inside.json)按四路独立触点示意。双色灯芯转动表示亮灭，省略接线和定位弹簧。
+- [纸风车](examples/pinwheel.inside.json)把纸叶近似成一组折面。转子绕铆钉滑行，未计算风力和纸张变形。
+
+The dial uses a fixed spring outline and omits the governor. A raised roller stands in for a clutch. Two colours indicate each switch position without modelling a circuit. Folded faces approximate the pinwheel blades. The rotor coasts without a wind simulation.
 
 The bubble board and tally counter are original MIT-licensed designs. Flattening and flipping approximate the flexible domes. Code advances the drums and returns them to zero. The carry gear and reset linkage are omitted.
 

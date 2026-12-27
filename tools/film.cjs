@@ -230,6 +230,7 @@ async function main() {
   try {
     const p = await b.newPage({ offline: true, viewport: { width: 1300, height: 810 } });
     await p.goto(pathToFileURL(path.resolve(__dirname, '../index.html')).href);
+    await p.evaluate(() => InsideLoader.prepare('pen', false));
     await p.evaluate(prepare);
     const frame = async (t) => Buffer.from(await p.evaluate((x) => window.frameAt(x), t), 'base64');
     if (proof) {

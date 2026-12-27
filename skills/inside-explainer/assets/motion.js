@@ -10,6 +10,10 @@
       steps,
       flywheel,
       grip,
+      rotary,
+      windMode = null,
+      limit = 0,
+      selected = null,
       phase = 0,
       goal = 0,
       rate = 1,
@@ -28,6 +32,8 @@
       steps = item.steps || 4;
       flywheel = !!item.flywheel;
       grip = !!item.grip;
+      rotary = !!item.rotary;
+      windMode = selected = null;
       phase = goal = item.start || 0;
       direction = 1;
       velocity = remaining = 0;
@@ -36,13 +42,42 @@
     }
     const pressable = () => kind === 'toggle' || kind === 'press';
     const length = () => (kind === 'toggle' ? 0.5 : 1);
+    // On the way back, the same angle lies on the second half of the
+    // keyframe track. Each twelfth of a revolution of the cam is a detent.
+    function wind(n, manual = true) {
+      if (!rotary) return;
+      rest();
+      limit = Math.min(10, Math.max(1, n)) * 0.05;
+      selected = n % 10;
+      held = true;
+      windMode = manual ? 'drag' : 'drive';
+      phase = goal = 0;
+      cue('down');
+    }
+    function pullDial(change) {
+      if (windMode !== 'drag') return;
+      if (phase < limit && phase + change >= limit) cue('stop');
+      phase = goal = Math.max(0, Math.min(limit, phase + change));
+    }
+    function returnDial(tap = false) {
+      held = false;
+      if (windMode !== 'drag') return;
+      windMode = tap ? 'drive' : 'return';
+      if (!tap) phase = goal = 1 - phase;
+    }
     function rest() {
+      windMode = null;
+      selected = null;
       held = auto = pressure = paused = false;
       next = 0;
       velocity = remaining = 0;
       goal = phase;
     }
     function begin(reduced = false) {
+      if (rotary) {
+        wind(10, false);
+        return;
+      }
       if (flywheel && !reduced) {
         const stop = auto || velocity !== 0;
         rest();
@@ -86,12 +121,32 @@
       cue('down');
     }
     function release() {
+      if (windMode === 'drag') returnDial();
       held = false;
     }
     function tick(dt, reduced = false) {
       const step = Math.min(Math.max(dt, 0), 0.1) * rate;
       if (paused || !step) return false;
       const previous = phase;
+      if (windMode) {
+        if (windMode === 'drive') {
+          if (phase < limit) {
+            phase = goal = Math.min(limit, phase + (reduced ? 1 : step * 0.92));
+            if (phase === limit) cue('stop');
+          } else if (!held) {
+            phase = goal = 1 - limit;
+            windMode = 'return';
+          }
+        } else if (windMode === 'return') {
+          phase = goal = Math.min(1, phase + (reduced ? 1 : step * 0.53));
+          if (Math.floor(previous * 20 + 1e-6) < Math.floor(phase * 20 + 1e-6)) cue('turn');
+          if (phase === 1) {
+            windMode = null;
+            cue('up');
+          }
+        }
+        return phase !== previous;
+      }
       if (auto) {
         if (kind === 'slide') {
           let u = direction > 0 ? phase : 2 - phase;
@@ -165,6 +220,12 @@
     return {
       load,
       begin,
+      wind,
+      pullDial,
+      returnDial,
+      get number() {
+        return selected;
+      },
       release,
       tick,
       scrub,
@@ -195,7 +256,9 @@
       get moving() {
         return (
           !paused &&
-          (auto ||
+          (windMode === 'return' ||
+            (windMode === 'drive' && (phase < limit || !held)) ||
+            auto ||
             phase !== goal ||
             next > 0 ||
             remaining > 0 ||

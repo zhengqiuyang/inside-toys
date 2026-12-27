@@ -40,3 +40,21 @@ test('An unrelated import cannot accidentally activate a special mechanism', () 
   assert.equal(tactile({ ...pop, id: 'another' }), null);
   assert.equal(tactile({ ...pop, motion: 'turn' }), null);
 });
+test('All four independent lights follow their own lever, even on a fast reversal', () => {
+  const toy = tactile(require('../examples/switches.inside.json'));
+  toy.toggle('lamp-2');
+  toy.toggle('lever-4');
+  toy.tick(0.025, false);
+  assert.equal(toy.display, '2/4');
+  toy.toggle('lever-2');
+  for (let i = 0; i < 12; i++) {
+    toy.tick(0.01, false);
+    for (let n = 1; n <= 4; n++)
+      assert.equal(toy.levels.get('lamp-' + n), toy.levels.get('lever-' + n));
+  }
+  assert.equal(toy.display, '1/4');
+  assert.equal(toy.levels.get('lever-4'), 0.5);
+  toy.reset();
+  toy.tick(0.016, true);
+  assert([...toy.levels.values()].every((x) => x === 0));
+});

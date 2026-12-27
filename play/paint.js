@@ -34,6 +34,7 @@
     text.replace(/[<>&\u2028\u2029]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'));
   async function offlinePage(raw) {
     scope.InsideSpec.validate(raw);
+    await scope.InsideLoader.player();
     const bytes = Uint8Array.from(atob(scope.InsidePlayer), (c) => c.charCodeAt(0));
     const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
     const [head, tail] = await new Response(stream).json();

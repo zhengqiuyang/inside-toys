@@ -353,12 +353,13 @@
       },
       // Intersect the pointer ray with the XY plane of a rotating part.
       // This also reverses the direction naturally when viewed from behind.
-      onDisc(x, y) {
+      onDisc(x, y, centerY = 0, planeZ = 0) {
         pointer.set((x / w) * 2 - 1, 1 - (y / h) * 2);
         ray.setFromCamera(pointer, cam);
         const { origin, direction } = ray.ray;
         if (Math.abs(direction.z) < 0.12) return null;
-        ray.ray.at(-origin.z / direction.z, tmp);
+        ray.ray.at((planeZ - origin.z) / direction.z, tmp);
+        tmp.y -= centerY;
         return { angle: Math.atan2(-tmp.y, tmp.x), radius: Math.hypot(tmp.x, tmp.y) };
       },
       get width() {

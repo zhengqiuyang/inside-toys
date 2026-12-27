@@ -1,0 +1,651 @@
+/* The catalogue uses the same cut-out views as the Play tray. */
+#picker {
+  display: none;
+}
+#pickAll {
+  display: inline-flex;
+  flex: none;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+  min-height: 40px;
+  padding: 0 10px;
+  line-height: 1;
+  border-radius: 8px;
+}
+#pickAll:hover {
+  background: #fff9;
+}
+#app.browsing {
+  --edge: clamp(25px, 4.1vw, 80px);
+  --line: #dfe2df;
+  --ink: #192221;
+  --grey: #515c5a;
+  display: block;
+  position: relative;
+  height: auto;
+  min-height: 100svh;
+  overflow: visible;
+  background: #fafbf9;
+}
+#app.browsing
+  :is(
+    main,
+    nav,
+    #pickAll,
+    #playOpen,
+    #quietPlay,
+    #leaveQuiet,
+    #playFlag,
+    #deskBar,
+    #playBack,
+    #paintTray
+  ) {
+  display: none;
+}
+#app.browsing header {
+  display: flex;
+  position: static;
+  height: 72px;
+  min-height: 0;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1760px;
+  padding: 0 var(--edge);
+  margin: 0 auto;
+  border: none;
+  background: none;
+  gap: 4px;
+}
+#app.browsing .tools {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+#app.browsing .tools button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 40px;
+  border-radius: 10px;
+}
+#app.browsing .tools button:hover {
+  background: #e9ece8;
+  color: var(--ink);
+}
+#app.browsing .tools #boxOpen {
+  width: auto;
+  gap: 7px;
+  padding: 0 14px;
+  font-size: 14px;
+  font-weight: 640;
+  border: 1px solid #d5dbd7;
+  background: white;
+  box-shadow: 0 1px 1px #272e2507;
+  margin-right: 8px;
+}
+#app.browsing .tools #boxOpen:hover {
+  border-color: #969f9a;
+}
+#app.browsing #picker {
+  display: block;
+  width: 100%;
+  max-width: 1760px;
+  margin: 0 auto;
+  padding: 0 var(--edge);
+}
+.pickControls {
+  display: flex;
+  gap: clamp(18px, 3vw, 58px);
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: clamp(22px, 3.5svh, 40px) 0 clamp(18px, 2.8svh, 34px);
+}
+#pickTitle {
+  font-size: clamp(25px, 2.1vw, 38px);
+  font-weight: 820;
+  letter-spacing: -0.045em;
+  line-height: 1.18;
+  white-space: nowrap;
+}
+#pickTabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+#pickTabs button {
+  padding: 0 15px;
+  font-weight: 590;
+  height: 37px;
+  font-size: 14px;
+  color: var(--grey);
+  line-height: 1.2;
+  border-radius: 22px;
+  gap: 6px;
+  position: relative;
+}
+#pickTabs button:hover {
+  background: #edefeb;
+  color: var(--ink);
+}
+#pickTabs button[aria-pressed='true'] {
+  color: white;
+  background: var(--ink);
+}
+#pickTabs button[data-group='stars'] {
+  margin-left: 18px;
+}
+#pickTabs button[data-group='stars']::before {
+  content: '';
+  position: absolute;
+  left: -12px;
+  width: 1px;
+  top: 9px;
+  bottom: 9px;
+  background: #d6dcd8;
+}
+.pickFind {
+  width: clamp(150px, 15vw, 230px);
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 10px;
+  gap: 9px;
+  color: var(--grey);
+  height: 39px;
+  padding-inline: 12px 9px;
+}
+.pickFind:focus-within {
+  border-color: var(--burn);
+  box-shadow: 0 0 0 2px #ea5b2417;
+}
+#pickSearch {
+  background: none;
+  min-width: 0;
+  width: 100%;
+  border: 0;
+  outline: none;
+  padding: 0;
+  height: 100%;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+.pickFind kbd {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 4px;
+  color: #67736f;
+  width: 20px;
+  height: 22px;
+  font: 13px var(--mono);
+  border: 1px solid var(--line);
+}
+.pickFind:has(input:not(:placeholder-shown)) kbd {
+  display: none;
+}
+#pickGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(11px, 1.12vw, 22px);
+}
+.sample {
+  position: relative;
+  min-width: 0;
+  isolation: isolate;
+  border-radius: clamp(14px, 1.35vw, 24px);
+  background: var(--tint);
+  height: clamp(168px, min(16.7vw, calc((100svh - 244px) / 3)), 274px);
+  box-shadow: inset 0 0 0 1px #18383105;
+}
+.sample::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(145deg, #fff4, transparent 68%);
+  pointer-events: none;
+}
+.tile,
+.lucky {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 4%;
+  padding: 6% 8% 7%;
+  color: #182421;
+}
+.tile {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  position: relative;
+}
+.tile img,
+.lucky > svg {
+  display: block;
+  width: 91%;
+  min-height: 0;
+  flex: 1;
+  object-fit: contain;
+  filter: drop-shadow(1px 6px 5px #36251120);
+}
+.tileName {
+  display: block;
+  font-size: clamp(14px, 1.08vw, 18px);
+  font-weight: 640;
+  line-height: 1.4;
+  text-align: center;
+}
+.tile:hover {
+  color: #131916;
+}
+.saveStar {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  width: 37px;
+  height: 37px;
+  color: #4e5954c4;
+  border-radius: 50%;
+}
+.saveStar:hover {
+  background: #ffffff8c;
+  color: #9a350e;
+}
+.saveStar[aria-pressed='true'] {
+  color: #cd440b;
+}
+.saveStar[aria-pressed='true'] svg {
+  fill: #ff6828;
+}
+.newToy {
+  position: absolute;
+  left: 14px;
+  top: 13px;
+  background: #fffdf7;
+  color: #ab3509;
+  font-size: 11px;
+  font-weight: 780;
+  padding: 2px 7px;
+  border-radius: 6px;
+  letter-spacing: 0.025em;
+  line-height: 1.48;
+}
+.lucky {
+  --tint: #f45e2a;
+  color: white;
+}
+.lucky:hover {
+  color: white;
+  background: #e64a1a;
+}
+.lucky > svg {
+  max-width: 70%;
+}
+.pickFoot {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 18px 2px 22px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #57625f;
+}
+#pickEmpty {
+  padding: 14svh 0;
+  text-align: center;
+  color: var(--grey);
+}
+#pickEmpty button {
+  margin-top: 16px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: white;
+  padding: 12px 22px;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .sample {
+    transition:
+      box-shadow 0.18s ease-out,
+      transform 0.2s ease-out;
+  }
+  .sample:hover {
+    box-shadow: 0 7px 16px #2429200d;
+  }
+  .tile img,
+  .lucky > svg {
+    transition:
+      transform 0.24s cubic-bezier(0.2, 0.6, 0.3, 1.16),
+      filter 0.2s ease-out;
+  }
+  .tile:hover img,
+  .lucky:hover > svg {
+    transform: translateY(-3px) scale(1.075) rotate(-3deg);
+    filter: drop-shadow(1px 10px 7px #47352124);
+  }
+  .tile:active img,
+  .lucky:active > svg {
+    transform: scale(0.97);
+  }
+}
+/* Keep the full shelf a single tap away in each viewer. */
+#app.playing #playFlag {
+  display: none;
+}
+.playing #pickAll {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff96;
+  border: 1px solid #21282515;
+  padding-inline: 16px;
+  border-radius: 23px;
+}
+.playing #pickAll:hover {
+  background: white;
+}
+@media (min-width: 1081px) {
+  #deskBar {
+    grid-template-columns: 116px minmax(0, 1fr) 88px;
+    gap: 14px;
+  }
+  #deskSwitch {
+    gap: clamp(3px, 0.4vw, 9px);
+    width: 100%;
+    max-width: 1540px;
+  }
+  #deskSwitch a {
+    flex: 1 0 60px;
+    font-size: clamp(11px, 0.95vw, 14px);
+    min-width: 0;
+  }
+  #deskSwitch a img {
+    max-width: 93%;
+  }
+  #deskHint {
+    font-size: 12px;
+  }
+}
+@media (max-width: 1210px) {
+  #app:not(.playing) #pickAll span {
+    display: none;
+  }
+  #app:not(.playing) #pickAll {
+    padding-inline: 6px;
+  }
+  #pickTabs button {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 1010px) {
+  #pickGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .sample {
+    height: clamp(160px, 21vw, 213px);
+  }
+  .pickControls {
+    display: grid;
+    grid-template-columns: 1fr minmax(170px, 30%);
+    gap: 14px;
+    padding: 18px 0;
+  }
+  #pickTabs {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  .pickFind {
+    width: 100%;
+  }
+}
+@media (max-width: 760px) {
+  #app.browsing {
+    --edge: clamp(14px, 4vw, 25px);
+  }
+  #app.browsing header {
+    height: 58px;
+  }
+  #app.browsing .tools {
+    gap: 0;
+  }
+  #app.browsing .tools #boxOpen {
+    margin-right: 4px;
+    font-size: 13px;
+    height: 34px;
+    padding-inline: 9px;
+  }
+  #app.browsing .tools button {
+    min-width: 34px;
+    width: 34px;
+  }
+  #app:not(.playing) #pickAll {
+    min-width: 33px;
+    padding: 0;
+  }
+  .playing #pickAll {
+    padding-inline: 10px;
+    min-height: 34px;
+    font-size: 13px;
+  }
+  #pickGrid {
+    gap: 10px;
+  }
+  #pickTabs button {
+    font-size: 13px;
+    padding-inline: 10px;
+    height: 35px;
+  }
+  .pickFind kbd {
+    display: none;
+  }
+  .tile img {
+    width: 100%;
+  }
+  .tileName {
+    font-size: 13px;
+  }
+  .newToy {
+    top: 9px;
+    left: 9px;
+  }
+  .saveStar {
+    width: 34px;
+    height: 34px;
+    right: 1px;
+    top: 1px;
+  }
+}
+@media (max-width: 610px) {
+  #pickGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .sample {
+    height: clamp(112px, 32.2vw, 180px);
+    border-radius: 13px;
+  }
+  .pickControls {
+    padding: 13px 0;
+    gap: 12px;
+    grid-template-columns: 1fr minmax(140px, 43%);
+  }
+  #pickTabs {
+    justify-content: space-between;
+    gap: 2px;
+  }
+  #pickTabs button[data-group='stars'] {
+    margin: 0;
+  }
+  #pickTabs button[data-group='stars']::before {
+    display: none;
+  }
+  #pickTabs button {
+    padding: 0 9px;
+    font-size: 13px;
+    gap: 4px;
+  }
+  #pickTabs button svg {
+    width: 15px;
+  }
+  .tile,
+  .lucky {
+    padding: 14% 6% 8%;
+    gap: 4%;
+  }
+  .tileName {
+    font-size: clamp(12px, 3.05vw, 14px);
+    line-height: 1.24;
+  }
+  .saveStar {
+    top: 0;
+    right: 0;
+  }
+  .saveStar svg {
+    width: 16px;
+  }
+  .newToy {
+    font-size: 10px;
+    left: 6px;
+    top: 7px;
+    padding: 1px 5px;
+  }
+  #pickTitle {
+    font-size: 23px;
+  }
+  #pickSearch {
+    font-size: 16px;
+  }
+  .pickFind {
+    padding-inline: 10px 6px;
+    height: 34px;
+    gap: 6px;
+  }
+  .pickFind input::placeholder {
+    font-size: 13px;
+  }
+  .pickFoot {
+    font-size: 11px;
+  }
+  .playing #pickAll {
+    position: static;
+    transform: none;
+  }
+  .playing header {
+    gap: 2px;
+  }
+}
+@media (max-width: 495px) {
+  #pickTabs button {
+    padding-inline: 8px;
+  }
+  #pickTabs button:nth-last-child(-n + 2) svg {
+    display: none;
+  }
+  #app.browsing header #brand small {
+    display: none;
+  }
+  #app.browsing header .tools #boxOpen {
+    font-size: 12px;
+  }
+  #app.playing:not(.coloring) .tools #boxOpen {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  #app.browsing header .tools #boxOpen span,
+  #app:not(.playing) header #brand small {
+    display: none;
+  }
+  #app.browsing .tools #boxOpen {
+    border: none;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  #app.playing #pickAll {
+    padding-inline: 8px;
+    gap: 4px;
+  }
+  #pickTabs button {
+    padding-inline: 6px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 355px) {
+  #app.playing #pickAll span {
+    display: none;
+  }
+  #app:not(.browsing) header .tools {
+    gap: 0;
+  }
+}
+@media (max-width: 610px) {
+  #app.browsing header {
+    height: 54px;
+  }
+  #app.browsing .pickControls {
+    padding: 10px 0;
+    gap: 8px;
+  }
+  #app.browsing .sample {
+    height: clamp(100px, min(32.2vw, calc((100svh - 207px) / 6)), 180px);
+  }
+  #app.browsing :is(.tile, .lucky) {
+    padding: 13px 5px 6px;
+    gap: 3px;
+  }
+  #app.browsing .pickFoot {
+    padding-block: 12px;
+  }
+  #pickTabs button {
+    min-width: 36px;
+  }
+}
+@media (min-width: 1011px) {
+  .sample {
+    height: clamp(145px, min(16.7vw, calc((100svh - 246px) / 3)), 274px);
+  }
+}
+#app[aria-busy='true'] {
+  cursor: progress;
+}
+#app[aria-busy='true']:not(.browsing):not(.playing):not(:has(nav a)) main {
+  visibility: hidden;
+}
+#pickPages {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 18px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+#pickPages button {
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: #e9ece8;
+  font-weight: 600;
+}
+@media (min-width: 385px) and (max-width: 495px) {
+  #app.playing:not(.coloring):has(#playBack[hidden]) .tools #boxOpen {
+    display: flex;
+  }
+}
+@media (max-width: 380px) {
+  #app.playing:not(.coloring):has(#playBack[hidden]) #pickAll span {
+    display: inline;
+  }
+}

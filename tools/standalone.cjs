@@ -60,6 +60,16 @@ function build() {
       return '<style>\n' + css + '\n</style>';
     })
     .replace(/ *<script defer src="([^"]+)"><\/script>\r?\n/g, (_, src) => {
+      if (src === 'play/load.js') {
+        for (const extra of [
+          'vendor/three.min.js',
+          'skills/inside-explainer/assets/stage.js',
+          'play/models.js',
+          'play/english.js',
+          'play/player.js',
+        ])
+          scripts.push(tag(text(extra)));
+      }
       scripts.push(tag(text(src)));
       return '';
     });

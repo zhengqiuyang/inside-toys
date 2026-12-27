@@ -474,6 +474,13 @@
           group.scale.setComponent(j, a.scale[j] + (b.scale[j] - a.scale[j]) * u);
           rotation[j] = (p.rotate[j] + a.rotate[j] + (b.rotate[j] - a.rotate[j]) * u) * radians;
         }
+        // Separated blades still travel with their hub when the rotor turns.
+        if (spread && spec.id === 'pinwheel' && /^blade-[1-4]$/.test(p.id)) {
+          const u = rotation[2] - p.rotate[2] * radians;
+          const [x, y] = p.explode;
+          group.position.x += spread * ((Math.cos(u) - 1) * x - Math.sin(u) * y);
+          group.position.y += spread * (Math.sin(u) * x + (Math.cos(u) - 1) * y);
+        }
         group.rotation.set(...rotation);
         if (p.shell && cut !== lastCut) {
           group.visible = cut < 1;

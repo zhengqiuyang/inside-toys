@@ -82,6 +82,20 @@
         impact(t, 690, 2.2, 0.042, 0.055);
         return;
       }
+      if (material === 'switches') {
+        impact(t, kind === 'up' ? 2060 : 1670, 3.1, 0.22, 0.033);
+        impact(t + 0.014, kind === 'up' ? 630 : 480, 5, 0.17, 0.056);
+        return;
+      }
+      if (material === 'dial') {
+        impact(t, kind === 'turn' ? 1860 : 870, 4, 0.14, 0.031);
+        impact(t + 0.009, kind === 'turn' ? 890 : 480, 3, 0.12, 0.033);
+        return;
+      }
+      if (material === 'pinwheel') {
+        impact(t, 1230, 0.75, 0.026, 0.059);
+        return;
+      }
       if (material === 'pop') {
         impact(t, kind === 'up' ? 680 : 470, 7, 0.34, 0.074);
         impact(t + 0.009, kind === 'up' ? 390 : 260, 6, 0.28, 0.08);

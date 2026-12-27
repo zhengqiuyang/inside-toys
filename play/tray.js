@@ -58,6 +58,21 @@
       ],
       paper: '#ece7dc',
     },
+    dial: {
+      label: ['拨号盘', 'Dial'],
+      hint: ['指尖放进圆孔，顺时针拨到底再松手。', 'Drag a hole clockwise to the stop and let go.'],
+      paper: '#eee8dc',
+    },
+    switches: {
+      label: ['开关排', 'Levers'],
+      hint: ['拨动彩色开关，看看哪盏灯亮了。', 'Flip a lever to light the lamp above it.'],
+      paper: '#e0e9e5',
+    },
+    pinwheel: {
+      label: ['纸风车', 'Pinwheel'],
+      hint: ['沿着纸叶拨一圈，按住铆钉就停。', 'Flick the paper blades. Tap the rivet to stop.'],
+      paper: '#e7ecdf',
+    },
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = tray;
   else scope.InsideTray = tray;

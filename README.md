@@ -1,12 +1,16 @@
 # 拆开看 · Inside
 
-**[在线试玩](https://zhengqiuyang.github.io/inside-toys/#play-bird)**　·　[拆一支圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen)　·　[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)　·　[English](README.en.md)
+**[在线试玩](https://zhengqiuyang.github.io/inside-toys/)**　·　[拆一支圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen)　·　[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)　·　[English](README.en.md)
 
-转动摇柄，木鸟会低头啄蘑菇。点「看结构」，找找藏在鸟尾下的滚轮。
+从图鉴里挑一件，点开就能玩。喜欢转旋钮的可以先试试拨号盘，手指放进 0 号孔，顺时针拨到挡片再松开。打开声音，听听它回去时响了几下。
+
+[![在线选玩具，17 件物品和随机入口](images/picker.png)](https://zhengqiuyang.github.io/inside-toys/)
+
+**新上架**　[旋转拨号盘](https://zhengqiuyang.github.io/inside-toys/#play-dial)　·　[四联拨杆](https://zhengqiuyang.github.io/inside-toys/#play-switches)　·　[纸风车](https://zhengqiuyang.github.io/inside-toys/#play-pinwheel)
 
 **随手玩**　[划一排按泡板](https://zhengqiuyang.github.io/inside-toys/#play-pop)　·　[按几下计数器](https://zhengqiuyang.github.io/inside-toys/#play-counter)　·　[拨一下指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner)　·　[摊开色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan)　·　[捏捏长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder)
 
-[![点开就能玩。手摇点头鸟和蘑菇，下方是九件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
+[![点开就能玩。手摇点头鸟和蘑菇，下方是十二件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
 
 [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)　·　[手摇摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel)　·　[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)　·　[木夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin)
 
@@ -27,7 +31,7 @@
 <a id="start"></a>
 ## 离线玩
 
-下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。十四件物品都在这个文件里。
+下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。十七件物品都在这个文件里。
 
 也可以下载源码，解压后双击根目录的 `index.html`。用 Git 的话，先运行
 
@@ -44,13 +48,18 @@ python -m http.server 8000 --bind 127.0.0.1
 
 然后打开 `http://127.0.0.1:8000/`。
 
-[做自己的模型](#make) · [开发计划](ROADMAP.md) · [参与开发](CONTRIBUTING.md)
+[做自己的模型](#make) · [投稿前自检](docs/review-model.md) · [开发计划](ROADMAP.md) · [参与开发](CONTRIBUTING.md)
 
 <a id="play"></a>
 ## 随手玩
 
-点顶栏的陀螺，或直接打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。用数字键 1 到 9 换玩具。手机上左右滑动底栏，也可以点两边的箭头。
+按 **G** 回图鉴，按 **/** 搜名字，回车打开第一件。点卡片右上角的星星可以收藏。星标和最近玩过的记录只存在这个浏览器里。自己的模型和配色可以另存到玩具盒。
 
+打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。用数字键 1 到 9 换玩具。手机上左右滑动底栏，也可以点两边的箭头。
+
+- **旋转拨号盘**　点一个数字试试，也能自己拖着圆盘拨。选 1 和 0，比较回程。
+- **四联拨杆**　每个拨杆管一盏灯。横着划一遍，也可以只拨中间两根。
+- **纸风车**　慢慢拨一片纸叶，松手后它会再转一会儿。点中心的铆钉可以刹住。
 - **按泡板**　手指划过一排，一次手势里每颗只翻一次。松手再划，就能把它们按回来。空格逐颗按，按满后再按一次复位。
 - **机械计数器**　按住红帽只记一次。按到 99 再按一下，两只数字轮一起回到 00。侧面的黄铜钮随时归零。
 - **色卡扇**　拖着纸片往右拨，十二张色卡就铺开了。往左收拢，还能从侧边读到编号。拖动空白处翻到背面，有一圈小色轮。
@@ -107,13 +116,14 @@ node skills/inside-explainer/scripts/build.cjs examples/clothespin.inside.json c
 | 按键 | 操作 |
 | --- | --- |
 | 空格 | 模型区域或动作按钮获得焦点时，操作当前物件。例如按住长尾夹，松开回弹 |
-| 1 到 9 | 在「随手玩」里直接选一件玩具 |
+| G 和 / | 返回图鉴、搜索玩具 |
+| 1 到 9，0，\[，\] | 在「随手玩」里按底栏顺序切换十二件玩具 |
 | 方向键 | 聚焦模型时转动视角，聚焦滑杆时调整数值 |
 | Shift + 方向键 | 在拆开的模型上拉动当前零件 |
 | + / − / R | 放大、缩小、视角复位 |
 | F / Esc | 切换专注、退出专注或关闭弹窗 |
 
-完整操作需要 WebGL。无法创建三维视图时，五件常见物品和九件桌上玩具提供静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
+完整操作需要 WebGL。无法创建三维视图时，五件常见物品和十二件桌上玩具提供静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
 
 <a id="license"></a>
 ## 许可
