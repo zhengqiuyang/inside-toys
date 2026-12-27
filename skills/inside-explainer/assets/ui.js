@@ -23,7 +23,9 @@
   const single = !!scope.InsideData;
   const resource = (path) => (scope.InsideAsset ? scope.InsideAsset(path) : path);
   let normalHint = '';
-  let en = getPref('lang') === 'en',
+  const linkLang = new URLSearchParams(location.search).get('lang');
+  const linked = linkLang === 'en' || linkLang === 'zh';
+  let en = (linked ? linkLang : getPref('lang')) === 'en',
     item,
     items = [],
     custom = null,
@@ -1174,6 +1176,11 @@
       const distance = $('#distance').value;
       en = !en;
       save('lang', en ? 'en' : 'zh');
+      if (linked && /^https?:$/.test(location.protocol)) {
+        const url = new URL(location.href);
+        url.searchParams.set('lang', en ? 'en' : 'zh');
+        history.replaceState(history.state, '', url);
+      }
       const prev = (playing ? 'play-' : '') + item.id;
       library();
       document.documentElement.lang = en ? 'en' : 'zh-CN';

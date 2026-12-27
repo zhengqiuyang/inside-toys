@@ -1,16 +1,32 @@
 # Inside · 拆开看
 
-A 3D toy box with nine working models. Turn the crank to make the wooden bird peck, then choose **Explode** to see the roller under its tail.
+**[Play in your browser](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)** · [Take apart a pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#pen) · [Download for offline use](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) · [中文](README.md)
 
-[Download Inside](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) · [中文](README.md) · [Model skill](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/inside-explainer.zip) · [Roadmap](ROADMAP.md#english) · [Contributing](CONTRIBUTING.md)
+Turn the orange crank to make the wooden bird peck at the mushroom. Choose **Explode** to see the little roller under its tail.
 
-![Pecking bird with a hand crank and a tray of four toys](images/play.png)
+[![Pecking bird with a hand crank and a tray of four toys](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
+
+[Pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) · [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin)
+
+## Inside the mechanism
+
+| Object | Try this |
+| --- | --- |
+| [Click pen](https://zhengqiuyang.github.io/inside-toys/?lang=en#pen) | Choose Close-up, set the speed to 0.25× and compare two releases. |
+| [Planetary gears](https://zhengqiuyang.github.io/inside-toys/?lang=en#gears) | Drag around the rim of the dial. Follow the black dot on a brass gear. |
+| [Lens iris](https://zhengqiuyang.github.io/inside-toys/?lang=en#iris) | Change the aperture one stop at a time. Look at the pin slots in Cutaway. |
+| [Key switch](https://zhengqiuyang.github.io/inside-toys/?lang=en#switch) | Find the instant when the contacts touch. How much travel is left? |
+| [Rocker switch](https://zhengqiuyang.github.io/inside-toys/?lang=en#rocker) | Look at the copper blade as you press the opposite end. |
+
+Select **Explode** to pull a single part out of the assembly. Let go to return it. **Focus** hides the reading panel. The camera button saves a transparent PNG at the current angle.
+
+[![A click pen in section with its spring, refill, cam and plunger labelled](images/inside.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#pen)
 
 ## Run locally
 
-Save `Inside.html` to your computer. Open it in a browser, select **EN** and click the spinning top in the header. Turn the orange dial or press Space. All models, scripts and fonts are local.
+Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All nine models work offline.
 
-To work from source, download and extract the repository or clone it. Open `index.html` from the extracted folder. On GitHub, HTML links show the source.
+To work from source, open `index.html` in the extracted repository or clone it first.
 
 ```sh
 git clone https://github.com/zhengqiuyang/inside-toys.git
@@ -23,23 +39,13 @@ If local files are restricted, serve the root folder on loopback.
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8000/`. Sound starts off. Use the orange button, a touch screen or the keyboard. All nine exhibits are available in Chinese and English.
+Open `http://127.0.0.1:8000/`.
 
-![A click pen in section with its spring, refill, cam and plunger labelled](images/inside.png)
-
-| Object | Try this |
-| --- | --- |
-| Click pen | Choose Close-up, set the speed to 0.25× and compare two releases. |
-| Planetary gears | Drag around the rim of the dial. Follow the black dot on a brass gear. |
-| Lens iris | Change the aperture one stop at a time. Look at the pin slots in Cutaway. |
-| Key switch | Find the instant when the contacts touch. How much travel is left? |
-| Rocker switch | Look at the copper blade as you press the opposite end. |
-
-Select **Explode** to pull a single part out of the assembly. Let go to return it. **Focus** hides the reading panel. The camera button saves a transparent PNG at the current angle.
+[Model skill](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/inside-explainer.zip) · [Roadmap](ROADMAP.md#english) · [Contributing](CONTRIBUTING.md)
 
 ## Play
 
-Choose the spinning top in the header. Turn the handle of the [wooden bird](index.html#play-bird) and watch its beak tap the mushroom. The [Ferris wheel](index.html#play-wheel), [desk bell](index.html#play-bell) and [clothespin](index.html#play-clothespin) are in the bottom tray. Switch toys with 1–4, choose **Explode** to see the mechanism or press Escape to leave.
+Click the spinning top in the header or open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Switch toys with 1–4. To see the striker at work, open the [desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell), choose **Explode**, switch to **Cutaway** and press the plunger. Sound starts off.
 
 Choose **Paint**, pick a part and select one of its swatches. This works with your own imported models too. Use **Save as** before reloading.
 

@@ -45,6 +45,20 @@ const centre = async (p, sel) => {
 };
 const current = (p, id) => p.locator('nav a[href="#' + id + '"][aria-current]').waitFor();
 
+test('Shared links open the requested toy and language without changing saved preferences', async (t) => {
+  const p = await opened(t, pageUrl + '?lang=en#play-bird');
+  assert.equal(await p.getAttribute('html', 'lang'), 'en');
+  assert.ok(await p.isVisible('.playing #act[data-model="bird"]'));
+  assert.equal(await p.evaluate(() => localStorage.getItem('inside.lang')), null);
+  await p.goto(pageUrl + '?lang=zh#play-wheel');
+  assert.equal(await p.getAttribute('html', 'lang'), 'zh-CN');
+  assert.ok(await p.isVisible('.playing #act[data-model="wheel"]'));
+  await p.click('#lang');
+  await p.goto(pageUrl + '?lang=unknown#rocker');
+  assert.equal(await p.getAttribute('html', 'lang'), 'en');
+  await current(p, 'rocker');
+});
+
 test('A held press stops, release latches and the next click retracts', async (t) => {
   const p = await opened(t);
   await current(p, 'pen');

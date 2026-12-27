@@ -1,17 +1,33 @@
 # 拆开看 · Inside
 
-一个可以拆开玩的 3D 玩具盒。转动摇柄，让木鸟啄一下蘑菇。点「看结构」，就能找到藏在鸟尾下面的滚轮。
+**[在线试玩](https://zhengqiuyang.github.io/inside-toys/#play-bird)**　·　[拆一支圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen)　·　[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)　·　[English](README.en.md)
 
-[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) · [English](README.en.md) · [做自己的模型](#make) · [开发计划](ROADMAP.md) · [参与开发](CONTRIBUTING.md)
+转动橙色摇柄，木鸟就会低头啄蘑菇。点「看结构」，能找到藏在鸟尾下的滚轮。
 
-![手摇点头鸟和蘑菇，底下可以换摩天轮、前台铃和木夹](images/play.png)
+[![点开就能玩。手摇点头鸟和蘑菇，下方是四件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
+
+[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)　·　[手摇摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel)　·　[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)　·　[木夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin)
+
+## 拆开看里面
+
+| 物件 | 试试看 |
+| --- | --- |
+| [按动圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen) | 点「看近处」，调到 0.25×。比较两次松手后凸轮停的位置。 |
+| [行星齿轮组](https://zhengqiuyang.github.io/inside-toys/#gears) | 沿着橙色旋钮转，盯住金色齿轮上的黑点。 |
+| [镜头光圈](https://zhengqiuyang.github.io/inside-toys/#iris) | 把开口收小一档，再选「剖面」看小销钉。 |
+| [机械键盘轴](https://zhengqiuyang.github.io/inside-toys/#switch) | 慢慢拖动动作刻度，看看红轴落到底之前，两个金色触点有没有碰到。 |
+| [翘板开关](https://zhengqiuyang.github.io/inside-toys/#rocker) | 按一下，在铜片刚翻过去时停住。 |
+
+点「拆开」，可以拖走单个零件，放开它就归位。切到「专注」会收起说明，留下模型和控制钮。点相机保存当前角度的透明底 PNG。每件物品的「资料与说明」里标出了哪些结构有文献依据，哪些出于演示需要做了简化。
+
+[![点开圆珠笔剖面，笔头的弹簧与笔尾的凸轮同时可见](images/inside.png)](https://zhengqiuyang.github.io/inside-toys/#pen)
 
 <a id="start"></a>
-## 打开就能玩
+## 离线玩
 
-下载上面的 `Inside.html`，存到电脑后用浏览器打开。点顶栏的陀螺，转动橙色旋钮，或者按空格。声音默认关闭，想听按铃声再打开。九件物品都能离线玩。
+下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。九件物品都在这个文件里。
 
-也可以下载并解压源码，双击根目录的 `index.html`。使用 Git 的话，先运行
+也可以下载源码，解压后双击根目录的 `index.html`。用 Git 的话，先运行
 
 ```sh
 git clone https://github.com/zhengqiuyang/inside-toys.git
@@ -24,26 +40,16 @@ cd inside-toys
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-然后打开 `http://127.0.0.1:8000/`。下面的物件链接标出本地入口，GitHub 上点开 HTML 会显示源码。
+然后打开 `http://127.0.0.1:8000/`。
 
-![圆珠笔剖面和动作控制，笔头的弹簧与笔尾的凸轮同时可见](images/inside.png)
-
-| 物件 | 试试看 |
-| --- | --- |
-| 按动圆珠笔 | 点「看近处」，调到 0.25×。比较两次松手后凸轮停的位置。 |
-| 行星齿轮组 | 沿着橙色旋钮转，盯住金色齿轮上的黑点。 |
-| 镜头光圈 | 把开口收小一档，再选「剖面」看小销钉。 |
-| 机械键盘轴 | 慢慢拖动动作刻度，看看红轴落到底之前，两个金色触点有没有碰到。 |
-| 翘板开关 | 按一下，在铜片刚翻过去时停住。 |
-
-点「拆开」，可以拖走单个零件，放开它就归位。切到「专注」会收起说明，留下模型和控制钮。点相机保存当前角度的透明底 PNG。每件物品的「资料与说明」里标出了哪些结构有文献依据，哪些出于演示需要做了简化。
+[做自己的模型](#make) · [开发计划](ROADMAP.md) · [参与开发](CONTRIBUTING.md)
 
 <a id="play"></a>
 ## 随手玩
 
-点顶栏的陀螺，或直接打开[点头鸟](index.html#play-bird)。拧动摇柄，鸟尾往上一翘，鸟嘴就啄到蘑菇顶。想让它自己玩，点一下「循环」。
+点顶栏的陀螺，或直接打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。数字键 1 到 4 可以切换玩具。
 
-底下还有[手摇摩天轮](index.html#play-wheel)、[前台铃](index.html#play-bell)和[木夹](index.html#play-clothespin)。数字键 1 到 4 可以切换。点「看结构」拆开铃，切到「剖面」再按住铃顶，就能看见敲击点。按 Esc 退出。
+试试[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)。点「看结构」，切到「剖面」，再按住铃顶，就能看见小锤敲在哪儿。想听铃声，打开声音。
 
 **配色** 里点一下鸟身或吊舱，再选要改的色块。同一个零件里，有几处用了同一种颜色就会一起变。导入自己的模型也能这么改。
 
