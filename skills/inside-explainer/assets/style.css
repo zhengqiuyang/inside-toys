@@ -1405,3 +1405,22 @@ html:has(.focused) {
     animation: none !important;
   }
 }
+#toyClear:not([hidden]) {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  font-size: 12px;
+  min-height: 27px;
+  white-space: nowrap;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+#toyClear b {
+  margin-right: 4px;
+}
+#toyClear:hover span {
+  text-decoration: underline;
+}
+#toyClear:not([hidden]) + .key {
+  display: none;
+}

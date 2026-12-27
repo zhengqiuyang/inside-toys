@@ -3,7 +3,8 @@
   'use strict';
   scope.InsideDesk = function (tools) {
     const { $, app, t, icon, make, resource, reset, savePicture } = tools;
-    const painter = scope.InsidePaint(tools);
+    const collection = scope.InsideCollection(tools);
+    const painter = scope.InsidePaint({ ...tools, collection });
     const tray = scope.InsideTray;
     const ids = Object.keys(tray);
     const models = JSON.parse(JSON.stringify({ ...scope.InsideToys, clothespin: scope.InsideClip }));
@@ -12,7 +13,14 @@
     let back = 'pen',
       last = 'bird',
       index = 0,
-      local = null;
+      local = null,
+      active = null;
+    function quiet(on = !app.classList.contains('quiet')) {
+      if (painter.isOpen() || (on && app.classList.contains('desk-flat'))) return;
+      app.classList.toggle('quiet', on);
+      if (on) $('#model').focus({ preventScroll: true });
+      tools.schedule();
+    }
     function toys(fromData) {
       return ids.map((id) => {
         const data = t(true, false) ? models[id] : scope.InsideToyEnglish(id, models[id]);
@@ -47,6 +55,8 @@
         'afterbegin',
         `
         <a id="playOpen" href="#play-bird" aria-label="${label}" title="${label}">${symbol}<span>${label}</span></a>
+        <button id="boxOpen" class="desk-detail" aria-label="${t('玩具盒', 'Toy box')}" title="${t('玩具盒', 'Toy box')}">${icon('box', 19)}<span>${t('玩具盒', 'Toy box')}</span></button>
+        <button id="quietPlay" class="desk-detail" aria-label="${t('沉浸模式', 'Immersive mode')}" title="${t('沉浸模式', 'Immersive mode')} · F">${icon('focus', 19)}</button>
         <a class="desk-detail" id="playBack" href="#pen" title="${t('退出随手玩', 'Leave Play')}" aria-label="${t('退出随手玩', 'Leave Play')}">${icon('close', 21)}</a>`
       );
       $('header').insertAdjacentHTML(
@@ -64,6 +74,7 @@
       app.insertAdjacentHTML(
         'beforeend',
         `
+        <button id="leaveQuiet" aria-label="${t('退出沉浸模式', 'Leave immersive mode')}" title="Esc">${icon('exit', 20)}</button>
         <div class="desk-detail" id="deskBar" role="region" aria-label="${t('玩具与视角', 'Toys and view')}">
           <div class="rack">
             <button id="toyPrev" aria-label="${t('上一件', 'Previous toy')}">${icon('left', 20)}</button>
@@ -81,11 +92,19 @@
       resize.observe($('#deskSwitch'));
       $('#toyPrev').onclick = () => step(-1);
       $('#toyNext').onclick = () => step(1);
+      $('#boxOpen').onclick = () => collection.show(active?.raw);
+      $('#quietPlay').onclick = () => quiet(true);
+      $('#leaveQuiet').onclick = () => {
+        quiet(false);
+        $('#quietPlay').focus({ preventScroll: true });
+      };
       $('#deskReset').onclick = reset;
       $('#deskImage').onclick = savePicture;
       painter.bind();
     }
     function sync(item, playing, offline) {
+      active = item;
+      if (!playing || offline) app.classList.remove('quiet');
       painter.sync(item);
       $('#toast').hidden = true;
       const shelf = $('#deskSwitch');
@@ -145,7 +164,8 @@
     }
     function key(e) {
       if (e.key === 'Escape') {
-        if (painter.isOpen()) painter.close();
+        if (app.classList.contains('quiet')) quiet(false);
+        else if (painter.isOpen()) painter.close();
         else $('#playBack').click();
         return true;
       }
@@ -175,6 +195,7 @@
     return {
       toys,
       bind,
+      quiet,
       sync,
       key,
       pick: painter.pick,

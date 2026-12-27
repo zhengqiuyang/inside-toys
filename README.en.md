@@ -4,9 +4,9 @@
 
 Turn the orange crank to make the wooden bird peck at the mushroom. Choose **Explode** to see the little roller under its tail.
 
-**New toys** · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder)
+**Play** · [Bubble board](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-pop) · [Tally counter](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-counter) · [Fidget spinner](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-spinner) · [Swatch fan](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-fan) · [Binder clip](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-binder)
 
-[![Pecking bird with a hand crank and a tray of seven toys](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
+[![Pecking bird with a hand crank and a tray of nine toys](images/play.png)](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird)
 
 [Pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird) · [Ferris wheel](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-wheel) · [Desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell) · [Clothespin](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-clothespin)
 
@@ -26,7 +26,7 @@ Select **Explode** to pull a single part out of the assembly. Let go to return i
 
 ## Run locally
 
-Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All twelve models work offline.
+Save [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html) and open it in your browser. Select **EN** for English. All fourteen models work offline.
 
 To work from source, open `index.html` in the extracted repository or clone it first.
 
@@ -47,11 +47,17 @@ Open `http://127.0.0.1:8000/`.
 
 ## Play
 
-Click the spinning top in the header or open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Use 1–7 to switch toys, or swipe the tray on your phone.
+Click the spinning top in the header or open the [pecking bird](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bird). Turn the orange dial or press Space. Use 1–9 to switch toys, or swipe the tray on your phone.
 
+- **Bubble board** · Swipe a row. Each bubble flips once per gesture. Lift and swipe again to reverse it. Space pops the next bubble and resets a full board.
+- **Tally counter** · Hold the red button to count once. After 99 the drums roll to 00. Tap the brass knob to clear.
 - **Swatch fan** · Slide right to spread the twelve cards, left to read the numbered tabs. Drag the background to see the colour wheel on the back.
 - **Fidget spinner** · Flick the rim either way and let it coast. Tap to stop. With reduced motion on, press the dial for a quarter turn.
 - **Binder clip** · Hold the wire handles together and watch the jaws open. Release to snap them shut.
+
+Press **F** to hide the controls. Press **Esc** to return.
+
+Open **Toy box** to keep a named copy with its colours. You can undo the last removal until you close the box. Back up the box before switching browsers or closing a session without storage. Imports append copies and number duplicate names. The limit is 100 toys or 16 MiB per box. Counts and bubble positions are temporary.
 
 To see the striker at work, open the [desk bell](https://zhengqiuyang.github.io/inside-toys/?lang=en#play-bell), choose **Explode**, switch to **Cutaway** and press the plunger. Sound starts off.
 
@@ -79,7 +85,7 @@ Pick a new output filename. A standalone model also offers its JSON file under S
 
 - Focus the canvas with Tab. Use arrow keys to orbit, Shift + arrows to pull the selected part in Explode, and Space to operate.
 - Use + and − to zoom. R resets the view. F toggles Focus. Esc leaves Focus or closes a dialog.
-- Full interaction needs WebGL. Without WebGL, all twelve exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
+- Full interaction needs WebGL. Without WebGL, all fourteen exhibits have stills and all models have a parts list. With reduced motion on, a click advances the bird, wheel or spinner by a quarter turn. You can still drag the dial for finer control. Looping starts only on request.
 
 ## Fold a paper copy
 

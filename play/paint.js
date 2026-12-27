@@ -42,7 +42,7 @@
       type: 'text/html;charset=utf-8',
     });
   }
-  function create({ $, t, app, make, icon, paint, toast, dialog, paper, schedule }) {
+  function create({ $, t, app, make, icon, paint, toast, dialog, paper, schedule, collection }) {
     function save() {
       const raw = item.raw;
       if (sizeOf(raw) > maxBytes)
@@ -71,7 +71,12 @@
       const booklet = make('button', t('排成八页小刊', 'Make an eight-page zine'), 'row');
       booklet.type = 'button';
       booklet.onclick = paper;
+      const keep = make('button', t('放入玩具盒', 'Save to toy box'), 'row');
+      keep.id = 'boxSave';
+      keep.type = 'button';
+      keep.onclick = () => collection.save(raw);
       container.append(
+        keep,
         first,
         model,
         booklet,

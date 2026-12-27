@@ -317,6 +317,145 @@
         ],
       },
     },
+    pop: {
+      name: 'Bubble board',
+      intro:
+        'Pop a few bubbles and turn the board over. You can press the same ones back from this side.',
+      action: 'Pop',
+      stages: ['Up', 'Flat', 'Inverted', 'Flat', 'Up'],
+      parts: {
+        'pop-01': [
+          'Coral 1',
+          'The top is rounded. Turn the board over and the same skin makes a hollow for a fingertip.',
+        ],
+        'pop-02': [
+          'Coral 2',
+          'The edge stays in its seat. Only the middle of the dome turns through the hole.',
+        ],
+        'pop-03': [
+          'Coral 3',
+          'Halfway through a press, the dome is lower but the opening is still the same width.',
+        ],
+        'pop-04': ['Coral 4', 'Look along the edge. The crown stands above the rim.'],
+        'lip-01': [
+          'Coral lips',
+          'Each lip narrows at the middle to meet the edge of a dome. Pull the row out to see all four openings.',
+        ],
+        'pop-05': [
+          'Apricot 1',
+          'Sight across the rows. The apricot dome and the coral one behind it are the same height.',
+        ],
+        'pop-06': [
+          'Apricot 2',
+          'The centre travels furthest under your finger. The edge barely moves.',
+        ],
+        'pop-07': [
+          'Apricot 3',
+          'A short bridge of thicker material separates this bubble from the next opening.',
+        ],
+        'pop-08': [
+          'Apricot 4',
+          'Once the dome turns inside out, you can follow the inner curve to the bottom of the hollow.',
+        ],
+        'lip-02': [
+          'Apricot lips',
+          'Both sides have a rounded lip so you can press from either face.',
+        ],
+        'pop-09': [
+          'Mint 1',
+          'There is no backing plate. A finger on this side can push the bubble back again.',
+        ],
+        'pop-10': ['Mint 2', 'A real popper can stay inverted after you lift your finger.'],
+        'pop-11': [
+          'Mint 3',
+          'In this model the skin flattens and flips. It leaves out the little folds in real silicone.',
+        ],
+        'pop-12': [
+          'Mint 4',
+          'Look from the side after pressing. A darker band runs just inside the lip.',
+        ],
+        'lip-03': [
+          'Mint lips',
+          'There is an open hole behind each lip. Nothing blocks the dome from turning through it.',
+        ],
+        'pop-13': [
+          'Lake blue 1',
+          'The blue row has the same curved section as the three rows above it.',
+        ],
+        'pop-14': [
+          'Lake blue 2',
+          'The skin bends as the dome passes through the board. Two arcs here trace its inside and outside surfaces.',
+        ],
+        'pop-15': [
+          'Lake blue 3',
+          'Turn the board around its upright axis. The blue row stays at the bottom, but left and right swap places.',
+        ],
+        'pop-16': [
+          'Lake blue 4',
+          'The frame curves around the last bubble. Its dome is the same size as the ones in the middle.',
+        ],
+        'lip-04': [
+          'Lake blue lips',
+          'Each ring sits against the wall of a hole, joining the thin skin to the thicker board.',
+        ],
+        upper: [
+          'Upper plate',
+          'Each of the sixteen holes goes right through the plate, leaving room for a dome to spring out on the other side.',
+        ],
+        lower: [
+          'Lower plate',
+          'A real board can be moulded in one piece. The model splits it in two to show the holes.',
+        ],
+        border: [
+          'Rolled edge',
+          'The rim is thicker than the flat plate. Grip it with one hand and press with the other.',
+        ],
+      },
+    },
+    counter: {
+      name: 'Tally counter',
+      intro: 'Press the red button to count one. Stop at 09 and watch both drums on the next press.',
+      action: 'Count',
+      stages: ['Ready', 'Press', 'Advance', 'Release', 'Return'],
+      parts: {
+        plunger: [
+          'Count button',
+          'A crossbar sits below the red button. Press down and its right end pushes the pawl.',
+        ],
+        ones: [
+          'Ones drum',
+          'Ten faces run round the drum. One tooth on the ratchet brings the next number into the window.',
+        ],
+        tens: [
+          'Tens drum',
+          'Watch 09 turn into 10. The tens drum steps once as the ones drum passes from 9 to 0. The carry gears are omitted.',
+        ],
+        pawl: [
+          'Pawl',
+          'The ratchet has ten teeth. As the button rises the tip steps out of the way, then slips behind the next tooth.',
+        ],
+        spring: [
+          'Return spring',
+          'The lower end rests on a bracket. Watch the gaps between turns narrow as the crossbar descends.',
+        ],
+        axle: [
+          'Axle',
+          'Both drums turn on this axle, but neither is fixed to the other. The side bearings support the ends.',
+        ],
+        reset: [
+          'Reset knob',
+          'The side knob returns both drums to 00. The cams and linkage behind it are left out of this model.',
+        ],
+        case: [
+          'Housing',
+          'The two sides hold the axle level. The pawl slides down through a guide on the right.',
+        ],
+        panel: [
+          'Faceplate',
+          'Only one number on each drum fits in the window. Try the cutaway to see which number comes next.',
+        ],
+      },
+    },
   };
   scope.InsideToyEnglish = (id, model) => {
     const { parts, ...words } = copy[id];

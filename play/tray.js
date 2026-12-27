@@ -42,6 +42,22 @@
       hint: ['捏住两根钢丝，看看夹口能张多大。', 'Squeeze the wire handles to open the jaws.'],
       paper: '#e2e9ed',
     },
+    pop: {
+      label: ['按泡板', 'Bubbles'],
+      hint: [
+        '顺着一排划过去。再划回来，圆泡就弹回原位。',
+        'Swipe across a row. Swipe back to pop it out again.',
+      ],
+      paper: '#e4e9e7',
+    },
+    counter: {
+      label: ['计数器', 'Counter'],
+      hint: [
+        '按一下红帽记一次。按到 09，再看左边的数字。',
+        'Press the red button. At 09, watch the left drum.',
+      ],
+      paper: '#ece7dc',
+    },
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = tray;
   else scope.InsideTray = tray;

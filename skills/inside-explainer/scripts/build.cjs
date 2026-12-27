@@ -17,9 +17,17 @@ function load(file) {
 }
 function build(data) {
   validate(data);
-  const code = ['three.min', 'spec', 'stage', 'click', 'motion', 'shell', 'booklet', 'ui'].map(
-    (name) => read(name + '.js')
-  );
+  const code = [
+    'three.min',
+    'spec',
+    'stage',
+    'click',
+    'motion',
+    'tactile',
+    'shell',
+    'booklet',
+    'ui',
+  ].map((name) => read(name + '.js'));
   const licenses = [read('three-LICENSE.txt'), read('../LICENSE')].join('\n\n');
   return `<!doctype html>
 <html lang="zh-CN">

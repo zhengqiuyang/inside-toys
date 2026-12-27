@@ -88,6 +88,7 @@
             <button id="act"><span class="cap"></span></button>
             <div class="action">
               <strong id="verb"></strong>
+              <button id="toyClear" hidden><b></b> ${icon('reset', 13)}<span></span></button>
               <span class="key">${t('空格键', 'Space')}</span>
             </div>
             <div class="auto">

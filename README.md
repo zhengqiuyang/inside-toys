@@ -4,9 +4,9 @@
 
 转动摇柄，木鸟会低头啄蘑菇。点「看结构」，找找藏在鸟尾下的滚轮。
 
-**新玩具**　[拨一下指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner)　·　[摊开色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan)　·　[捏捏长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder)
+**随手玩**　[划一排按泡板](https://zhengqiuyang.github.io/inside-toys/#play-pop)　·　[按几下计数器](https://zhengqiuyang.github.io/inside-toys/#play-counter)　·　[拨一下指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner)　·　[摊开色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan)　·　[捏捏长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder)
 
-[![点开就能玩。手摇点头鸟和蘑菇，下方是七件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
+[![点开就能玩。手摇点头鸟和蘑菇，下方是九件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
 
 [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)　·　[手摇摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel)　·　[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)　·　[木夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin)
 
@@ -27,7 +27,7 @@
 <a id="start"></a>
 ## 离线玩
 
-下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。十二件物品都在这个文件里。
+下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。十四件物品都在这个文件里。
 
 也可以下载源码，解压后双击根目录的 `index.html`。用 Git 的话，先运行
 
@@ -49,17 +49,23 @@ python -m http.server 8000 --bind 127.0.0.1
 <a id="play"></a>
 ## 随手玩
 
-点顶栏的陀螺，或直接打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。用数字键 1 到 7 换玩具。手机上左右滑动底栏，也可以点两边的箭头。
+点顶栏的陀螺，或直接打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。用数字键 1 到 9 换玩具。手机上左右滑动底栏，也可以点两边的箭头。
 
+- **按泡板**　手指划过一排，一次手势里每颗只翻一次。松手再划，就能把它们按回来。空格逐颗按，按满后再按一次复位。
+- **机械计数器**　按住红帽只记一次。按到 99 再按一下，两只数字轮一起回到 00。侧面的黄铜钮随时归零。
 - **色卡扇**　拖着纸片往右拨，十二张色卡就铺开了。往左收拢，还能从侧边读到编号。拖动空白处翻到背面，有一圈小色轮。
 - **指尖陀螺**　沿着外圈往任一方向拨，松手看它慢慢停。想让它立刻停下，按一下就行。
 - **长尾夹**　捏住钢丝柄别放，看看另一头的夹口。松开手，它会自己弹回去。
+
+按 **F** 或点右上角的四角图标，暂时收起工具栏。按 **Esc** 回来。
 
 试试[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)。点「看结构」，切到「剖面」，再按住铃顶，就能看见小锤敲在哪儿。想听铃声，打开声音。
 
 **配色** 里点一下鸟身或吊舱，再选要改的色块。同一个零件里，有几处用了同一种颜色就会一起变。导入自己的模型也能这么改。
 
-在「配色 → 另存为」里选一种带走。刷新页面前记得保存。
+**玩具盒**能存下名字、模型和配色。打开盒子，点「存入当前玩具」。换浏览器前请下载整盒备份。重新导入会追加副本，重名自动编号。最近一次移除可以在关盒前撤销。每盒上限 100 件、16 MiB。浏览器不允许本地存储时，关闭页面前请先导出。按泡和计数进度不写入备份。
+
+在「配色 → 另存为」里也能存进玩具盒，或者挑一种格式带走。
 
 - **单件网页** 可以直接发给朋友。对方打开 HTML 就能转动、拆开和看零件。文件只带这一件和播放器。
 - **可编辑模型** 保存成 `.inside.json`。拖回主页面能接着改。同一零件里换成一样颜色的色块，重新打开后会合在一起。
@@ -101,13 +107,13 @@ node skills/inside-explainer/scripts/build.cjs examples/clothespin.inside.json c
 | 按键 | 操作 |
 | --- | --- |
 | 空格 | 模型区域或动作按钮获得焦点时，操作当前物件。例如按住长尾夹，松开回弹 |
-| 1 到 7 | 在「随手玩」里直接选一件玩具 |
+| 1 到 9 | 在「随手玩」里直接选一件玩具 |
 | 方向键 | 聚焦模型时转动视角，聚焦滑杆时调整数值 |
 | Shift + 方向键 | 在拆开的模型上拉动当前零件 |
 | + / − / R | 放大、缩小、视角复位 |
 | F / Esc | 切换专注、退出专注或关闭弹窗 |
 
-完整操作需要 WebGL。无法创建三维视图时，五件常见物品和七件桌上玩具提供静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
+完整操作需要 WebGL。无法创建三维视图时，五件常见物品和九件桌上玩具提供静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
 
 <a id="license"></a>
 ## 许可

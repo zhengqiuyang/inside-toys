@@ -73,8 +73,8 @@ node --test tests/browser.cjs
 
 ## 重建图片与视频 · Media
 
-- `node tools/standalone.cjs Inside.html` 把整个展览、字体、七件桌上玩具和纸样放入一个离线页面，只需 Node.js。
-- `node tools/gallery.cjs` 更新说明页截图和十二张 WebGL 降级图。需要 Playwright。
+- `node tools/standalone.cjs Inside.html` 把整个展览、字体、九件桌上玩具和纸样放入一个离线页面，只需 Node.js。
+- `node tools/gallery.cjs` 更新说明页截图和十四张 WebGL 降级图。需要 Playwright。
 - `node tools/film.cjs frames --proof` 预览关键帧。把 `frames` 换成空文件夹路径。
 - `node tools/film.cjs preview.mp4` 渲染 36 秒、1920 × 1080、每秒 30 帧的无声短片。需要 Playwright 和能编码 H.264 的 FFmpeg。请指定新文件。
 - 字体变动请查看[子集构建说明](fonts/README.md)。

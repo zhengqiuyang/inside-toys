@@ -82,6 +82,16 @@
         impact(t, 690, 2.2, 0.042, 0.055);
         return;
       }
+      if (material === 'pop') {
+        impact(t, kind === 'up' ? 680 : 470, 7, 0.34, 0.074);
+        impact(t + 0.009, kind === 'up' ? 390 : 260, 6, 0.28, 0.08);
+        return;
+      }
+      if (material === 'counter') {
+        impact(t, kind === 'up' ? 1590 : 2540, 4, 0.14, 0.038);
+        if (kind === 'down') impact(t + 0.018, 780, 5, 0.21, 0.043);
+        return;
+      }
       if (material === 'binder') {
         impact(t, kind === 'up' ? 3620 : 2150, 6, 0.18, 0.045);
         impact(t + 0.004, 895, 4, 0.19, 0.052);

@@ -27,12 +27,16 @@
   const linked = linkLang === 'en' || linkLang === 'zh';
   let en = (linked ? linkLang : getPref('lang')) === 'en',
     item,
+    tactile = null,
+    previewMotion = false,
     items = [],
     custom = null,
     viewer = null;
   const t = (cn, eng) => (en ? eng : cn);
   const clicks = scope.InsideClick(),
-    motion = scope.InsideMotion((kind) => clicks.play(kind, item.originalId || item.id));
+    motion = scope.InsideMotion((kind) => {
+      if (!tactile?.levels) clicks.play(kind, item.originalId || item.id);
+    });
   let mode = 'outer',
     labels = getPref('labels') !== 'off',
     focus = false,
@@ -73,6 +77,14 @@
       dialog,
       paper,
       schedule,
+      openToy(raw) {
+        scope.InsideSpec.validate(raw);
+        custom = raw;
+        library();
+        select('play-local');
+        location.hash = 'play-local';
+        $('#model').focus({ preventScroll: true });
+      },
       paint(index, hex) {
         viewer?.tint(index, hex);
         schedule();
@@ -103,7 +115,7 @@
       raw,
       // These profiles travel with the v1 examples in single-file exports too.
       flywheel: d.id === 'spinner' && d.motion === 'turn',
-      grip: d.id === 'binder' && d.motion === 'press',
+      grip: ['binder', 'pop', 'counter'].includes(d.id) && d.motion === 'press',
       start: d.id === 'fan' && d.motion === 'slide' ? 0.75 : 0,
       short: d.name,
       latin: t('本地模型', 'Local file'),
@@ -164,6 +176,9 @@
       space = false;
       pull = null;
       app.classList.remove('dragging');
+      if (item?.id !== next.id || item?.raw !== next.raw)
+        tactile = scope.InsideTactile(next, clicks.play);
+      previewMotion = false;
       motion.load(next);
       viewer?.mount(next);
       selected = next.first;
@@ -173,6 +188,8 @@
       $('#distance').value = '100';
     }
     item = next;
+    $('#toyClear').hidden = !tactile;
+    $('#toyClear span').textContent = tactile?.levels ? t('复位', 'Reset') : t('归零', 'Clear');
     document.title = item.name + ' · ' + t('拆开看', 'Inside');
     renderNav();
     $('#model').setAttribute(
@@ -380,12 +397,20 @@
     s.textContent = speed + '×';
     s.setAttribute('aria-label', t('切换速度，当前 ', 'Change speed, currently ') + speed + '×');
   }
+  function clearToy() {
+    tactile?.reset();
+    scrub(0);
+    previewMotion = false;
+    clicks.play('up', item.originalId || item.id);
+  }
   function scrub(v) {
+    previewMotion = true;
     motion.scrub(v);
     updateAuto();
     schedule();
   }
   function begin() {
+    previewMotion = false;
     motion.begin(pref.matches);
     updateAuto();
     schedule();
@@ -395,6 +420,7 @@
     schedule();
   }
   function cycle() {
+    previewMotion = false;
     motion.play(!motion.playing);
     updateAuto();
     schedule();
@@ -499,6 +525,13 @@
     clock = now;
     const previous = motion.phase;
     motion.tick(dt, pref.matches);
+    if (tactile && previous < 0.5 && motion.phase >= 0.5) tactile.next();
+    const settling = tactile?.tick(dt, pref.matches);
+    if (tactile) {
+      const label = $('#toyClear b'),
+        value = previewMotion ? '—' : tactile.display;
+      if (label.textContent !== value) label.textContent = value;
+    }
     if ((item.originalId || item.id) === 'bell' && previous < 0.5 && motion.phase >= 0.5)
       clicks.play('chime', 'bell');
     const approach = (a, b) =>
@@ -507,11 +540,21 @@
     cut = approach(cut, goalCut);
     if (viewer && !offline) {
       stepPart(dt);
-      viewer.draw({ phase: motion.phase, spread, cut, pull, dt, playing, reduced: pref.matches });
+      viewer.draw({
+        phase: motion.phase,
+        tactile: previewMotion ? null : tactile,
+        spread,
+        cut,
+        pull,
+        dt,
+        playing,
+        reduced: pref.matches,
+      });
       placeLabels();
     }
     tickReadout();
     if (
+      settling ||
       motion.moving ||
       spread !== goalGap ||
       cut !== goalCut ||
@@ -557,7 +600,10 @@
     schedule();
   }
   function toggleFocus() {
-    if (playing) return;
+    if (playing) {
+      desk.quiet();
+      return;
+    }
     if (offline && !focus) return;
     focus = !focus;
     app.classList.toggle('focused', focus);
@@ -1011,6 +1057,18 @@
       drag = { hit, pluck: true, x0: x, y0: y, moved: false };
       return;
     }
+    if (tactile?.levels?.has(hit)) {
+      scrub(0);
+      previewMotion = false;
+      drag = { bubbles: new Set([hit]), x, y };
+      tactile.toggle(hit);
+      return;
+    }
+    if (tactile && !tactile.levels && hit === 'reset') {
+      drag = { zero: true };
+      clearToy();
+      return;
+    }
     const op = hit && ['turn', 'slide'].includes(item.motion);
     const press =
       hit &&
@@ -1038,6 +1096,22 @@
       return;
     }
     const d = drag;
+    if (d.zero) return;
+    if (d.bubbles) {
+      // Sample along the stroke so a fast swipe does not skip holes.
+      const count = Math.min(48, Math.max(1, Math.ceil(Math.hypot(x - d.x, y - d.y) / 12)));
+      for (let i = 1; i <= count; i++) {
+        const key = viewer.pick(d.x + ((x - d.x) * i) / count, d.y + ((y - d.y) * i) / count);
+        if (tactile?.levels?.has(key) && !d.bubbles.has(key)) {
+          d.bubbles.add(key);
+          tactile.toggle(key);
+          schedule();
+        }
+      }
+      d.x = x;
+      d.y = y;
+      return;
+    }
     if (!d.moved && Math.hypot(x - d.x0, y - d.y0) < 4) return;
     d.moved = true;
     app.classList.add('dragging');
@@ -1101,6 +1175,7 @@
     const d = drag;
     drag = null;
     app.classList.remove('dragging');
+    if (d.zero || d.bubbles) return;
     if (d.pickColor) {
       if (!d.moved && e.type === 'pointerup') desk.pick(d.hit);
     } else if (d.pluck) {
@@ -1117,6 +1192,7 @@
   }
   function bind() {
     if (desk) desk.bind();
+    $('#toyClear').onclick = clearToy;
     const node = $('#model');
     if (!node.dataset.bound) {
       node.dataset.bound = 'true';

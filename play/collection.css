@@ -1,0 +1,197 @@
+/* The stripes are sampled from the saved model, including its custom paint. */
+dialog:has(.toyBox) {
+  width: min(510px, 94vw);
+  max-height: 86dvh;
+}
+.toyBox {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  padding-top: 4px;
+  overflow-wrap: anywhere;
+}
+.toyBox button {
+  min-height: 44px;
+}
+.boxButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.boxButtons button {
+  flex: 1 0 auto;
+  padding: 8px 13px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.boxButtons .boxPrimary {
+  color: #fff;
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.boxButtons .boxPrimary:hover {
+  background: var(--burn);
+  border-color: var(--burn);
+}
+.toyBox label {
+  font-size: 14px;
+  font-weight: 600;
+}
+#boxName {
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+  margin-top: -7px;
+  border: 1px solid #23241f60;
+  border-radius: 6px;
+  color: var(--ink);
+  background: white;
+  font-size: 16px;
+}
+.boxNote,
+.boxWarning,
+.boxUndoLine {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--burn);
+}
+.boxNote:empty,
+#boxList:empty {
+  display: none;
+}
+.boxUndoLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #f2ede3;
+  border-radius: 6px;
+  padding: 0 10px;
+  color: var(--ink);
+}
+#boxUndo {
+  flex-shrink: 0;
+  min-width: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.boxEmpty {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  padding: 32px 16px;
+  text-align: center;
+  text-wrap: balance;
+  background: #efeee9;
+  border-radius: 8px;
+}
+.boxEmpty svg {
+  color: var(--burn);
+}
+.boxEmpty p,
+.boxFoot {
+  color: var(--grey);
+}
+#content .boxFoot {
+  font-size: 13px;
+}
+#boxList,
+.boxPreview {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--rule);
+}
+#boxList li {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  border-bottom: 1px solid var(--rule);
+}
+#boxList button {
+  min-width: 44px;
+  padding: 4px 6px;
+  font-size: 13px;
+  outline-offset: -1px;
+}
+#boxList button[data-action='open'] {
+  display: grid;
+  width: 100%;
+  min-height: 72px;
+  padding: 12px 6px 12px 0;
+  grid-template-columns: 40px minmax(0, 1fr) 16px;
+  gap: 10px;
+  text-align: left;
+}
+.boxSwatches {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  border-radius: 7px;
+  overflow: hidden;
+  outline: 1px solid #27252016;
+  outline-offset: -1px;
+  background: #f0ede4;
+}
+.boxSwatches i {
+  flex: 1;
+  height: 100%;
+}
+.boxToyLabel {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.boxToyLabel strong {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 650;
+}
+.boxToyLabel small {
+  font-size: 12px;
+  color: var(--grey);
+}
+.boxPreview {
+  max-height: 33dvh;
+  overflow: auto;
+}
+.boxPreview li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 14px;
+}
+@media (max-width: 480px) {
+  dialog:has(.toyBox) form {
+    padding: 12px 15px 22px;
+  }
+  .boxButtons button {
+    padding: 8px;
+    font-size: 13px;
+  }
+  #boxList button[data-action='open'] {
+    grid-template-columns: 30px minmax(0, 1fr);
+    gap: 7px;
+  }
+  #boxList button[data-action='open'] > span:last-child {
+    display: none;
+  }
+  .boxSwatches {
+    height: 34px;
+  }
+  #boxList button {
+    padding-inline: 4px;
+  }
+  .boxToyLabel strong {
+    font-size: 14px;
+  }
+}
+@media (max-width: 380px) {
+  #boxAdd {
+    flex-basis: 100%;
+  }
+}

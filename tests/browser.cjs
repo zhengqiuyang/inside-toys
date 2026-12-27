@@ -627,6 +627,8 @@ test('Each new toy keeps its controls after saving and reopening a single HTML f
     ['fan', 750, 1000],
     ['spinner', 0, 250],
     ['binder', 0, 1000],
+    ['pop', 0, 1000],
+    ['counter', 0, 1000],
   ]) {
     await p.goto(pageUrl + '#play-' + id);
     await p.waitForSelector('#act[data-model="' + id + '"]');
@@ -642,6 +644,8 @@ test('Each new toy keeps its controls after saving and reopening a single HTML f
       await phase(single, rest);
       await single.click('#act');
       await phase(single, after);
+      if (id === 'counter' || id === 'pop')
+        assert.equal(await single.textContent('#toyClear b'), id === 'counter' ? '01' : '1/16');
       await single.close();
     } finally {
       fs.unlinkSync(file);
@@ -649,4 +653,106 @@ test('Each new toy keeps its controls after saving and reopening a single HTML f
     await p.keyboard.press('Escape');
     await p.click('#paintDone');
   }
+});
+const waitForCount = (page, text) =>
+  page.waitForFunction((text) => document.querySelector('#toyClear b').textContent === text, text);
+
+test('A quick swipe flips each bubble once even when the pointer doubles back', async (t) => {
+  const p = await opened(t, pageUrl + '#play-pop', { viewport: { width: 1100, height: 720 } });
+  await waitForCount(p, '0/16');
+  await p.mouse.move(427, 195);
+  await p.mouse.down();
+  await p.mouse.move(700, 211);
+  await p.mouse.move(427, 195);
+  await p.mouse.up();
+  await waitForCount(p, '4/16');
+  await p.click('#toyClear');
+  await waitForCount(p, '0/16');
+  await p.waitForTimeout(170);
+  await p.mouse.click(427, 195);
+  await waitForCount(p, '1/16');
+  await p.waitForTimeout(170);
+  await p.mouse.click(427, 195);
+  await waitForCount(p, '0/16');
+  await p.click('#quietPlay');
+  await p.waitForSelector('#leaveQuiet');
+  assert(!(await p.isVisible('#deskBar')));
+  await p.keyboard.press('Space');
+  await waitForCount(p, '1/16');
+  await p.keyboard.press('Escape');
+  assert(await p.isVisible('#deskBar'));
+  await p.keyboard.press('f');
+  await p.click('#leaveQuiet');
+  assert(await p.isVisible('#quietPlay'));
+});
+test('A held plunger counts once, 09 carries and reset clears both drums on touch', async (t) => {
+  const p = await opened(t, pageUrl + '#play-counter', {
+    viewport: { width: 390, height: 800 },
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  await waitForCount(p, '00');
+  await p.mouse.move(...(await centre(p, '#act')));
+  await p.mouse.down();
+  await phase(p, 500);
+  await p.waitForTimeout(180);
+  await waitForCount(p, '01');
+  await p.mouse.up();
+  await phase(p, 1000);
+  for (let i = 2; i <= 10; i++) {
+    await p.tap('#act');
+    await waitForCount(p, String(i).padStart(2, '0'));
+  }
+  await p.tap('#inspect');
+  await current(p, 'counter');
+  await waitForCount(p, '10');
+  await p.goBack();
+  await p.waitForSelector('.playing #act');
+  await waitForCount(p, '10');
+  await p.touchscreen.tap(311, 390);
+  await waitForCount(p, '00');
+  await p.touchscreen.tap(195, 243);
+  await waitForCount(p, '01');
+  await p.tap('#toyClear');
+  await waitForCount(p, '00');
+});
+test('A painted toy survives reload, undo and a backup round trip', async (t) => {
+  const p = await opened(t, pageUrl + '#play-bird');
+  const row = '#boxList [data-action="open"]';
+  await p.click('#mix');
+  await p.selectOption('#inkPart', 'bird');
+  await p.click('#palette button[data-color="#295998"]');
+  await p.click('#saveInk');
+  await p.click('#boxSave');
+  await p.fill('#boxName', 'Blue bird');
+  await p.click('#boxConfirm');
+  await p.waitForSelector(row);
+  const backup = await getDownload(p, '#boxBackup');
+  assert.equal(JSON.parse(backup).items.length, 1);
+  assert(
+    JSON.parse(backup)
+      .items[0].parts.find((x) => x.id === 'bird')
+      .shapes.some((x) => x.color === '#295998')
+  );
+  await p.reload();
+  await p.click('#boxOpen');
+  await p.waitForSelector(row);
+  assert.match(await p.innerText(row), /Blue bird/);
+  await p.click('#boxList [data-action="remove"]');
+  await p.click('#boxUndo');
+  await p.waitForSelector(row);
+  await p.setInputFiles('#boxFile', {
+    name: 'box.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(backup),
+  });
+  await p.click('#boxConfirm');
+  await p.waitForSelector('#boxList li:nth-child(2)');
+  assert.equal(await p.locator(row).count(), 2);
+  await p.locator(row).last().click();
+  await p.waitForSelector('#act[data-model="local"]');
+  assert.equal(await p.innerText('h1'), 'Blue bird');
+  await p.click('#mix');
+  await p.selectOption('#inkPart', 'bird');
+  assert.equal(await p.inputValue('#inkColor'), '#295998');
 });

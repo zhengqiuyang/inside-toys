@@ -491,11 +491,21 @@
       });
       return { id: p.id, group, anchor };
     });
-    function update({ phase, spread, cut } = {}) {
+    function update({ phase, spread, cut, tactile } = {}) {
       const t = clamp(phase),
         amount = clamp(spread),
         section = clamp(cut);
-      for (const draw of updates) draw(t, amount, section);
+      for (const [i, draw] of updates.entries()) {
+        const part = parts[i];
+        draw(tactile?.levels?.get(part.id) ?? t, amount, section);
+        if (tactile?.digits != null) {
+          const ones = tactile.digits % 10;
+          if (part.id === 'ones') part.group.rotation.x = (ones * Math.PI) / 5;
+          if (part.id === 'tens')
+            part.group.rotation.x =
+              ((Math.floor(tactile.digits / 10) + Math.max(0, ones - 9)) * Math.PI) / 5;
+        }
+      }
     }
     update();
     // One material per shape, in file order. Repainting does not rebuild the geometry.

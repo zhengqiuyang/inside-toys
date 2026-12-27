@@ -57,11 +57,16 @@ The sample uses generic geometry. The three labelled spring elements represent a
 
 The bird, wheel and desk bell are original illustrative designs. Motion follows keyframes. The cabins stay level, and the bell uses a synthesized impact. The repository tests in `tests/toys.cjs` sample contact and alignment across a full cycle.
 
-以下三件是本项目为交互绘制的原创示意，使用与代码相同的 MIT 许可。几何尺寸、配色和时间参数均为演示设定。
+以下五件是本项目为交互绘制的原创示意，使用与代码相同的 MIT 许可。几何尺寸、配色和时间参数均为演示设定。
 
 - [色卡扇](examples/fan.inside.json)的纸片共用一根铆杆，按固定比例同时转动。实物可逐片翻开。十二组色样用于屏幕展示，编号只表示顺序。
 - [指尖陀螺](examples/spinner.inside.json)的三只配重等距布置。轴承钢珠固定展示，省略保持架和滚道的曲面。松手后的转速按简化的摩擦模型衰减。
 - [长尾夹](examples/binder.inside.json)把钢片的弹性弯曲简化为两处折角上的转动。钢丝头沿卷边的中心移动，卷边和钢丝之间留出示意间隙。
+
+- [按泡板](examples/pop.inside.json)的圆泡先沿轴向压扁，再翻面鼓起。每颗位置独立保留。没有计算硅胶的拉伸和褶皱。
+- [机械计数器](examples/counter.inside.json)用两只十面轮显示数字。按钮、弹簧和拨爪随按压移动，进位和归零由程序驱动，省略两轮间的进位齿和复位连杆。
+
+The bubble board and tally counter are original MIT-licensed designs. Flattening and flipping approximate the flexible domes. Code advances the drums and returns them to zero. The carry gear and reset linkage are omitted.
 
 The swatch fan, spinner and binder clip are original MIT-licensed illustrations. The cards move in unison. Numbers indicate their order only. The spinner uses a simplified friction model and stationary bearing balls. Two pivots approximate the flex of a single folded sheet of steel in the clip.
 

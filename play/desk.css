@@ -347,7 +347,7 @@ dialog #content a.row {
 }
 #deskSwitch a {
   display: flex;
-  flex: 0 0 clamp(78px, 7.3vw, 124px);
+  flex: 0 0 clamp(73px, 6.25vw, 116px);
   flex-direction: column;
   scroll-snap-align: center;
   gap: 3px;
@@ -1078,4 +1078,74 @@ dialog #content a.row {
   .deskShots {
     flex-direction: column;
   }
+}
+#leaveQuiet,
+.playing.coloring #quietPlay,
+.playing.desk-flat #quietPlay,
+.playing.coloring #boxOpen {
+  display: none;
+}
+.playing .tools #boxOpen {
+  display: flex;
+  width: auto;
+  gap: 5px;
+  align-items: center;
+  padding-inline: 8px;
+  font-size: 14px;
+}
+.playing.coloring .tools #boxOpen {
+  display: none;
+}
+@media (max-width: 900px) {
+  .playing .tools #boxOpen span {
+    display: none;
+  }
+  .playing .tools #boxOpen {
+    padding-inline: 6px;
+  }
+}
+@media (max-width: 640px) {
+  .playing #playFlag {
+    display: none;
+  }
+}
+@media (max-width: 420px) {
+  .playing .action:has(#toyClear:not([hidden])) {
+    flex-direction: column;
+    gap: 0;
+  }
+}
+#app.playing.quiet {
+  display: block;
+  position: relative;
+  min-height: 0;
+  height: 100svh;
+}
+#app.playing.quiet :is(header, aside, #heading, #console, #deskBar, #paintTray) {
+  display: none;
+}
+#app.playing.quiet :is(main, .stage, #model) {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+}
+#app.playing.quiet #leaveQuiet {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: max(12px, env(safe-area-inset-top));
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff8;
+  z-index: 5;
+}
+#app.playing.quiet #leaveQuiet:hover {
+  background: white;
 }
