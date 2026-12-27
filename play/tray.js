@@ -1,0 +1,48 @@
+/* Order here sets the tray, number keys, offline images and gallery. */
+(function (scope) {
+  'use strict';
+  const tray = {
+    bird: {
+      label: ['点头鸟', 'Bird'],
+      hint: ['转一圈，鸟嘴就啄一下蘑菇。', 'One turn, one tap on the mushroom.'],
+      paper: '#efe8da',
+    },
+    wheel: {
+      label: ['摩天轮', 'Wheel'],
+      hint: ['摇慢一点，看看红色吊舱的椅背。', 'Crank slowly. Watch the seat in the red cabin.'],
+      paper: '#e3ecec',
+    },
+    bell: {
+      label: ['前台铃', 'Bell'],
+      hint: [
+        '按一下铃顶。想听铃声，点右上角的小喇叭。',
+        'Tap the plunger. Turn on sound to hear the bell.',
+      ],
+      paper: '#e4e9e0',
+    },
+    clothespin: {
+      modelId: 'wooden-clothespin', // Keep both the original v1 ID and its shorter share link.
+      label: ['晾衣夹', 'Clip'],
+      hint: ['捏住右边，左边就松开了。', 'Squeeze on the right to open the jaws.'],
+      paper: '#f3e8dc',
+    },
+    fan: {
+      label: ['色卡扇', 'Swatches'],
+      hint: ['按住纸片往右拨开，往左收拢。', 'Slide the cards right to spread them, left to close.'],
+      paper: '#f1ebe2',
+      start: 0.75,
+    },
+    spinner: {
+      label: ['陀螺', 'Spinner'],
+      hint: ['沿外圈拨一下，按住就停。', 'Flick the rim either way. Touch to stop.'],
+      paper: '#e8e6dc',
+    },
+    binder: {
+      label: ['长尾夹', 'Binder'],
+      hint: ['捏住两根钢丝，看看夹口能张多大。', 'Squeeze the wire handles to open the jaws.'],
+      paper: '#e2e9ed',
+    },
+  };
+  if (typeof module !== 'undefined' && module.exports) module.exports = tray;
+  else scope.InsideTray = tray;
+})(globalThis);

@@ -178,6 +178,145 @@
         ],
       },
     },
+    fan: {
+      name: 'Swatch fan',
+      action: 'One step',
+      stages: ['Closed', '¼ open', 'Half open', '¾ open', 'Open'],
+      intro:
+        'Slide right to fan out the cards or left to close them. A real deck lets you turn one card at a time. Here all twelve move together.',
+      parts: {
+        'leaf-01': [
+          'Indigo',
+          'The cross in the top left is a registration mark. Printers use it to line up the inks. The indigo gets lighter towards the rivet.',
+        ],
+        cap: [
+          'Brass cap',
+          'The cap is wider than the hole, so the top card stays on the pin. Cutaway hides both the cap and the washer to reveal the pin.',
+        ],
+        'leaf-12': [
+          'Carmine',
+          'Turn the deck over. All twelve colours form a wheel on the back. Four lines below leave room to jot down the swatch numbers.',
+        ],
+        pin: [
+          'Rivet pin',
+          'All twelve cards turn around this pin. Each hole is a little wider than the pin. The flange at the back supports the last card.',
+        ],
+        'leaf-02': [
+          'Ultramarine',
+          'Close the deck. The first tab on the left reads 02. Open it again and see which card covers that tab.',
+        ],
+        'leaf-03': [
+          'Lake blue',
+          'At the halfway point, a thin white line separates lake blue from ultramarine.',
+        ],
+        'leaf-04': [
+          'Peacock blue',
+          'Look along the edge between 03 and 04. Peacock blue has a little more green in it than lake blue.',
+        ],
+        'leaf-05': [
+          'Pine green',
+          'Pine green is darker than its neighbours. Turn the deck over and look for the dark green tab.',
+        ],
+        'leaf-06': [
+          'Grass green',
+          'Pull the card out to see all four shades of green. The lightest one sits closest to the rivet.',
+        ],
+        'leaf-07': [
+          'Yellow-green',
+          'Cards 07, 08 and 09 use dark ink for their numbers. It stands out against these lighter colours.',
+        ],
+        'leaf-08': [
+          'Gamboge',
+          'Compare the cards on either side of this yellow. One leans towards green and the other towards orange.',
+        ],
+        'leaf-09': [
+          'Tangerine',
+          'Close the fan a little. The number at the tip travels much farther than the tab near the pin.',
+        ],
+        'leaf-10': [
+          'Red-orange',
+          'The numbers switch back to light ink at 10. Pull the card out to see how pink the palest shade looks.',
+        ],
+        'leaf-11': [
+          'Vermilion',
+          'Vermilion has more orange in it than carmine. Choose Explode to open a gap between the last two cards.',
+        ],
+        washer: [
+          'Washer',
+          'The washer sits between the cap and the indigo card. Small gaps between the cards make the layers easier to count from the side.',
+        ],
+      },
+    },
+    spinner: {
+      name: 'Fidget spinner',
+      action: 'Spin',
+      stages: ['Start', '¼ turn', '½ turn', '¾ turn', 'One turn'],
+      intro:
+        'Follow the orange arrow around the rim. Choose Cutaway to see the bearing under the thumb cap.',
+      parts: {
+        rotor: [
+          'Three-arm rotor',
+          'Turn the rotor a third of a turn clockwise. The outline looks the same, but the orange arrow is now on the lower right.',
+        ],
+        weights: [
+          'Brass weights',
+          'The three rings have the same mass and sit at equal distances from the axle. Your finger has more leverage near the rim.',
+        ],
+        cap: [
+          'Thumb cap',
+          'Pinch the two caps with one hand. The little dot on the front cap stays still as the arms spin.',
+        ],
+        outer: [
+          'Outer race',
+          'The outer race fits into the rotor. In Cutaway, watch the line on its rim travel past the balls.',
+        ],
+        inner: [
+          'Inner race and balls',
+          'The inner race sits on the axle. The balls normally roll between the races. Here they stay in place for a closer look. The cage and curved grooves are omitted.',
+        ],
+        axle: [
+          'Axle and back cap',
+          'The axle runs through the inner race into a socket in the front cap. The axle and back cap are drawn as one piece.',
+        ],
+      },
+    },
+    binder: {
+      name: 'Binder clip',
+      action: 'Squeeze',
+      stages: ['Closed', 'Squeeze', 'Open', 'Let go', 'Closed'],
+      intro:
+        'Turn the clip sideways. Squeeze the wire handles together and watch the jaws move apart.',
+      parts: {
+        'front-wire': [
+          'Front handle',
+          'The wire rests on the front fold. Press the loop in and the short ends below the fold pry the rolled edge out.',
+        ],
+        'front-jaw': [
+          'Front jaw',
+          'Follow the sloping sheet from the mouth to the spine. The model approximates bending by rotating the jaw about the fold.',
+        ],
+        'front-curl': [
+          'Front curls',
+          'The sheet curls into a socket at each end. Choose Cutaway to see the wire ends inside.',
+        ],
+        'back-wire': [
+          'Rear handle',
+          'Each handle rocks on its own fold. From the side, compare the distance travelled by the loop and the jaws.',
+        ],
+        'back-jaw': [
+          'Rear jaw',
+          'When you let go, the spring steel closes the jaws. In a real clip the two jaws and spine form a single sheet.',
+        ],
+        'back-curl': [
+          'Rear curls',
+          'The pins enter the curls from the sides. A little extra clearance makes the two materials easier to see.',
+        ],
+        spine: [
+          'Spine',
+          'The wire handles rest on these two rounded folds. The flat strip between them sets the depth of the stack the clip can hold.',
+        ],
+      },
+    },
   };
   scope.InsideToyEnglish = (id, model) => {
     const { parts, ...words } = copy[id];

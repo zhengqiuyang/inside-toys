@@ -4,21 +4,9 @@
   scope.InsideDesk = function (tools) {
     const { $, app, t, icon, make, resource, reset, savePicture } = tools;
     const painter = scope.InsidePaint(tools);
-    const ids = ['bird', 'wheel', 'bell', 'clothespin'];
+    const tray = scope.InsideTray;
+    const ids = Object.keys(tray);
     const models = JSON.parse(JSON.stringify({ ...scope.InsideToys, clothespin: scope.InsideClip }));
-    const short = () => [
-      t('点头鸟', 'Bird'),
-      t('摩天轮', 'Wheel'),
-      t('前台铃', 'Bell'),
-      t('晾衣夹', 'Clip'),
-    ];
-    const notes = () => [
-      t('转一圈，鸟嘴就啄一下蘑菇。', 'One turn, one tap on the mushroom.'),
-      t('摇慢一点，看看红色吊舱的椅背。', 'Crank slowly. Watch the seat in the red cabin.'),
-      t('按住铃顶，松手等它弹回来。', 'Press the top and let it spring back.'),
-      t('捏住右边，左边就松开了。', 'Squeeze on the right to open the jaws.'),
-    ];
-    const paints = ['#efe8da', '#e3ecec', '#e4e9e0', '#f3e8dc'];
     const symbol = `<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 6-4h4l6 4-8 8zm6-4V3h4v3M4 10q8 3 16 0M12 18v2M6 19c-5 2 3 4 11 2 3-.8 3-2 1-2"/></svg>`;
     const palette = `<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M12 3a9 9 0 1 0 0 18c5 0-1-6 4-6h1q5 0 4-5A9 9 0 0 0 12 3Z"/><circle cx="7" cy="12" r=".7"/><circle cx="10" cy="8" r=".7"/><circle cx="15" cy="8" r=".7"/></svg>`;
     let back = 'pen',
@@ -26,17 +14,33 @@
       index = 0,
       local = null;
     function toys(fromData) {
-      return ids.map((id, i) => {
+      return ids.map((id) => {
         const data = t(true, false) ? models[id] : scope.InsideToyEnglish(id, models[id]);
         return {
           ...fromData(data),
           id,
           toy: true,
-          short: short()[i],
+          short: t(...tray[id].label),
+          start: tray[id].start || 0,
           latin: t('桌上玩具', 'Desk toy'),
         };
       });
     }
+    function reveal() {
+      const shelf = $('#deskSwitch');
+      const current = shelf?.querySelector('[aria-current]');
+      if (!current || !shelf.clientWidth) return;
+      const delta = current.getBoundingClientRect().left - shelf.getBoundingClientRect().left;
+      if (delta < 0 || delta + current.offsetWidth > shelf.clientWidth)
+        shelf.scrollLeft += delta + (current.offsetWidth - shelf.clientWidth) / 2;
+    }
+    function step(by) {
+      const shelf = $('#deskSwitch');
+      const pos = Array.from(shelf.children).indexOf(shelf.querySelector('[aria-current]'));
+      const count = shelf.children.length;
+      if (count) shelf.children[(pos + by + count) % count].click();
+    }
+    const resize = new ResizeObserver(reveal);
     function bind() {
       const label = t('随手玩', 'Play');
       $('.tools').insertAdjacentHTML(
@@ -61,7 +65,11 @@
         'beforeend',
         `
         <div class="desk-detail" id="deskBar" role="region" aria-label="${t('玩具与视角', 'Toys and view')}">
-          <div id="deskSwitch" role="group" aria-label="${t('选择玩具', 'Choose a toy')}"></div>
+          <div class="rack">
+            <button id="toyPrev" aria-label="${t('上一件', 'Previous toy')}">${icon('left', 20)}</button>
+            <div id="deskSwitch" role="group" aria-label="${t('选择玩具', 'Choose a toy')}"></div>
+            <button id="toyNext" aria-label="${t('下一件', 'Next toy')}">${icon('right', 20)}</button>
+          </div>
           <div class="deskShots">
             <button id="deskReset" aria-label="${t('视角复位', 'Reset view')}" title="${t('视角复位', 'Reset view')}">${icon('reset', 19)}</button>
             <button id="deskImage" aria-label="${t('保存透明 PNG', 'Save transparent PNG')}" title="${t('保存透明 PNG', 'Save transparent PNG')}">${icon('camera', 20)}</button>
@@ -69,6 +77,10 @@
           <div id="deskHint">${icon('orbit', 18)}${t('拖空白处换角度', 'Drag outside to orbit')}</div>
         </div>`
       );
+      resize.disconnect();
+      resize.observe($('#deskSwitch'));
+      $('#toyPrev').onclick = () => step(-1);
+      $('#toyNext').onclick = () => step(1);
       $('#deskReset').onclick = reset;
       $('#deskImage').onclick = savePicture;
       painter.bind();
@@ -87,34 +99,49 @@
       if (index >= 0) last = item.id;
       app.classList.toggle('desk-flat', offline);
       $('#mix').hidden = offline;
-      app.style.setProperty('--desk-bg', paints[index] || '#ecebe4');
+      const entry = tray[item.id];
+      app.style.setProperty('--desk-bg', entry?.paper || '#ecebe4');
       $('#playBack').href = '#' + back;
       $('#inspect').href = '#' + item.id;
-      $('#number').textContent = index < 0 ? 'JSON' : '0' + (index + 1) + ' / 04';
+      $('#number').textContent =
+        index < 0 ? 'JSON' : '0' + (index + 1) + ' / ' + String(ids.length).padStart(2, '0');
       $('#objectType').textContent =
         index < 0 ? t('本地模型', 'Local file') : t('桌上玩具', 'Desk toy');
-      $('#intro').textContent = notes()[index] || item.intro;
+      $('#intro').textContent = entry ? t(...entry.hint) : item.intro;
       const focused = shelf.contains(document.activeElement);
-      shelf.replaceChildren();
       const links = local ? [...ids, 'local'] : ids;
-      for (const [i, key] of links.entries()) {
-        const a = make('a', '');
-        a.href = '#play-' + key;
-        if (key === item.id) a.setAttribute('aria-current', 'page');
-        if (key === 'local') {
-          a.innerHTML = icon('file', 30);
-          a.title = local.name;
-        } else {
-          const img = new Image();
-          img.alt = '';
-          img.draggable = false;
-          img.src = resource('images/play-' + key + '.webp');
-          a.append(img);
-        }
-        a.append(make('span', short()[i] || t('我的', 'Mine')));
-        shelf.append(a);
+      if (shelf.childElementCount !== links.length) {
+        shelf.replaceChildren(
+          ...links.map((key, i) => {
+            const a = make('a', '');
+            a.href = '#play-' + key;
+            const label = tray[key] ? t(...tray[key].label) : t('我的', 'Mine');
+            if (i < 9) {
+              a.dataset.key = String(i + 1);
+              a.setAttribute('aria-keyshortcuts', String(i + 1));
+              a.title = label + ' · ' + (i + 1);
+            }
+            if (key === 'local') {
+              a.innerHTML = icon('file', 30);
+              a.title = local.name;
+            } else {
+              const img = new Image();
+              img.alt = '';
+              img.draggable = false;
+              img.src = resource('images/play-' + key + '.webp');
+              a.append(img);
+            }
+            a.append(make('span', label));
+            return a;
+          })
+        );
       }
-      if (focused) shelf.querySelector('[aria-current]')?.focus({ preventScroll: true });
+      if (local) shelf.lastElementChild.title = local.name;
+      shelf.querySelector('[aria-current]')?.removeAttribute('aria-current');
+      const current = shelf.children[links.indexOf(item.id)];
+      current.setAttribute('aria-current', 'page');
+      if (focused) current.focus({ preventScroll: true });
+      reveal();
     }
     function key(e) {
       if (e.key === 'Escape') {
@@ -123,16 +150,25 @@
         return true;
       }
       if (e.target.matches('input,select') || painter.isOpen()) return false;
-      if (/^[1-5]$/.test(e.key)) {
-        $('#deskSwitch').children[Number(e.key) - 1]?.click();
+      const shelf = $('#deskSwitch');
+      if (/^[1-9]$/.test(e.key) && shelf.children[Number(e.key) - 1]) {
+        shelf.children[Number(e.key) - 1].click();
         return true;
       }
-      if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && $('#deskSwitch').contains(e.target)) {
-        const links = $('#deskSwitch').children;
+      if (shelf.contains(e.target)) {
+        const links = shelf.children;
         const pos = Array.from(links).indexOf(e.target.closest('a'));
-        e.preventDefault();
-        links[(pos + (e.key === 'ArrowLeft' ? -1 : 1) + links.length) % links.length].click();
-        return true;
+        const keys = {
+          ArrowLeft: (pos - 1 + links.length) % links.length,
+          ArrowRight: (pos + 1) % links.length,
+          Home: 0,
+          End: links.length - 1,
+        };
+        if (Object.hasOwn(keys, e.key)) {
+          e.preventDefault();
+          links[keys[e.key]].click();
+          return true;
+        }
       }
       return false;
     }

@@ -12,7 +12,7 @@ const file = (name) => path.resolve(__dirname, '..', name);
 test('English copy keeps the same parts, geometry, travel and stages', () => {
   const scope = {};
   vm.runInNewContext(fs.readFileSync(file('play/english.js'), 'utf8'), scope);
-  for (const id of ['bird', 'bell', 'wheel', 'clothespin']) {
+  for (const id of Object.keys(require('../play/tray.js'))) {
     const raw = JSON.parse(fs.readFileSync(file('examples/' + id + '.inside.json'), 'utf8'));
     const english = structuredClone(scope.InsideToyEnglish(id, raw));
     const a = validate(raw),
@@ -61,4 +61,24 @@ test('Color changes preserve geometry and never mutate the repository examples',
     colors
   );
   assert.equal(JSON.stringify(raw), original);
+});
+
+test('Every toy has a working registry entry, still image and bilingual play links', () => {
+  const tray = require('../play/tray.js');
+  const zh = fs.readFileSync(file('README.md'), 'utf8');
+  const en = fs.readFileSync(file('README.en.md'), 'utf8');
+  for (const [id, entry] of Object.entries(tray)) {
+    assert.equal(require(file('examples/' + id + '.inside.json')).id, entry.modelId || id);
+    for (const copy of [entry.hint, entry.label]) {
+      assert.equal(copy.length, 2);
+      assert.ok(copy.every((value) => value.trim().length > 0));
+    }
+    assert.match(entry.paper, /^#[0-9a-f]{6}$/i);
+    assert.equal(
+      fs.readFileSync(file('images/play-' + id + '.webp')).toString('ascii', 8, 12),
+      'WEBP'
+    );
+    assert.ok(zh.includes('/#play-' + id + ')'), id);
+    assert.ok(en.includes('/?lang=en#play-' + id + ')'), id);
+  }
 });

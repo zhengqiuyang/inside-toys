@@ -73,6 +73,20 @@
       }
       if (t - last < 0.043) return;
       last = t;
+      if (material === 'fan') {
+        impact(t, 2210, 0.7, 0.026, 0.058);
+        impact(t + 0.008, 980, 1.1, 0.022, 0.042);
+        return;
+      }
+      if (material === 'spinner') {
+        impact(t, 690, 2.2, 0.042, 0.055);
+        return;
+      }
+      if (material === 'binder') {
+        impact(t, kind === 'up' ? 3620 : 2150, 6, 0.18, 0.045);
+        impact(t + 0.004, 895, 4, 0.19, 0.052);
+        return;
+      }
       if (material === 'bird' || material === 'clothespin') {
         impact(t, 773, 5.2, 0.21, 0.023);
         impact(t + 0.006, 328, 3.2, 0.23, 0.04);

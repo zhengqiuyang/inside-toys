@@ -178,7 +178,7 @@
       const spanX = pen ? diameter * Math.cos(roll) + (1 + s * 2) * Math.sin(roll) : diameter;
       const spanY = pen ? diameter * Math.sin(roll) + (1 + s * 2) * Math.cos(roll) : diameter;
       let half = (Math.max(spanX / a, spanY) * 0.5) / zoom;
-      if (!pen && h < 510) half *= 1 + clamp((510 - h) / 590, 0, 0.28);
+      if (!pen && !state.playing && h < 510) half *= 1 + clamp((510 - h) / 590, 0, 0.28);
       target.set(0, 0, 0);
       if (item.target) target.fromArray(item.target);
       const close = model.parts.find((p) => p.id === focus);
@@ -350,6 +350,16 @@
       },
       get detail() {
         return focus;
+      },
+      // Intersect the pointer ray with the XY plane of a rotating part.
+      // This also reverses the direction naturally when viewed from behind.
+      onDisc(x, y) {
+        pointer.set((x / w) * 2 - 1, 1 - (y / h) * 2);
+        ray.setFromCamera(pointer, cam);
+        const { origin, direction } = ray.ray;
+        if (Math.abs(direction.z) < 0.12) return null;
+        ray.ray.at(-origin.z / direction.z, tmp);
+        return { angle: Math.atan2(-tmp.y, tmp.x), radius: Math.hypot(tmp.x, tmp.y) };
       },
       get width() {
         return w;

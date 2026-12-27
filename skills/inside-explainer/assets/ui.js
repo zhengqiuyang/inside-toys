@@ -101,6 +101,10 @@
     return {
       ...d,
       raw,
+      // These profiles travel with the v1 examples in single-file exports too.
+      flywheel: d.id === 'spinner' && d.motion === 'turn',
+      grip: d.id === 'binder' && d.motion === 'press',
+      start: d.id === 'fan' && d.motion === 'slide' ? 0.75 : 0,
       short: d.name,
       latin: t('本地模型', 'Local file'),
       first: d.parts[0].id,
@@ -127,14 +131,18 @@
     if (active)
       nav.scrollLeft = Math.max(0, active.offsetLeft + active.offsetWidth / 2 - nav.clientWidth / 2);
   }
+  let braking = false;
   function labelAction() {
     const step = pref.matches && item.motion === 'turn' && (item.turns || 1) === 1;
-    const label = step ? t('转 ¼ 圈', '¼ turn') : item.action;
+    braking = item.flywheel && (motion.velocity !== 0 || motion.playing);
+    const label = braking ? t('停住', 'Stop') : step ? t('转 ¼ 圈', '¼ turn') : item.action;
     const act = $('#act');
     $('#verb').textContent = label;
     $('#verb').title = label;
     act.setAttribute('aria-label', label);
-    if (item.motion === 'turn') {
+    if (item.flywheel && !step) {
+      act.title = t('顺着边缘拨动，按住停转', 'Flick the rim. Touch to stop.');
+    } else if (item.motion === 'turn') {
       const hint = step ? 'Click for a quarter turn.' : 'Click to turn once.';
       act.title = t('拖动微调，点一下' + label, 'Drag to adjust. ' + hint);
     } else if (item.motion === 'slide') {
@@ -180,8 +188,9 @@
     labelAction();
     $('h1').title = item.name;
     $('#paper').hidden = offline && item.id !== 'pen';
-    normalHint =
-      item.motion === 'turn'
+    normalHint = item.flywheel
+      ? t('沿外圈拨动 · 按住停转', 'Flick the rim · Touch to stop')
+      : item.motion === 'turn'
         ? t('拖动轴心转动 · 拖空白处换角度', 'Drag the hub to spin · Drag outside to orbit')
         : item.motion === 'slide'
           ? t('左右拖动 · 拖空白处换角度', 'Slide across · Drag outside to orbit')
@@ -284,7 +293,13 @@
     for (const b of all('.callout').sort(
       (a, b) => Number(b.dataset.part === selected) - Number(a.dataset.part === selected)
     )) {
-      const pt = viewer.anchor(b.dataset.part);
+      const covered =
+        (item.originalId || item.id) === 'fan' &&
+        b.dataset.part === 'leaf-12' &&
+        mode !== 'split' &&
+        !viewer.detail &&
+        motion.phase < 0.14;
+      const pt = covered ? null : viewer.anchor(b.dataset.part);
       if (!pt || pt[0] < 8 || pt[0] > w - 8 || pt[1] < 30 || pt[1] > h - 36) {
         b.hidden = true;
         continue;
@@ -371,7 +386,7 @@
     schedule();
   }
   function begin() {
-    motion.begin();
+    motion.begin(pref.matches);
     updateAuto();
     schedule();
   }
@@ -422,11 +437,19 @@
       all('#stops button').forEach((b, i) => b.classList.toggle('here', i === near));
       lastStop = near;
     }
-    $('#act').classList.toggle('down', motion.pressed);
+    const act = $('#act');
+    act.classList.toggle('down', motion.pressed);
+    if (item.flywheel && braking !== (motion.velocity !== 0 || motion.playing)) labelAction();
+    const level = item.flywheel
+      ? Math.min(1, ((motion.playing ? 1 / item.seconds : Math.abs(motion.velocity)) * speed) / 3.2)
+      : item.motion === 'press'
+        ? 1 - Math.abs(2 * p - 1)
+        : p;
+    if (playing) act.style.setProperty('--travel', level * 360 + 'deg');
     const cap = $('.cap');
     const turn =
       item.motion === 'turn'
-        ? -p * (item.turns || 1) * 360
+        ? (item.flywheel ? p : -p) * (item.turns || 1) * 360
         : item.motion === 'slide'
           ? (p - 0.5) * 252
           : 0;
@@ -484,7 +507,7 @@
     cut = approach(cut, goalCut);
     if (viewer && !offline) {
       stepPart(dt);
-      viewer.draw({ phase: motion.phase, spread, cut, pull, dt, reduced: pref.matches });
+      viewer.draw({ phase: motion.phase, spread, cut, pull, dt, playing, reduced: pref.matches });
       placeLabels();
     }
     tickReadout();
@@ -943,6 +966,17 @@
     const [a, b] = pointers.values();
     return Math.max(2, Math.hypot(b.x - a.x, b.y - a.y));
   }
+  function sampleSpin(d, turns, time) {
+    const ms = clamp(time - d.last, 5, 100);
+    const speed = clamp((turns * 1000) / ms, -4, 4);
+    d.v += (speed - d.v) * (1 - Math.exp(-ms / 33));
+  }
+  function coast(d, time) {
+    const age = time - d.last;
+    if (pref.matches || age >= 95) return;
+    const speed = d.v * clamp((95 - age) / 65);
+    if (Math.abs(speed) > 0.025) motion.spin(speed);
+  }
   function startDrag(e) {
     if (e.button !== 0 || !viewer || offline) return;
     const canvas = e.currentTarget;
@@ -955,7 +989,20 @@
       drag = { pinch: pinchDist() };
       return;
     }
-    const hit = viewer.pick(x, y);
+    let hit = viewer.pick(x, y);
+    const disc = item.flywheel && viewer.onDisc(x, y);
+    if (playing && !hit && !desk.choosing) {
+      // The open centres of the weights are part of the spinner's grip.
+      if (disc && disc.radius < 3.25) hit = 'rotor';
+      // A fingertip is wider than a wire handle.
+      if (item.grip) {
+        const radius = e.pointerType === 'touch' ? 13 : 6;
+        for (let i = 0; i < 8 && !hit; i++) {
+          const angle = (i * Math.PI) / 4;
+          hit = viewer.pick(x + radius * Math.cos(angle), y + radius * Math.sin(angle));
+        }
+      }
+    }
     if (hit && desk?.choosing) {
       drag = { hit, pickColor: true, x, y, x0: x, y0: y, moved: false };
       return;
@@ -971,7 +1018,10 @@
       (item.builtin
         ? ['plunger', 'rocker', 'stem'].includes(hit)
         : !!item.parts.find((p) => p.id === hit)?.frames?.length);
-    drag = { hit, op, press, x, y, x0: x, y0: y, moved: false, v: 0, last: e.timeStamp };
+    const brake =
+      item.flywheel &&
+      (motion.moving || disc?.radius < 0.9 || ['cap', 'inner', 'axle'].includes(hit));
+    drag = { hit, op, press, brake, disc, x, y, x0: x, y0: y, moved: false, v: 0, last: e.timeStamp };
     if (press) begin();
     else if (op) scrub(motion.phase);
   }
@@ -992,8 +1042,7 @@
     d.moved = true;
     app.classList.add('dragging');
     const dx = x - d.x,
-      dy = y - d.y,
-      ms = Math.max(8, e.timeStamp - d.last);
+      dy = y - d.y;
     if (d.pluck) {
       if (!pull || pull.id !== d.hit || pull.returning) {
         choose(d.hit);
@@ -1012,17 +1061,34 @@
     if (d.op && item.motion === 'turn') {
       const cx = viewer.width * 0.5,
         cy = viewer.height * 0.5;
-      const theta = Math.atan2(y - cy, x - cx) - Math.atan2(d.y - cy, d.x - cx);
-      const angle =
-        Math.hypot(d.x - cx, d.y - cy) < 40
+      const disc = item.flywheel && viewer.onDisc(x, y);
+      const theta =
+        disc && d.disc
+          ? disc.angle - d.disc.angle
+          : Math.atan2(y - cy, x - cx) - Math.atan2(d.y - cy, d.x - cx);
+      const nearHub =
+        disc && d.disc
+          ? Math.min(disc.radius, d.disc.radius) < 0.65
+          : Math.min(Math.hypot(d.x - cx, d.y - cy), Math.hypot(x - cx, y - cy)) < 28;
+      d.disc = disc;
+      const arc = Math.atan2(Math.sin(theta), Math.cos(theta));
+      const angle = item.flywheel
+        ? nearHub || Math.abs(arc) > 2.5
+          ? 0
+          : arc
+        : nearHub
           ? (dx - dy) * 0.027
-          : -Math.atan2(Math.sin(theta), Math.cos(theta));
+          : -arc;
       const v = angle / (2 * Math.PI * (item.turns || 1));
-      d.v = (v * 1000) / ms;
+      sampleSpin(d, v, e.timeStamp);
       motion.scrub((motion.phase + v + 1) % 1);
       if (Math.abs(angle) > 0.036) clicks.play('turn', item.id);
     } else if (d.op) {
-      motion.scrub(clamp(motion.phase + (dx - dy * 0.35) / (viewer.width * 0.56)));
+      const fan = (item.originalId || item.id) === 'fan';
+      const travel = fan ? Math.min(viewer.width, viewer.height) * 0.55 : viewer.width * 0.56;
+      const prev = motion.phase;
+      motion.scrub(clamp(prev + (dx - dy * (fan ? 0 : 0.35)) / travel));
+      if (fan && Math.floor(prev * 12) !== Math.floor(motion.phase * 12)) clicks.play('turn', 'fan');
     } else if (!d.press) viewer.orbit(dx, dy);
     d.x = x;
     d.y = y;
@@ -1042,11 +1108,10 @@
       else choose(d.hit);
     } else if (d.press) release();
     else if (e.type === 'pointerup' && !d.pinch) {
-      if (!d.moved && d.hit) {
+      if (!d.moved && d.hit && !d.brake) {
         begin();
         release();
-      } else if (d.op && item.motion === 'turn' && !pref.matches && e.timeStamp - d.last < 95)
-        motion.spin(d.v);
+      } else if (d.moved && d.op && item.motion === 'turn') coast(d, e.timeStamp);
     }
     schedule();
   }
@@ -1087,13 +1152,16 @@
           x: e.clientX,
           y: e.clientY,
           moved: false,
-          base: motion.phase,
+          brake: item.flywheel && motion.moving,
+          last: e.timeStamp,
+          v: 0,
           model: item,
           cx: box.left + box.width / 2,
           cy: box.top + box.height / 2,
           prevX: e.clientX,
           prevY: e.clientY,
         };
+        if (item.flywheel) scrub(motion.phase);
       } else begin();
     };
     act.onpointermove = (e) => {
@@ -1114,8 +1182,12 @@
         delta = Math.atan2(Math.sin(a), Math.cos(a));
       }
       const prev = motion.phase;
-      if (swing) scrub((prev - delta / (Math.PI * 2 * (item.turns || 1)) + 1) % 1);
-      else scrub(clamp(prev + delta / (Math.PI * 1.4)));
+      if (swing) {
+        const turns = (item.flywheel ? delta : -delta) / (Math.PI * 2 * (item.turns || 1));
+        sampleSpin(d, turns, e.timeStamp);
+        d.last = e.timeStamp;
+        scrub((prev + turns + 1) % 1);
+      } else scrub(clamp(prev + delta / (Math.PI * 1.4)));
       const ticks = swing ? (item.turns || 1) * 16 : 24;
       if (Math.floor(prev * ticks) !== Math.floor(motion.phase * ticks)) clicks.play('turn', item.id);
       d.prevX = x;
@@ -1125,7 +1197,10 @@
       act.onpointercancel =
       act.onlostpointercapture =
         (e) => {
-          if (dial?.model === item && e.type === 'pointerup' && !dial.moved) begin();
+          if (dial?.model === item && e.type === 'pointerup') {
+            if (!dial.moved && !dial.brake) begin();
+            if (dial.moved && item.flywheel) coast(dial, e.timeStamp);
+          }
           dial = null;
           release();
         };
@@ -1250,14 +1325,16 @@
       release();
     }
   });
-  addEventListener('blur', () => {
+  function cancelInput() {
     space = false;
     release();
+    if (item.flywheel) scrub(motion.phase);
     releasePart();
     pointers.clear();
     drag = null;
     app.classList.remove('dragging');
-  });
+  }
+  addEventListener('blur', cancelInput);
   addEventListener('resize', schedule);
   addEventListener('hashchange', () => {
     if (!single) {
@@ -1279,7 +1356,7 @@
     if (document.hidden) {
       cancelAnimationFrame(frame);
       frame = 0;
-      release();
+      cancelInput();
     } else schedule();
   });
   document.documentElement.lang = en ? 'en' : 'zh-CN';

@@ -4,6 +4,34 @@
   scope.InsidePrintNotes = function (en) {
     return en
       ? {
+          fan: {
+            all: 'Twelve swatches · Brass cap · Washer · Rivet pin',
+            remaining: 'Cards 02–11 · Washer',
+            action:
+              'The cards turn through different angles about a single pin. Here they fan out together.',
+            'leaf-01':
+              'The indigo cover carries the first number. Close the fan to read the other numbers down one edge.',
+            cap: 'The wide brass head keeps the card stack on the pin.',
+            'leaf-12': 'The last swatch is red. Turn it over for a wheel of all twelve colours.',
+            pin: 'The holes are slightly larger than the pin, leaving room for the cards to rotate.',
+          },
+          spinner: {
+            action:
+              'The arms turn around the axle. The balls are shown at rest so you can see the gap between the races.',
+            rotor: 'The three arms look alike. Follow the orange mark to count a whole turn.',
+            weights:
+              'Three brass rings sit at equal distances from the axle. Each is a third of a turn from the next.',
+            cap: 'The dot on the cap stays put as the arms turn.',
+            outer: 'The rotor grips the outer race. They turn together.',
+          },
+          binder: {
+            action:
+              'The handles press against the folded corners. As their tops move in, their tips push the jaws apart.',
+            'front-wire': 'The long loop gives your fingers more leverage than the short bent ends.',
+            'front-curl': 'A rolled edge holds each end of the wire while letting it pivot.',
+            'front-jaw': 'The jaw springs shut when you let go. The fold is shown as a pivot here.',
+            spine: 'A single piece of sheet metal forms the back and both jaws.',
+          },
           bird: {
             action:
               'The beak taps the brass stud once per turn. At that moment the tail is at its highest point.',
@@ -102,6 +130,29 @@
           },
         }
       : {
+          fan: {
+            all: '十二张色卡 · 铜帽 · 垫片 · 铆杆',
+            remaining: '第 02 至 11 张色卡 · 垫片',
+            action: '十二张纸共用一根铆杆。图里每张纸转过的角度稍有差别，纸边就沿着圆弧排开了。',
+            'leaf-01': '靛蓝色的封面上印着 01。收拢色卡，沿左边一列小耳签就能往下读到 12。',
+            cap: '铜帽比纸孔宽，最上面的色卡才不会从铆杆上滑出去。',
+            'leaf-12': '最后一张是胭脂红。翻到背面，十二种颜色围成一个小色轮。',
+            pin: '纸孔比铆杆略宽，拨开时纸片能绕着它转。',
+          },
+          spinner: {
+            action: '三片转臂绕着中轴转。图中把钢珠停住，便于看清内圈和外圈之间的空隙。',
+            rotor: '每转三分之一圈，轮廓就重合一次。找到橙色记号，才知道转满一圈没有。',
+            weights: '三只黄铜环离中轴一样远，相邻两只之间隔着 120°。',
+            cap: '转臂绕了好几圈，指帽上的小点还在原处。',
+            outer: '轴承外圈紧贴转臂的内壁，转臂动，它就跟着动。',
+          },
+          binder: {
+            action: '钢丝搭在折角上。手指把长柄往里捏，另一头的钢丝就把夹口往外撬。',
+            'front-wire': '从折角量起，手指捏的这一端长得多，用起来省力。',
+            'front-curl': '卷边兜住钢丝头，钢丝还能在里面转动。',
+            'front-jaw': '一松手，夹片就弹回去。图里把钢片的弯曲简化为绕折角转动。',
+            spine: '把夹背和两侧夹片摊平，是一整张钢片。',
+          },
           bird: {
             action: '推杆把鸟尾托到最高处，鸟嘴刚好碰到蘑菇顶。摇柄转一圈，小鸟就啄一下。',
             eccentric: '小金点标着圆心，转轴却装在旁边。摇柄一转，圆心也跟着绕圈。',

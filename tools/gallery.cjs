@@ -39,10 +39,11 @@ async function gallery() {
         }
       plate.style.width = '900px';
       plate.style.height = '900px';
-      for (const [key, raw] of Object.entries({ ...InsideToys, clothespin: InsideClip })) {
+      for (const [key, entry] of Object.entries(InsideTray)) {
+        const raw = key === 'clothespin' ? InsideClip : InsideToys[key];
         const o = InsideSpec.validate(raw);
         view.mount({ ...o, build: (T) => InsideSpec.create(T, raw) });
-        view.draw({ phase: 0, spread: 0, cut: 0 });
+        view.draw({ phase: entry.start || 0, spread: 0, cut: 0 });
         pictures['play-' + key] = plate.toDataURL('image/webp', 0.935).split(',')[1];
       }
       view.destroy();

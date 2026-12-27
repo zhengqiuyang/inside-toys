@@ -344,7 +344,7 @@ test('Without WebGL, every exhibit still has an accessible image and parts', asy
   }
 });
 
-const toys = ['bird', 'wheel', 'bell', 'clothespin'];
+const toys = Object.keys(require('../play/tray.js'));
 async function getDownload(p, selector) {
   await p.waitForSelector(selector, { state: 'visible', timeout: 20000 });
   const [file] = await Promise.all([p.waitForEvent('download'), p.click(selector)]);
@@ -370,7 +370,7 @@ test('Play toggles between an unlabelled stage and a fully exploded mechanism', 
     await p.waitForSelector('.playing #act[data-model="' + id + '"]');
   }
   await p.click('#playBack');
-  await current(p, 'clothespin');
+  await current(p, toys.at(-1));
   await p.click('#brand');
   await current(p, 'pen');
 });
@@ -482,5 +482,171 @@ test('Without WebGL, Play offers labelled images and a working route to the part
     await p.click('#flat button');
     assert((await p.locator('.row').count()) >= 4);
     await p.keyboard.press('Escape');
+  }
+});
+
+test('The tray keeps the active toy visible on narrow screens, including after rotation', async (t) => {
+  const p = await opened(t, pageUrl + '#play-bird', {
+    viewport: { width: 320, height: 568 },
+    hasTouch: true,
+    reducedMotion: 'reduce',
+  });
+  assert.deepEqual(toys.slice(0, 4), ['bird', 'wheel', 'bell', 'clothespin']);
+  const visible = async (id) => {
+    await p.waitForSelector('.playing #act[data-model="' + id + '"]');
+    await p.waitForFunction(() => {
+      const shelf = document.querySelector('#deskSwitch').getBoundingClientRect();
+      const el = document.querySelector('#deskSwitch [aria-current]');
+      const b = el.getBoundingClientRect();
+      return (
+        b.left >= shelf.left - 1 &&
+        b.right <= shelf.right + 1 &&
+        el.contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2))
+      );
+    });
+    assert.ok(
+      await p.evaluate(
+        () =>
+          document.documentElement.scrollWidth <= innerWidth &&
+          document.documentElement.scrollHeight <= innerHeight + 1
+      )
+    );
+  };
+  for (const [i, id] of toys.entries()) {
+    await p.keyboard.press(String(i + 1));
+    await visible(id);
+  }
+  await p.tap('#toyNext');
+  await visible('bird');
+  await p.tap('#toyPrev');
+  await visible(toys.at(-1));
+  await p.focus('#deskSwitch [aria-current]');
+  await p.keyboard.press('Home');
+  await visible('bird');
+  await p.keyboard.press('End');
+  await visible(toys.at(-1));
+  await p.tap('#lang');
+  for (const [width, height] of [
+    [568, 320],
+    [844, 390],
+    [390, 844],
+    [768, 1024],
+    [1280, 720],
+  ]) {
+    await p.setViewportSize({ width, height });
+    await visible(toys.at(-1));
+  }
+});
+
+test('A spinner follows the rim in either direction and stops when touched', async (t) => {
+  const p = await opened(t, pageUrl + '#play-spinner');
+  const [x, y] = await centre(p, '#model');
+  const box = await p.locator('#model').boundingBox();
+  const r = Math.min(box.width, box.height) * 0.31;
+  for (const sign of [1, -1]) {
+    await p.mouse.move(x, y - r);
+    await p.mouse.down();
+    const base = +(await p.inputValue('#time'));
+    for (let i = 1; i <= 6; i++) {
+      const a = (sign * i * Math.PI) / 18;
+      await p.mouse.move(x + r * Math.sin(a), y - r * Math.cos(a));
+    }
+    await p.waitForFunction(
+      ({ base, sign }) => {
+        const travel = ((+document.querySelector('#time').value - base) * sign + 1000) % 1000;
+        return Math.abs(travel - 1000 / 6) < 3;
+      },
+      { base, sign }
+    );
+    await p.mouse.up();
+    await p.waitForSelector('#act[aria-label="停住"]');
+    await p.mouse.click(x, y);
+    await p.waitForSelector('#act[aria-label="拨一下"]');
+    const stopped = await p.inputValue('#time');
+    await p.waitForTimeout(120);
+    assert.equal(await p.inputValue('#time'), stopped);
+  }
+  await p.click('#act');
+  await p.waitForSelector('#act[aria-label="停住"]');
+  await p.keyboard.press('7');
+  await p.waitForSelector('#act[data-model="binder"]');
+  await p.keyboard.press('6');
+  await p.waitForSelector('#act[data-model="spinner"]');
+  await phase(p, 0);
+  await p.emulateMedia({ reducedMotion: 'reduce' });
+  await p.click('#act');
+  await phase(p, 250);
+});
+
+test('Touch opens and closes the fan, and cancelling a squeeze releases the clip', async (t) => {
+  const p = await opened(t, pageUrl + '#play-fan', {
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: 'reduce',
+  });
+  const c = await p.context().newCDPSession(p);
+  const touch = (type, x, y) =>
+    c.send('Input.dispatchTouchEvent', {
+      type,
+      touchPoints: x == null ? [] : [{ x, y, id: 1 }],
+    });
+  await phase(p, 750);
+  const [x, y] = await centre(p, '#model');
+  await touch('touchStart', x, y);
+  await touch('touchMove', x + 116, y);
+  await phase(p, 1000);
+  await touch('touchMove', x - 130, y);
+  await phase(p, 0);
+  await touch('touchEnd');
+  await p.tap('#act');
+  await phase(p, 250);
+  await p.tap('#deskSwitch [href="#play-binder"]');
+  await p.waitForSelector('#act[data-model="binder"]');
+  const [cx, cy] = await centre(p, '#model');
+  await touch('touchStart', cx, cy + 60);
+  await phase(p, 500);
+  await touch('touchCancel');
+  await phase(p, 1000);
+  await touch('touchStart', ...(await centre(p, '#act')));
+  await phase(p, 500);
+  await p.evaluate(() => (location.hash = 'binder'));
+  await current(p, 'binder');
+  await touch('touchEnd');
+  await phase(p, 0);
+  await p.tap('#playOpen');
+  await p.tap('#act');
+  await phase(p, 1000);
+});
+
+test('Each new toy keeps its controls after saving and reopening a single HTML file', async (t) => {
+  const p = await opened(t, pageUrl + '#play-fan');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'inside-exports-'));
+  t.after(() => fs.rmdirSync(dir));
+  for (const [id, rest, after] of [
+    ['fan', 750, 1000],
+    ['spinner', 0, 250],
+    ['binder', 0, 1000],
+  ]) {
+    await p.goto(pageUrl + '#play-' + id);
+    await p.waitForSelector('#act[data-model="' + id + '"]');
+    await p.click('#mix');
+    await p.click('#saveInk');
+    const html = await getDownload(p, '#content [download$=".html"]');
+    assert(!html.includes('window.InsideToys'));
+    assert(!html.includes('window.InsideTray'));
+    const file = path.join(dir, id + '.html');
+    fs.writeFileSync(file, html);
+    try {
+      const single = await opened(t, pathToFileURL(file).href, { reducedMotion: 'reduce' });
+      await phase(single, rest);
+      await single.click('#act');
+      await phase(single, after);
+      await single.close();
+    } finally {
+      fs.unlinkSync(file);
+    }
+    await p.keyboard.press('Escape');
+    await p.click('#paintDone');
   }
 });

@@ -2,9 +2,11 @@
 
 **[在线试玩](https://zhengqiuyang.github.io/inside-toys/#play-bird)**　·　[拆一支圆珠笔](https://zhengqiuyang.github.io/inside-toys/#pen)　·　[下载离线版](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)　·　[English](README.en.md)
 
-转动橙色摇柄，木鸟就会低头啄蘑菇。点「看结构」，能找到藏在鸟尾下的滚轮。
+转动摇柄，木鸟会低头啄蘑菇。点「看结构」，找找藏在鸟尾下的滚轮。
 
-[![点开就能玩。手摇点头鸟和蘑菇，下方是四件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
+**新玩具**　[拨一下指尖陀螺](https://zhengqiuyang.github.io/inside-toys/#play-spinner)　·　[摊开色卡扇](https://zhengqiuyang.github.io/inside-toys/#play-fan)　·　[捏捏长尾夹](https://zhengqiuyang.github.io/inside-toys/#play-binder)
+
+[![点开就能玩。手摇点头鸟和蘑菇，下方是七件桌上玩具](images/play.png)](https://zhengqiuyang.github.io/inside-toys/#play-bird)
 
 [点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)　·　[手摇摩天轮](https://zhengqiuyang.github.io/inside-toys/#play-wheel)　·　[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)　·　[木夹](https://zhengqiuyang.github.io/inside-toys/#play-clothespin)
 
@@ -25,7 +27,7 @@
 <a id="start"></a>
 ## 离线玩
 
-下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。九件物品都在这个文件里。
+下载 [Inside.html](https://github.com/zhengqiuyang/inside-toys/releases/latest/download/Inside.html)，用浏览器打开。十二件物品都在这个文件里。
 
 也可以下载源码，解压后双击根目录的 `index.html`。用 Git 的话，先运行
 
@@ -47,7 +49,11 @@ python -m http.server 8000 --bind 127.0.0.1
 <a id="play"></a>
 ## 随手玩
 
-点顶栏的陀螺，或直接打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。数字键 1 到 4 可以切换玩具。
+点顶栏的陀螺，或直接打开[点头鸟](https://zhengqiuyang.github.io/inside-toys/#play-bird)。沿着旋钮转一圈，或者按空格。想让它自己转，点一下「循环」。用数字键 1 到 7 换玩具。手机上左右滑动底栏，也可以点两边的箭头。
+
+- **色卡扇**　拖着纸片往右拨，十二张色卡就铺开了。往左收拢，还能从侧边读到编号。拖动空白处翻到背面，有一圈小色轮。
+- **指尖陀螺**　沿着外圈往任一方向拨，松手看它慢慢停。想让它立刻停下，按一下就行。
+- **长尾夹**　捏住钢丝柄别放，看看另一头的夹口。松开手，它会自己弹回去。
 
 试试[前台铃](https://zhengqiuyang.github.io/inside-toys/#play-bell)。点「看结构」，切到「剖面」，再按住铃顶，就能看见小锤敲在哪儿。想听铃声，打开声音。
 
@@ -94,13 +100,14 @@ node skills/inside-explainer/scripts/build.cjs examples/clothespin.inside.json c
 
 | 按键 | 操作 |
 | --- | --- |
-| 空格 | 模型区域或动作按钮获得焦点时，按住操作、松开回弹 |
+| 空格 | 模型区域或动作按钮获得焦点时，操作当前物件。例如按住长尾夹，松开回弹 |
+| 1 到 7 | 在「随手玩」里直接选一件玩具 |
 | 方向键 | 聚焦模型时转动视角，聚焦滑杆时调整数值 |
 | Shift + 方向键 | 在拆开的模型上拉动当前零件 |
 | + / − / R | 放大、缩小、视角复位 |
 | F / Esc | 切换专注、退出专注或关闭弹窗 |
 
-完整操作需要 WebGL。无法创建三维视图时，五件常见物品和四件桌上玩具提供静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟或摩天轮的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
+完整操作需要 WebGL。无法创建三维视图时，五件常见物品和七件桌上玩具提供静态图，自制模型仍可读零件说明。系统选择「减少动态效果」后，点一下点头鸟、摩天轮或指尖陀螺的旋钮，直接转过四分之一圈。仍可沿旋钮边缘慢慢拖。循环需自己开启。
 
 <a id="license"></a>
 ## 许可

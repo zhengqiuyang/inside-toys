@@ -61,6 +61,22 @@
   height: 100dvh;
   background: var(--desk-bg);
 }
+@media (prefers-reduced-motion: no-preference) {
+  .playing {
+    transition: background-color 260ms ease-out;
+  }
+  #deskSwitch img {
+    transition: transform 180ms ease-out;
+  }
+  @media (hover: hover) {
+    #deskSwitch a:not([aria-current]):hover img {
+      transform: translateY(-4px) rotate(-4deg);
+    }
+  }
+  #deskSwitch a:active img {
+    transform: scale(0.92);
+  }
+}
 .playing header {
   height: 100%;
   min-height: 0;
@@ -133,7 +149,9 @@ dialog #content a.row {
   z-index: 0;
 }
 .playing #model {
-  filter: drop-shadow(5px 20px 11px #3d2c171f);
+  filter: drop-shadow(4px 17px 13px #382a1b22);
+  width: 65%;
+  left: 18%;
 }
 .playing aside {
   display: contents;
@@ -162,6 +180,7 @@ dialog #content a.row {
 }
 .playing #intro {
   font-size: clamp(14px, 1.1vw, 20px);
+  text-wrap: balance;
   line-height: 1.75;
   min-height: 0;
   max-width: 13em;
@@ -213,6 +232,18 @@ dialog #content a.row {
 .playing #act {
   width: clamp(86px, 7.6vw, 139px);
 }
+.playing #act::after {
+  content: '';
+  position: absolute;
+  inset: -7px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: conic-gradient(var(--accent) var(--travel, 0deg), var(--rule) 0);
+  mask: radial-gradient(closest-side, transparent calc(100% - 2.5px), #000 calc(100% - 1.5px));
+}
+.playing #act[data-model='spinner'] .index:before {
+  box-shadow: 0 0 0 1px #cf401a;
+}
 .playing .action {
   display: flex;
   align-items: center;
@@ -262,7 +293,8 @@ dialog #content a.row {
   min-width: 0;
 }
 #deskBar {
-  grid-template-columns: 1fr auto 1fr;
+  grid-template-columns: minmax(152px, 1fr) minmax(0, max-content) minmax(152px, 1fr);
+  gap: 12px;
 }
 #deskHint,
 .deskShots {
@@ -284,52 +316,95 @@ dialog #content a.row {
 .deskShots button {
   width: 42px;
 }
-#deskSwitch {
+.rack {
   grid-area: 1/2;
+  min-width: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(8px, 1vw, 20px);
+}
+.rack > button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  flex: 0 0 34px;
+  border-radius: 6px;
+}
+.rack > button:active {
+  background: #fff7;
+}
+#deskSwitch {
+  display: flex;
+  gap: clamp(4px, 0.59vw, 12px);
+  min-width: 0;
+  padding: 5px 3px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding: 3px;
 }
 #deskSwitch a {
   display: flex;
+  flex: 0 0 clamp(78px, 7.3vw, 124px);
   flex-direction: column;
+  scroll-snap-align: center;
   gap: 3px;
-  width: clamp(80px, 7.9vw, 132px);
   height: calc(var(--foot) - 26px);
   position: relative;
-  box-shadow: 0 0 0 1px transparent;
   font-size: 13px;
-  font-weight: 510;
-  border-radius: 6px;
+  font-weight: 530;
+  color: var(--grey);
+  border-radius: 11px;
+  outline-offset: 1px;
 }
 #deskSwitch a img,
 #deskSwitch a svg {
-  width: min(calc(var(--foot) - 66px), 6.8vw, 86px);
-  height: min(calc(var(--foot) - 66px), 6.8vw, 86px);
+  width: min(calc(var(--foot) - 66px), 6.3vw, 86px);
+  height: min(calc(var(--foot) - 66px), 6.3vw, 86px);
   object-fit: contain;
   filter: drop-shadow(1px 4px 3px #23180f22);
 }
 #deskSwitch a svg {
   padding: 13%;
 }
-#deskSwitch a[aria-current] {
-  background: #fff9;
-  box-shadow: 0 0 0 1px #24211a1f;
-  font-weight: 690;
+#deskSwitch a:not([aria-current]):hover {
+  background: #ffffff4a;
+  color: var(--ink);
 }
-#deskSwitch a:hover {
-  background: #ffffff70;
+#deskSwitch a[aria-current] {
+  color: var(--ink);
+  font-weight: 700;
+  background: #ffffff82;
+  box-shadow:
+    inset 0 1px 0 #fffb,
+    0 1px 2px #39200812,
+    0 0 0 1px #3d280c12;
 }
 #deskSwitch a[aria-current]::after {
   content: '';
   position: absolute;
-  top: 7px;
-  right: 7px;
+  bottom: 0;
   background: var(--accent);
-  border-radius: 50%;
-  width: 6px;
-  height: 6px;
+  border-radius: 2px;
+  width: 23px;
+  height: 3px;
+}
+@media (min-width: 1100px) and (pointer: fine) {
+  #deskSwitch a[data-key]::before {
+    content: attr(data-key);
+    position: absolute;
+    top: 5px;
+    left: 7px;
+    font-size: 11px;
+    line-height: 1;
+    font-weight: 580;
+    color: var(--grey);
+  }
+  #deskSwitch a[aria-current]::before {
+    color: var(--burn);
+  }
 }
 #paintTray {
   grid-template-columns: minmax(148px, 0.92fr) minmax(245px, 1fr) auto;
@@ -571,19 +646,27 @@ dialog #content a.row {
     gap: 4px;
   }
   #deskSwitch a {
-    width: 76px;
-  }
-  #deskHint {
-    max-width: 130px;
-  }
-  #deskHint svg {
-    display: none;
+    flex-basis: 75px;
   }
   #paintTray {
     grid-template-columns: 1fr 256px 1fr;
   }
   .inkSave button {
     padding: 8px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1080px) {
+  #deskBar {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .rack {
+    grid-column: 1;
+  }
+  #deskHint {
+    display: none;
+  }
+  .deskShots {
+    grid-column: 2;
   }
 }
 @media (max-width: 760px) {
@@ -704,28 +787,30 @@ dialog #content a.row {
     justify-content: center;
     position: relative;
   }
-  #deskSwitch {
+  .rack {
     width: 100%;
-    gap: 6px;
-    justify-content: space-around;
+  }
+  .rack > button {
+    display: flex;
+  }
+  #deskSwitch {
+    gap: 4px;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+  }
+  #deskSwitch::-webkit-scrollbar {
+    display: none;
   }
   #deskSwitch a {
-    flex: 1 1 0;
-    min-width: 0;
-    max-width: 88px;
-    height: 78px;
+    flex: 0 0 clamp(68px, 17vw, 84px);
+    height: 76px;
     font-size: 12px;
+    gap: 2px;
   }
   #deskSwitch a img,
   #deskSwitch a svg {
-    width: 48px;
-    height: 48px;
-  }
-  #deskSwitch a[aria-current]:after {
-    width: 5px;
-    height: 5px;
-    right: 4px;
-    top: 5px;
+    width: 46px;
+    height: 46px;
   }
   #deskHint {
     display: none;
@@ -802,7 +887,7 @@ dialog #content a.row {
     display: none;
   }
   .playing .drive {
-    gap: 11px;
+    gap: 15px;
   }
   .playing .auto {
     gap: 4px;
@@ -823,7 +908,7 @@ dialog #content a.row {
     min-width: 30px;
   }
   .playing .drive {
-    gap: 9px;
+    gap: 14px;
   }
   #playLinks svg {
     display: none;
@@ -870,5 +955,127 @@ dialog #content a.row {
   }
   .playing.coloring {
     --foot: 116px;
+  }
+}
+
+/* Short landscape phones keep the controls either side of the stage.
+   Leave the full-height paint picker and static fallback free to scroll. */
+@media (min-width: 540px) and (max-height: 535px) {
+  #app.playing:not(.coloring, .desk-flat) {
+    --head: 44px;
+    --foot: 78px;
+    --edge: clamp(12px, 2.5vw, 32px);
+    min-height: 315px;
+    grid-template-rows: var(--head) minmax(0, 1fr) var(--foot);
+  }
+  .playing:not(.coloring, .desk-flat) main {
+    grid-template-columns: 26% 1fr 22%;
+    grid-template-rows: minmax(0, 1fr);
+  }
+  .playing:not(.coloring, .desk-flat) .stage {
+    grid-area: 1/1/2/-1;
+    min-width: 0;
+  }
+  .playing:not(.coloring, .desk-flat) #model {
+    width: 53%;
+    left: 25.5%;
+  }
+  .playing:not(.coloring, .desk-flat) #heading {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .playing:not(.coloring, .desk-flat) .eyebrow,
+  .playing .key,
+  #deskHint {
+    display: none;
+  }
+  .playing #heading h1,
+  .playing #heading h1.long {
+    font-size: clamp(21px, 3.5vw, 28px);
+    line-height: 1.06;
+    margin: 0 0 9px;
+  }
+  .playing #intro {
+    font-size: 12px;
+    line-height: 1.48;
+    -webkit-line-clamp: 3;
+  }
+  #playLinks {
+    margin: 6px 0 0;
+    gap: 12px;
+  }
+  #playLinks a,
+  #mix {
+    font-size: 12px;
+    min-height: 34px;
+  }
+  .playing:not(.coloring, .desk-flat) #console {
+    grid-area: 1/3;
+    justify-self: end;
+    padding: 5px 0 0;
+  }
+  .playing .drive {
+    display: grid;
+    justify-items: center;
+    gap: 9px;
+  }
+  .playing .action {
+    margin: 0;
+  }
+  .playing .action strong {
+    font-size: 14px;
+  }
+  .playing #act {
+    width: clamp(64px, 17vh, 82px);
+  }
+  #deskBar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 7px;
+  }
+  .rack {
+    grid-area: 1/1;
+  }
+  .rack > button {
+    display: none;
+  }
+  #deskSwitch {
+    gap: 3px;
+    scrollbar-width: none;
+  }
+  #deskSwitch a {
+    flex-basis: clamp(60px, 10vw, 88px);
+    height: 64px;
+    font-size: 11px;
+    gap: 1px;
+  }
+  #deskSwitch a img,
+  #deskSwitch a svg {
+    width: 39px;
+    height: 39px;
+  }
+  .deskShots {
+    position: static;
+    grid-column: 2;
+    flex-direction: row;
+  }
+  .deskShots button {
+    background: transparent;
+    width: 36px;
+  }
+}
+@media (min-width: 540px) and (max-width: 666px) and (max-height: 535px) {
+  #playLinks svg,
+  .playing #auto span {
+    display: none;
+  }
+  .playing #auto {
+    width: 44px;
+    justify-content: center;
+    padding: 0;
+  }
+  .deskShots {
+    flex-direction: column;
   }
 }

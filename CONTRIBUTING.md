@@ -35,7 +35,11 @@ Include the object, view, browser, viewport size and steps. For motion issues, i
 
 Keep the model deterministic. Build once, then update the same meshes using absolute poses. Include Chinese and English labels for built-in objects, distinguish observation from inference and link sources in [SOURCES.md](SOURCES.md). Never place model text into raw markup. New interactions should have a keyboard equivalent.
 
-修改示例后，运行 `node tools/sync-model.cjs` 更新 [switch.js](switch.js) 和 [play/models.js](play/models.js)。这样双击打开页面也能读到所有数据。四件玩具的英文对照按零件 ID 写在 [english.js](play/english.js)。编辑图注时要核对 [print-notes.js](print-notes.js) 和小刊生成效果。
+修改示例后，运行 `node tools/sync-model.cjs` 更新 [switch.js](switch.js) 和 [play/models.js](play/models.js)。这样双击打开页面也能读到所有数据。在 [tray.js](play/tray.js) 里登记新玩具的 ID、简称、提示和底色。保留已有顺序，数字键和离线缩略图共用这份目录。把英文介绍和按零件 ID 对应的译文写在 [english.js](play/english.js)。编辑图注时要核对 [print-notes.js](print-notes.js) 和小刊生成效果。
+
+[色卡扇](examples/fan.inside.json)、[指尖陀螺](examples/spinner.inside.json)和[长尾夹](examples/binder.inside.json)均使用 v1 格式。铆杆、轴承、折角的采样检查分别见 [fan.cjs](tests/fan.cjs)、[spinner.cjs](tests/spinner.cjs) 和 [binder.cjs](tests/binder.cjs)。这些示例在播放器里按模型 ID 和动作类型匹配手感。新 ID 仍用标准的滑动、旋转或按压。
+
+Add the model to `examples/`, register it in [tray.js](play/tray.js) and supply the translation in [english.js](play/english.js). Keep the existing tray order to preserve shortcuts. Regenerate the gallery with `node tools/gallery.cjs --play`.
 
 修改技能播放器或样式后，用 `node tools/player.cjs` 更新 [play/player.js](play/player.js)，再试一次「配色 → 另存为 → 单件网页」。生成器把播放器压缩后内嵌，模型到导出时才填入。Chrome 需要支持 DecompressionStream 才能直接生成网页。若浏览器不支持，仍可保存 JSON 后用技能脚本打包。
 
@@ -54,7 +58,7 @@ Run `node tools/check.cjs` with Node.js 18+ for syntax, generated copies and uni
 ```sh
 node tools/sync-model.cjs --check
 node tools/player.cjs --check
-node --test tests/inspect.cjs tests/toys.cjs tests/desk.cjs tests/pen.cjs tests/rocker.cjs tests/gears.cjs tests/iris.cjs tests/spec.cjs tests/motion.cjs tests/builder.cjs
+node --test tests/inspect.cjs tests/toys.cjs tests/desk.cjs tests/fan.cjs tests/spinner.cjs tests/binder.cjs tests/pen.cjs tests/rocker.cjs tests/gears.cjs tests/iris.cjs tests/spec.cjs tests/motion.cjs tests/builder.cjs
 ```
 
 可选浏览器测试使用 Playwright。以下命令在空的开发副本中安装测试依赖，运行时断网。
@@ -69,8 +73,8 @@ node --test tests/browser.cjs
 
 ## 重建图片与视频 · Media
 
-- `node tools/standalone.cjs Inside.html` 把整个展览、字体、四件桌上玩具和纸样放入一个离线页面，只需 Node.js。
-- `node tools/gallery.cjs` 更新说明页截图和九张 WebGL 降级图。需要 Playwright。
+- `node tools/standalone.cjs Inside.html` 把整个展览、字体、七件桌上玩具和纸样放入一个离线页面，只需 Node.js。
+- `node tools/gallery.cjs` 更新说明页截图和十二张 WebGL 降级图。需要 Playwright。
 - `node tools/film.cjs frames --proof` 预览关键帧。把 `frames` 换成空文件夹路径。
 - `node tools/film.cjs preview.mp4` 渲染 36 秒、1920 × 1080、每秒 30 帧的无声短片。需要 Playwright 和能编码 H.264 的 FFmpeg。请指定新文件。
 - 字体变动请查看[子集构建说明](fonts/README.md)。

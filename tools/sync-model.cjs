@@ -20,7 +20,8 @@ if (process.argv.includes('--check')) {
 } else writeFileSync(output, script);
 
 const toys = {};
-for (const id of ['bird', 'wheel', 'bell']) {
+for (const id of Object.keys(require('../play/tray.js'))) {
+  if (id === 'clothespin') continue; // Already included with the import example.
   const raw = JSON.parse(readFileSync(resolve(root, 'examples/' + id + '.inside.json'), 'utf8'));
   const data = require('../skills/inside-explainer/assets/spec.js').validate(raw);
   if (data.id !== id) throw Error('Model id must match file: ' + id);

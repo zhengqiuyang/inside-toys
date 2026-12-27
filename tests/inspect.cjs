@@ -44,12 +44,11 @@ test('The command works from the skill folder and reuses the builder’s size li
   assert.match(run().stderr, /用法/);
 });
 
-test('All five examples move, separate and fit in the default view', () => {
+test('All tray models and the skill example move, separate and fit in the default view', () => {
   for (const data of [
-    require('../examples/bird.inside.json'),
-    require('../examples/wheel.inside.json'),
-    require('../examples/bell.inside.json'),
-    require('../examples/clothespin.inside.json'),
+    ...Object.keys(require('../play/tray.js')).map((id) =>
+      require('../examples/' + id + '.inside.json')
+    ),
     require('../skills/inside-explainer/assets/example.inside.json'),
   ]) {
     const result = inspect(data);

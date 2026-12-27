@@ -17,7 +17,7 @@ const archive = {
 };
 for (const key of ['pen', 'gears', 'iris', 'switch', 'rocker'])
   archive['images/' + key + '.webp'] = 'image/webp';
-for (const key of ['bird', 'wheel', 'bell', 'clothespin'])
+for (const key of Object.keys(require('../play/tray.js')))
   archive['images/play-' + key + '.webp'] = 'image/webp';
 const notices = [
   'LICENSE',

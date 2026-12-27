@@ -292,3 +292,64 @@ test('reduced motion keeps meaningful stops without interpolating between them',
     near(m.phase, expected);
   }
 });
+
+test('A spinner flick coasts the same distance across frame rates and stops on touch', () => {
+  const finals = [];
+  for (const hz of [20, 60, 120]) {
+    const { m } = make('turn', { flywheel: true });
+    m.spin(-2);
+    let last = 2;
+    for (let step = 0; step < 5 * hz; step++) {
+      run(m, 1, 1 / hz);
+      assert(m.velocity <= 0 && -m.velocity <= last);
+      last = -m.velocity;
+      if (step === hz) assert(m.moving);
+    }
+    finals.push(m.phase);
+    assert.equal(m.velocity, 0);
+    assert(!m.moving);
+    tap(m);
+    run(m, hz, 1 / hz);
+    assert(m.velocity > 0);
+    const stop = m.phase;
+    tap(m);
+    run(m, hz, 1 / hz);
+    near(stop, m.phase);
+    assert(!m.moving);
+    m.spin(5);
+    m.load({ motion: 'turn', seconds: 1.4 });
+    assert(!m.moving);
+  }
+  near(finals[0], finals[1]);
+  near(finals[1], finals[2]);
+});
+
+test('Reduced motion stops a spinning wheel and keeps a quarter turn visible', () => {
+  const { m } = make('turn', { flywheel: true });
+  m.spin(1.5);
+  run(m, 1, 1 / 30, true);
+  near(m.phase, 0);
+  m.begin(true);
+  m.release();
+  run(m, 1, 1 / 30, true);
+  near(m.phase, 0.25);
+  assert(!m.moving);
+});
+
+test('The clip springs shut faster than it opens and accepts another squeeze', () => {
+  const { m } = make('press', { grip: true });
+  m.begin();
+  const squeeze = settle(m);
+  near(m.phase, 0.5);
+  m.release();
+  const snap = settle(m);
+  near(m.phase, 1);
+  assert(snap < squeeze && snap > 1);
+  tap(m);
+  m.begin();
+  settle(m);
+  near(m.phase, 0.5);
+  m.release();
+  settle(m);
+  near(m.phase, 1);
+});

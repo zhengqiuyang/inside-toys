@@ -8,6 +8,8 @@
       period,
       turns,
       steps,
+      flywheel,
+      grip,
       phase = 0,
       goal = 0,
       rate = 1,
@@ -24,6 +26,8 @@
       period = item.seconds;
       turns = item.turns || 1;
       steps = item.steps || 4;
+      flywheel = !!item.flywheel;
+      grip = !!item.grip;
       phase = goal = item.start || 0;
       direction = 1;
       velocity = remaining = 0;
@@ -38,7 +42,16 @@
       velocity = remaining = 0;
       goal = phase;
     }
-    function begin() {
+    function begin(reduced = false) {
+      if (flywheel && !reduced) {
+        const stop = auto || velocity !== 0;
+        rest();
+        if (!stop) {
+          velocity = 2.4;
+          cue('turn');
+        }
+        return;
+      }
       auto = false;
       paused = false;
       velocity = 0;
@@ -99,16 +112,30 @@
         if (reduced && turns === 1 && remaining === 1) remaining = 0.25;
         if (reduced) velocity = 0;
         const d = Math.min(remaining, reduced ? remaining : step / Math.min(period * 0.45, 4));
-        phase = wrap(phase + d + velocity * step);
+        // Integrate drag over the entire frame. Even at low frame rates a flick
+        // covers the same distance. Dry friction brings the last turn to rest.
+        if (flywheel && velocity) {
+          const speed = Math.abs(velocity);
+          const drag = 0.92;
+          const friction = 0.075;
+          const time = Math.min(step, Math.log1p(speed / friction) / drag);
+          const end = Math.max(0, (speed + friction) * Math.exp(-drag * time) - friction);
+          const travel = (speed - end) / drag - friction * time;
+          phase = wrap(phase + Math.sign(velocity) * travel);
+          velocity = end < 1e-7 ? 0 : Math.sign(velocity) * end;
+        } else {
+          phase = wrap(phase + d + velocity * step);
+          velocity *= Math.exp(-4.7 * step);
+          if (Math.abs(velocity) < 0.001) velocity = 0;
+        }
         remaining -= d;
-        velocity *= Math.exp(-4.7 * step);
-        if (Math.abs(velocity) < 0.001) velocity = 0;
         goal = phase;
       } else {
         if (goal !== phase) {
           const seconds =
             kind === 'slide' ? Math.min(period * 0.28, 1.7) : Math.min(period * 0.67, 1.45);
-          const distance = reduced ? 1 : step / seconds;
+          // A folded steel clip closes faster than fingers squeeze it.
+          const distance = reduced ? 1 : grip ? step / (pressure ? 0.34 : 0.21) : step / seconds;
           phase =
             Math.abs(goal - phase) <= distance ? goal : phase + Math.sign(goal - phase) * distance;
         }
@@ -147,7 +174,11 @@
       },
       spin(v) {
         rest();
-        velocity = Math.max(-0.92, Math.min(0.92, v));
+        const max = flywheel ? 3.2 : 0.92;
+        velocity = Math.max(-max, Math.min(max, v));
+      },
+      get velocity() {
+        return velocity;
       },
       speed(v) {
         rate = v;
