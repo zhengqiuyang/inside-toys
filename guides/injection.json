@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Star mould",
+    "action": "Eject",
+    "stages": [
+      "Closed",
+      "Open",
+      "Eject",
+      "Rewind",
+      "Closed"
+    ],
+    "intro": "Open the two halves, then watch the pins push out a red star.",
+    "parts": {
+      "bed": [
+        "Guide frame",
+        "Four posts guide the moving half along a straight path."
+      ],
+      "fixed": [
+        "Stationary half",
+        "The left half stays still. A dark star marks the cavity, fed from behind."
+      ],
+      "nozzle": [
+        "Sprue bush",
+        "A tapered passage leads into the fixed half and feeds the cavity."
+      ],
+      "moving": [
+        "Moving half",
+        "This half slides to the right with the moulded star on its face."
+      ],
+      "pins": [
+        "Ejector plate",
+        "Three thin pins project through the moving half as their plate advances."
+      ],
+      "star": [
+        "Moulded star",
+        "The red star travels with the moving half until the pins push it clear."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "注塑模",
+      "Mould"
+    ],
+    "hint": [
+      "按住看红星离开模面。",
+      "Hold until the star clears the mould."
+    ],
+    "paper": "#e4e6e7"
+  },
+  "keywords": "注塑机 模具 脱模 成型 推杆 mould injection ejection plastic",
+  "poster": 0.461,
+  "scope": [
+    "从成型后开始演示，型腔用色块标记，省略流动与冷却。",
+    "The demonstration starts after cooling. A surface mark indicates the cavity. Filling and cooling are omitted."
+  ],
+  "notes": {
+    "why": [
+      "冷却后的星形件先跟着动模向右退。等两半模具之间留出足够的空隙，顶针板才向左推，让三根细针从模面伸出来，顶下成型件。",
+      "The cooled star retreats with the moving half. After a gap opens, the plate advances three pins through that face to push the part free."
+    ],
+    "steps": [
+      [
+        "bed fixed",
+        "把定模套在导柱左端。",
+        "Locate the fixed half on the left."
+      ],
+      [
+        "nozzle",
+        "让浇口套对准定模中心。",
+        "Centre the sprue bush behind it."
+      ],
+      [
+        "pins moving",
+        "把顶针从动模背面穿入。",
+        "Align the pins behind the moving half."
+      ],
+      [
+        "star",
+        "把红星放回两半模具之间。",
+        "Return the star to the cavity."
+      ]
+    ]
+  }
+}

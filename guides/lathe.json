@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Centre lathe",
+    "action": "Feed",
+    "stages": [
+      "Right",
+      "Feed",
+      "End",
+      "Return",
+      "Right"
+    ],
+    "intro": "The chuck spins a brass bar as the carriage traverses the ways. Open the headstock to see its spindle.",
+    "parts": {
+      "bed": [
+        "Bed and ways",
+        "The silver ways guide the carriage parallel to the spindle."
+      ],
+      "head": [
+        "Headstock",
+        "A headstock supports the spindle. A centre in the tailstock braces the other end."
+      ],
+      "stock": [
+        "Tailstock",
+        "The tapered centre faces the chuck across the work area."
+      ],
+      "chuck": [
+        "Spindle and chuck",
+        "Three jaws converge on the same centre, turning with the stock."
+      ],
+      "bar": [
+        "Brass bar",
+        "A pale stripe comes into view once for each revolution."
+      ],
+      "saddle": [
+        "Saddle and toolpost",
+        "The saddle moves along the ways with the tip facing the outside of the bar."
+      ],
+      "screw": [
+        "Feed screw",
+        "The lead screw reverses with the saddle. Thread spacing is enlarged for clarity."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "车床",
+      "Lathe"
+    ],
+    "hint": [
+      "看黄铜棒和刀架各往哪儿走。",
+      "Compare the bar and carriage motions."
+    ],
+    "paper": "#e0e7df"
+  },
+  "keywords": "机加工 丝杆 卡盘 车刀 cutting turning lathe chuck",
+  "poster": 0.227,
+  "scope": [
+    "只演示主轴和进给运动，省略切屑和刀具退让。",
+    "Spindle and feed motions only. Chip formation and tool clearance are omitted."
+  ],
+  "notes": {
+    "why": [
+      "卡盘带着铜棒转，刀架沿导轨做直线运动。丝杆转动时，配合的螺母推动溜板前进。丝杆一换向，溜板回程，铜棒仍朝原来的方向转。",
+      "The bar turns with the chuck. A rotating screw drives a nut attached to the saddle. Reversing the screw returns the saddle while the spindle keeps the same direction."
+    ],
+    "steps": [
+      [
+        "bed screw",
+        "把长丝杆放在导轨前侧。",
+        "Run the feed screw along the front."
+      ],
+      [
+        "chuck head",
+        "将主轴放进左侧床头箱。",
+        "Seat the spindle in the headstock."
+      ],
+      [
+        "stock bar",
+        "让铜棒两端对准三爪和顶尖。",
+        "Align the bar with the chuck and centre."
+      ],
+      [
+        "saddle",
+        "把溜板跨在两道导轨上。",
+        "Place the saddle across both ways."
+      ]
+    ]
+  }
+}

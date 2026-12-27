@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Toy vault",
+    "intro": "Watch the two yellow bolts draw in before the door swings.",
+    "action": "Open vault",
+    "stages": [
+      "Shut",
+      "Unbolt",
+      "Open"
+    ],
+    "parts": {
+      "case": [
+        "Chest",
+        "The right jamb receives the two sliding bolts."
+      ],
+      "door": [
+        "Door",
+        "A hinge on the left sets the swing."
+      ],
+      "lower": [
+        "Lower bolt",
+        "Each bolt slides in a channel to engage the jamb."
+      ],
+      "upper": [
+        "Top bolt",
+        "Each bolt slides in a channel to engage the jamb."
+      ],
+      "knob": [
+        "Handwheel",
+        "The end of the turn retracts both bolts behind the door edge."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "玩具保险箱",
+      "Toy vault"
+    ],
+    "hint": [
+      "转开箱门",
+      "Open vault"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "门闩横着伸进门框，门板就没法绕铰链转。转动手轮，先让两根闩一起退回，再拉开门。",
+      "Horizontal bolts hold the door against the frame. The handwheel retracts the pair before the door pivots."
+    ],
+    "steps": [
+      [
+        "case",
+        "先合上背板和四周的箱壁。",
+        "Stand the shell around the back."
+      ],
+      [
+        "door lower",
+        "把门挂到左侧铰链上。",
+        "Hang the door from the left hinge."
+      ],
+      [
+        "upper",
+        "把两根闩插进门背后的横槽。",
+        "Fit both bolts to the channels behind the door."
+      ],
+      [
+        "knob",
+        "把手轮装在箱门外侧。",
+        "Mount the wheel outside the door."
+      ]
+    ]
+  },
+  "keywords": "存钱柜 保险柜 门闩 手轮 toy vault door handwheel",
+  "scope": [
+    "玩具连杆示意，省略门板内的传动件和锁芯。",
+    "Toy mechanism with the linkage and inner lock omitted."
+  ],
+  "poster": 0.74
+}

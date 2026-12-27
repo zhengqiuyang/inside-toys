@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "id": "checkvalve",
+  "name": "钢珠止回阀",
+  "intro": "看中间的银色小球。水从左边来，它就离开圆孔。停下来，它又被推回去。",
+  "motion": "press",
+  "action": "压水",
+  "seconds": 1.369,
+  "stages": [
+    "关闭",
+    "放行",
+    "止回"
+  ],
+  "span": 8.59,
+  "expandedSpan": 13.1427,
+  "view": [
+    0.31,
+    0.19,
+    1
+  ],
+  "parts": [
+    {
+      "id": "tube",
+      "name": "透明阀体",
+      "note": "两端接管道，中间宽一点，留出钢珠的行程。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.562,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 1.319,
+          "inner": 1.185,
+          "height": 4.934,
+          "color": "#77c0da",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "opacity": 0.261
+        },
+        {
+          "type": "tube",
+          "at": [
+            -2.472,
+            0,
+            0
+          ],
+          "radius": 1.419,
+          "inner": 0.675,
+          "height": 0.367,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            -2.972,
+            0,
+            0
+          ],
+          "radius": 0.791,
+          "inner": 0.543,
+          "height": 1.038,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            2.472,
+            0,
+            0
+          ],
+          "radius": 1.419,
+          "inner": 0.675,
+          "height": 0.367,
+          "color": "#188bac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "tube",
+          "at": [
+            2.972,
+            0,
+            0
+          ],
+          "radius": 0.791,
+          "inner": 0.543,
+          "height": 1.038,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "profile",
+          "at": [
+            0,
+            -1.53,
+            0
+          ],
+          "points": [
+            [
+              -0.8455,
+              -0.143735
+            ],
+            [
+              0.32129,
+              -0.143735
+            ],
+            [
+              0.32129,
+              -0.40584
+            ],
+            [
+              0.8455,
+              0
+            ],
+            [
+              0.32129,
+              0.40584
+            ],
+            [
+              0.32129,
+              0.143735
+            ],
+            [
+              -0.8455,
+              0.143735
+            ]
+          ],
+          "depth": 0.071,
+          "color": "#df3229",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "阀座",
+      "note": "圆孔比球小，钢珠压在孔口就能挡住水。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.452,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            -1.642,
+            0,
+            0
+          ],
+          "radius": 1.197,
+          "inner": 0.457,
+          "height": 0.35,
+          "color": "#ff9e14",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ball",
+      "name": "钢珠",
+      "note": "水压足够时，球向右移，水从周围的缝隙通过。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.751
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            -0.734,
+            0,
+            0
+          ],
+          "radius": 0.854,
+          "color": "#c5d0cd",
+          "material": "steel"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            1.364,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            1.364,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            1.364,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "name": "回位簧",
+      "note": "压差变小，弹簧把钢珠推回座圈。",
+      "evidence": "illustrative",
+      "explode": [
+        1.611,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "spring",
+          "at": [
+            1.132,
+            0,
+            0
+          ],
+          "radius": 0.381,
+          "wire": 0.063,
+          "height": 2.173,
+          "turns": 7,
+          "color": "#c78029",
+          "material": "copper",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "pivot": [
+        2.21,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.42,
+          "scale": [
+            0.374,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.374,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.63,
+          "scale": [
+            0.374,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

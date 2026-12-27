@@ -1,0 +1,1917 @@
+{
+  "version": 1,
+  "id": "liveplug",
+  "name": "自动收线插板",
+  "intro": "拉出橙色插头再松开，看看它为什么停在出线口外面。",
+  "motion": "press",
+  "action": "拉出",
+  "seconds": 1.977,
+  "stages": [
+    "抽线",
+    "转盘",
+    "储能",
+    "回卷",
+    "止挡"
+  ],
+  "view": [
+    0.377,
+    0.274,
+    1
+  ],
+  "span": 9.061,
+  "expandedSpan": 12.048,
+  "parts": [
+    {
+      "id": "plug",
+      "name": "插头和止挡",
+      "note": "尾部的粗套比出线孔大，线收到底时能把插头留在壳外。",
+      "evidence": "illustrative",
+      "explode": [
+        1.103,
+        0.923,
+        0.358
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.228,
+          "height": 0.323,
+          "at": [
+            0.069,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.636,
+            0.777,
+            0.616
+          ],
+          "round": 0.1,
+          "at": [
+            0.391,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#ec671d"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.074,
+          "height": 0.524,
+          "at": [
+            0.899,
+            -0.208,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.074,
+          "height": 0.524,
+          "at": [
+            0.899,
+            0.208,
+            0
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.052,
+            0.489,
+            0.033
+          ],
+          "round": 0.01353,
+          "at": [
+            0.284,
+            0,
+            0.314
+          ],
+          "material": "ivory",
+          "color": "#f6ce79"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.052,
+            0.489,
+            0.033
+          ],
+          "round": 0.01353,
+          "at": [
+            0.394,
+            0,
+            0.314
+          ],
+          "material": "ivory",
+          "color": "#f6ce79"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.052,
+            0.489,
+            0.033
+          ],
+          "round": 0.01353,
+          "at": [
+            0.504,
+            0,
+            0.314
+          ],
+          "material": "ivory",
+          "color": "#f6ce79"
+        }
+      ],
+      "at": [
+        1.607,
+        -1.064,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.117,
+          "move": [
+            0.514709,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.317,
+          "move": [
+            1.465763,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.482,
+          "move": [
+            1.781,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.576,
+          "move": [
+            1.781,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.689,
+          "move": [
+            1.650987,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.866,
+          "move": [
+            0.895843,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.943,
+          "move": [
+            0.297427,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "name": "插座外壳",
+      "note": "圆盒侧边开了出线口。外壳保持不动，电线从这里拉出和收回。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.721,
+        0.926,
+        -0.726
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 2.018,
+          "inner": 1.827,
+          "height": 1.526,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#087671",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 1.971,
+          "height": 0.269,
+          "at": [
+            0,
+            0,
+            0.789
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 1.912,
+          "wire": 0.087,
+          "at": [
+            0,
+            0,
+            0.832
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.579,
+          "height": 0.164,
+          "at": [
+            0,
+            1.139,
+            0.937
+          ],
+          "material": "ivory",
+          "color": "#fff2dc",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.103,
+            0.313,
+            0.051
+          ],
+          "round": 0.025,
+          "at": [
+            -0.219,
+            1.177,
+            1.026
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -19
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.103,
+            0.313,
+            0.051
+          ],
+          "round": 0.025,
+          "at": [
+            0.219,
+            1.177,
+            1.026
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            19
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.084,
+          "height": 0.048,
+          "at": [
+            0,
+            0.857,
+            1.025
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.579,
+          "height": 0.164,
+          "at": [
+            -0.9864029,
+            -0.5695,
+            0.937
+          ],
+          "material": "ivory",
+          "color": "#fff2dc",
+          "rotate": [
+            -90,
+            60,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.103,
+            0.313,
+            0.051
+          ],
+          "round": 0.025,
+          "at": [
+            -0.9098119,
+            -0.7781596,
+            1.026
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            101
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.103,
+            0.313,
+            0.051
+          ],
+          "round": 0.025,
+          "at": [
+            -1.1288119,
+            -0.3988404,
+            1.026
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            139
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.084,
+          "height": 0.048,
+          "at": [
+            -0.7421838,
+            -0.4285,
+            1.025
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            -90,
+            60,
+            180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.579,
+          "height": 0.164,
+          "at": [
+            0.9864029,
+            -0.5695,
+            0.937
+          ],
+          "material": "ivory",
+          "color": "#fff2dc",
+          "rotate": [
+            -90,
+            -60,
+            -180
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.103,
+            0.313,
+            0.051
+          ],
+          "round": 0.025,
+          "at": [
+            1.1288119,
+            -0.3988404,
+            1.026
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -139
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.103,
+            0.313,
+            0.051
+          ],
+          "round": 0.025,
+          "at": [
+            0.9098119,
+            -0.7781596,
+            1.026
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -101
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.084,
+          "height": 0.048,
+          "at": [
+            0.7421838,
+            -0.4285,
+            1.025
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            -90,
+            -60,
+            -180
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.994,
+            0.313,
+            0.046
+          ],
+          "round": 0.023,
+          "at": [
+            0,
+            -0.086,
+            0.98
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.070574,
+            0.17528,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -0.292236,
+            -0.086,
+            1.009
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.070574,
+            0.12833,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -0.146118,
+            -0.086,
+            1.009
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.070574,
+            0.17528,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            0,
+            -0.086,
+            1.009
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.070574,
+            0.12833,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            0.146118,
+            -0.086,
+            1.009
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.070574,
+            0.17528,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            0.292236,
+            -0.086,
+            1.009
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 0.251,
+          "inner": 0.144,
+          "height": 0.622,
+          "at": [
+            1.969,
+            -0.932,
+            0
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "at": [
+        -1.14,
+        -0.13,
+        0
+      ],
+      "shell": true
+    },
+    {
+      "id": "spring",
+      "name": "卷簧",
+      "note": "拉出电线时，卷筒带着卷簧收紧。松开卡扣后，卷簧再把卷筒带回去。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.293,
+        -0.411,
+        -1.362
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.219,
+          "height": 0.658,
+          "at": [
+            0,
+            0,
+            -0.446
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.1159646,
+          "at": [
+            0.217544,
+            0.0579797,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -0.5375943
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.1300662,
+          "at": [
+            0.1864922,
+            0.1728014,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            29.0676511
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.1442499,
+          "at": [
+            0.0934933,
+            0.2674808,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            58.3580711
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.1584937,
+          "at": [
+            -0.0470761,
+            0.3088896,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            87.4170117
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.1727827,
+          "at": [
+            -0.2036904,
+            0.274182,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            63.6989328
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.1871065,
+          "at": [
+            -0.3347315,
+            0.159222,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            34.9500777
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2014577,
+          "at": [
+            -0.3993917,
+            -0.0175781,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            6.3078179
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2158309,
+          "at": [
+            -0.3695985,
+            -0.217578,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -22.2489622
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2302219,
+          "at": [
+            -0.2396148,
+            -0.3903117,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -50.7361758
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2446276,
+          "at": [
+            -0.0303576,
+            -0.4861551,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -79.1660351
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2590456,
+          "at": [
+            0.2132715,
+            -0.4700937,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -72.4519362
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2734738,
+          "at": [
+            0.4319413,
+            -0.3328645,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -44.1102047
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.2879108,
+          "at": [
+            0.5663186,
+            -0.0961724,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -15.8027346
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.3023553,
+          "at": [
+            0.572864,
+            0.1899504,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            12.4753651
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.3168063,
+          "at": [
+            0.4368533,
+            0.4575988,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            40.7280995
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.3312629,
+          "at": [
+            0.1789125,
+            0.6371072,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            68.9587791
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.3457244,
+          "at": [
+            -0.1471854,
+            0.6749993,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            82.8298367
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.3601902,
+          "at": [
+            -0.4655608,
+            0.5491884,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            54.635429
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.3746599,
+          "at": [
+            -0.6958834,
+            0.2772413,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            26.4560358
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.389133,
+          "at": [
+            -0.7735349,
+            -0.0849506,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -1.7100145
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4036091,
+          "at": [
+            -0.6672412,
+            -0.4544371,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -29.8641547
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4180879,
+          "at": [
+            -0.3894596,
+            -0.7401965,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -58.0076198
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4325692,
+          "at": [
+            0.0036288,
+            -0.8655038,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -86.1414801
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4470527,
+          "at": [
+            0.4231993,
+            -0.7881925,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -65.7333325
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4615381,
+          "at": [
+            0.7678291,
+            -0.5135301,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -37.6160027
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4760254,
+          "at": [
+            0.94799,
+            -0.0959889,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            -9.505814
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.4905144,
+          "at": [
+            0.9090789,
+            0.3712055,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            18.5978654
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5050049,
+          "at": [
+            0.6471094,
+            0.7768404,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            46.6955953
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5194967,
+          "at": [
+            0.2127113,
+            1.0181816,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            0,
+            0,
+            74.7878729
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5339898,
+          "at": [
+            -0.2982179,
+            1.0268441,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            77.1248583
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5484841,
+          "at": [
+            -0.7656056,
+            0.7875839,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            49.0422018
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5629795,
+          "at": [
+            -1.073422,
+            0.3449604,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            20.9638014
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5774759,
+          "at": [
+            -1.1383911,
+            -0.2044139,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -7.1106629
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.5919732,
+          "at": [
+            -0.9321113,
+            -0.7328502,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -35.18148
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.044,
+          "height": 0.6064714,
+          "at": [
+            -0.4907927,
+            -1.1112604,
+            -0.592
+          ],
+          "material": "copper",
+          "color": "#df874c",
+          "rotate": [
+            180,
+            0,
+            -63.2489114
+          ],
+          "sides": 18
+        }
+      ],
+      "at": [
+        -1.14,
+        -0.13,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.117,
+          "scale": [
+            0.919369,
+            0.919369,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            19.363
+          ]
+        },
+        {
+          "t": 0.317,
+          "scale": [
+            0.770383,
+            0.770383,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            55.141
+          ]
+        },
+        {
+          "t": 0.482,
+          "scale": [
+            0.721,
+            0.721,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            67
+          ]
+        },
+        {
+          "t": 0.576,
+          "scale": [
+            0.721,
+            0.721,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            67
+          ]
+        },
+        {
+          "t": 0.689,
+          "scale": [
+            0.741367,
+            0.741367,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            62.109
+          ]
+        },
+        {
+          "t": 0.866,
+          "scale": [
+            0.859663,
+            0.859663,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            33.701
+          ]
+        },
+        {
+          "t": 0.943,
+          "scale": [
+            0.953407,
+            0.953407,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            11.189
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spool",
+      "name": "收线盘",
+      "note": "线盘边沿卡在外壳内，转动时线圈不会从两边滑出来。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.084,
+        -0.321,
+        0.949
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 1.237,
+          "height": 0.723,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 1.667,
+          "inner": 0.312,
+          "height": 0.123,
+          "at": [
+            0,
+            0,
+            -0.413
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 1.667,
+          "inner": 1.384,
+          "height": 0.123,
+          "at": [
+            0,
+            0,
+            0.413
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 1.386,
+          "wire": 0.089,
+          "at": [
+            0,
+            0,
+            -0.266
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 1.386,
+          "wire": 0.089,
+          "at": [
+            0,
+            0,
+            -0.09
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 1.386,
+          "wire": 0.089,
+          "at": [
+            0,
+            0,
+            0.086
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 1.386,
+          "wire": 0.089,
+          "at": [
+            0,
+            0,
+            0.262
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.223,
+          "height": 0.062,
+          "at": [
+            1.027,
+            0,
+            0.496
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.223,
+          "height": 0.062,
+          "at": [
+            0.5135,
+            0.8894081,
+            0.496
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.223,
+          "height": 0.062,
+          "at": [
+            -0.5135,
+            0.8894081,
+            0.496
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.223,
+          "height": 0.062,
+          "at": [
+            -1.027,
+            0,
+            0.496
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.223,
+          "height": 0.062,
+          "at": [
+            -0.5135,
+            -0.8894081,
+            0.496
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.223,
+          "height": 0.062,
+          "at": [
+            0.5135,
+            -0.8894081,
+            0.496
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.332,
+          "height": 0.158,
+          "at": [
+            0,
+            0,
+            0.494
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.13,
+            0.721,
+            0.073
+          ],
+          "round": 0.02993,
+          "at": [
+            0.133,
+            0.41,
+            0.536
+          ],
+          "material": "red",
+          "color": "#ec671d"
+        }
+      ],
+      "at": [
+        -1.14,
+        -0.13,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.117,
+          "rotate": [
+            0,
+            0,
+            24.854
+          ]
+        },
+        {
+          "t": 0.317,
+          "rotate": [
+            0,
+            0,
+            70.778
+          ]
+        },
+        {
+          "t": 0.482,
+          "rotate": [
+            0,
+            0,
+            86
+          ]
+        },
+        {
+          "t": 0.576,
+          "rotate": [
+            0,
+            0,
+            86
+          ]
+        },
+        {
+          "t": 0.689,
+          "rotate": [
+            0,
+            0,
+            79.722
+          ]
+        },
+        {
+          "t": 0.866,
+          "rotate": [
+            0,
+            0,
+            43.258
+          ]
+        },
+        {
+          "t": 0.943,
+          "rotate": [
+            0,
+            0,
+            14.362
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "电线",
+      "note": "线在卷筒上绕成圈，直线段从侧面的小孔穿出来。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.694,
+        -1.391,
+        0.496
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.112,
+          "height": 0.493,
+          "at": [
+            0.246,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "at": [
+        1.119,
+        -1.066,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.117,
+          "scale": [
+            2.035776,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.317,
+          "scale": [
+            3.949632,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.482,
+          "scale": [
+            4.584,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.576,
+          "scale": [
+            4.584,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.689,
+          "scale": [
+            4.322368,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.866,
+          "scale": [
+            2.802752,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.943,
+          "scale": [
+            1.598528,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Direct-drive turntable",
+    "action": "Cue",
+    "stages": [
+      "Swing",
+      "Cue",
+      "Track",
+      "Lift",
+      "Park"
+    ],
+    "intro": "Follow the stylus from the rim towards the orange label.",
+    "parts": {
+      "arm": [
+        "Tonearm and counterweight",
+        "The arm swings at the rear pivot. A counterweight balances the arm to keep the tracking force small."
+      ],
+      "plinth": [
+        "Plinth",
+        "The platter and tonearm have separate pivots in the plinth. Resilient feet reduce vibration from the table."
+      ],
+      "drive": [
+        "Direct-drive platter",
+        "A direct-drive motor turns the platter. Friction at the mat carries the record with it."
+      ],
+      "disc": [
+        "Vinyl record",
+        "A single spiral groove runs across the disc. Each turn brings the stylus a little closer to the centre."
+      ],
+      "stylus": [
+        "Cartridge and stylus",
+        "The tip rides the groove. The cartridge converts tiny stylus motions to an electrical signal."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "黑胶唱机",
+      "Turntable"
+    ],
+    "hint": [
+      "看针尖从唱片外沿慢慢挪到橙色标签旁边。",
+      "Follow the stylus from the rim towards the orange label."
+    ],
+    "paper": "#eae4db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "唱片上有一条从外向内绕的螺旋槽。唱片不停转，沟槽带着针尖往里走，唱臂也跟着慢慢摆过去。",
+      "A spiral groove leads from the edge towards the centre. As the disc turns, the groove guides the stylus and swings the arm inward."
+    ],
+    "steps": [
+      [
+        "plinth",
+        "木座放平，唱臂座在右后角。",
+        "Place the arm mount in the rear right corner."
+      ],
+      [
+        "drive",
+        "将唱盘轴插进左侧轴承。",
+        "Seat the platter on its bearing."
+      ],
+      [
+        "disc",
+        "中孔套过转盘轴。",
+        "Slip the centre hole over the spindle."
+      ],
+      [
+        "arm",
+        "唱臂扣到右边的支点，配重朝后。",
+        "Hook the arm to the right pivot with its weight to the rear."
+      ],
+      [
+        "stylus",
+        "把唱头装在臂前端，针尖向下。",
+        "Fit the cartridge at the front, stylus down."
+      ]
+    ]
+  },
+  "keywords": "黑胶 唱片 直驱 留声机 唱针 vinyl record turntable gramophone platter",
+  "scope": [
+    "以同心线代替细密纹路，缩短循迹时间，不含录音。",
+    "Rings suggest the fine groove. Tracking is accelerated and no recording is included."
+  ],
+  "poster": 0.357
+}

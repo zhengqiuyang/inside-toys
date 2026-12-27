@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Four-stroke cutaway",
+    "action": "Cycle",
+    "stages": [
+      "Intake",
+      "Compression",
+      "Power",
+      "Exhaust",
+      "Intake"
+    ],
+    "intro": "Two crank turns give four piston strokes. Watch when the blue and red valves open.",
+    "parts": {
+      "block": [
+        "Block and head",
+        "The open front reveals the piston sliding between the cylinder walls."
+      ],
+      "crank": [
+        "Crankshaft",
+        "The offset silver pin carries the big end around a circle."
+      ],
+      "rod": [
+        "Connecting rod",
+        "One end orbits and the other is pinned to the piston. Pin spacing stays constant."
+      ],
+      "slider": [
+        "Piston",
+        "Travel changes the space above the crown. Two dark bands mark the piston rings."
+      ],
+      "inlet": [
+        "Intake valve",
+        "The blue valve opens downwards during intake to admit a fresh charge."
+      ],
+      "exhaust": [
+        "Exhaust valve",
+        "The red valve opens during the final rise as the piston expels exhaust gases."
+      ],
+      "spark": [
+        "Spark plug and marker",
+        "Both valves are shut at the end of compression. A yellow star marks ignition."
+      ],
+      "flash": [
+        "Ignition flash",
+        "The flash marks timing. Its size does not indicate the flame front."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "四冲程",
+      "Four-stroke"
+    ],
+    "hint": [
+      "找出两次下行有什么不同。",
+      "Compare the two downward strokes."
+    ],
+    "paper": "#e4e7e8"
+  },
+  "keywords": "曲轴 发动机 气门 活塞 内燃机 four stroke engine piston",
+  "poster": 0.148,
+  "scope": [
+    "采用理想气门时序与点火记号，省略配气传动、压力和气流。",
+    "Ideal valve timing and a flash mark the cycle. Valve drive, pressure and flow are omitted."
+  ],
+  "notes": {
+    "why": [
+      "第一次下行，进气门打开。接着两阀关闭，活塞上行压缩气体。点火后膨胀的气体推着活塞再次下行，最后活塞上行排气。四个行程，曲轴转了两圈。",
+      "The piston draws in a fresh charge, rises to compress it, then descends as gases expand after ignition. The final rise expels exhaust. Four strokes take two crank revolutions."
+    ],
+    "steps": [
+      [
+        "block crank",
+        "把曲轴装在缸体下方。",
+        "Seat the crank below the cylinder."
+      ],
+      [
+        "rod slider",
+        "让连杆两端接上偏心销和活塞销。",
+        "Join the crank pin to the piston pin."
+      ],
+      [
+        "inlet exhaust",
+        "把蓝阀放在左边，红阀放在右边。",
+        "Set blue on the left and red on the right."
+      ],
+      [
+        "spark flash",
+        "在两阀之间补上火花塞和标记。",
+        "Set the plug and flash between the valves."
+      ]
+    ]
+  }
+}

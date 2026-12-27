@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "id": "camlock",
+  "name": "橱柜转舌锁",
+  "intro": "盯住柜门背后那片红铁片。转过直角，铁片就让开了门框。",
+  "motion": "slide",
+  "action": "拧四分之一圈",
+  "seconds": 1.144,
+  "stages": [
+    "扣住",
+    "转动",
+    "让开"
+  ],
+  "span": 8.46,
+  "expandedSpan": 12.9438,
+  "view": [
+    0.612,
+    0.197,
+    1
+  ],
+  "parts": [
+    {
+      "id": "panel",
+      "name": "门板",
+      "note": "透明门板上有一个圆形安装位。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.362,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.958,
+            0,
+            0
+          ],
+          "size": [
+            4.94,
+            4.811,
+            0.218
+          ],
+          "round": 0.051,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.171
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.37,
+            0,
+            0
+          ],
+          "size": [
+            0.224,
+            4.93,
+            0.47
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.947,
+            -2.399,
+            0
+          ],
+          "size": [
+            5.03,
+            0.174,
+            0.4
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.947,
+            2.399,
+            0
+          ],
+          "size": [
+            5.03,
+            0.174,
+            0.4
+          ],
+          "round": 0.051,
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "strike",
+      "name": "门框挡边",
+      "note": "凸出的边挡在转舌前面，门就拉不开。",
+      "evidence": "illustrative",
+      "explode": [
+        1.45,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            2.526,
+            0,
+            0
+          ],
+          "size": [
+            1.707,
+            5.129,
+            0.688
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.752,
+            0,
+            -0.286
+          ],
+          "size": [
+            0.404,
+            1.693,
+            0.47
+          ],
+          "round": 0.051,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "barrel",
+      "name": "锁筒",
+      "note": "外筒夹在门板上，里面的转轴可以独立转动。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.359
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.925,
+          "inner": 0.592,
+          "height": 0.966,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0.481
+          ],
+          "radius": 0.825,
+          "wire": 0.116,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knob",
+      "name": "旋钮",
+      "note": "前端的凸条指示背面锁舌的方向。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        2.186
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.563,
+          "height": 1.393,
+          "color": "#c78029",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0.741
+          ],
+          "radius": 0.706,
+          "height": 0.24,
+          "color": "#f9be16",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            0.967
+          ],
+          "size": [
+            1.53,
+            0.438,
+            0.398
+          ],
+          "round": 0.111,
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arm",
+      "name": "转舌",
+      "note": "扁平锁舌跟着转轴同步转九十度。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -2.047
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0.962,
+            0,
+            -0.79
+          ],
+          "size": [
+            2.719,
+            0.61,
+            0.19
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -0.952
+          ],
+          "radius": 0.399,
+          "height": 0.24,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.034,
+            0,
+            -0.677
+          ],
+          "radius": 0.121,
+          "color": "#fff9eb",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    }
+  ]
+}

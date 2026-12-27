@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Sculling boat",
+    "intro": "Watch the hands and blades. As the rower pulls in, the blades move the opposite way outside the boat.",
+    "action": "Row",
+    "stages": [
+      "Catch",
+      "Drive",
+      "Release",
+      "Recover",
+      "Catch"
+    ],
+    "parts": {
+      "near": [
+        "Near oar",
+        "The oar turns at its brass lock. When the handle moves left during the drive, the blade sweeps right."
+      ],
+      "nearin": [
+        "Near arm",
+        "The hand draws closer to the shoulder during the drive."
+      ],
+      "far": [
+        "Far oar",
+        "The blades clear the water before the recovery. The oars mirror each other."
+      ],
+      "farin": [
+        "Far arm",
+        "Both hands move forward together to reset the blades."
+      ],
+      "rower": [
+        "Rower",
+        "The rower leans back during the pull and forward during recovery."
+      ],
+      "boat": [
+        "Hull",
+        "Brass fittings locate the oar pivots on the gunwales. More shaft lies outside each lock than inside."
+      ],
+      "water": [
+        "Water",
+        "The hull stays centred as short white wakes move along its sides for reference."
+      ],
+      "pond": [
+        "Water base",
+        "The blue surface marks the waterline. The blades dip below it during the drive."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "双桨艇",
+      "Rowboat"
+    ],
+    "hint": [
+      "看桨叶和握把。小人把手拉到身前时，船外的两片桨叶正往相反的方向走。",
+      "Watch the hands and blades. As the rower pulls in, the blades move the opposite way outside the boat."
+    ],
+    "paper": "#dfebea"
+  },
+  "notes": {
+    "why": [
+      "桨架像杠杆的支点。手往身前拉，另一头的叶片把水往后推，水给船向前的力。送桨回去时先让叶片离开水面，减少反向阻力。",
+      "The oarlock acts as a fulcrum. Pulling the handle drives the blade back against the water, which pushes the boat forwards. Lifting the blades during recovery reduces drag."
+    ],
+    "steps": [
+      [
+        "pond water",
+        "在蓝水台上放好两行浪纹。",
+        "Lay the two rows of wake marks on the water."
+      ],
+      [
+        "boat",
+        "把艇身放在浪纹中间。",
+        "Centre the boat between the wake marks."
+      ],
+      [
+        "near far",
+        "两支长桨接到铜架上，叶片朝外。",
+        "Seat both oars in their locks with blades out."
+      ],
+      [
+        "rower nearin farin",
+        "把划手放在艇座上，双手接住桨柄。",
+        "Seat the rower with a hand on each grip."
+      ]
+    ]
+  },
+  "keywords": "划艇 双桨 杠杆 rowing oars sculling leverage",
+  "scope": [
+    "艇身固定以便观察。摆桨和躯干用联动关键帧演示，省略手肘关节。",
+    "The boat stays centred. Linked motion shows the oars and torso, with elbows simplified."
+  ],
+  "poster": 0.352
+}

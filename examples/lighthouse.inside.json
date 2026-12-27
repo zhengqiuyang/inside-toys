@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "id": "lighthouse",
+  "name": "海岬灯塔",
+  "intro": "转一圈，数数光束从小船上方扫过几次。",
+  "motion": "turn",
+  "action": "转动灯光",
+  "seconds": 3.92,
+  "stages": [
+    "照海面",
+    "照岸边",
+    "回到船边"
+  ],
+  "span": 10.081,
+  "expandedSpan": 15.42393,
+  "view": [
+    0.419,
+    0.284,
+    1
+  ],
+  "parts": [
+    {
+      "id": "sea",
+      "name": "礁盘",
+      "note": "塔底架在礁石上，比船舱高出一大截。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.69,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -2.927,
+            0
+          ],
+          "radius": 4.136,
+          "height": 0.341,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -2.464,
+            0
+          ],
+          "radius": 1.825,
+          "height": 0.641,
+          "color": "#1c3954",
+          "material": "plastic",
+          "topRadius": 1.412,
+          "sides": 8
+        },
+        {
+          "type": "box",
+          "at": [
+            0.064,
+            -2.53,
+            3.366
+          ],
+          "size": [
+            1.495,
+            0.351,
+            0.557
+          ],
+          "round": 0.051,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.09,
+            -2.245,
+            3.357
+          ],
+          "size": [
+            0.633,
+            0.314,
+            0.41
+          ],
+          "round": 0.051,
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "name": "塔身",
+      "note": "红白相间的条纹帮助远处的船识别塔身。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.35,
+        0.603,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.82,
+            0
+          ],
+          "radius": 1.287,
+          "height": 0.772,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "topRadius": 1.191
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.056,
+            0
+          ],
+          "radius": 1.188,
+          "height": 0.772,
+          "color": "#ed5038",
+          "material": "plastic",
+          "topRadius": 1.092
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -0.292,
+            0
+          ],
+          "radius": 1.089,
+          "height": 0.772,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "topRadius": 0.993
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.472,
+            0
+          ],
+          "radius": 0.99,
+          "height": 0.772,
+          "color": "#ed5038",
+          "material": "plastic",
+          "topRadius": 0.894
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.236,
+            0
+          ],
+          "radius": 0.891,
+          "height": 0.772,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "topRadius": 0.795
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "name": "灯室",
+      "note": "透明窗让光穿过去，圆形走廊围在灯室外面。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.831,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.73,
+            0
+          ],
+          "radius": 1.286,
+          "height": 0.242,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "tube",
+          "at": [
+            0,
+            2.514,
+            0
+          ],
+          "radius": 0.893,
+          "inner": 0.849,
+          "height": 1.39,
+          "color": "#77c0da",
+          "material": "plastic",
+          "opacity": 0.261
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            3.451,
+            0
+          ],
+          "radius": 1.158,
+          "height": 0.719,
+          "color": "#ed5038",
+          "material": "plastic",
+          "topRadius": 0.193
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            3.883,
+            0
+          ],
+          "radius": 0.223,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.999,
+            1.194
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.597,
+            1.999,
+            1.034034
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            30,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.034034,
+            1.999,
+            0.597
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            60,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.194,
+            1.999,
+            0
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.034034,
+            1.999,
+            -0.597
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            60,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.597,
+            1.999,
+            -1.034034
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            30,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.999,
+            -1.194
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            0,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.597,
+            1.999,
+            -1.034034
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -30,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.034034,
+            1.999,
+            -0.597
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -60,
+            -180
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.194,
+            1.999,
+            0
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -90,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.034034,
+            1.999,
+            0.597
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -60,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.597,
+            1.999,
+            1.034034
+          ],
+          "radius": 0.037,
+          "height": 0.544,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -30,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            2.217,
+            0
+          ],
+          "radius": 1.192,
+          "wire": 0.048,
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "name": "灯和透镜",
+      "note": "黄色灯泡留在中心，透镜随外圈转动。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.613
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            2.568,
+            0
+          ],
+          "radius": 0.391,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.567,
+            -0.52
+          ],
+          "radius": 0.521,
+          "height": 0.15,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.565,
+            0.614
+          ],
+          "radius": 0.545,
+          "height": 0.15,
+          "color": "#f9be16",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ],
+          "opacity": 0.736
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beam",
+      "name": "光束",
+      "note": "转过一圈，站在固定位置的人便能再看见一次亮光。",
+      "evidence": "illustrative",
+      "explode": [
+        1.137,
+        0.934,
+        0.939
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.412,
+            2.398
+          ],
+          "radius": 0.434,
+          "height": 3.457,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            95,
+            0,
+            0
+          ],
+          "topRadius": 1.038,
+          "opacity": 0.276
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

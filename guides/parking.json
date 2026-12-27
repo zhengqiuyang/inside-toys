@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Stack parking lift",
+    "action": "Park",
+    "stages": [
+      "Ground",
+      "Rising",
+      "Parked",
+      "Retrieve",
+      "Ground"
+    ],
+    "intro": "The red car rises over the blue one. Follow the two yellow links to see why the deck stays level.",
+    "parts": {
+      "bed": [
+        "Ground bay",
+        "Four fixed pins surround a clear parking bay."
+      ],
+      "rear": [
+        "Rear link",
+        "The rear pair pivots together to lift the back of the deck."
+      ],
+      "front": [
+        "Front link",
+        "Equal-length front links turn by the same angle as the rear links."
+      ],
+      "deck": [
+        "Moving deck",
+        "The deck follows the links along an arc while its top surface stays level."
+      ],
+      "blue": [
+        "Blue car",
+        "The blue car stays on the lower deck."
+      ],
+      "red": [
+        "Red car",
+        "The red car travels with the deck, all four tyres resting on it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "停车台",
+      "Stacker"
+    ],
+    "hint": [
+      "把红车停到蓝车上面。",
+      "Park the red car over the blue one."
+    ],
+    "paper": "#e2e9e4"
+  },
+  "keywords": "停车位 立体车库 平行四边形 举升 parking stacker 4-bar linkage",
+  "poster": 0.382,
+  "scope": [
+    "只展示平行连杆的几何关系，省略驱动和锁止。",
+    "The geometry of the parallel linkage is shown without drive or latches."
+  ],
+  "notes": {
+    "why": [
+      "四根黄臂分成左右两对，每对和底座、车板组成一个平行四边形。两端同升同降，车板就能绕开下方的车顶，在抬起和横移时都保持水平。",
+      "Each pair of equal links forms a parallelogram with the bed and deck. Both ends rise together, so the deck stays level as it clears the parked car."
+    ],
+    "steps": [
+      [
+        "bed blue",
+        "将蓝车放进下方的固定车位。",
+        "Park blue in the fixed bay."
+      ],
+      [
+        "rear front",
+        "把等长的黄臂套上四个底座销。",
+        "Fit equal links to the four base pins."
+      ],
+      [
+        "deck",
+        "载车板两端分别接好前后摆臂。",
+        "Join the deck to both pairs of links."
+      ],
+      [
+        "red",
+        "把红车放到活动板的白线之间。",
+        "Centre red between the white strips."
+      ]
+    ]
+  }
+}

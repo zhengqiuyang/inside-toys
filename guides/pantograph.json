@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Diamond pantograph",
+    "action": "Raise",
+    "stages": [
+      "Folded",
+      "Raise",
+      "Contact",
+      "Lower",
+      "Folded"
+    ],
+    "intro": "Hold until the collector touches the wire. The red links swing about their pivots while the top strip stays level.",
+    "parts": {
+      "roof": [
+        "Roof base",
+        "Four ribbed insulators isolate the metal frame from the roof."
+      ],
+      "wire": [
+        "Contact wire",
+        "The overhead wire stays at one height. The contact strip meets it from below."
+      ],
+      "lower-left": [
+        "Lower left arm",
+        "The elbow moves up and in as the lower end pivots."
+      ],
+      "upper-left": [
+        "Upper left arm",
+        "The upper arm passes elbow motion on to the head."
+      ],
+      "lower-right": [
+        "Lower right arm",
+        "The right member mirrors the left as the diamond narrows."
+      ],
+      "upper-right": [
+        "Upper right arm",
+        "Equal upper arms keep the collector level."
+      ],
+      "shoe": [
+        "Collector head",
+        "The strip runs across the wire, sliding beneath it as the train moves. Both ends turn down."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "受电弓",
+      "Pantograph"
+    ],
+    "hint": [
+      "把红色菱形架撑起来。",
+      "Raise the red diamond."
+    ],
+    "paper": "#e8e6dd"
+  },
+  "keywords": "接触网 电车 受电弓 铁轨 tram catenary pantograph",
+  "poster": 0.386,
+  "scope": [
+    "只示意对称杆件与接触位置，省略升弓装置、电流和接触力。",
+    "Symmetric linkage and contact position only. Lift hardware, current and forces are omitted."
+  ],
+  "notes": {
+    "why": [
+      "两根下臂向上转，外侧的两个关节便向内收。等长的上臂把滑板继续往上抬，直到它贴着接触线。车向前行驶时，滑板从线下滑过。",
+      "As the lower arms rise their elbows move inward. The upper arms carry the collector up to the contact wire. The strip then slides beneath the wire as the train moves."
+    ],
+    "steps": [
+      [
+        "roof lower-left lower-right",
+        "把两根下臂分别接到底座两侧。",
+        "Fit the lower arms to the base."
+      ],
+      [
+        "upper-left upper-right",
+        "在外侧关节接上两根短架。",
+        "Fit both upper arms at the elbows."
+      ],
+      [
+        "shoe",
+        "把横向滑板连在上端。",
+        "Connect the transverse head at the top."
+      ],
+      [
+        "wire",
+        "让接触线从滑板正中穿过上方。",
+        "Line the wire up with the middle of the strip."
+      ]
+    ]
+  }
+}

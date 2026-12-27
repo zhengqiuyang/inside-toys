@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Two-speed gearbox",
+    "action": "Shift",
+    "stages": [
+      "Low",
+      "Neutral",
+      "High",
+      "Neutral",
+      "Low"
+    ],
+    "intro": "Both pairs stay in mesh. Follow the red collar to see which gear drives the striped shaft.",
+    "parts": {
+      "base": [
+        "Bearing bed",
+        "The shafts stay parallel. Both pairs have the same centre distance."
+      ],
+      "input": [
+        "Input shaft",
+        "Both blue gears are fixed to the input, so they turn together."
+      ],
+      "high": [
+        "High gear",
+        "The large rear driver turns this smaller gear twice per input turn."
+      ],
+      "low": [
+        "Low gear",
+        "Two turns of the small driver give this large gear one turn."
+      ],
+      "output": [
+        "Output shaft",
+        "Both gears can spin freely on the right shaft until the collar locks one in."
+      ],
+      "slider": [
+        "Dog collar",
+        "The collar slides forward for low and back for high. In the middle it engages neither."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "变速箱",
+      "Gearbox"
+    ],
+    "hint": [
+      "看红套前后滑，比较白线转速。",
+      "Follow the collar and the striped shaft."
+    ],
+    "paper": "#e9e5d8"
+  },
+  "keywords": "齿轮 换挡 传动比 滑套 常啮合 gearbox selector transmission",
+  "poster": 0.09,
+  "scope": [
+    "用简化轮齿示意常啮合变速，换挡过程预设了转速过渡。",
+    "Simplified teeth illustrate constant mesh. Speed changes during shifts are preset."
+  ],
+  "notes": {
+    "why": [
+      "两对齿轮一直转，红套只把其中一只锁在输出轴上。接上前排的大轮，右轴转速是左轴的一半。接上后排的小轮，右轴就转到左轴的两倍。",
+      "Both pairs turn continuously. The collar locks just one gear to the output. The front pair halves input speed and the rear pair doubles it."
+    ],
+    "steps": [
+      [
+        "base input",
+        "将蓝色齿轮轴架在左侧轴承上。",
+        "Seat the blue gear cluster on the left."
+      ],
+      [
+        "output",
+        "把有白线的右轴放回轴承座。",
+        "Return the striped shaft to the right bearings."
+      ],
+      [
+        "slider",
+        "将红色滑套放在右轴中段。",
+        "Fit the collar midway along the output."
+      ],
+      [
+        "low high",
+        "把大轮放在前面，小轮放在后面。",
+        "Fit the large gear in front and small one behind."
+      ]
+    ]
+  }
+}

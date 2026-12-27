@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Bevel differential",
+    "action": "Corner",
+    "stages": [
+      "Start",
+      "Half turn",
+      "One turn",
+      "One and a half",
+      "Two turns"
+    ],
+    "intro": "Both wheel dots start at the top. Count how often they pass as the silver cage makes two turns.",
+    "parts": {
+      "bed": [
+        "Axle supports",
+        "Separate bearings support each shaft on one centreline."
+      ],
+      "left": [
+        "Left half-shaft",
+        "The orange outer wheel turns three times along its longer path."
+      ],
+      "right": [
+        "Right half-shaft",
+        "The blue inside wheel covers a shorter path in one turn."
+      ],
+      "cage": [
+        "Carrier",
+        "The silver carrier orbits both pinions at the mean speed of the half-shafts."
+      ],
+      "lower": [
+        "Lower pinion",
+        "Two opposed pinions mesh with both side gears."
+      ],
+      "upper": [
+        "Upper pinion",
+        "The pinion spins on its own pin while orbiting with the carrier."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "差速器",
+      "Differential"
+    ],
+    "hint": [
+      "一边一圈，另一边几圈？",
+      "One turn on the right. How many on the left?"
+    ],
+    "paper": "#e3eaed"
+  },
+  "keywords": "转弯 车轮 半轴 齿轮 差速器 vehicle axle pinion differential",
+  "poster": 0.277,
+  "scope": [
+    "采用固定转速差示意转弯，轮齿形状简化，省略主动锥齿轮。",
+    "A fixed speed difference represents a turn. Teeth are simplified and the final drive input is omitted."
+  ],
+  "notes": {
+    "why": [
+      "转弯时外轮走得远，内轮走得近。行星轮除了跟着银架公转，还会绕自己的轴转，让一根半轴加速、另一根减速。这里两轮各转三圈和一圈，行星架转两圈。",
+      "The outer wheel covers more ground. As the pinions spin on their pins they add speed on one side and subtract it on the other. Three and one turns average to two carrier turns."
+    ],
+    "steps": [
+      [
+        "bed left",
+        "将橙色半轴装在左侧支座。",
+        "Fit the orange shaft on the left."
+      ],
+      [
+        "right",
+        "让蓝色半轴与左轴对齐。",
+        "Align the blue shaft with the left."
+      ],
+      [
+        "lower upper",
+        "把两只小锥齿轮放在上下两端。",
+        "Place the small pinions above and below."
+      ],
+      [
+        "cage",
+        "用银色行星架托住小轮的短轴。",
+        "Seat the pinion shaft in the carrier."
+      ]
+    ]
+  }
+}

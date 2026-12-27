@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Floating dock",
+    "intro": "The shore pin stays put. As the tide rises, the end resting on the float comes up.",
+    "action": "Raise tide",
+    "stages": [
+      "Low",
+      "Rising",
+      "Level"
+    ],
+    "parts": {
+      "pier": [
+        "Pier",
+        "The land hinge sits high on the pier."
+      ],
+      "tide": [
+        "Tide",
+        "Rising water displaces more of the float."
+      ],
+      "pontoon": [
+        "Float",
+        "Pontoons support the planked deck."
+      ],
+      "span": [
+        "Gangway",
+        "The free end slides over the floating deck."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "浮码头",
+      "Floating dock"
+    ],
+    "hint": [
+      "涨潮",
+      "Raise tide"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "一头能转，另一头能滑。潮水把浮台托高时，桥面顺着岸边的销子转，坡度也跟着变。",
+      "One end turns and one slides. As the float rises the gangway pivots about the shore pin, reducing the slope."
+    ],
+    "steps": [
+      [
+        "pier",
+        "把岸墩立在左边。",
+        "Stand the pier on the left."
+      ],
+      [
+        "tide",
+        "放好蓝色潮水板。",
+        "Slide in the tide panel."
+      ],
+      [
+        "pontoon",
+        "让两根浮筒并排落在水上。",
+        "Set both floats on the water."
+      ],
+      [
+        "span",
+        "把左边装进轴，右边搁在浮台上。",
+        "Pin one end and rest the other on the deck."
+      ]
+    ]
+  },
+  "keywords": "栈桥 潮汐 浮桥 dock tide gangway",
+  "scope": [
+    "潮位和桥面角度联动，略去波浪。",
+    "The model couples tide and slope without waves."
+  ],
+  "poster": 0.12
+}

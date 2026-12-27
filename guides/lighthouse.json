@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Lighthouse",
+    "intro": "When the beam sweeps the boat, watch the lantern opening face it.",
+    "action": "Turn lantern",
+    "stages": [
+      "Sea",
+      "Shore",
+      "Boat"
+    ],
+    "parts": {
+      "sea": [
+        "Reef",
+        "The rocky foot raises the light above the boat."
+      ],
+      "tower": [
+        "Tower",
+        "Red and white bands make the tower easier to identify by day."
+      ],
+      "room": [
+        "Lantern room",
+        "A clear enclosure and a circular gallery surround the light."
+      ],
+      "lamp": [
+        "Lamp and lens",
+        "The bulb stays at the centre as the lens revolves."
+      ],
+      "beam": [
+        "Beam",
+        "Each rotation brings the beam back to a fixed viewer."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "海岬灯塔",
+      "Lighthouse"
+    ],
+    "hint": [
+      "转动灯光",
+      "Turn lantern"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "把光聚成朝一个方向照的光束，再让它扫过海面。从船上看，灯塔便会隔一段时间闪亮一次。",
+      "A rotating directional beam sweeps past a ship once every revolution. The ship sees a regular flash."
+    ],
+    "steps": [
+      [
+        "sea",
+        "把礁盘放在圆形海面中央。",
+        "Seat the rock at the centre of the sea."
+      ],
+      [
+        "tower",
+        "塔身下端宽，窄头朝上。",
+        "Fit the tower wide end down."
+      ],
+      [
+        "room",
+        "把灯室底盘扣在塔顶。",
+        "Lock the lantern gallery onto the tower."
+      ],
+      [
+        "lamp",
+        "把透镜放在灯泡前方。",
+        "Fit the lens in front of the lamp."
+      ],
+      [
+        "beam",
+        "光束窄的一头对着透镜。",
+        "Place the narrow end at the lens."
+      ]
+    ]
+  },
+  "keywords": "航海 灯塔 远航 透镜 lighthouse beam boat beacon",
+  "scope": [
+    "光束用半透明锥体表示，不计算照明。",
+    "A translucent cone marks the beam without modelling illumination."
+  ],
+  "poster": 0.131
+}

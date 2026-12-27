@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Springboard dive",
+    "intro": "Watch the board dip and send the diver upwards. Which part reaches the water first?",
+    "action": "Dive",
+    "stages": [
+      "Stand",
+      "Load",
+      "Lift",
+      "Dive",
+      "Reset"
+    ],
+    "parts": {
+      "diver": [
+        "Diver",
+        "After takeoff the torso tips forwards, reaching a head-down position with hands together before entry."
+      ],
+      "legs": [
+        "Legs",
+        "The legs fold slightly at the hips during rotation and straighten before entry. The toes follow last."
+      ],
+      "board": [
+        "Springboard",
+        "The board is fixed at one end and free at the other. Watch it oscillate after takeoff."
+      ],
+      "tower": [
+        "Tower",
+        "A cross shaft supports the board. The tower stays anchored beside the pool."
+      ],
+      "pool": [
+        "Pool",
+        "The pool has a surface and a separate floor. The diver enters in the right half."
+      ],
+      "ripple": [
+        "Splash",
+        "At entry a small ring spreads outwards. Droplets rise briefly and fall back."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "跳水板",
+      "Diving"
+    ],
+    "hint": [
+      "看板尖先往下弯，再把小人送起来。入水的一瞬间，哪儿先碰到水面？",
+      "Watch the board dip and send the diver upwards. Which part reaches the water first?"
+    ],
+    "paper": "#deebee"
+  },
+  "notes": {
+    "why": [
+      "跳板被压弯时储存弹性势能，回弹时对脚底向上推。离板以后，小人继续上升一小段才开始下落。此时空板还在上下摆动，幅度越来越小。",
+      "A bending board stores elastic energy and pushes back under the feet. The diver rises briefly after leaving it. Meanwhile the unloaded board oscillates with diminishing amplitude."
+    ],
+    "steps": [
+      [
+        "pool tower",
+        "把塔架立在泳池左边。",
+        "Set the tower at the left edge of the pool."
+      ],
+      [
+        "board",
+        "板根接到横轴，悬空端朝向泳池。",
+        "Fit the board at the pivot with its tip over the pool."
+      ],
+      [
+        "legs diver",
+        "把双腿接在髋轴上，脚尖落在板端。",
+        "Fit the hips and place the toes near the tip."
+      ],
+      [
+        "ripple",
+        "把水花圈对准右侧入水点。",
+        "Align the ripple with the entry point."
+      ]
+    ]
+  },
+  "keywords": "跳水 弹跳板 回弹 水花 diving springboard splash",
+  "scope": [
+    "转轴摆动近似表示板端挠曲，水下动作简化，结束后自动回位。",
+    "A pivot approximates board flex. Underwater motion is shortened before the automatic reset."
+  ],
+  "poster": 0.409
+}

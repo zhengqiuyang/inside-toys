@@ -1,0 +1,105 @@
+{
+  "english": {
+    "name": "Popper dome",
+    "intro": "The inverted bowl snaps back against the table, sending the whole toy upwards.",
+    "action": "Pop",
+    "stages": [
+      "Press",
+      "Invert",
+      "Jump",
+      "Land"
+    ],
+    "parts": {
+      "base": [
+        "Table",
+        "The rigid tabletop pushes back on the dome."
+      ],
+      "dome0": [
+        "Dome 1",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome1": [
+        "Dome 2",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome2": [
+        "Dome 3",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome3": [
+        "Dome 4",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome4": [
+        "Dome 5",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome5": [
+        "Dome 6",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome6": [
+        "Dome 7",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "dome7": [
+        "Dome 8",
+        "The rim and crown travel different distances as the dome reverses."
+      ],
+      "cap": [
+        "Crown",
+        "The centre snaps outward, rapidly separating the rim from the table."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "翻跳半球",
+      "Popper dome"
+    ],
+    "hint": [
+      "翻过来",
+      "Pop"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "把橡胶碗翻过来，弯曲的橡胶就储存了能量。翻回原状时，桌面对碗的推力让它离开桌面。",
+      "Inverting the rubber shell stores energy. When it snaps back against the tabletop, the reaction launches the dome."
+    ],
+    "steps": [
+      [
+        "base",
+        "把桌板放在下面。",
+        "Set the tabletop underneath."
+      ],
+      [
+        "dome0 dome1",
+        "把宽口的两圈合起来。",
+        "Join the two widest rings."
+      ],
+      [
+        "dome2 dome3 dome4",
+        "顺着弧面装好中间三圈。",
+        "Fit the next three rings."
+      ],
+      [
+        "dome5 dome6 dome7",
+        "收拢顶部，让圆弧连续。",
+        "Nest the last rings into the crown."
+      ],
+      [
+        "cap",
+        "把黄色圆顶压到小孔上。",
+        "Fit the yellow crown in the centre."
+      ]
+    ]
+  },
+  "keywords": "弹跳碗 反转 橡胶 popper elastic inversion rubber jump",
+  "scope": [
+    "连续胶碗分环示意形变，悬空轨迹预设。",
+    "Rings represent one elastic dome. The jump follows a preset path."
+  ],
+  "poster": 0.737
+}

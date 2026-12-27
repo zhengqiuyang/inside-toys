@@ -1,0 +1,78 @@
+{
+  "english": {
+    "name": "Self-interrupting bell",
+    "action": "Ring",
+    "stages": [
+      "Close",
+      "Attract",
+      "Strike",
+      "Open",
+      "Return"
+    ],
+    "intro": "Watch the screw on the left. Does the contact stay closed as the hammer falls?",
+    "parts": {
+      "arm": [
+        "Armature and hammer",
+        "As the arm is pulled down the hammer strikes and the contact opens. Spring return closes it again."
+      ],
+      "board": [
+        "Backboard and gong",
+        "The gong is fixed only at the centre so its rim can vibrate when struck."
+      ],
+      "magnet": [
+        "Electromagnet",
+        "Current through the winding pulls the armature towards the core. The pull fades as the circuit opens."
+      ],
+      "break": [
+        "Interrupting contact",
+        "The spring leaf normally touches the screw. Pulling it away breaks the circuit."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "电铃",
+      "Electric bell"
+    ],
+    "hint": [
+      "盯住左边的小螺钉。锤头落下时，触点是合着还是分开的？",
+      "Watch the screw on the left. Does the contact stay closed as the hammer falls?"
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "电磁铁吸下衔铁，锤头敲铃，触点也跟着分开。电流一断，弹片把衔铁送回去，触点合上，下一次敲击就开始了。",
+      "The electromagnet pulls the hammer down and opens the contact. With the current interrupted, the spring closes the contact again and the next stroke begins."
+    ],
+    "steps": [
+      [
+        "board",
+        "铃罩固定在木板右边。",
+        "Fit the gong to the right of the board."
+      ],
+      [
+        "magnet",
+        "线圈竖放，铁芯上端对准衔铁。",
+        "Place the coil under the armature."
+      ],
+      [
+        "break",
+        "把触点螺钉装在弹片上方。",
+        "Fit the contact screw above the spring leaf."
+      ],
+      [
+        "arm",
+        "弹片固定在左边，锤头悬在铃罩上沿。",
+        "Anchor the spring leaf at left with the hammer above the gong."
+      ]
+    ]
+  },
+  "keywords": "电铃 电磁铁 断续 继电器 门铃 relay electric doorbell armature",
+  "scope": [
+    "省去电源和接线，用慢动作展示触点反复开合。",
+    "Supply and wiring are omitted. The repeated contact motion is slowed."
+  ],
+  "poster": 0.405
+}

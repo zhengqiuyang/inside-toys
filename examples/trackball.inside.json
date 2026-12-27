@@ -1,0 +1,1317 @@
+{
+  "version": 1,
+  "id": "trackball",
+  "name": "光学轨迹球",
+  "intro": "拨动红球，挑一个黄点，看看它什么时候转到底下。",
+  "motion": "turn",
+  "action": "拨球",
+  "seconds": 2.319,
+  "stages": [
+    "起转",
+    "加速",
+    "换向",
+    "惯性",
+    "停下"
+  ],
+  "view": [
+    0.444,
+    0.785,
+    1
+  ],
+  "span": 7.173,
+  "expandedSpan": 10.947,
+  "parts": [
+    {
+      "id": "sphere",
+      "name": "斑点轨迹球",
+      "note": "手指直接拨球。球面的深浅斑点让读头能认出纹理移动了多远。",
+      "evidence": "illustrative",
+      "explode": [
+        0.986,
+        1.477,
+        -0.268
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "radius": 1.247,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "red",
+          "color": "#a32523"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            0,
+            -1.212,
+            0.1102044
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.2604808,
+            -1.1542857,
+            -0.2843646
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.5258201,
+            -1.0965714,
+            0.0461883
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.503131,
+            -1.0388571,
+            0.3856476
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -0.1255274,
+            -0.9811429,
+            -0.7090067
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.4253322,
+            -0.9234286,
+            0.6689254
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.8259747,
+            -0.8657143,
+            -0.2222466
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.8077536,
+            -0.808,
+            -0.4192364
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            0.3289829,
+            -0.7502857,
+            0.8999614
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.3815049,
+            -0.6925714,
+            -0.925142
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.9402427,
+            -0.6348571,
+            0.4404419
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            1.0224723,
+            -0.5771429,
+            0.3202274
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -0.5522865,
+            -0.5194286,
+            -0.9519782
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.2412193,
+            -0.4617143,
+            1.0998737
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.9387638,
+            -0.404,
+            -0.6607538
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -1.1571076,
+            -0.3462857,
+            -0.1492554
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            0.7624892,
+            -0.2885714,
+            0.9035628
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.0485788,
+            -0.2308571,
+            -1.1939154
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.8491151,
+            -0.1731429,
+            0.8544671
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            1.2101786,
+            -0.1154286,
+            -0.0568589
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -0.9339491,
+            -0.0577143,
+            -0.778137
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.1632717,
+            0,
+            1.2059981
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.6934285,
+            0.0577143,
+            -0.9984563
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -1.1817338,
+            0.1154286,
+            0.2669655
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            1.0457457,
+            0.1731429,
+            0.5979351
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.3642834,
+            0.2308571,
+            -1.1380209
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.4947909,
+            0.2885714,
+            1.0737772
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            1.0757689,
+            0.3462857,
+            -0.451549
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -1.0806603,
+            0.404,
+            -0.3873581
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.5249843,
+            0.4617143,
+            0.9961428
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.2792817,
+            0.5194286,
+            -1.0645585
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.9005199,
+            0.5771429,
+            0.5805679
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            1.0235067,
+            0.6348571,
+            0.1745835
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.6137602,
+            0.6925714,
+            -0.7904
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.0778473,
+            0.7502857,
+            0.9550393
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.6672047,
+            0.808,
+            -0.6189207
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            -0.8553355,
+            0.8657143,
+            0.0053743
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.5878837,
+            0.9234286,
+            0.5317531
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.0675109,
+            0.9811429,
+            -0.7168612
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.3824787,
+            1.0388571,
+            0.5055441
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.109,
+          "at": [
+            0.5191731,
+            1.0965714,
+            -0.0952861
+          ],
+          "material": "red",
+          "color": "#f5b530"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            -0.3267147,
+            1.1542857,
+            -0.2048683
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.077,
+          "at": [
+            0.0293025,
+            1.212,
+            0.1062373
+          ],
+          "material": "red",
+          "color": "#e4827a"
+        }
+      ],
+      "at": [
+        0.697,
+        0.577,
+        0.257
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.132,
+          "rotate": [
+            19,
+            31,
+            0
+          ]
+        },
+        {
+          "t": 0.228,
+          "rotate": [
+            65,
+            41,
+            0
+          ]
+        },
+        {
+          "t": 0.38,
+          "rotate": [
+            85,
+            91,
+            0
+          ]
+        },
+        {
+          "t": 0.514,
+          "rotate": [
+            96,
+            142,
+            0
+          ]
+        },
+        {
+          "t": 0.721,
+          "rotate": [
+            71,
+            211,
+            0
+          ]
+        },
+        {
+          "t": 0.837,
+          "rotate": [
+            27,
+            249,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            360,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "name": "固定底座",
+      "note": "底座平放不动。左边是两个按键，右边的圆座里放着大球。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.621,
+        -1.37,
+        -0.622
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            5.142,
+            1.194,
+            4.086
+          ],
+          "round": 0.566,
+          "at": [
+            0,
+            -0.824,
+            0
+          ],
+          "material": "dark",
+          "color": "#1e1b20"
+        },
+        {
+          "type": "box",
+          "size": [
+            5.071,
+            1.051,
+            3.911
+          ],
+          "round": 0.498,
+          "at": [
+            0,
+            -0.551,
+            0
+          ],
+          "material": "dark",
+          "color": "#1d3b4c"
+        },
+        {
+          "type": "tube",
+          "radius": 1.566,
+          "inner": 1.209,
+          "height": 0.597,
+          "at": [
+            0.697,
+            -0.013,
+            0.257
+          ],
+          "material": "steel",
+          "color": "#65717d"
+        },
+        {
+          "type": "torus",
+          "radius": 1.392,
+          "wire": 0.151,
+          "at": [
+            0.697,
+            0.248,
+            0.257
+          ],
+          "material": "rubber",
+          "color": "#383a45"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.381,
+            0.536,
+            1.676
+          ],
+          "round": 0.258,
+          "at": [
+            -1.612,
+            0.079,
+            -0.762
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.381,
+            0.536,
+            1.676
+          ],
+          "round": 0.258,
+          "at": [
+            -1.612,
+            0.079,
+            1.06
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.196,
+          "height": 0.131,
+          "at": [
+            -1.693,
+            -1.428,
+            -1.371
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.196,
+          "height": 0.131,
+          "at": [
+            -1.693,
+            -1.428,
+            1.371
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.196,
+          "height": 0.131,
+          "at": [
+            1.693,
+            -1.428,
+            -1.371
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.196,
+          "height": 0.131,
+          "at": [
+            1.693,
+            -1.428,
+            1.371
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.27,
+            0.28,
+            0.046
+          ],
+          "round": 0.023,
+          "at": [
+            -1.061,
+            -0.809,
+            2.038
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09017,
+            0.1568,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.43438,
+            -0.809,
+            2.067
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09017,
+            0.1148,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.24769,
+            -0.809,
+            2.067
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09017,
+            0.1568,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.061,
+            -0.809,
+            2.067
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09017,
+            0.1148,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -0.87431,
+            -0.809,
+            2.067
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09017,
+            0.1568,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -0.68762,
+            -0.809,
+            2.067
+          ],
+          "material": "rubber",
+          "color": "#181a21",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "rests",
+      "name": "三点球托",
+      "note": "三颗小支点托住滚球，球底留出一段距离给光学读头。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.277,
+        0.147,
+        0.941
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.241,
+          "height": 0.461,
+          "at": [
+            0,
+            -0.241,
+            1.253
+          ],
+          "material": "dark",
+          "color": "#1d3b4c"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.183,
+          "at": [
+            0,
+            0.023,
+            1.253
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.241,
+          "height": 0.461,
+          "at": [
+            1.0851298,
+            -0.241,
+            -0.6265
+          ],
+          "material": "dark",
+          "color": "#1d3b4c"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.183,
+          "at": [
+            1.0851298,
+            0.023,
+            -0.6265
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.241,
+          "height": 0.461,
+          "at": [
+            -1.0851298,
+            -0.241,
+            -0.6265
+          ],
+          "material": "dark",
+          "color": "#1d3b4c"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.183,
+          "at": [
+            -1.0851298,
+            0.023,
+            -0.6265
+          ],
+          "material": "steel",
+          "color": "#f6f5f2"
+        }
+      ],
+      "at": [
+        0.697,
+        0,
+        0.257
+      ]
+    },
+    {
+      "id": "sensor",
+      "name": "光学读头",
+      "note": "发光管照亮球面的一小块纹理，感光元件连续读出这块区域。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.552,
+        -0.743,
+        1.183
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            1.791,
+            0.139,
+            1.337
+          ],
+          "round": 0.0695,
+          "at": [
+            0,
+            -0.987,
+            0
+          ],
+          "material": "red",
+          "color": "#009980"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.343,
+          "height": 0.262,
+          "at": [
+            0,
+            -0.836,
+            0
+          ],
+          "material": "dark",
+          "color": "#1d3b4c"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.244,
+          "at": [
+            0,
+            -0.686,
+            0
+          ],
+          "material": "plastic",
+          "color": "#4fabd5",
+          "scale": [
+            1,
+            0.446,
+            1
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            -0.7975,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            -0.6665,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            -0.5355,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            -0.4045,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            0.4045,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            0.5355,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            0.6665,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.07336,
+            0.149,
+            0.221
+          ],
+          "round": 0.03668,
+          "at": [
+            0.7975,
+            -0.842,
+            0.461
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.416,
+            0.171,
+            0.132
+          ],
+          "round": 0.05412,
+          "at": [
+            -0.549,
+            -0.831,
+            -0.337
+          ],
+          "material": "dark",
+          "color": "#1e1b20"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.416,
+            0.171,
+            0.132
+          ],
+          "round": 0.05412,
+          "at": [
+            -0.549,
+            -0.831,
+            -0.131
+          ],
+          "material": "dark",
+          "color": "#1e1b20"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.416,
+            0.171,
+            0.132
+          ],
+          "round": 0.05412,
+          "at": [
+            -0.549,
+            -0.831,
+            0.075
+          ],
+          "material": "dark",
+          "color": "#1e1b20"
+        },
+        {
+          "type": "sphere",
+          "radius": 0.188,
+          "at": [
+            0.586,
+            -0.821,
+            0
+          ],
+          "material": "red",
+          "color": "#ec671d"
+        }
+      ],
+      "at": [
+        0.697,
+        0,
+        0.257
+      ]
+    },
+    {
+      "id": "pattern",
+      "name": "球面光斑",
+      "note": "光斑留在读头上方，经过它的球面斑点却一直在变。",
+      "evidence": "illustrative",
+      "explode": [
+        1.392,
+        0.082,
+        0.662
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "radius": 0.103,
+          "height": 0.482,
+          "at": [
+            0,
+            0.221,
+            0
+          ],
+          "material": "red",
+          "color": "#fbd04b",
+          "topRadius": 0.341,
+          "opacity": 0.576
+        },
+        {
+          "type": "torus",
+          "radius": 0.277,
+          "wire": 0.057,
+          "at": [
+            0,
+            0.424,
+            0
+          ],
+          "material": "red",
+          "color": "#ec671d"
+        }
+      ],
+      "at": [
+        0.697,
+        -0.861,
+        0.257
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.132,
+          "scale": [
+            1,
+            1.2539138,
+            1
+          ]
+        },
+        {
+          "t": 0.228,
+          "scale": [
+            1,
+            1.3234371,
+            1
+          ]
+        },
+        {
+          "t": 0.38,
+          "scale": [
+            1,
+            1.4929249,
+            1
+          ]
+        },
+        {
+          "t": 0.514,
+          "scale": [
+            1,
+            1.3035211,
+            1
+          ]
+        },
+        {
+          "t": 0.721,
+          "scale": [
+            1,
+            1.2539138,
+            1
+          ]
+        },
+        {
+          "t": 0.837,
+          "scale": [
+            1,
+            1.4602552,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

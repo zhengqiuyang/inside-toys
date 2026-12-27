@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Hard drive actuator",
+    "action": "Seek",
+    "stages": [
+      "Spin",
+      "Seek",
+      "Settle",
+      "Shift",
+      "Return"
+    ],
+    "intro": "Watch the orange head move inward, pause and change tracks.",
+    "parts": {
+      "arm": [
+        "Actuator arm",
+        "A short sweep of the coil carries the head across many tracks."
+      ],
+      "base": [
+        "Drive chassis",
+        "The base locates the spindle and a separate pivot for the actuator."
+      ],
+      "platter": [
+        "Platter and spindle",
+        "The platter spins in one direction. Once the head reaches its radius it waits for the right sector to pass underneath."
+      ],
+      "motor": [
+        "Voice-coil actuator",
+        "The coil at the back of the arm sits in a magnetic field. Current controls the force on it."
+      ],
+      "head": [
+        "Suspension and head",
+        "A thin suspension supports a slider carrying the head just above the spinning surface."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "硬盘",
+      "Hard drive"
+    ],
+    "hint": [
+      "看橙色的小磁头。它先往里摆，再停到另一圈。",
+      "Watch the orange head move inward, pause and change tracks."
+    ],
+    "paper": "#eeebd7",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "主轴负责转动盘片，另一只音圈电机负责摆动磁头。磁头先对准目标磁道，再等目标扇区转到下方。",
+      "One motor spins the platter. A voice coil swings the head to a chosen track, where it waits for the right sector to pass."
+    ],
+    "steps": [
+      [
+        "base",
+        "底座平放，摆臂轴朝右。",
+        "Stand the base with the actuator pivot at right."
+      ],
+      [
+        "platter",
+        "盘片套上主轴，中央压环固定好。",
+        "Fit the platter and its clamp to the spindle."
+      ],
+      [
+        "motor",
+        "磁钢朝内，给摆臂末端留下摆动空间。",
+        "Fit the magnets around the tail of the arm."
+      ],
+      [
+        "arm",
+        "摆臂装到右侧轴上，铜线圈伸入磁钢间隙。",
+        "Seat the pivot and slip the coil into the magnet gap."
+      ],
+      [
+        "head",
+        "把磁头安在臂尖，滑块朝向盘片。",
+        "Attach the head at the tip, slider facing the platter."
+      ]
+    ]
+  },
+  "keywords": "硬盘 机械硬盘 寻道 摆臂 电脑 computer hard disk drive hdd read head",
+  "scope": [
+    "只画一张盘片，放大磁道间隔、磁头间隙和寻道时间。",
+    "One platter is shown. Track spacing, head clearance and seek times are exaggerated."
+  ],
+  "poster": 0.481
+}

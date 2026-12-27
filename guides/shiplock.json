@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Canal lock",
+    "action": "Transit",
+    "stages": [
+      "Enter",
+      "Close",
+      "Fill",
+      "Open",
+      "Exit"
+    ],
+    "intro": "Take the boat from the lower reach into the chamber. Both gates close before the water and boat rise together.",
+    "parts": {
+      "channel": [
+        "Chamber",
+        "Two walls flank the chamber. The front wall is cut low to expose the changing level."
+      ],
+      "reach": [
+        "Upper and lower reaches",
+        "The left reach is lower. Both outer levels remain constant during passage."
+      ],
+      "water": [
+        "Changing level",
+        "The water between the gates rises to match the right side before that gate opens."
+      ],
+      "in-far": [
+        "Downstream far leaf",
+        "The leaves pivot on side posts and meet across the channel."
+      ],
+      "in-near": [
+        "Downstream near leaf",
+        "The leaves pivot on side posts and meet across the channel."
+      ],
+      "out-far": [
+        "Upstream far leaf",
+        "The leaves pivot on side posts and meet across the channel."
+      ],
+      "out-near": [
+        "Upstream near leaf",
+        "The leaves pivot on side posts and meet across the channel."
+      ],
+      "boat": [
+        "Tugboat",
+        "The boat pauses in the chamber and rises with the water. A white bow mark indicates the waterline."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "船闸",
+      "Lock"
+    ],
+    "hint": [
+      "先看门，再看船底的水线。",
+      "Compare the waterline with both gates."
+    ],
+    "paper": "#e0e9e5"
+  },
+  "keywords": "航运 运河 升降水位 船闸 gate ship canal lock water",
+  "poster": 0.633,
+  "scope": [
+    "展示低处往高处的单次过闸，省略输水管、阀门和波浪。",
+    "A single upstream transit omits filling culverts, valves and waves."
+  ],
+  "notes": {
+    "why": [
+      "小船进闸后，两边关门，水从高处流入闸室，浮力托着船一起升高。等闸室和上游水面齐平，右侧闸门才打开，船就能驶出去。",
+      "With the boat inside and both gates shut, water enters from upstream. Buoyancy lifts the boat. Only when the levels match do the upper gates open to let it leave."
+    ],
+    "steps": [
+      [
+        "channel reach",
+        "把下游放在左边，上游放在右边。",
+        "Set the lower reach left and upper reach right."
+      ],
+      [
+        "in-near in-far",
+        "把下游两扇门接在左边立柱上。",
+        "Hang the downstream leaves on the left posts."
+      ],
+      [
+        "out-near out-far",
+        "在右侧立柱上装好上游闸门。",
+        "Fit the upstream pair to the right posts."
+      ],
+      [
+        "water boat",
+        "添上闸室水面，让船浮在下游。",
+        "Add chamber water and float the tug downstream."
+      ]
+    ]
+  }
+}

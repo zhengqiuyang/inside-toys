@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Balloon car",
+    "intro": "The balloon neck faces the rear. Watch the balloon shrink as the car rolls forward.",
+    "action": "Release",
+    "stages": [
+      "Inflated",
+      "Drive",
+      "Coast"
+    ],
+    "parts": {
+      "track": [
+        "Track",
+        "White marks show how far the car travels."
+      ],
+      "car": [
+        "Chassis",
+        "A narrow rear tube points backwards."
+      ],
+      "back": [
+        "Rear wheels",
+        "The white marks show a full turn over one tyre circumference."
+      ],
+      "front": [
+        "Front wheels",
+        "The white marks show a full turn over one tyre circumference."
+      ],
+      "bag": [
+        "Balloon",
+        "Stretch in the rubber pushes air out of the nozzle."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "气球小车",
+      "Balloon car"
+    ],
+    "hint": [
+      "放气",
+      "Release"
+    ],
+    "paper": "#e7e9d8"
+  },
+  "notes": {
+    "why": [
+      "气球把空气往后推，空气也把车往前推。气球瘪了之后，车还会靠惯性滑上一小段。",
+      "Air is pushed backwards, giving the car a forward reaction. It coasts briefly when the balloon is empty."
+    ],
+    "steps": [
+      [
+        "track",
+        "铺好绿色跑道。",
+        "Lay the green track flat."
+      ],
+      [
+        "car",
+        "把尾管接到车架上。",
+        "Fit the jet tube to the chassis."
+      ],
+      [
+        "back front",
+        "把两对轮子分别套到前后轴上。",
+        "Fit both wheel pairs onto their axles."
+      ],
+      [
+        "bag",
+        "把气球口套到细管上。",
+        "Slip the neck over the tube."
+      ]
+    ]
+  },
+  "keywords": "气球车 反冲 推进 jet balloon car thrust",
+  "scope": [
+    "车轮按路程滚动，气球和车速变化为示意。",
+    "Wheel rotation follows travel. Balloon size and speed are illustrative."
+  ],
+  "poster": 0.315
+}

@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Jump rope",
+    "intro": "Watch the gap under the shoes. The figure jumps twice and lands after each pass of the cord.",
+    "action": "Skip",
+    "stages": [
+      "Over",
+      "Under",
+      "Over",
+      "Under",
+      "Over"
+    ],
+    "parts": {
+      "cord": [
+        "Cord",
+        "A yellow band marks the centre. It passes over the head, under the shoes and back behind the figure."
+      ],
+      "handles": [
+        "Grips",
+        "Both grips share an axis. The yellow middle travels much farther than the ends on each turn."
+      ],
+      "jumper": [
+        "Jumper",
+        "The hands and rotation axis rise with the torso. The rope is underfoot at the top of each jump."
+      ],
+      "legs": [
+        "Legs",
+        "The feet leave the mat together. The toes swing back slightly, then return above the landing mark."
+      ],
+      "mat": [
+        "Mat",
+        "The shoes land inside the central marking. The cord sweeps just above the mat."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "跳绳偶",
+      "Jump rope"
+    ],
+    "hint": [
+      "看鞋底和绳子之间的空隙。小人连跳两下，每次绳子从脚底过去，脚才落回原地。",
+      "Watch the gap under the shoes. The figure jumps twice and lands after each pass of the cord."
+    ],
+    "paper": "#e6e9dd"
+  },
+  "notes": {
+    "why": [
+      "离转轴越远，绳子一圈走的路越长。同一时刻，中间的黄段比绳端跑得快，双脚要在它到来以前离地，等它从身后离开才能落下。",
+      "The farther from the rotation axis, the farther each section travels per turn. The yellow middle moves fastest. Feet must leave the ground before it arrives and land after it clears."
+    ],
+    "steps": [
+      [
+        "mat",
+        "让圆形落脚垫平放。",
+        "Lay the circular landing mat flat."
+      ],
+      [
+        "legs jumper",
+        "把双脚放进白圈，接好上身。",
+        "Set both feet inside the mark and fit the torso."
+      ],
+      [
+        "handles",
+        "把两个手柄横向装到手上。",
+        "Fit the handles across the hands."
+      ],
+      [
+        "cord",
+        "绳端连上手柄，黄段放在中间。",
+        "Connect the cord with yellow at the midpoint."
+      ]
+    ]
+  },
+  "keywords": "跳绳 转动 圆周 计时 skipping rope jump timing",
+  "scope": [
+    "绳子保持弧形，以两次单摇展示过绳时间，未模拟绳子松弛。",
+    "A fixed arc illustrates two single skips. Slack in the cord is omitted."
+  ],
+  "poster": 0.032
+}

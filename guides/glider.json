@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Sailplane",
+    "intro": "See the red spoilers emerge above the wings. Turn to the side to judge their height.",
+    "action": "Open spoilers",
+    "stages": [
+      "Flush",
+      "Rising",
+      "Open"
+    ],
+    "parts": {
+      "body": [
+        "Fuselage",
+        "A slim boom carries the tail aft."
+      ],
+      "wings": [
+        "Main wing",
+        "Each upper wing surface has a narrow slot."
+      ],
+      "tail": [
+        "Tail",
+        "The tail stabilizes the glider."
+      ],
+      "brakes": [
+        "Spoilers",
+        "Both panels extend together to increase drag."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "滑翔机",
+      "Sailplane"
+    ],
+    "hint": [
+      "伸出减速板",
+      "Open spoilers"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "减速板伸到翼面上方，会打乱气流，让升力减小、阻力增加，滑翔机就能沿更陡的路线下降。",
+      "Extended spoilers disturb airflow, decreasing lift and increasing drag for a steeper descent."
+    ],
+    "steps": [
+      [
+        "body",
+        "先接好尾梁。",
+        "Join the tail boom."
+      ],
+      [
+        "wings",
+        "让主翼居中穿过机身。",
+        "Center the wing on the fuselage."
+      ],
+      [
+        "tail",
+        "把平尾搭在垂尾顶上。",
+        "Fit the stabilizer on the fin."
+      ],
+      [
+        "brakes",
+        "把两条红板插进翼槽。",
+        "Insert the red panels into the wing slots."
+      ]
+    ]
+  },
+  "keywords": "翼面 滑翔机 扰流板 飞机 glider spoilers",
+  "scope": [
+    "只演示减速板伸出高度，略去翼内连杆。",
+    "Spoiler travel only. Wing linkages are omitted."
+  ],
+  "poster": 0.978
+}

@@ -1,0 +1,432 @@
+{
+  "version": 1,
+  "id": "bathtub",
+  "name": "浴缸弹跳塞",
+  "intro": "鸭子跟着水面往下降。换个角度，看看排水塞先往哪儿动。",
+  "motion": "slide",
+  "action": "按下放水",
+  "seconds": 3.46,
+  "stages": [
+    "蓄水",
+    "弹起",
+    "排空"
+  ],
+  "span": 9.4,
+  "expandedSpan": 14.382,
+  "view": [
+    0.33,
+    0.72,
+    1
+  ],
+  "parts": [
+    {
+      "id": "bowl",
+      "name": "缸体",
+      "note": "底板上留着出水口。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.459,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.316,
+            0
+          ],
+          "size": [
+            6.86,
+            0.38,
+            3.774
+          ],
+          "round": 0.13,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -0.41,
+            -1.823
+          ],
+          "size": [
+            6.88,
+            2.083,
+            0.246
+          ],
+          "round": 0.12,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.326,
+            -0.41,
+            0
+          ],
+          "size": [
+            0.253,
+            2.083,
+            3.718
+          ],
+          "round": 0.122,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.564,
+            -1.648,
+            -1.344
+          ],
+          "radius": 0.242,
+          "height": 0.773,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.564,
+            -1.648,
+            1.344
+          ],
+          "radius": 0.242,
+          "height": 0.773,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -0.41,
+            1.823
+          ],
+          "size": [
+            6.88,
+            2.083,
+            0.246
+          ],
+          "round": 0.12,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            3.326,
+            -0.41,
+            0
+          ],
+          "size": [
+            0.253,
+            2.083,
+            3.718
+          ],
+          "round": 0.122,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.564,
+            -1.648,
+            -1.344
+          ],
+          "radius": 0.242,
+          "height": 0.773,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.564,
+            -1.648,
+            1.344
+          ],
+          "radius": 0.242,
+          "height": 0.773,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "排水口",
+      "note": "黑色环下方接着管道。",
+      "evidence": "illustrative",
+      "explode": [
+        1.784,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            2,
+            -1.12,
+            0
+          ],
+          "radius": 0.496,
+          "height": 0.122,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            2,
+            -1.026,
+            0
+          ],
+          "radius": 0.441,
+          "wire": 0.065,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "plug",
+      "name": "弹跳塞",
+      "note": "按过卡点，塞子就抬了起来。",
+      "evidence": "illustrative",
+      "explode": [
+        1.433,
+        1.067,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            2,
+            -1.279,
+            0
+          ],
+          "radius": 0.125,
+          "height": 0.796,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2,
+            -0.933,
+            0
+          ],
+          "radius": 0.476,
+          "height": 0.147,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.128,
+          "move": [
+            0,
+            -0.084,
+            0
+          ]
+        },
+        {
+          "t": 0.21,
+          "move": [
+            0,
+            0.461,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0.461,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "水面",
+      "note": "塞子周围有了缝，水位开始下降。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.359,
+        0.756,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.376,
+            0
+          ],
+          "size": [
+            6.43,
+            0.116,
+            3.431
+          ],
+          "round": 0.058,
+          "color": "#32add6",
+          "material": "plastic",
+          "opacity": 0.69
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.216,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            -1.576,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duck",
+      "name": "小鸭",
+      "note": "水快排干时，小鸭落到缸底。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.497,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            -0.72,
+            0.537,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.953,
+            0.492,
+            0.63
+          ],
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.254,
+            1.126,
+            0
+          ],
+          "radius": 0.509,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.003,
+            1.213,
+            -0.398
+          ],
+          "radius": 0.076,
+          "color": "#291f24",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.003,
+            1.213,
+            0.398
+          ],
+          "radius": 0.076,
+          "color": "#291f24",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.254,
+            1.056,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.336,
+            0.138,
+            0.28
+          ],
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.216,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            -1.158,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

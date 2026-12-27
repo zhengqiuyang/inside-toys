@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Hair dryer",
+    "action": "Blow",
+    "stages": [
+      "Start",
+      "Speed up",
+      "Blow",
+      "Coast",
+      "Stop"
+    ],
+    "intro": "Slide the orange switch up. Does air pass the blades or heater first?",
+    "parts": {
+      "impeller": [
+        "Fan and motor",
+        "The pitched blades draw air from the rear and send it past the heating element."
+      ],
+      "shell": [
+        "Barrel and grip",
+        "A rear grille covers the intake. The nozzle directs air at the front."
+      ],
+      "heater": [
+        "Heating coil",
+        "Moving air picks up heat from the coil before reaching the nozzle."
+      ],
+      "air": [
+        "Airflow",
+        "Longer streaks at the outlet mark a faster-moving airstream."
+      ],
+      "switch": [
+        "Speed slider",
+        "Move the slider up to start the fan. The rotor coasts after switch-off."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "电吹风",
+      "Dryer"
+    ],
+    "hint": [
+      "推上橙色开关。打开剖面看看风先经过叶片还是发热丝。",
+      "Slide the orange switch up. Does air pass the blades or heater first?"
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "电机带着叶轮转，把空气从后面吸进来。气流经过发热丝，最后从窄风嘴吹出去。",
+      "The motor spins a fan that draws air through the rear grille. Air passes the heating coil and exits through the nozzle."
+    ],
+    "steps": [
+      [
+        "shell",
+        "风筒横放，窄风嘴朝右。",
+        "Fit the barrel with its narrow nozzle at the right."
+      ],
+      [
+        "impeller",
+        "叶轮对准后面的进风格栅。",
+        "Set the fan just behind the intake."
+      ],
+      [
+        "heater",
+        "把螺旋发热丝放在叶轮前面。",
+        "Fit the heating coil downstream of the fan."
+      ],
+      [
+        "air",
+        "气流线放在风嘴前。",
+        "Align the streaks with the outlet."
+      ],
+      [
+        "switch",
+        "推钮滑进手柄正面。",
+        "Fit the slider into the grip."
+      ]
+    ]
+  },
+  "keywords": "电吹风 风扇 叶轮 加热丝 头发 hair dryer blower impeller",
+  "scope": [
+    "气流用线条表示，省去电路、温控和热传递计算。",
+    "Streaks represent airflow. Wiring, temperature control and heat transfer are omitted."
+  ],
+  "poster": 0.521
+}

@@ -1,0 +1,78 @@
+{
+  "english": {
+    "name": "Flatbed scanner",
+    "action": "Scan",
+    "stages": [
+      "Home",
+      "Light",
+      "Read",
+      "Edge",
+      "Return"
+    ],
+    "intro": "Follow the orange line from one edge of the page to the other.",
+    "parts": {
+      "sensor": [
+        "Line sensor",
+        "A narrow row of sensors reads one line at a time. A pass along the rails covers the page."
+      ],
+      "body": [
+        "Scanner base",
+        "Two long rails guide the head across the bed."
+      ],
+      "cover": [
+        "Document lid",
+        "The lid keeps the page flat and reduces stray light."
+      ],
+      "glass": [
+        "Glass platen",
+        "The page sits on glass. The sensor reads it from below."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "扫描仪",
+      "Scanner"
+    ],
+    "hint": [
+      "跟着橙色细线，看读头从纸张左边走到右边。",
+      "Follow the orange line from one edge of the page to the other."
+    ],
+    "paper": "#eae4db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "灯条每次只照亮一小条纸面。读头记录这一条的明暗，再向前走一点。把读到的行排起来，就得到一整页。",
+      "The lamp lights one narrow strip. The sensor records that line and moves on. Lining up the readings produces the whole page."
+    ],
+    "steps": [
+      [
+        "body",
+        "底座放平，控制面板靠前。",
+        "Set the base down with the controls in front."
+      ],
+      [
+        "cover",
+        "把盖子的后沿接到铰链上。",
+        "Attach the rear edge to the hinges."
+      ],
+      [
+        "glass",
+        "把透明稿台放到四边的支架上。",
+        "Rest the glass on the four supports."
+      ],
+      [
+        "sensor",
+        "扫描头跨在导轨上，灯条朝向玻璃。",
+        "Fit the head across the rails with the light bar facing up."
+      ]
+    ]
+  },
+  "keywords": "扫描仪 扫描头 复印机 文档 copier flatbed scanner sensor",
+  "scope": [
+    "盖子半开，原稿设为半透明，省去成像光路和驱动带。",
+    "The lid stays ajar and the page is translucent. Imaging optics and the drive belt are omitted."
+  ],
+  "poster": 0.423
+}

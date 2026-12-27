@@ -1,0 +1,1724 @@
+{
+  "version": 1,
+  "id": "cassette",
+  "name": "盒式磁带",
+  "intro": "盯住两只红点，看哪一边先转完一圈。",
+  "motion": "turn",
+  "action": "转带",
+  "seconds": 2.875,
+  "stages": [
+    "送带",
+    "过头",
+    "收带",
+    "卷满",
+    "倒回"
+  ],
+  "view": [
+    0.271,
+    0.329,
+    1
+  ],
+  "span": 7.682,
+  "expandedSpan": 11.677,
+  "parts": [
+    {
+      "id": "supply",
+      "name": "放带盘",
+      "note": "左盘退卷，绕在上面的棕色磁带越来越薄。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.354,
+        0.892,
+        0.411
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.516,
+          "inner": 0.288,
+          "height": 0.408,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#fff2dc",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            0.281,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            0.1405,
+            0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            60
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            -0.1405,
+            0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            120
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            -0.281,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            -0.1405,
+            -0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            240
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            0.1405,
+            -0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            300
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.432,
+          "wire": 0.036,
+          "at": [
+            0,
+            0,
+            0.218
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.031,
+          "at": [
+            0.387,
+            0,
+            0.228
+          ],
+          "material": "red",
+          "color": "#e9432a",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        -1.245,
+        0.249,
+        0.071
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.1,
+          "rotate": [
+            0,
+            0,
+            43.8432
+          ]
+        },
+        {
+          "t": 0.59,
+          "rotate": [
+            0,
+            0,
+            603.612672
+          ]
+        },
+        {
+          "t": 0.715,
+          "rotate": [
+            0,
+            0,
+            698
+          ]
+        },
+        {
+          "t": 0.839,
+          "rotate": [
+            0,
+            0,
+            655.3575
+          ]
+        },
+        {
+          "t": 0.966,
+          "rotate": [
+            0,
+            0,
+            51.730268
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "后壳和导柱",
+      "note": "两根导柱让磁带从卷盘边缘绕到下方读写窗口。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.447,
+        -0.581,
+        -1.114
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            5.916,
+            3.847,
+            0.233
+          ],
+          "round": 0.116,
+          "at": [
+            0,
+            0,
+            -0.266
+          ],
+          "material": "rubber",
+          "color": "#383a45"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.161,
+          "height": 0.51,
+          "at": [
+            -2.451,
+            -1.303,
+            0.048
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.377,
+          "height": 0.187,
+          "at": [
+            -1.246,
+            0.249,
+            -0.124
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.231,
+          "height": 0.411,
+          "at": [
+            -1.713,
+            -1.478,
+            0.058
+          ],
+          "material": "rubber",
+          "color": "#383a45",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.161,
+          "height": 0.51,
+          "at": [
+            2.451,
+            -1.303,
+            0.048
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.377,
+          "height": 0.187,
+          "at": [
+            1.246,
+            0.249,
+            -0.124
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.231,
+          "height": 0.411,
+          "at": [
+            1.713,
+            -1.478,
+            0.058
+          ],
+          "material": "rubber",
+          "color": "#383a45",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.447,
+            0.314,
+            0.34
+          ],
+          "round": 0.12874,
+          "at": [
+            0,
+            -1.39,
+            0.037
+          ],
+          "material": "brass",
+          "color": "#e7aa51"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.377,
+            0.089,
+            0.293
+          ],
+          "round": 0.03649,
+          "at": [
+            0,
+            -1.558,
+            0.071
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "name": "收带盘",
+      "note": "右盘把送来的磁带卷起来，外径越大，同样长度的磁带需要的转角越小。",
+      "evidence": "illustrative",
+      "explode": [
+        1.354,
+        0.892,
+        0.411
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 0.516,
+          "inner": 0.288,
+          "height": 0.408,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#fff2dc",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            0.281,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            0.1405,
+            0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            60
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            -0.1405,
+            0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            120
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            -0.281,
+            0,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            -0.1405,
+            -0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            240
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.187,
+            0.105,
+            0.409
+          ],
+          "round": 0.031,
+          "at": [
+            0.1405,
+            -0.2433531,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            0,
+            0,
+            300
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.432,
+          "wire": 0.036,
+          "at": [
+            0,
+            0,
+            0.218
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.058,
+          "height": 0.031,
+          "at": [
+            0.387,
+            0,
+            0.228
+          ],
+          "material": "red",
+          "color": "#e9432a",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        1.245,
+        0.249,
+        0.071
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.1,
+          "rotate": [
+            0,
+            0,
+            69.7504
+          ]
+        },
+        {
+          "t": 0.59,
+          "rotate": [
+            0,
+            0,
+            638.621184
+          ]
+        },
+        {
+          "t": 0.715,
+          "rotate": [
+            0,
+            0,
+            698
+          ]
+        },
+        {
+          "t": 0.839,
+          "rotate": [
+            0,
+            0,
+            672.0775
+          ]
+        },
+        {
+          "t": 0.966,
+          "rotate": [
+            0,
+            0,
+            81.707996
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左盘磁带",
+      "note": "很长一条带子紧紧绕在卷盘上，每放一圈，外径就小一点。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.437,
+        -0.552,
+        0.018
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 1,
+          "inner": 0.497,
+          "height": 0.319,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.578,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.663,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.748,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.833,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.918,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        -1.245,
+        0.249,
+        0.071
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1.1140018,
+            1.1140018,
+            1
+          ]
+        },
+        {
+          "t": 0.1,
+          "scale": [
+            1.0842693,
+            1.0842693,
+            1
+          ]
+        },
+        {
+          "t": 0.59,
+          "scale": [
+            0.7179861,
+            0.7179861,
+            1
+          ]
+        },
+        {
+          "t": 0.715,
+          "scale": [
+            0.6511528,
+            0.6511528,
+            1
+          ]
+        },
+        {
+          "t": 0.839,
+          "scale": [
+            0.6817991,
+            0.6817991,
+            1
+          ]
+        },
+        {
+          "t": 0.966,
+          "scale": [
+            1.0789819,
+            1.0789819,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1.1140018,
+            1.1140018,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右盘磁带",
+      "note": "右盘增加的带长来自左盘。透过中间的小窗能看见位置变化。",
+      "evidence": "illustrative",
+      "explode": [
+        1.437,
+        -0.552,
+        0.018
+      ],
+      "shapes": [
+        {
+          "type": "tube",
+          "radius": 1,
+          "inner": 0.497,
+          "height": 0.319,
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.578,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.663,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.748,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.833,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "radius": 0.918,
+          "wire": 0.012,
+          "at": [
+            0,
+            0,
+            0.169
+          ],
+          "material": "ivory",
+          "color": "#874824",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "at": [
+        1.245,
+        0.249,
+        0.071
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.6511528,
+            0.6511528,
+            1
+          ]
+        },
+        {
+          "t": 0.1,
+          "scale": [
+            0.6995427,
+            0.6995427,
+            1
+          ]
+        },
+        {
+          "t": 0.59,
+          "scale": [
+            1.0721455,
+            1.0721455,
+            1
+          ]
+        },
+        {
+          "t": 0.715,
+          "scale": [
+            1.1140018,
+            1.1140018,
+            1
+          ]
+        },
+        {
+          "t": 0.839,
+          "scale": [
+            1.0955136,
+            1.0955136,
+            1
+          ]
+        },
+        {
+          "t": 0.966,
+          "scale": [
+            0.7076708,
+            0.7076708,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.6511528,
+            0.6511528,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "走带段",
+      "note": "播放器的压带轮把磁带压在主导轴上，让它匀速经过磁头。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.319,
+        -1.314,
+        0.577
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            4.467,
+            0.056,
+            0.341
+          ],
+          "round": 0.02296,
+          "at": [
+            0,
+            -1.61,
+            0.079
+          ],
+          "material": "dark",
+          "color": "#42211b"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.2957871,
+          "at": [
+            -2.4185,
+            -1.4315,
+            0.078
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            0,
+            0,
+            47.1920697
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.057,
+          "height": 1.6196101,
+          "at": [
+            -2.349,
+            -0.543,
+            0.0785
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            0.0362631,
+            0,
+            -12.6976378
+          ],
+          "sides": 18
+        },
+        {
+          "type": "tube",
+          "radius": 0.197,
+          "inner": 0.163,
+          "height": 0.332,
+          "at": [
+            -2.451,
+            -1.303,
+            0.048
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.064,
+          "height": 0.2957871,
+          "at": [
+            2.4185,
+            -1.4315,
+            0.078
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            0,
+            0,
+            -47.1920697
+          ],
+          "sides": 18
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.057,
+          "height": 1.6196101,
+          "at": [
+            2.349,
+            -0.543,
+            0.0785
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            0.0362631,
+            0,
+            12.6976378
+          ],
+          "sides": 18
+        },
+        {
+          "type": "tube",
+          "radius": 0.197,
+          "inner": 0.163,
+          "height": 0.332,
+          "at": [
+            2.451,
+            -1.303,
+            0.048
+          ],
+          "material": "dark",
+          "color": "#42211b",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "face",
+      "name": "透明前窗",
+      "note": "两只盘芯露在窗口内，可以同时看清它们各自转了多少。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.611,
+        0.671,
+        1.554
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            5.92,
+            3.863,
+            0.167
+          ],
+          "round": 0.081,
+          "at": [
+            0,
+            0,
+            0.34
+          ],
+          "material": "plastic",
+          "color": "#b4dcef",
+          "opacity": 0.194
+        },
+        {
+          "type": "box",
+          "size": [
+            5.498,
+            0.664,
+            0.192
+          ],
+          "round": 0.07872,
+          "at": [
+            0,
+            1.528,
+            0.394
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            5.478,
+            0.198,
+            0.037
+          ],
+          "round": 0.01517,
+          "at": [
+            0,
+            1.321,
+            0.494
+          ],
+          "material": "red",
+          "color": "#ec671d"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -2.091,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -1.851,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -1.611,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -1.371,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -1.131,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -0.891,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -0.651,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.098,
+            0.344,
+            0.034
+          ],
+          "round": 0.017,
+          "at": [
+            -0.411,
+            1.645,
+            0.507
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            1.119,
+            0.077,
+            0.035
+          ],
+          "round": 0.01435,
+          "at": [
+            1.571,
+            1.631,
+            0.5
+          ],
+          "material": "steel",
+          "color": "#65717d"
+        },
+        {
+          "type": "profile",
+          "points": [
+            [
+              -2.273,
+              -1.942
+            ],
+            [
+              -1.839,
+              -1.107
+            ],
+            [
+              1.839,
+              -1.107
+            ],
+            [
+              2.273,
+              -1.942
+            ]
+          ],
+          "depth": 0.299,
+          "at": [
+            0,
+            0,
+            0.382
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "tube",
+          "radius": 0.616,
+          "inner": 0.53,
+          "height": 0.211,
+          "at": [
+            -1.239,
+            0.242,
+            0.374
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.157,
+          "height": 0.048,
+          "at": [
+            -0.824,
+            -1.587,
+            0.529
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.048,
+          "at": [
+            -1.339,
+            -1.548,
+            0.529
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 0.616,
+          "inner": 0.53,
+          "height": 0.211,
+          "at": [
+            1.239,
+            0.242,
+            0.374
+          ],
+          "material": "ivory",
+          "color": "#ecdab8",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.157,
+          "height": 0.048,
+          "at": [
+            0.824,
+            -1.587,
+            0.529
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.089,
+          "height": 0.048,
+          "at": [
+            1.339,
+            -1.548,
+            0.529
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.074,
+          "height": 0.053,
+          "at": [
+            -2.711,
+            -1.655,
+            0.481
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09028,
+            0.01739,
+            0.012
+          ],
+          "round": 0.005,
+          "at": [
+            -2.711,
+            -1.655,
+            0.5075
+          ],
+          "material": "dark",
+          "color": "#232631",
+          "rotate": [
+            0,
+            0,
+            40
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.074,
+          "height": 0.053,
+          "at": [
+            -2.711,
+            1.655,
+            0.481
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09028,
+            0.01739,
+            0.012
+          ],
+          "round": 0.005,
+          "at": [
+            -2.711,
+            1.655,
+            0.5075
+          ],
+          "material": "dark",
+          "color": "#232631",
+          "rotate": [
+            0,
+            0,
+            40
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.074,
+          "height": 0.053,
+          "at": [
+            2.711,
+            -1.655,
+            0.481
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09028,
+            0.01739,
+            0.012
+          ],
+          "round": 0.005,
+          "at": [
+            2.711,
+            -1.655,
+            0.5075
+          ],
+          "material": "dark",
+          "color": "#232631",
+          "rotate": [
+            0,
+            0,
+            40
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.074,
+          "height": 0.053,
+          "at": [
+            2.711,
+            1.655,
+            0.481
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.09028,
+            0.01739,
+            0.012
+          ],
+          "round": 0.005,
+          "at": [
+            2.711,
+            1.655,
+            0.5075
+          ],
+          "material": "dark",
+          "color": "#232631",
+          "rotate": [
+            0,
+            0,
+            40
+          ]
+        }
+      ],
+      "shell": true
+    }
+  ],
+  "sources": []
+}

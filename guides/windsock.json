@@ -1,0 +1,95 @@
+{
+  "english": {
+    "name": "Windsock",
+    "intro": "Add wind gradually. The wide mouth lifts first and the narrow tail follows.",
+    "action": "Add wind",
+    "stages": [
+      "Slack",
+      "Fill",
+      "Stream"
+    ],
+    "parts": {
+      "mast": [
+        "Mast",
+        "The pole supports a swivel."
+      ],
+      "rim": [
+        "Mouth ring",
+        "The hoop holds the mouth open."
+      ],
+      "cloth0": [
+        "Panel 1",
+        "The narrow end lifts last."
+      ],
+      "cloth1": [
+        "Panel 2",
+        "The narrow end lifts last."
+      ],
+      "cloth2": [
+        "Panel 3",
+        "The narrow end lifts last."
+      ],
+      "cloth3": [
+        "Panel 4",
+        "The narrow end lifts last."
+      ],
+      "cloth4": [
+        "Panel 5",
+        "The narrow end lifts last."
+      ],
+      "cloth5": [
+        "Panel 6",
+        "The narrow end lifts last."
+      ],
+      "cloth6": [
+        "Panel 7",
+        "The narrow end lifts last."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "风向袋",
+      "Windsock"
+    ],
+    "hint": [
+      "把风调大",
+      "Add wind"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "风从大口吹入，把布袋撑起。风越强，原先垂下的袋尾就抬得越高。",
+      "Air enters the wide mouth. Stronger wind supports more of the fabric, raising the drooping end."
+    ],
+    "steps": [
+      [
+        "mast",
+        "竖好带底盘的风杆。",
+        "Stand the mast in its base."
+      ],
+      [
+        "rim",
+        "把袋口圈挂在杆头。",
+        "Fit the hoop to the swivel."
+      ],
+      [
+        "cloth0 cloth1 cloth2 cloth3",
+        "把宽段接在风口圈上。",
+        "Join the wide sections to the hoop."
+      ],
+      [
+        "cloth4 cloth5 cloth6",
+        "把细段依次接到袋尾。",
+        "Finish with the narrow tail."
+      ]
+    ]
+  },
+  "keywords": "机场 风袋 风速 风标 windsock airport",
+  "scope": [
+    "用七段布环表示弯曲程度，不标定风速。",
+    "Seven segments approximate the fabric without a speed scale."
+  ],
+  "poster": 0.524
+}

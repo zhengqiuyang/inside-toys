@@ -1,0 +1,91 @@
+{
+  "english": {
+    "name": "Lava lamp",
+    "intro": "Follow the orange drop as it rises from the base and drifts down.",
+    "action": "Watch wax rise",
+    "stages": [
+      "Warm",
+      "Rise",
+      "Cool"
+    ],
+    "parts": {
+      "base": [
+        "Heater",
+        "Heat travels into the bottom of the glass."
+      ],
+      "glass": [
+        "Flask",
+        "Two liquids inside the flask stay separate."
+      ],
+      "wax0": [
+        "Drop 1",
+        "Warm wax expands and becomes less dense."
+      ],
+      "wax1": [
+        "Drop 2",
+        "Warm wax expands and becomes less dense."
+      ],
+      "wax2": [
+        "Drop 3",
+        "Warm wax expands and becomes less dense."
+      ],
+      "wax3": [
+        "Drop 4",
+        "Warm wax expands and becomes less dense."
+      ],
+      "wax4": [
+        "Drop 5",
+        "Warm wax expands and becomes less dense."
+      ],
+      "cap": [
+        "Cap",
+        "The cap covers the narrow neck."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "熔岩灯",
+      "Lava lamp"
+    ],
+    "hint": [
+      "让蜡滴上浮",
+      "Watch wax rise"
+    ],
+    "paper": "#f7e6e1"
+  },
+  "notes": {
+    "why": [
+      "热蜡的密度低于周围的液体，会慢慢浮起。到了较凉的瓶顶，蜡遇冷收缩，又沉回底部。",
+      "Wax rises as it warms and its density falls below that of the surrounding liquid. At the cooler top it contracts and sinks."
+    ],
+    "steps": [
+      [
+        "base",
+        "放下金属底座。",
+        "Stand the metal base."
+      ],
+      [
+        "glass",
+        "把透明瓶固定在热源上方。",
+        "Set the flask above the heater."
+      ],
+      [
+        "wax0 wax1 wax2 wax3 wax4",
+        "把不同大小的蜡滴放进瓶里。",
+        "Add drops of different sizes."
+      ],
+      [
+        "cap",
+        "用小帽盖住瓶口。",
+        "Cover the neck."
+      ]
+    ]
+  },
+  "keywords": "蜡灯 漂浮 对流 密度 lava lamp wax convection",
+  "scope": [
+    "蜡滴沿预设路径循环，不模拟融合。",
+    "Preset wax paths omit merging."
+  ],
+  "poster": 0.23
+}

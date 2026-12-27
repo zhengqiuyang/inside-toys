@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Flying disc",
+    "intro": "Follow the white star. The catching hand draws back a little before the return throw.",
+    "action": "Play catch",
+    "stages": [
+      "Wind up",
+      "Throw",
+      "Catch",
+      "Return",
+      "Hold"
+    ],
+    "parts": {
+      "thrower": [
+        "Red player",
+        "Red faces the partner with both feet planted. The nearer arm swings with the disc."
+      ],
+      "leftarm": [
+        "Throwing arm",
+        "The arm draws in and swings towards the partner, releasing the disc partway through."
+      ],
+      "receiver": [
+        "Blue player",
+        "Blue repeats the motion half a cycle later, ready as red lets go."
+      ],
+      "rightarm": [
+        "Catching arm",
+        "The hand follows the rim back before swinging forwards for the return throw."
+      ],
+      "disc": [
+        "Disc",
+        "A raised rim surrounds a thin centre. Follow the white star around twice during a single flight."
+      ],
+      "park": [
+        "Play field",
+        "Two circles set the players apart. The disc crosses the white line on each pass."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "传飞盘",
+      "Frisbee"
+    ],
+    "hint": [
+      "盯住盘面那颗小白星。飞盘到对面后，接盘的手会往回带一小段，再反手抛回来。",
+      "Follow the white star. The catching hand draws back a little before the return throw."
+    ],
+    "paper": "#e5e9df"
+  },
+  "notes": {
+    "why": [
+      "飞盘向前穿过空气时会受到升力，绕中心自转又让盘面不容易突然翻倒。盯着白星能看出自转，盯着盘心能看到整条飞行弧线。",
+      "Moving through air produces lift, and spin helps resist sudden changes in tilt. Follow the white star to see rotation, or follow the centre to trace the flight."
+    ],
+    "steps": [
+      [
+        "park",
+        "将两处圆圈排在白线两边。",
+        "Place the circles on either side of the line."
+      ],
+      [
+        "thrower receiver",
+        "红衣和蓝衣小人相对站好。",
+        "Stand the two players facing each other."
+      ],
+      [
+        "leftarm rightarm",
+        "把两条摆臂装到靠前的肩轴上。",
+        "Fit the swinging arms to the near shoulders."
+      ],
+      [
+        "disc",
+        "把飞盘放在红衣小人的手边。",
+        "Place the disc by the red player’s hand."
+      ]
+    ]
+  },
+  "keywords": "飞盘 双人 传接 旋转 flying disc frisbee catch spin",
+  "scope": [
+    "飞行和手臂按时序配合，轨迹不随风速或转速改变。",
+    "The arms and flight follow fixed timing. Wind and spin do not change the path."
+  ],
+  "poster": 0.315
+}

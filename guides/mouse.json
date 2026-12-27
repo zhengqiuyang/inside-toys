@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Ball mouse",
+    "action": "Roll",
+    "stages": [
+      "Forward",
+      "Pause",
+      "Sideways",
+      "Diagonal",
+      "Reset"
+    ],
+    "intro": "Follow the stripes on the ball. Which slotted wheel turns first?",
+    "parts": {
+      "ball": [
+        "Rubber-coated ball",
+        "Friction with the desk turns the ball. Coloured lines make its rotation visible."
+      ],
+      "shell": [
+        "Mouse shell",
+        "A hole in the base exposes just enough of the rubber ball to roll against the desk."
+      ],
+      "horizontal": [
+        "Horizontal motion roller",
+        "Side-to-side motion drives the shaft running front to back on the right."
+      ],
+      "vertical": [
+        "Vertical motion roller",
+        "The second roller sits at right angles to the first. Forward motion drives the wheel on the left."
+      ],
+      "gate": [
+        "Optical gates",
+        "Slots pass light and teeth block it. The sensor counts the changes to measure travel."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "滚球鼠标",
+      "Mouse"
+    ],
+    "hint": [
+      "先看滚球上的色线，再比较两只小码盘什么时候开始转。",
+      "Follow the stripes on the ball. Which slotted wheel turns first?"
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "滚球贴着两根相互垂直的滚轴。前后移动带动其中一根，左右移动带动另一根。斜着走的时候，两根轴都转。",
+      "Two rollers at right angles touch the ball. One measures forward motion and the other lateral motion. Both turn on a diagonal."
+    ],
+    "steps": [
+      [
+        "shell",
+        "鼠标底座放平，线朝前端伸出。",
+        "Seat the mouse base with its cable extending from the nose."
+      ],
+      [
+        "ball",
+        "把球放进底座中间的圆孔。",
+        "Set the ball in the opening at the centre."
+      ],
+      [
+        "horizontal",
+        "把第一根轴贴到球右边。",
+        "Fit the first roller against the right side of the ball."
+      ],
+      [
+        "vertical",
+        "把第二根轴贴到球后侧。",
+        "Rest the second roller across the back of the ball."
+      ],
+      [
+        "gate",
+        "让两只读头分别跨在码盘边缘。",
+        "Straddle each slotted wheel with its sensor."
+      ]
+    ]
+  },
+  "keywords": "鼠标 滚球 码盘 光电 机械 电脑 computer ball mouse encoder",
+  "scope": [
+    "外壳局部透明，固定机身来展示滚球运动，省略压紧轮和电路。",
+    "The partly clear shell stays still to show ball motion. The idler and electronics are omitted."
+  ],
+  "poster": 0.355
+}

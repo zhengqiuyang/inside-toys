@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Floppy disk shutter",
+    "action": "Uncover",
+    "stages": [
+      "Push",
+      "Align",
+      "Spin",
+      "Release",
+      "Cover"
+    ],
+    "intro": "Push the metal shutter right until the two slots line up.",
+    "parts": {
+      "shutter": [
+        "Metal shutter",
+        "The shutter has its own slot. The medium appears when the two openings line up."
+      ],
+      "shell": [
+        "Plastic shell",
+        "A rigid shell protects the flexible medium, with a long window for the head."
+      ],
+      "media": [
+        "Magnetic disc and hub",
+        "The flexible disc has a metal hub that couples to the drive spindle."
+      ],
+      "spring": [
+        "Return spring",
+        "The drive releases the shutter on ejection. A spring brings it back over the opening."
+      ],
+      "tab": [
+        "Write-protect tab",
+        "The drive checks a small opening by this tab to tell whether writing is allowed."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "软盘",
+      "Floppy"
+    ],
+    "hint": [
+      "把银色挡片推到右边，看看两个长孔什么时候重合。",
+      "Push the metal shutter right until the two slots line up."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "软盘插入驱动器时，里面的拨杆推开防尘门，读写窗口露出来。软盘退出时，弹簧让挡片重新盖住盘片。",
+      "A pin in the drive slides the shutter aside, exposing the read window. On ejection a spring covers the medium again."
+    ],
+    "steps": [
+      [
+        "shell",
+        "让缺角朝右上，装上两面外壳。",
+        "Fit the shell with its clipped corner at the upper right."
+      ],
+      [
+        "media",
+        "轮毂对准外壳圆心。",
+        "Centre the hub in the case."
+      ],
+      [
+        "spring",
+        "把回位簧搭在左上角和挡片之间。",
+        "Link the spring to the shutter at the upper left."
+      ],
+      [
+        "shutter",
+        "把金属门扣在上沿滑槽里。",
+        "Clip the shutter over the top edge."
+      ],
+      [
+        "tab",
+        "把写保护拨片装到左下角。",
+        "Fit the write-protect tab at the lower left."
+      ]
+    ]
+  },
+  "keywords": "软盘 防尘门 磁盘 电脑 存储 floppy diskette shutter magnetic",
+  "scope": [
+    "省略驱动器，回位簧和盘片起停按一次插拔示意。",
+    "The drive is omitted. Spring and disc motions illustrate a single insertion and ejection."
+  ],
+  "poster": 0.433
+}

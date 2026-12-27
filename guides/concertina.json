@@ -1,0 +1,103 @@
+{
+  "english": {
+    "name": "Concertina",
+    "intro": "Push the ends together and count the folds as they close.",
+    "action": "Squeeze",
+    "stages": [
+      "Open",
+      "Press",
+      "Return"
+    ],
+    "parts": {
+      "pleat0": [
+        "Pleat 1",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat1": [
+        "Pleat 2",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat2": [
+        "Pleat 3",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat3": [
+        "Pleat 4",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat4": [
+        "Pleat 5",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat5": [
+        "Pleat 6",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat6": [
+        "Pleat 7",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat7": [
+        "Pleat 8",
+        "Each folded wall nests against the next. "
+      ],
+      "pleat8": [
+        "Pleat 9",
+        "Each folded wall nests against the next. "
+      ],
+      "bass": [
+        "Bass end",
+        "The strap helps pull the ends apart."
+      ],
+      "treble": [
+        "Treble end",
+        "The buttons open air paths to vibrating reeds."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "六角手风琴",
+      "Concertina"
+    ],
+    "hint": [
+      "推拉风箱",
+      "Squeeze"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "推拉风箱，空气进出。按键打开了哪条气路，对应的簧片就能被气流带动。",
+      "The bellows move air in and out. An open valve routes that air past a reed."
+    ],
+    "steps": [
+      [
+        "pleat0 pleat1 pleat2 pleat3 pleat4",
+        "将前五道风褶依次套合。",
+        "Nest the first five folds."
+      ],
+      [
+        "pleat5 pleat6 pleat7 pleat8",
+        "接上末端四道风褶。",
+        "Fit the last four pleats."
+      ],
+      [
+        "bass",
+        "把左端板装在第一道风褶上。",
+        "Join the left end to the first fold."
+      ],
+      [
+        "treble",
+        "把带象牙色按键的右端盖扣上。",
+        "Close the right end with the ivory buttons."
+      ]
+    ]
+  },
+  "keywords": "手风琴 六角琴 风箱 折叠 concertina accordion bellows",
+  "scope": [
+    "只演示风箱伸缩，省略簧片和按键内部结构。",
+    "Bellows travel only. Reed banks and the button mechanism are omitted."
+  ],
+  "poster": 0.12
+}

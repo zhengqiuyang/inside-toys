@@ -1,0 +1,1342 @@
+{
+  "version": 1,
+  "id": "paddle",
+  "name": "明轮船",
+  "intro": "看红色叶片从船头一侧入水，在最低点往后拨水。",
+  "motion": "turn",
+  "action": "转动明轮",
+  "seconds": 2.511,
+  "stages": [
+    "入水",
+    "拨水",
+    "离水"
+  ],
+  "span": 10.4,
+  "expandedSpan": 15.912,
+  "view": [
+    0.466,
+    0.37,
+    1
+  ],
+  "parts": [
+    {
+      "id": "body",
+      "name": "船底",
+      "note": "白边外侧为两只轮子留出空位。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.453,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "profile",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "points": [
+            [
+              -4.402,
+              0.127
+            ],
+            [
+              4.425,
+              0.127
+            ],
+            [
+              3.21,
+              -1.399
+            ],
+            [
+              -3.719,
+              -1.399
+            ]
+          ],
+          "depth": 2.601,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.129,
+            0
+          ],
+          "size": [
+            8.868,
+            0.185,
+            2.805
+          ],
+          "round": 0.0925,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.324,
+            0
+          ],
+          "size": [
+            8.875,
+            0.38,
+            5.705
+          ],
+          "round": 0.13,
+          "color": "#32add6",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "deck",
+      "name": "上层舱",
+      "note": "高处的驾驶室越过轮子向前望。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.657,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.832,
+            0
+          ],
+          "size": [
+            5.242,
+            1.253,
+            2.312
+          ],
+          "round": 0.051,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.524,
+            0
+          ],
+          "size": [
+            5.686,
+            0.158,
+            2.691
+          ],
+          "round": 0.079,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.164,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.444,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.724,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.004,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.716,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.436,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.156,
+            0.948,
+            1.088
+          ],
+          "radius": 0.199,
+          "height": 0.24,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.965,
+            2.022,
+            0
+          ],
+          "radius": 0.359,
+          "height": 1.478,
+          "color": "#291f24",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.965,
+            2.409,
+            0
+          ],
+          "radius": 0.382,
+          "height": 0.394,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.965,
+            2.022,
+            0
+          ],
+          "radius": 0.359,
+          "height": 1.478,
+          "color": "#291f24",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.965,
+            2.409,
+            0
+          ],
+          "radius": 0.382,
+          "height": 0.394,
+          "color": "#df3229",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "axle",
+      "name": "横轴",
+      "note": "同一根轴让两边转速一样。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.622
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.192,
+          "height": 5.277,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "name": "远侧明轮",
+      "note": "叶片平着水面出入，转到下方时竖起拨水。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.591
+      ],
+      "shapes": [
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            -2.345
+          ],
+          "radius": 1.103,
+          "wire": 0.084,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -2.401
+          ],
+          "radius": 0.298,
+          "height": 0.24,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.631,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.338,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.370892,
+            0.51049,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            36
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.786457,
+            1.082465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            36
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.600117,
+            0.19499,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.272514,
+            0.413465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.600117,
+            -0.19499,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.272514,
+            -0.413465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.370892,
+            -0.51049,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.786457,
+            -1.082465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -0.631,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.338,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.370892,
+            -0.51049,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.786457,
+            -1.082465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.600117,
+            -0.19499,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.272514,
+            -0.413465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.600117,
+            0.19499,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.272514,
+            0.413465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.370892,
+            0.51049,
+            -2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -36
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.786457,
+            1.082465,
+            -2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -36
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "近侧明轮",
+      "note": "叶片平着水面出入，转到下方时竖起拨水。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.591
+      ],
+      "shapes": [
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            2.345
+          ],
+          "radius": 1.103,
+          "wire": 0.084,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            2.401
+          ],
+          "radius": 0.298,
+          "height": 0.24,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.631,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.338,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.370892,
+            0.51049,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            36
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.786457,
+            1.082465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            36
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.600117,
+            0.19499,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.272514,
+            0.413465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.600117,
+            -0.19499,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.272514,
+            -0.413465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.370892,
+            -0.51049,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.786457,
+            -1.082465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -0.631,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.338,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            180
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.370892,
+            -0.51049,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.786457,
+            -1.082465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -144
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.600117,
+            -0.19499,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.272514,
+            -0.413465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -108
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.600117,
+            0.19499,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            1.272514,
+            0.413465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -72
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.370892,
+            0.51049,
+            2.343
+          ],
+          "size": [
+            0.101,
+            1.317,
+            0.177
+          ],
+          "round": 0.0505,
+          "color": "#ed5038",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -36
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.786457,
+            1.082465,
+            2.008
+          ],
+          "size": [
+            0.165,
+            0.503,
+            0.873
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            -36
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -360
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "english": {
+    "name": "Universal joint",
+    "action": "Turn",
+    "stages": [
+      "Aligned",
+      "Quarter",
+      "Half",
+      "Three quarters",
+      "Full turn"
+    ],
+    "intro": "A silver cross couples the blue and orange shafts at an angle. Compare their white dots as you turn.",
+    "parts": {
+      "stand": [
+        "Bearing stands",
+        "The shaft axes meet at the centre of the cross."
+      ],
+      "drive": [
+        "Input yoke",
+        "The blue fork holds one pair of journals. Its white dot turns steadily."
+      ],
+      "cross": [
+        "Cross",
+        "Two perpendicular pairs of journals let the cross pivot in both forks."
+      ],
+      "driven": [
+        "Output yoke",
+        "The orange fork holds the other pair. It completes each turn in the same time but varies in speed."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "万向节",
+      "U-joint"
+    ],
+    "hint": [
+      "看两只轴叉怎样交替摆动。",
+      "Watch the yokes rock on the cross."
+    ],
+    "paper": "#e5e4e1"
+  },
+  "keywords": "联轴器 万向联轴节 转向轴 传动轴 Cardan joint U-joint shaft",
+  "poster": 0.11,
+  "scope": [
+    "按单个十字轴万向节计算转角，轴承和密封件简化。",
+    "Angles follow a single Cardan joint. Bearings and seals are simplified."
+  ],
+  "notes": {
+    "why": [
+      "两根轴有夹角，十字轴的两对轴颈分别在两只叉里摆动。蓝轴匀速转一圈，橙轴也转一圈，但会经历两次加速和减速。轴线对直时这种差别才消失。",
+      "The cross pivots in both yokes. With the shafts at an angle, each steady input revolution gives one output turn with two speed fluctuations. The variation disappears when the shafts line up."
+    ],
+    "steps": [
+      [
+        "stand",
+        "按两条轴线的位置放好轴承架。",
+        "Set the two angled supports."
+      ],
+      [
+        "drive",
+        "把蓝色主动轴穿进左侧轴承。",
+        "Seat the blue shaft in the left bearing."
+      ],
+      [
+        "cross",
+        "十字轴的一对轴颈对准蓝叉。",
+        "Fit one journal pair into the blue yoke."
+      ],
+      [
+        "driven",
+        "另一对轴颈扣进橙色轴叉。",
+        "Capture the other pair in the orange fork."
+      ]
+    ]
+  }
+}

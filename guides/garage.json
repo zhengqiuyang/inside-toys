@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Up-and-over door",
+    "action": "Open",
+    "stages": [
+      "Shut",
+      "Tilt",
+      "Overhead",
+      "Lower",
+      "Shut"
+    ],
+    "intro": "Top rollers run inward as the lower pair rise. Hold to see the rigid panel come level.",
+    "parts": {
+      "sill": [
+        "Slab and back wall",
+        "The yellow sill marks the opening. Chevrons distinguish the back wall."
+      ],
+      "uprights": [
+        "Upright tracks",
+        "Each front post guides a lower roller straight up and down."
+      ],
+      "rails": [
+        "Overhead tracks",
+        "Horizontal tracks carry the top rollers towards the back wall."
+      ],
+      "panel": [
+        "Door panel",
+        "There are no hinges across this panel. Its corners follow the two roller pairs."
+      ],
+      "lower": [
+        "Lower rollers",
+        "The lower axle changes height without moving inwards."
+      ],
+      "upper": [
+        "Upper rollers",
+        "The upper axle stays at header level as it travels into the garage."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "车库门",
+      "Garage"
+    ],
+    "hint": [
+      "看四只滚轮怎么把门送上去。",
+      "Trace the four rollers into the open position."
+    ],
+    "paper": "#e2e6e8"
+  },
+  "keywords": "翻门 导轨 车库门 滚轮 garage door track roller",
+  "poster": 0.292,
+  "scope": [
+    "采用两组垂直导轨约束整板，省略助力机构和锁止。",
+    "Two perpendicular guide pairs constrain a single panel. Lift assistance and latches are omitted."
+  ],
+  "notes": {
+    "why": [
+      "门板上沿沿顶轨往里滑，下沿顺着门框上升。两排滚轮之间的距离始终不变，两条直轨又彼此垂直，整块门板就从竖直一步步翻到水平。",
+      "The top edge rolls inwards as the bottom rises. The roller pairs stay a fixed distance apart on perpendicular tracks, turning the whole panel from vertical to horizontal."
+    ],
+    "steps": [
+      [
+        "sill uprights",
+        "把竖轨架在黄线两头。",
+        "Set the verticals at the ends of the sill."
+      ],
+      [
+        "rails",
+        "两根顶轨从门楣接到后墙。",
+        "Run the overhead tracks to the back wall."
+      ],
+      [
+        "lower upper",
+        "下轮对准竖轨，上轮对准顶轨。",
+        "Place lower rollers on posts and upper ones overhead."
+      ],
+      [
+        "panel",
+        "把门板的四角接上滚轮。",
+        "Connect both pairs to the panel corners."
+      ]
+    ]
+  }
+}

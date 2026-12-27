@@ -7,7 +7,7 @@
     const painter = scope.InsidePaint({ ...tools, collection });
     const tray = scope.InsideTray;
     const originals = Object.keys(tray);
-    let ids;
+    let ids, allIds, rendered;
     const shortcuts = '1234567890[]';
     const logbook = scope.InsideLogbook({
       ...tools,
@@ -75,7 +75,7 @@
     }
     const resize = new ResizeObserver(reveal);
     function bind() {
-      ids = tools
+      ids = allIds = tools
         .catalogue()
         .filter((o) => o.id !== 'local')
         .map((o) => o.id);
@@ -146,6 +146,10 @@
         $('#playOpen').href = '#play-' + item.id;
         return;
       }
+      // Retain a chosen topic while playing. A direct shortcut outside it
+      // still opens the requested model and restores the full strip.
+      const group = picker.groupIds();
+      ids = group?.includes(item.id) ? group : allIds;
       index = ids.indexOf(item.id);
       app.classList.toggle('desk-flat', offline);
       $('#mix').hidden = offline || !item.raw;
@@ -165,7 +169,9 @@
       logbook.sync(item, playing, offline);
       const focused = shelf.contains(document.activeElement);
       const links = local ? [...ids, 'local'] : ids;
-      if (shelf.childElementCount !== links.length) {
+      const keyset = links.join(' ');
+      if (shelf.childElementCount !== links.length || rendered !== keyset) {
+        rendered = keyset;
         const catalogue = new Map(tools.catalogue().map((o) => [o.id, o]));
         shelf.replaceChildren(
           ...links.map((key) => {
@@ -217,7 +223,7 @@
       const shelf = $('#deskSwitch');
       const pos = shortcuts.indexOf(e.key);
       if (pos >= 0 && originals[pos]) {
-        jump(ids.indexOf(originals[pos]));
+        location.hash = 'play-' + originals[pos];
         return true;
       }
       if (shelf.contains(e.target)) {

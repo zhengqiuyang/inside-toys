@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Film advance",
+    "action": "Wind",
+    "stages": [
+      "Wind",
+      "Engage",
+      "Advance",
+      "Return",
+      "Reset"
+    ],
+    "intro": "Wind and release the lever. Watch the perforations during the return stroke.",
+    "parts": {
+      "lever": [
+        "Advance lever",
+        "The outward stroke drives the sprocket. A ratchet slips on the return, leaving the film still."
+      ],
+      "chassis": [
+        "Open camera back",
+        "The rectangular gate frames the exposure. Guide rails keep the film flat across it."
+      ],
+      "cartridge": [
+        "Film cassette",
+        "An opaque cassette shields the film, leaving only a narrow slit by the gate."
+      ],
+      "sprocket": [
+        "Sprocket",
+        "Two rows of teeth engage the perforations to advance a fixed number of holes."
+      ],
+      "strip": [
+        "Perforated film",
+        "Matching perforations run along both edges. Follow one frame through the gate."
+      ],
+      "reel": [
+        "Take-up spool",
+        "The take-up spool gathers film after it passes the gate. Its pack grows with each frame."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "过片器",
+      "Film wind"
+    ],
+    "hint": [
+      "扳到底再松开。扳手回来时，留意下方那排小孔。",
+      "Wind and release the lever. Watch the perforations during the return stroke."
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "扳手带动齿轴，轮齿扣住胶片边缘的小孔，把下一格底片送到片窗。回程时棘轮脱开，胶片不会跟着倒退。",
+      "The lever turns a sprocket whose teeth move the film by one frame. The ratchet disengages on the return so the film stays put."
+    ],
+    "steps": [
+      [
+        "chassis",
+        "打开机背，片窗放在中间。",
+        "Fit the rear chassis with the film gate centred."
+      ],
+      [
+        "cartridge",
+        "暗盒放在左侧，片头从右边拉出。",
+        "Set the cassette on the left with its leader pulled right."
+      ],
+      [
+        "sprocket",
+        "齿轴靠近片窗右侧，齿尖对准小孔。",
+        "Line up the sprocket teeth to the right of the gate."
+      ],
+      [
+        "strip",
+        "把上下两排小孔对准齿轴。",
+        "Match both rows of holes to the teeth."
+      ],
+      [
+        "reel",
+        "片头插进右边收片轴的槽。",
+        "Tuck the leader into the right spool."
+      ],
+      [
+        "lever",
+        "扳手接在机顶右边的转轴上。",
+        "Fit the lever to the top right post."
+      ]
+    ]
+  },
+  "keywords": "过片器 相机 胶卷 底片 摄影 手动扳手 胶片 camera sprocket advance film",
+  "scope": [
+    "只展现一段齿孔和片窗，省略棘轮组和暗盒内的胶卷。最后倒带复位。",
+    "Only a short film section is shown. The ratchet and film inside the cassette are omitted. The last beat rewinds."
+  ],
+  "poster": 0.431
+}

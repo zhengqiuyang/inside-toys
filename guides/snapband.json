@@ -1,0 +1,139 @@
+{
+  "english": {
+    "name": "Slap band",
+    "intro": "One orange end starts the curl. The rest of the strip quickly follows.",
+    "action": "Wrap",
+    "stages": [
+      "Straight",
+      "Start",
+      "Wrap"
+    ],
+    "parts": {
+      "strip0": [
+        "Strip 1",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip1": [
+        "Strip 2",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip2": [
+        "Strip 3",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip3": [
+        "Strip 4",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip4": [
+        "Strip 5",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip5": [
+        "Strip 6",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip6": [
+        "Strip 7",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip7": [
+        "Strip 8",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip8": [
+        "Strip 9",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip9": [
+        "Strip 10",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip10": [
+        "Strip 11",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip11": [
+        "Strip 12",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip12": [
+        "Strip 13",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip13": [
+        "Strip 14",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip14": [
+        "Strip 15",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip15": [
+        "Strip 16",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip16": [
+        "Strip 17",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip17": [
+        "Strip 18",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip18": [
+        "Strip 19",
+        "Curvature travels along the flexible strip."
+      ],
+      "strip19": [
+        "Strip 20",
+        "Curvature travels along the flexible strip."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "啪嗒手环",
+      "Slap band"
+    ],
+    "hint": [
+      "卷起来",
+      "Wrap"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "钢带有两种稳定的形状。轻拍使局部的横向弧度变平，钢片便沿长度方向卷起，弯曲处一路传到另一端。",
+      "The strip has two stable shapes. Flattening its crosswise curve lets it curl lengthwise from one end to the other."
+    ],
+    "steps": [
+      [
+        "strip0 strip1 strip2 strip3 strip4",
+        "先对齐橙色起卷端。",
+        "Align the orange end."
+      ],
+      [
+        "strip5 strip6 strip7 strip8 strip9",
+        "接上第一段蓝色外套。",
+        "Add the first blue section."
+      ],
+      [
+        "strip10 strip11 strip12 strip13 strip14",
+        "顺着花纹接好中段。",
+        "Continue the pattern across the middle."
+      ],
+      [
+        "strip15 strip16 strip17 strip18 strip19",
+        "合上另一头的软边。",
+        "Finish at the other soft end."
+      ]
+    ]
+  },
+  "keywords": "啪圈 手环 卷尺钢片 弹力 双稳态 slap bracelet bistable",
+  "scope": [
+    "用二十段短片近似柔性钢带，按位置分组装回。",
+    "Twenty short segments approximate one flexible strip, assembled in sections."
+  ],
+  "poster": 0.554
+}

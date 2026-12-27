@@ -1,0 +1,808 @@
+{
+  "version": 1,
+  "id": "ferry",
+  "name": "汽车渡轮",
+  "intro": "先放下船头的跳板。等它接上岸，再把小车从码头开到甲板上。",
+  "motion": "slide",
+  "action": "把车开上船",
+  "seconds": 3.017,
+  "stages": [
+    "靠岸",
+    "搭板",
+    "上船"
+  ],
+  "span": 12.97,
+  "expandedSpan": 19.8441,
+  "view": [
+    0.267,
+    0.414,
+    1
+  ],
+  "parts": [
+    {
+      "id": "quay",
+      "name": "码头",
+      "note": "码头和船头之间留着一道缝。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.279,
+        -0.913,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.669,
+            0
+          ],
+          "size": [
+            11.474,
+            0.38,
+            5.416
+          ],
+          "round": 0.13,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -4.106,
+            -0.932,
+            0
+          ],
+          "size": [
+            3.584,
+            1.424,
+            3.81
+          ],
+          "round": 0.13,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.437,
+            -0.234,
+            -1.226
+          ],
+          "size": [
+            0.357,
+            0.075,
+            0.365
+          ],
+          "round": 0.0375,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.437,
+            -0.234,
+            -0.399
+          ],
+          "size": [
+            0.357,
+            0.075,
+            0.365
+          ],
+          "round": 0.0375,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.437,
+            -0.234,
+            0.428
+          ],
+          "size": [
+            0.357,
+            0.075,
+            0.365
+          ],
+          "round": 0.0375,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.437,
+            -0.234,
+            1.255
+          ],
+          "size": [
+            0.357,
+            0.075,
+            0.365
+          ],
+          "round": 0.0375,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "hull",
+      "name": "船身",
+      "note": "平坦的甲板上留着车道。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.736,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            2.277,
+            -1.036,
+            0
+          ],
+          "size": [
+            5.921,
+            1.35,
+            4.32
+          ],
+          "round": 0.13,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.277,
+            -0.367,
+            0
+          ],
+          "size": [
+            5.906,
+            0.309,
+            4.249
+          ],
+          "round": 0.13,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.344,
+            0.107,
+            -1.984
+          ],
+          "size": [
+            5.905,
+            0.764,
+            0.227
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            4.185,
+            0.529,
+            -1.745
+          ],
+          "size": [
+            0.568,
+            1.785,
+            0.386
+          ],
+          "round": 0.051,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.344,
+            0.107,
+            1.984
+          ],
+          "size": [
+            5.905,
+            0.764,
+            0.227
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            4.185,
+            0.529,
+            1.745
+          ],
+          "size": [
+            0.568,
+            1.785,
+            0.386
+          ],
+          "round": 0.051,
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "驾驶台",
+      "note": "驾驶台跨在车道上方。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.681,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            4.182,
+            1.802,
+            0
+          ],
+          "size": [
+            1.946,
+            0.886,
+            4.416
+          ],
+          "round": 0.13,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            4.182,
+            2.277,
+            0
+          ],
+          "size": [
+            2.16,
+            0.181,
+            4.581
+          ],
+          "round": 0.0905,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            3.633,
+            1.877,
+            2.209
+          ],
+          "size": [
+            0.462,
+            0.4,
+            0.09
+          ],
+          "round": 0.045,
+          "color": "#77c0da",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            4.155,
+            1.877,
+            2.209
+          ],
+          "size": [
+            0.462,
+            0.4,
+            0.09
+          ],
+          "round": 0.045,
+          "color": "#77c0da",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            4.677,
+            1.877,
+            2.209
+          ],
+          "size": [
+            0.462,
+            0.4,
+            0.09
+          ],
+          "round": 0.045,
+          "color": "#77c0da",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            4.231,
+            2.569,
+            0
+          ],
+          "radius": 0.312,
+          "height": 0.622,
+          "color": "#df3229",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "ramp",
+      "name": "跳板",
+      "note": "转轴在船头，外缘搭上岸。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.46,
+        1.53,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -1.491,
+            -0.237,
+            0
+          ],
+          "size": [
+            1.842,
+            0.127,
+            2.664
+          ],
+          "round": 0.0635,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.657,
+            -0.238,
+            0
+          ],
+          "radius": 0.132,
+          "height": 3.07,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "pivot": [
+        -0.657,
+        -0.238,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            -87
+          ]
+        },
+        {
+          "t": 0.326,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "name": "小车",
+      "note": "跳板放平后，车轮可以连续滚过去。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.51
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -4.06,
+            0.254,
+            0
+          ],
+          "size": [
+            2.508,
+            0.729,
+            1.438
+          ],
+          "round": 0.13,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -4.206,
+            0.786,
+            0
+          ],
+          "size": [
+            1.437,
+            0.721,
+            1.26
+          ],
+          "round": 0.253,
+          "color": "#77c0da",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -4.186,
+            1.121,
+            0
+          ],
+          "size": [
+            1.39,
+            0.145,
+            1.234
+          ],
+          "round": 0.0725,
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.339,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            5.924,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rear",
+      "name": "后轮",
+      "note": "轮胎沿甲板向前滚。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.26,
+        -0.692,
+        1.292
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -0.71
+          ],
+          "radius": 0.318,
+          "height": 0.24,
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -0.858
+          ],
+          "radius": 0.167,
+          "height": 0.24,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.117,
+            0,
+            -0.972
+          ],
+          "radius": 0.046,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0.71
+          ],
+          "radius": 0.318,
+          "height": 0.24,
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0.858
+          ],
+          "radius": 0.167,
+          "height": 0.24,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.117,
+            0,
+            0.972
+          ],
+          "radius": 0.046,
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ],
+      "at": [
+        -4.799,
+        0.118,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.339,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            5.924,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -1067.359113
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "前轮",
+      "note": "轮胎沿甲板向前滚。",
+      "evidence": "illustrative",
+      "explode": [
+        1.26,
+        -0.692,
+        1.292
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -0.71
+          ],
+          "radius": 0.318,
+          "height": 0.24,
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -0.858
+          ],
+          "radius": 0.167,
+          "height": 0.24,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.117,
+            0,
+            -0.972
+          ],
+          "radius": 0.046,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0.71
+          ],
+          "radius": 0.318,
+          "height": 0.24,
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0.858
+          ],
+          "radius": 0.167,
+          "height": 0.24,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.117,
+            0,
+            0.972
+          ],
+          "radius": 0.046,
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ],
+      "at": [
+        -3.321,
+        0.118,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.339,
+          "move": [
+            0,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            5.924,
+            0,
+            0
+          ],
+          "rotate": [
+            0,
+            0,
+            -1067.359113
+          ]
+        }
+      ]
+    }
+  ]
+}

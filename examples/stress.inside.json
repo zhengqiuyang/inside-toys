@@ -1,0 +1,1371 @@
+{
+  "version": 1,
+  "id": "stress",
+  "name": "网兜捏捏球",
+  "intro": "两边的软垫往里压，一颗颗小泡就从网眼里鼓了出来。",
+  "motion": "press",
+  "action": "用力捏",
+  "seconds": 0.55,
+  "stages": [
+    "松手",
+    "鼓起来",
+    "缩回"
+  ],
+  "span": 7.05,
+  "expandedSpan": 10.7865,
+  "view": [
+    0.31,
+    0.19,
+    1
+  ],
+  "parts": [
+    {
+      "id": "ball",
+      "name": "软胆",
+      "note": "里面的软胶不容易压缩，受压时会往空处挤。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.713,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 1.978,
+          "color": "#f56955",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.954,
+            0
+          ],
+          "radius": 0.441,
+          "height": 0.58,
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.4,
+          "scale": [
+            0.726,
+            1.06576,
+            1.07124
+          ]
+        },
+        {
+          "t": 0.51,
+          "scale": [
+            0.718,
+            1.06768,
+            1.07332
+          ]
+        },
+        {
+          "t": 0.78,
+          "scale": [
+            1.07,
+            0.9832,
+            0.9818
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mesh",
+      "name": "网袋",
+      "note": "交叉的绳子限制表面，露在网眼里的部分可以继续往外鼓。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.76
+      ],
+      "shapes": [
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.02,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.02,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            -36
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.02,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            -72
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.02,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            -108
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.02,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            -144
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -1.866237,
+            0
+          ],
+          "radius": 0.773021,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -1.428356,
+            0
+          ],
+          "radius": 1.428356,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            -0.773021,
+            0
+          ],
+          "radius": 1.866237,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 2.02,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0.773021,
+            0
+          ],
+          "radius": 1.866237,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            1.428356,
+            0
+          ],
+          "radius": 1.428356,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            1.866237,
+            0
+          ],
+          "radius": 0.773021,
+          "wire": 0.063,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.4,
+          "scale": [
+            0.726,
+            1.06576,
+            1.07124
+          ]
+        },
+        {
+          "t": 0.51,
+          "scale": [
+            0.718,
+            1.06768,
+            1.07332
+          ]
+        },
+        {
+          "t": 0.78,
+          "scale": [
+            1.07,
+            0.9832,
+            0.9818
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knot",
+      "name": "束口",
+      "note": "袋口收紧，绳子就不容易滑开。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.56,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            2.131,
+            0
+          ],
+          "radius": 0.564,
+          "height": 0.307,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            2.249,
+            0
+          ],
+          "radius": 0.493,
+          "wire": 0.123,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.4,
+          "scale": [
+            0.726,
+            1.06576,
+            1.07124
+          ]
+        },
+        {
+          "t": 0.51,
+          "scale": [
+            0.718,
+            1.06768,
+            1.07332
+          ]
+        },
+        {
+          "t": 0.78,
+          "scale": [
+            1.07,
+            0.9832,
+            0.9818
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gel0",
+      "name": "鼓包 1",
+      "note": "鼓包和软胆连在一起，松手就缩回去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.95,
+        1,
+        -0.94
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0.440512,
+            -1.425527,
+            1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.153276,
+            -1.425527,
+            0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.425527,
+            -1.425527,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.153276,
+            -1.425527,
+            -0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.440512,
+            -1.425527,
+            -1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.440512,
+            -1.425527,
+            -1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.153276,
+            -1.425527,
+            -0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.425527,
+            -1.425527,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.153276,
+            -1.425527,
+            0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.440512,
+            -1.425527,
+            1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "t": 0.445,
+          "scale": [
+            0.80568,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.80195,
+            1.075,
+            1.075
+          ]
+        },
+        {
+          "t": 0.737,
+          "scale": [
+            0.38046,
+            0.51,
+            0.51
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gel1",
+      "name": "鼓包 2",
+      "note": "鼓包和软胆连在一起，松手就缩回去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.95,
+        0.47,
+        -0.94
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0.575557,
+            -0.77149,
+            1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.506827,
+            -0.77149,
+            1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.862541,
+            -0.77149,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.506827,
+            -0.77149,
+            -1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.575557,
+            -0.77149,
+            -1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.575557,
+            -0.77149,
+            -1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.506827,
+            -0.77149,
+            -1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.862541,
+            -0.77149,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.506827,
+            -0.77149,
+            1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.575557,
+            -0.77149,
+            1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "t": 0.445,
+          "scale": [
+            0.80568,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.80195,
+            1.075,
+            1.075
+          ]
+        },
+        {
+          "t": 0.737,
+          "scale": [
+            0.38046,
+            0.51,
+            0.51
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gel2",
+      "name": "鼓包 3",
+      "note": "鼓包和软胆连在一起，松手就缩回去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.95,
+        -0.06,
+        -0.94
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0.622978,
+            0,
+            1.91733
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.630978,
+            0,
+            1.184975
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.016,
+            0,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.630978,
+            0,
+            -1.184975
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.622978,
+            0,
+            -1.91733
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.622978,
+            0,
+            -1.91733
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.630978,
+            0,
+            -1.184975
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -2.016,
+            0,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.630978,
+            0,
+            1.184975
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.622978,
+            0,
+            1.91733
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "t": 0.445,
+          "scale": [
+            0.80568,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.80195,
+            1.075,
+            1.075
+          ]
+        },
+        {
+          "t": 0.737,
+          "scale": [
+            0.38046,
+            0.51,
+            0.51
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gel3",
+      "name": "鼓包 4",
+      "note": "鼓包和软胆连在一起，松手就缩回去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.95,
+        -0.59,
+        -0.94
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0.575557,
+            0.77149,
+            1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.506827,
+            0.77149,
+            1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.862541,
+            0.77149,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.506827,
+            0.77149,
+            -1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.575557,
+            0.77149,
+            -1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.575557,
+            0.77149,
+            -1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.506827,
+            0.77149,
+            -1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.862541,
+            0.77149,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.506827,
+            0.77149,
+            1.094774
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.575557,
+            0.77149,
+            1.771382
+          ],
+          "radius": 0.524,
+          "color": "#f9be16",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "t": 0.445,
+          "scale": [
+            0.80568,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.80195,
+            1.075,
+            1.075
+          ]
+        },
+        {
+          "t": 0.737,
+          "scale": [
+            0.38046,
+            0.51,
+            0.51
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gel4",
+      "name": "鼓包 5",
+      "note": "鼓包和软胆连在一起，松手就缩回去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.95,
+        -1.12,
+        -0.94
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0.440512,
+            1.425527,
+            1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.153276,
+            1.425527,
+            0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.425527,
+            1.425527,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            1.153276,
+            1.425527,
+            -0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.440512,
+            1.425527,
+            -1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.440512,
+            1.425527,
+            -1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.153276,
+            1.425527,
+            -0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.425527,
+            1.425527,
+            0
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -1.153276,
+            1.425527,
+            0.837904
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.440512,
+            1.425527,
+            1.355757
+          ],
+          "radius": 0.524,
+          "color": "#ff9e14",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        },
+        {
+          "t": 0.445,
+          "scale": [
+            0.80568,
+            1.08,
+            1.08
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.80195,
+            1.075,
+            1.075
+          ]
+        },
+        {
+          "t": 0.737,
+          "scale": [
+            0.38046,
+            0.51,
+            0.51
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            0.42522,
+            0.57,
+            0.57
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左压垫",
+      "note": "软垫把压力分散到球面上。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.42,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            -2.339,
+            0,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.36,
+            1.28,
+            1.19
+          ],
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            0.639,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0.639,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            0.639,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右压垫",
+      "note": "软垫把压力分散到球面上。",
+      "evidence": "illustrative",
+      "explode": [
+        1.42,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            2.339,
+            0,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.36,
+            1.28,
+            1.19
+          ],
+          "color": "#11857b",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            -0.639,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            -0.639,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            -0.639,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

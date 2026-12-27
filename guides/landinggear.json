@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Landing gear",
+    "intro": "Look underneath. The doors open first, the wheel swings in, then the doors close.",
+    "action": "Retract gear",
+    "stages": [
+      "Down",
+      "Swing",
+      "Seal"
+    ],
+    "parts": {
+      "bay": [
+        "Wheel well",
+        "A recess in the wing houses the retracted wheel."
+      ],
+      "strut": [
+        "Leg",
+        "The trunnion at the top lets the leg fold inward."
+      ],
+      "tire": [
+        "Wheels",
+        "Two hubs share the lower axle."
+      ],
+      "back": [
+        "Far door",
+        "Doors stay open until the wheel clears the sill."
+      ],
+      "front": [
+        "Near door",
+        "Doors stay open until the wheel clears the sill."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "飞机起落架",
+      "Landing gear"
+    ],
+    "hint": [
+      "收轮",
+      "Retract gear"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "收起机轮能减少迎风面积。舱门开启和关闭的时机错开，给支柱和轮胎留出整段弧形通道。",
+      "Stowing the wheels reduces drag. Timed doors keep the arc clear while the leg folds up."
+    ],
+    "steps": [
+      [
+        "bay",
+        "合好轮舱四周的侧板。",
+        "Join the walls of the wheel bay."
+      ],
+      [
+        "strut",
+        "把支柱装到左边的横轴上。",
+        "Attach the leg to the left trunnion."
+      ],
+      [
+        "tire back",
+        "把轮胎套上支柱底端。",
+        "Fit both tires to the bottom axle."
+      ],
+      [
+        "front",
+        "把两扇门装在轮舱的长边上。",
+        "Fit the doors to the long edges."
+      ]
+    ]
+  },
+  "keywords": "收放 飞机 轮舱 机轮 landing gear strut",
+  "scope": [
+    "单组玩具起落架，省略液压和锁定装置。",
+    "One toy gear leg without hydraulic or locking systems."
+  ],
+  "poster": 0.546
+}

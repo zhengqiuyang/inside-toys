@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Hot-air balloon",
+    "intro": "Watch the blue flame rise before the basket lifts.",
+    "action": "Heat",
+    "stages": [
+      "Ground",
+      "Climb",
+      "Land"
+    ],
+    "parts": {
+      "bag": [
+        "Envelope",
+        "The envelope is open at the throat to admit hot air."
+      ],
+      "cords": [
+        "Suspension",
+        "The suspension spreads the load over four corners."
+      ],
+      "basket": [
+        "Basket",
+        "The basket hangs directly beneath the envelope and clear of the burner."
+      ],
+      "burner": [
+        "Burner",
+        "This burner heats the air entering the envelope."
+      ],
+      "fire": [
+        "Flame",
+        "The flame grows first. Air inside warms over time."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "热气球",
+      "Hot-air balloon"
+    ],
+    "hint": [
+      "点火",
+      "Heat"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "气囊里的空气受热后，密度比外面的冷空气小。浮力足以托起气囊和吊篮时，气球就会上升。",
+      "The air inside becomes less dense than the cooler air outside. Once buoyancy exceeds the total weight, the balloon rises."
+    ],
+    "steps": [
+      [
+        "bag",
+        "把彩色气囊的开口朝下。",
+        "Point the throat of the envelope down."
+      ],
+      [
+        "cords",
+        "四根吊索接到气囊下端。",
+        "Attach four lines below the skirt."
+      ],
+      [
+        "basket",
+        "把吊篮四角扣到绳索上。",
+        "Hook the basket corners to the lines."
+      ],
+      [
+        "burner",
+        "把燃烧器固定在吊篮上方。",
+        "Centre the burner above the basket."
+      ],
+      [
+        "fire",
+        "把火焰标记放在喷口上。",
+        "Fit the flame marker above the nozzle."
+      ]
+    ]
+  },
+  "keywords": "热气球 升空 浮力 basket hot air balloon lift",
+  "scope": [
+    "高度按时间预设，未模拟热交换和风。",
+    "A prescribed climb omits heat transfer and wind."
+  ],
+  "poster": 0.331
+}

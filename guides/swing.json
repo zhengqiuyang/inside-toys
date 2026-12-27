@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Playground swing",
+    "intro": "Watch the shoes kick out on the forward swing and tuck below the seat on the way back.",
+    "action": "Swing",
+    "stages": [
+      "Centre",
+      "Kick",
+      "Return",
+      "Back",
+      "Centre"
+    ],
+    "parts": {
+      "seat": [
+        "Seat",
+        "The seat hangs from two ropes. It speeds up as it moves from either end towards the bottom."
+      ],
+      "rider": [
+        "Rider",
+        "The hands grip the ropes. The torso follows the seat while the knees are free to move."
+      ],
+      "shins": [
+        "Knees",
+        "The shins pivot at the knees. Extension on the forward pass changes the height of the shoes at the bottom."
+      ],
+      "ropes": [
+        "Ropes",
+        "Two equal lengths hang from the same axle and swing through the same angle."
+      ],
+      "frame": [
+        "A-frame",
+        "Splayed legs carry the top axle. The seat rises at both ends of its swing."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "秋千",
+      "Swing"
+    ],
+    "hint": [
+      "往前荡时，小人把鞋尖踢了出去。再看回来那一趟，双脚已经缩到椅子下面了。",
+      "Watch the shoes kick out on the forward swing and tuck below the seat on the way back."
+    ],
+    "paper": "#e7e9d9"
+  },
+  "notes": {
+    "why": [
+      "秋千到两端时位置高，速度慢。经过最低点时，坐板走得最快。人在合适的时候伸腿、收腿，重心就会移动，能给下一次摆动补一点能量。",
+      "A swing moves slowly near its high ends and fastest at the bottom. Well-timed leg movements shift the centre of mass and can supply energy for the next swing."
+    ],
+    "steps": [
+      [
+        "frame",
+        "立好两边的人字架，横轴穿过顶部。",
+        "Join both frames at the top axle."
+      ],
+      [
+        "ropes",
+        "把两根吊绳的铜环套在横轴上。",
+        "Fit both brass rope loops onto the axle."
+      ],
+      [
+        "seat",
+        "把坐板两端接到绳子下端。",
+        "Attach the seat at the lower ends."
+      ],
+      [
+        "rider shins",
+        "小人坐稳，双脚朝前接到膝轴。",
+        "Seat the rider and fit the legs facing forwards."
+      ]
+    ]
+  },
+  "keywords": "秋千 摆动 蹬腿 重心 swing pendulum kick playground",
+  "scope": [
+    "保持摆幅不变，用预设节奏演示腿和坐板的相对动作。",
+    "The amplitude is fixed. Leg and seat timing illustrate their relative motion."
+  ],
+  "poster": 0.224
+}

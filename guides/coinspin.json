@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Wobbling coin",
+    "intro": "Watch the point of contact. It circles faster as the coin flattens.",
+    "action": "Spin",
+    "stages": [
+      "Edge",
+      "Wobble",
+      "Flat"
+    ],
+    "parts": {
+      "pad": [
+        "Tabletop",
+        "The contact travels around the surface as energy dissipates."
+      ],
+      "blank": [
+        "Blank",
+        "A thin metal disc spins about a tilted axis."
+      ],
+      "rim": [
+        "Rim",
+        "The rim touches first. More of it approaches the table as the tilt decreases."
+      ],
+      "face": [
+        "Star face",
+        "A star makes the face orientation visible."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "旋转硬币",
+      "Wobbling coin"
+    ],
+    "hint": [
+      "转硬币",
+      "Spin"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "硬币快躺平时，边缘接触桌面的位置会迅速绕圈，连续的轻碰听起来越来越密。",
+      "Near the end, the point of contact travels rapidly around the rim. The individual taps blend together."
+    ],
+    "steps": [
+      [
+        "pad",
+        "把圆盘放平。",
+        "Set the dish level."
+      ],
+      [
+        "blank",
+        "把币坯摆到桌面中央。",
+        "Centre the blank over the table."
+      ],
+      [
+        "rim",
+        "套上带槽的金边。",
+        "Fit the grooved rim."
+      ],
+      [
+        "face",
+        "把带星纹的一面朝外压好。",
+        "Place the star face on top."
+      ]
+    ]
+  },
+  "keywords": "硬币 进动 欧拉盘 旋转 coin wobble precession",
+  "scope": [
+    "按币边高度近似进动，不作无滑动求解。",
+    "A prescribed wobble keeps the edge at the surface. Rolling without slip is not solved."
+  ],
+  "poster": 0.217
+}

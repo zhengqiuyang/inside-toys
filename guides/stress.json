@@ -1,0 +1,104 @@
+{
+  "english": {
+    "name": "Mesh squeeze ball",
+    "intro": "Push in the side pads. Little bubbles bulge through the mesh.",
+    "action": "Squeeze",
+    "stages": [
+      "Rest",
+      "Bulge",
+      "Return"
+    ],
+    "parts": {
+      "ball": [
+        "Bladder",
+        "The filling resists compression and shifts into free space."
+      ],
+      "mesh": [
+        "Mesh",
+        "The cords restrain the surface while the openings allow bulges."
+      ],
+      "knot": [
+        "Tie",
+        "The tie keeps the net from slipping."
+      ],
+      "gel0": [
+        "Bulges 1",
+        "The bulges are part of the bladder and retract on release."
+      ],
+      "gel1": [
+        "Bulges 2",
+        "The bulges are part of the bladder and retract on release."
+      ],
+      "gel2": [
+        "Bulges 3",
+        "The bulges are part of the bladder and retract on release."
+      ],
+      "gel3": [
+        "Bulges 4",
+        "The bulges are part of the bladder and retract on release."
+      ],
+      "gel4": [
+        "Bulges 5",
+        "The bulges are part of the bladder and retract on release."
+      ],
+      "left": [
+        "Left pad",
+        "Each pad spreads the load over the surface."
+      ],
+      "right": [
+        "Right pad",
+        "Each pad spreads the load over the surface."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "网兜捏捏球",
+      "Mesh squeeze ball"
+    ],
+    "hint": [
+      "用力捏",
+      "Squeeze"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "软胶从受压的两侧移向网眼，在约束小的地方鼓出来。手一松，拉伸的薄膜又把它收回去。",
+      "The filling moves away from the pads and bulges where the net leaves room. The elastic skin pulls it back."
+    ],
+    "steps": [
+      [
+        "ball",
+        "把软胆的口朝上。",
+        "Face the neck up."
+      ],
+      [
+        "mesh",
+        "把网袋罩在软胆外面。",
+        "Wrap the net around the bladder."
+      ],
+      [
+        "knot",
+        "把束口拢在上方。",
+        "Fasten the net at the neck."
+      ],
+      [
+        "gel0 gel1 gel2 gel3 gel4",
+        "让软胶对齐网眼。",
+        "Match the exposed skin to the openings."
+      ],
+      [
+        "left right",
+        "把两片软垫靠在球的左右。",
+        "Fit both pads against the sides."
+      ]
+    ]
+  },
+  "keywords": "捏捏乐 解压球 葡萄球 mesh stress squishy squeeze",
+  "scope": [
+    "用球体近似鼓包，未求解材料形变。",
+    "Separate rounded bulges stand in for the stretching membrane."
+  ],
+  "poster": 0.47
+}

@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Slide wheel viewer",
+    "action": "Advance",
+    "stages": [
+      "Ready",
+      "Press",
+      "Index",
+      "Release",
+      "Reset"
+    ],
+    "intro": "Push the orange lever. Which slide reaches the top?",
+    "parts": {
+      "disc": [
+        "Slide disc",
+        "Eight transparencies are equally spaced around the disc. A pawl pushes against a notch to index one frame."
+      ],
+      "body": [
+        "Viewer housing",
+        "The housing blocks stray light. The round window lines up with one slide at a time."
+      ],
+      "axle": [
+        "Carousel spindle",
+        "A short arm holds the spindle still while the disc turns around it."
+      ],
+      "lens": [
+        "Magnifying eyepiece",
+        "Light enters from the back of the slide. A magnifying lens brings the image into view."
+      ],
+      "index": [
+        "Indexing pawl",
+        "The side lever pushes the pawl through one step. The lever returns before the disc resets."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "看片器",
+      "Viewer"
+    ],
+    "hint": [
+      "拨一下右边的橙柄，看看最上面换成了哪张小片。",
+      "Push the orange lever. Which slide reaches the top?"
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "轮盘均分八格，拨爪推动一格就是四十五度。下一张幻灯片正好停到镜筒后面。",
+      "Eight evenly spaced slides put each frame 45 degrees from the next. One step brings the next frame behind the eyepiece."
+    ],
+    "steps": [
+      [
+        "body",
+        "外壳立好，镜筒朝前。",
+        "Stand the viewer with the eyepiece facing forward."
+      ],
+      [
+        "axle",
+        "把轮轴固定在机身中央。",
+        "Fit the spindle above the centre of the viewer."
+      ],
+      [
+        "disc",
+        "盘心套在轴上，让一张小片正对下方镜筒。",
+        "Seat the disc with one frame above the eyepiece."
+      ],
+      [
+        "lens",
+        "镜筒和后面的透光窗对齐。",
+        "Match the eyepiece to the light window behind it."
+      ],
+      [
+        "index",
+        "把拨爪尖端搭在盘边。",
+        "Rest the pawl tip against the rim."
+      ]
+    ]
+  },
+  "keywords": "幻灯片 看片器 轮盘 胶片 slide wheel viewer film carousel",
+  "scope": [
+    "以不透明色片标示片位，省略回程避让和透镜成像。",
+    "Opaque pictures mark the slide positions. Pawl clearance on return and optical magnification are omitted."
+  ],
+  "poster": 0.447
+}

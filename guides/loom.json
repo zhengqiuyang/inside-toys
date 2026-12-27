@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Two-shaft loom",
+    "action": "Weave",
+    "stages": [
+      "Left",
+      "Swap",
+      "Right",
+      "Swap",
+      "Left"
+    ],
+    "intro": "The shuttle passes between the warps. On its way back look for the colour now on top.",
+    "parts": {
+      "rails": [
+        "Frame and beams",
+        "The rear beam supplies warp and the front one takes up woven cloth."
+      ],
+      "blue": [
+        "Blue heddles",
+        "The blue heddles lower as the gold ones rise."
+      ],
+      "blue-back": [
+        "Blue rear warp",
+        "The warp runs from a beam to the changing height of the heddles."
+      ],
+      "blue-front": [
+        "Blue front warp",
+        "The warp runs from a beam to the changing height of the heddles."
+      ],
+      "gold": [
+        "Gold heddles",
+        "Alternating gold and blue threads separate as the frames move apart."
+      ],
+      "gold-back": [
+        "Gold rear warp",
+        "The warp runs from a beam to the changing height of the heddles."
+      ],
+      "gold-front": [
+        "Gold front warp",
+        "The warp runs from a beam to the changing height of the heddles."
+      ],
+      "shuttle": [
+        "Shuttle",
+        "The red shuttle carries a spool of pale weft through the shed."
+      ],
+      "cloth": [
+        "Woven cloth",
+        "A striped strip represents finished cloth wound over the front beam."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "织布机",
+      "Loom"
+    ],
+    "hint": [
+      "看朱红色梭子来回穿线。",
+      "Follow the vermilion shuttle."
+    ],
+    "paper": "#f3e4d6"
+  },
+  "keywords": "经纬 梭子 织布机 织物 warp weft weaving loom shuttle",
+  "poster": 0.105,
+  "scope": [
+    "展示经线换层和梭子往返，省略打纬和收卷。",
+    "Shed changes and shuttle passes are shown without beating up or cloth take-up."
+  ],
+  "notes": {
+    "why": [
+      "两副综框分别提起相间的经线，梭子横着通过，送入一根纬线。下一趟把两组经线的高低位置交换，纬线就会在相邻的经线上下交错。",
+      "Two heddle frames raise alternate warp ends. The shuttle carries weft through the shed. On the next pass the frames swap heights, interlacing the threads."
+    ],
+    "steps": [
+      [
+        "rails cloth",
+        "把条纹布卷套在前轴上。",
+        "Slip the cloth over the front beam."
+      ],
+      [
+        "blue gold",
+        "将两副综框平行排在木架中间。",
+        "Set both heddle frames in the middle."
+      ],
+      [
+        "blue-back blue-front gold-back gold-front",
+        "蓝线和金线隔根排好，分别穿过综框。",
+        "Alternate the warps through their frames."
+      ],
+      [
+        "shuttle",
+        "把梭子放进两层线之间。",
+        "Place the shuttle in the opening."
+      ]
+    ]
+  }
+}

@@ -307,6 +307,101 @@ These original illustrations use authored motion and group parts for clarity. As
 | [水压套圈](examples/quoit.inside.json) | 用小泡泡表示水流，彩圈沿设定轨迹移动，省略压钮后的水路。 | Bubbles mark the jets. The rings follow preset paths and internal plumbing is omitted. |
 | [计时器](examples/timer.inside.json) | 省略擒纵和脱扣零件，计时过程缩短至几秒。 | The escapement and latch are omitted. The countdown takes only a few seconds. |
 
+### v0.12 · 原创模型和示意范围 · Model notes
+
+| 模型 · Model | 画法与省略 | Scope |
+| --- | --- | --- |
+| [车床](examples/lathe.inside.json) | 只演示主轴和进给运动，省略切屑和刀具退让。 | Spindle and feed motions only. Chip formation and tool clearance are omitted. |
+| [保龄球](examples/bowling.inside.json) | 缩短球道，以分段动作演示一次全中，省略自动摆瓶机械。 | A short lane and staged collisions show a strike. The pinsetter mechanism is omitted. |
+| [网兜捏捏球](examples/stress.inside.json) | 用球体近似鼓包，未求解材料形变。 | Separate rounded bulges stand in for the stretching membrane. |
+| [老电话](examples/rotaryphone.inside.json) | 只演示叉簧开关，拨号盘固定，触点间隙放大。 | Only the switchhook moves. The dial stays fixed and the contact gap is exaggerated. |
+| [台钻](examples/drillpress.inside.json) | 空载展示旋转与升降，省略传动带和进给齿条。 | Unloaded spindle and feed demonstration. Belt and internal rack omitted. |
+| [针画板](examples/pinart.inside.json) | 七乘七针阵采用平头圆柱，孔位和摩擦省略。 | A seven-by-seven array of blunt cylinders omits holes and friction. |
+| [冰壶](examples/curling.inside.json) | 缩短冰道，滑行和刷冰动作按预设轨迹演示。 | A shortened sheet shows preset paths for the stones and broom. |
+| [磁带](examples/cassette.inside.json) | 卷径变化加快，导带路径固定，未模拟播放器及录音信号。 | Pack changes are accelerated. The guide path stays fixed and the player and recording are omitted. |
+| [桌边弹尺](examples/ruler.inside.json) | 尺身分十二段近似弯曲，回弹已放慢。 | Twelve segments approximate the bend and rebound in slow motion. |
+| [带锯](examples/bandsaw.inside.json) | 用黄色接缝表示环带行程，齿纹静置，无切削过程。 | The seam tracks the belt. The tooth pattern stays still and no cutting is simulated. |
+| [扑点球](examples/goal.inside.json) | 桌面玩偶按预设轨迹完成扑救，球网固定，略去球靴的支架。 | A scripted tabletop save uses a fixed net. The boot support is omitted. |
+| [钢珠止回阀](examples/checkvalve.inside.json) | 只画阀件位移，流体与密封面细节未画。 | Valve travel is shown without flow or seal deformation. |
+| [黑胶唱机](examples/record.inside.json) | 以同心线代替细密纹路，缩短循迹时间，不含录音。 | Rings suggest the fine groove. Tracking is accelerated and no recording is included. |
+| [压刨机](examples/planer.inside.json) | 表层用长度变化表示，未模拟木屑、受力或实际切削。 | A shortening layer shows stock removal. Chips and cutting forces are omitted. |
+| [机械节拍器](examples/metronome.inside.json) | 固定一个速度，简化轮齿并在循环末尾重置。 | Fixed tempo. The simplified escape wheel resets after each swing cycle. |
+| [跳水板](examples/diving.inside.json) | 转轴摆动近似表示板端挠曲，水下动作简化，结束后自动回位。 | A pivot approximates board flex. Underwater motion is shortened before the automatic reset. |
+| [收音机](examples/boombox.inside.json) | 固定绘出绳路，展示机械指示部分，不接收电台。 | The cord path is fixed. This model shows the indicator and does not receive stations. |
+| [啪嗒手环](examples/snapband.inside.json) | 用二十段短片近似柔性钢带，按位置分组装回。 | Twenty short segments approximate one flexible strip, assembled in sections. |
+| [织布机](examples/loom.inside.json) | 展示经线换层和梭子往返，省略打纬和收卷。 | Shed changes and shuttle passes are shown without beating up or cloth take-up. |
+| [台球开球](examples/billiard.inside.json) | 六颗彩球用平面等质量碰撞近似，省去袋口和旋转摩擦。 | Six object balls use an equal-mass planar collision model. Pockets and spin friction are omitted. |
+| [真空吸盘](examples/suction.inside.json) | 拉杆行程放大，偏心接触和密封圈形变为示意。 | Travel is exaggerated. Cam contact and seal deformation are illustrative. |
+| [扬声器](examples/speaker.inside.json) | 放慢并放大振幅，纸盆形变用缩放示意，不播放音乐。 | The stroke is slowed and enlarged. Scaling suggests cone flex and no music is included. |
+| [注塑模](examples/injection.inside.json) | 从成型后开始演示，型腔用色块标记，省略流动与冷却。 | The demonstration starts after cooling. A surface mark indicates the cavity. Filling and cooling are omitted. |
+| [撕票存根](examples/ticket.inside.json) | 用十段连接片演示断开过程，可向后拖动复原。 | Ten reversible connections illustrate how the perforation parts. |
+| [槌球](examples/croquet.inside.json) | 桌面版把木槌装到转轴上，并在终点加铃。球沿原路自动滚回。 | The tabletop version adds a mallet pivot and finish bell. The ball rolls back automatically. |
+| [过片器](examples/film.inside.json) | 只展现一段齿孔和片窗，省略棘轮组和暗盒内的胶卷。最后倒带复位。 | Only a short film section is shown. The ratchet and film inside the cassette are omitted. The last beat rewinds. |
+| [六角手风琴](examples/concertina.inside.json) | 只演示风箱伸缩，省略簧片和按键内部结构。 | Bellows travel only. Reed banks and the button mechanism are omitted. |
+| [万向节](examples/universal.inside.json) | 按单个十字轴万向节计算转角，轴承和密封件简化。 | Angles follow a single Cardan joint. Bearings and seals are simplified. |
+| [迷你高尔夫](examples/putting.inside.json) | 用固定时序演示穿越风车，洞内的回球管道用隐藏位移代替。 | The shot is timed to the sails. Hidden motion replaces the return tube under the course. |
+| [橱柜转舌锁](examples/camlock.inside.json) | 用透明门板演示转舌行程，省略锁芯和紧固螺母。 | The transparent panel reveals the cam. Key mechanism and fasteners are omitted. |
+| [即拍相机](examples/instant.inside.json) | 直接显示完成的照片，省略曝光、化学显影和送片拨爪。 | The finished print is shown immediately. Exposure, chemical development and the pick mechanism are omitted. |
+| [离合器](examples/clutch.inside.json) | 预设接合与减速过程，省略压盘驱动件和弹簧。 | Engagement and coast-down follow a preset cycle. Springs and plate drive hardware are omitted. |
+| [玩具保险箱](examples/safebox.inside.json) | 玩具连杆示意，省略门板内的传动件和锁芯。 | Toy mechanism with the linkage and inner lock omitted. |
+| [传飞盘](examples/frisbee.inside.json) | 飞行和手臂按时序配合，轨迹不随风速或转速改变。 | The arms and flight follow fixed timing. Wind and spin do not change the path. |
+| [看片器](examples/slideviewer.inside.json) | 以不透明色片标示片位，省略回程避让和透镜成像。 | Opaque pictures mark the slide positions. Pawl clearance on return and optical magnification are omitted. |
+| [旋转硬币](examples/coinspin.inside.json) | 按币边高度近似进动，不作无滑动求解。 | A prescribed wobble keeps the edge at the surface. Rolling without slip is not solved. |
+| [变速箱](examples/gearbox.inside.json) | 用简化轮齿示意常啮合变速，换挡过程预设了转速过渡。 | Simplified teeth illustrate constant mesh. Speed changes during shifts are preset. |
+| [蹦床](examples/trampoline.inside.json) | 以轴对称曲面示意床面下凹，簧圈伸缩与膝关节动作简化。 | An axisymmetric surface represents the dip. Spring extension and knee movement are simplified. |
+| [训犬响片](examples/clicker.inside.json) | 用两段转动示意一整片弹性钢片的翻转。 | Two moving halves illustrate one bending strip. |
+| [软盘](examples/floppy.inside.json) | 省略驱动器，回位簧和盘片起停按一次插拔示意。 | The drive is omitted. Spring and disc motions illustrate a single insertion and ejection. |
+| [四冲程](examples/piston.inside.json) | 采用理想气门时序与点火记号，省略配气传动、压力和气流。 | Ideal valve timing and a flash mark the cycle. Valve drive, pressure and flow are omitted. |
+| [翻跳半球](examples/inverter.inside.json) | 连续胶碗分环示意形变，悬空轨迹预设。 | Rings represent one elastic dome. The jump follows a preset path. |
+| [双桨艇](examples/rowing.inside.json) | 艇身固定以便观察。摆桨和躯干用联动关键帧演示，省略手肘关节。 | The boat stays centred. Linked motion shows the oars and torso, with elbows simplified. |
+| [硬盘](examples/harddisk.inside.json) | 只画一张盘片，放大磁道间隔、磁头间隙和寻道时间。 | One platter is shown. Track spacing, head clearance and seek times are exaggerated. |
+| [粘毛滚筒](examples/clothroller.inside.json) | 圆筒按无滑动滚动，线头接触后直接附着。 | The cylinder rolls without slipping. Threads attach at contact. |
+| [滑阀](examples/steamvalve.inside.json) | 用竖槽示意相位差，省略实际偏心拉杆、阀箱和蒸汽流动。 | A slotted yoke illustrates timing in place of the eccentric rod. The chest cover and steam flow are omitted. |
+| [跳马台](examples/vault.inside.json) | 用预设翻转表现腾越，落地和回到起点的动作都经过简化。 | The vault follows a set rotation. Landing and the return to the start are simplified. |
+| [海岬灯塔](examples/lighthouse.inside.json) | 光束用半透明锥体表示，不计算照明。 | A translucent cone marks the beam without modelling illumination. |
+| [滚球鼠标](examples/mouse.inside.json) | 外壳局部透明，固定机身来展示滚球运动，省略压紧轮和电路。 | The partly clear shell stays still to show ball motion. The idler and electronics are omitted. |
+| [差速器](examples/differential.inside.json) | 采用固定转速差示意转弯，轮齿形状简化，省略主动锥齿轮。 | A fixed speed difference represents a turn. Teeth are simplified and the final drive input is omitted. |
+| [热气球](examples/hotair.inside.json) | 高度按时间预设，未模拟热交换和风。 | A prescribed climb omits heat transfer and wind. |
+| [秋千](examples/swing.inside.json) | 保持摆幅不变，用预设节奏演示腿和坐板的相对动作。 | The amplitude is fixed. Leg and seat timing illustrate their relative motion. |
+| [轨迹球](examples/trackball.inside.json) | 放大了球面斑点和光斑，没有计算实际的光学图像。 | The speckles and light patch are enlarged. No optical image is calculated. |
+| [气球小车](examples/ballooncar.inside.json) | 车轮按路程滚动，气球和车速变化为示意。 | Wheel rotation follows travel. Balloon size and speed are illustrative. |
+| [电梯](examples/elevator.inside.json) | 采用单绕绳示意，对重与轿厢等行程，省略制动和层门。 | A simple one-to-one layout leaves out brakes and landing doors. |
+| [滑索](examples/zipline.inside.json) | 索道用直线表示，摆动和回程按预设时序演示。 | A straight cable and a timed swing represent the ride. Return is automatic. |
+| [拖伞艇](examples/parasail.inside.json) | 只演示牵引绳与伞衣的位置关系，不计算风速。 | Positions illustrate the tow geometry without a wind simulation. |
+| [加法机](examples/calculator.inside.json) | 固定输入三，只标出零到三，未画选数、止动和进位机构。 | The input is fixed at three. Only 0–3 are marked. Selection, detent and carry parts are omitted. |
+| [车库门](examples/garage.inside.json) | 采用两组垂直导轨约束整板，省略助力机构和锁止。 | Two perpendicular guide pairs constrain a single panel. Lift assistance and latches are omitted. |
+| [横缆渡船](examples/cableboat.inside.json) | 横缆渡示意，略去压绳轮。 | Cable ferry without pinch rollers. |
+| [高跷](examples/stilts.inside.json) | 交替步态用分段位移表示，四肢长度变化示意屈伸，末尾整体归位。 | Scripted steps and variable limb lengths represent flexion. The full toy resets at the end. |
+| [喷墨打印](examples/printer.inside.json) | 用两条色带表示第一趟落墨，省略墨滴和进纸辊，回程空走。 | Two stripes represent the first pass. Droplets and feed rollers are omitted. The return pass is idle. |
+| [熔岩灯](examples/lavabottle.inside.json) | 蜡滴沿预设路径循环，不模拟融合。 | Preset wax paths omit merging. |
+| [停车台](examples/parking.inside.json) | 只展示平行连杆的几何关系，省略驱动和锁止。 | The geometry of the parallel linkage is shown without drive or latches. |
+| [木马套索](examples/lasso.inside.json) | 以可变半径的圆圈演示套索动作，省略线轮内部和绳子松弛部分。 | A variable-radius circle represents the loop. Reel internals and loose line are omitted. |
+| [浴缸弹跳塞](examples/bathtub.inside.json) | 用薄板表示水面，暗装卡扣从略。 | A moving surface represents water. The catch is omitted. |
+| [碎纸机](examples/shredder.inside.json) | 用整页和分条两组纸面表示剪切，未模拟断裂和堆积。 | A full sheet and separate strips depict the cut. Tearing and piling are omitted. |
+| [船闸](examples/shiplock.inside.json) | 展示低处往高处的单次过闸，省略输水管、阀门和波浪。 | A single upstream transit omits filling culverts, valves and waves. |
+| [浮码头](examples/dock.inside.json) | 潮位和桥面角度联动，略去波浪。 | The model couples tide and slope without waves. |
+| [羽毛球](examples/badminton.inside.json) | 羽裙简化为十片，翻转与飞行时序预设，不含真实气流计算。 | Ten vanes represent the skirt. The flight and turnover are scripted without airflow simulation. |
+| [扫描仪](examples/copier.inside.json) | 盖子半开，原稿设为半透明，省去成像光路和驱动带。 | The lid stays ajar and the page is translucent. Imaging optics and the drive belt are omitted. |
+| [汽车渡轮](examples/ferry.inside.json) | 靠泊装车场景，略去船的起伏。 | Loading at berth, without swell. |
+| [齿轨车](examples/racktrain.inside.json) | 按齿距联动位移与转角，简化轮齿和轮轴支承。 | Pinion travel follows tooth pitch with simplified teeth and axle supports. |
+| [吸盘镖](examples/darts.inside.json) | 吸盘用轴向压缩表示形变。贴合和移开是预设动作。 | Axial compression represents cup deformation. Attachment and release are preset. |
+| [充气筏](examples/raft.inside.json) | 玩具演示展开顺序，气路简化。 | Toy deployment sequence with plumbing omitted. |
+| [光驱](examples/cdrom.inside.json) | 只演示装卸，省去激光读头、传动皮带和旋转读盘。 | Only loading and unloading are shown. The optical pickup, drive belt and reading rotation are omitted. |
+| [道岔](examples/railpoint.inside.json) | 示意尖轨横移和小车转向，简化辙叉间隙、车轮转动与联锁。 | The trolley follows a preset curve. Frog gaps, wheel rotation and interlocking are simplified. |
+| [明轮船](examples/paddle.inside.json) | 定点演示，略去蒸汽机。 | Stationary display, steam engine omitted. |
+| [速度球](examples/boxing.inside.json) | 根部弯曲用整体倾角表示，摆幅按预设节奏衰减。 | A tilting base represents flexion. Preset angles show the decay of the swings. |
+| [电铃](examples/relaybell.inside.json) | 省去电源和接线，用慢动作展示触点反复开合。 | Supply and wiring are omitted. The repeated contact motion is slowed. |
+| [滑翔机](examples/glider.inside.json) | 只演示减速板伸出高度，略去翼内连杆。 | Spoiler travel only. Wing linkages are omitted. |
+| [受电弓](examples/pantograph.inside.json) | 只示意对称杆件与接触位置，省略升弓装置、电流和接触力。 | Symmetric linkage and contact position only. Lift hardware, current and forces are omitted. |
+| [跳绳偶](examples/skipping.inside.json) | 绳子保持弧形，以两次单摇展示过绳时间，未模拟绳子松弛。 | A fixed arc illustrates two single skips. Slack in the cord is omitted. |
+| [风向袋](examples/windsock.inside.json) | 用七段布环表示弯曲程度，不标定风速。 | Seven segments approximate the fabric without a speed scale. |
+| [电吹风](examples/dryer.inside.json) | 气流用线条表示，省去电路、温控和热传递计算。 | Streaks represent airflow. Wiring, temperature control and heat transfer are omitted. |
+| [水箱缆车](examples/funicular.inside.json) | 用水位条和等距位移表示水箱平衡式缆车，省略制动与供排水管路。 | A fill bar and equal travel illustrate water ballast. Brakes and plumbing are omitted. |
+| [飞机起落架](examples/landinggear.inside.json) | 单组玩具起落架，省略液压和锁定装置。 | One toy gear leg without hydraulic or locking systems. |
+| [呼啦圈](examples/hula.inside.json) | 腰轴和圈心按设定偏距运动，省略衣物摩擦和圆圈下滑。 | The waist and hoop follow offset paths. Friction and downward slip are omitted. |
+| [收线插板](examples/liveplug.inside.json) | 只示意卷线与止挡，省略锁止机构、电气连接和内部布线。 | Only the retraction mechanism and stop are shown. Latch, electrical contacts and wiring are omitted. |
+| [小降落伞](examples/parachute.inside.json) | 动作展示投送玩具，下落速度为示意。 | Toy cargo drop with illustrative timing. |
+
 ## 第三方文件 · Third-party files
 
 - [Three.js r160](https://github.com/mrdoob/three.js/tree/r160) 按 [MIT 许可](vendor/three-LICENSE.txt) 分发。本地页面使用经典脚本版本。独立技能也包含同一文件与许可，方便脱离主仓库使用。

@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Suction darts",
+    "intro": "The first dart sticks wide. The second heads for the centre. From the side you can see each suction cup flatten.",
+    "action": "Throw",
+    "stages": [
+      "Ready",
+      "First",
+      "Stick",
+      "Second",
+      "Reset"
+    ],
+    "parts": {
+      "green": [
+        "Teal body",
+        "Thin fins at the rear help keep the soft nose pointing forwards."
+      ],
+      "first": [
+        "Outer cup",
+        "The soft lip seals against the plate as compression drives out some air."
+      ],
+      "red": [
+        "Red body",
+        "The red dart flies from the lower right to the small circle in the middle."
+      ],
+      "second": [
+        "Centre cup",
+        "The red lip encloses a small sealed space once it seats."
+      ],
+      "face": [
+        "Target",
+        "Coloured bands mark a smooth face where the suction lips can form a seal."
+      ],
+      "easel": [
+        "Stand",
+        "Two braces run down behind the target. The lower rim sits clear of the base."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "吸盘镖",
+      "Soft darts"
+    ],
+    "hint": [
+      "第一支贴在外圈，第二支飞向圆心。换到侧面看，软头碰到靶板时会被压扁一点。",
+      "The first dart sticks wide. The second heads for the centre. From the side you can see each suction cup flatten."
+    ],
+    "paper": "#e3e4d9"
+  },
+  "notes": {
+    "why": [
+      "软头撞上平板会变扁，挤出一部分空气。边沿贴紧后，吸盘要恢复原状，里面的气压随之降低。外面的空气就把吸盘压在靶板上。",
+      "Impact flattens the cup and expels some air. With the lip sealed, elastic recovery lowers the pressure inside. Outside air then presses the cup against the board."
+    ],
+    "steps": [
+      [
+        "easel",
+        "展开两根斜撑，底座放平。",
+        "Seat both braces above the flat base."
+      ],
+      [
+        "face",
+        "把靶盘固定在斜撑前面。",
+        "Mount the target in front of the braces."
+      ],
+      [
+        "first second",
+        "对齐两只吸盘，让开口朝向靶盘。",
+        "Turn both suction cups towards the board."
+      ],
+      [
+        "green red",
+        "装好两支镖杆，尾翼留在后面。",
+        "Fit both bodies with the fins at the back."
+      ]
+    ]
+  },
+  "keywords": "软头镖 吸盘 气压 投掷 soft suction dart pressure target",
+  "scope": [
+    "吸盘用轴向压缩表示形变。贴合和移开是预设动作。",
+    "Axial compression represents cup deformation. Attachment and release are preset."
+  ],
+  "poster": 0.678
+}

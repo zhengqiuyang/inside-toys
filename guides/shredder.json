@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Strip-cut shredder",
+    "action": "Shred",
+    "stages": [
+      "Feed",
+      "Grip",
+      "Shear",
+      "Collect",
+      "Reset"
+    ],
+    "intro": "Follow the page in at the top and out as strips behind the window.",
+    "parts": {
+      "page": [
+        "Document",
+        "The counter-rotating shafts pull the page into the slot."
+      ],
+      "shell": [
+        "Waste bin",
+        "Cut strips fall into the bin below. A window shows how full it is."
+      ],
+      "rear": [
+        "Rear cutter",
+        "Gaps between the discs leave room for the cutters on the front shaft."
+      ],
+      "front": [
+        "Front cutter",
+        "The discs overlap slightly. Each edge shears against the side of the opposing disc."
+      ],
+      "strips": [
+        "Paper strips",
+        "Pairs of edges divide the page into strips. Cutter spacing sets their width."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "碎纸机",
+      "Shredder"
+    ],
+    "hint": [
+      "看整张纸从上面进去，纸条从透明窗里垂下来。",
+      "Follow the page in at the top and out as strips behind the window."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "前后两排刀片交错排列。刀轴把纸带进缝里，邻近刀刃像一排小剪刀，同时把纸剪成窄条。",
+      "Two rows of interleaved discs draw the page between them. Neighbouring edges work like a row of scissors to cut narrow strips."
+    ],
+    "steps": [
+      [
+        "shell",
+        "把透明窗朝前，放好纸箱。",
+        "Seat the bin with its window to the front."
+      ],
+      [
+        "rear",
+        "后刀轴横放，齿轮朝右。",
+        "Fit the rear cutter with its gear to the right."
+      ],
+      [
+        "front",
+        "把前刀片插进后刀片之间。",
+        "Interleave the front and rear discs."
+      ],
+      [
+        "page",
+        "文件底边对准投纸口。",
+        "Align the lower edge with the feed slot."
+      ],
+      [
+        "strips",
+        "纸条上端排在两根刀轴中间。",
+        "Line up the strip ends between the two shafts."
+      ]
+    ]
+  },
+  "keywords": "碎纸机 碎纸 文件 办公 shredding shredder paper cutter",
+  "scope": [
+    "用整页和分条两组纸面表示剪切，未模拟断裂和堆积。",
+    "A full sheet and separate strips depict the cut. Tearing and piling are omitted."
+  ],
+  "poster": 0.367
+}

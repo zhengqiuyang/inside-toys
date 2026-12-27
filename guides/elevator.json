@@ -1,0 +1,97 @@
+{
+  "english": {
+    "name": "Traction lift",
+    "action": "Lift",
+    "stages": [
+      "Lobby",
+      "Rise",
+      "Open",
+      "Lower",
+      "Lobby"
+    ],
+    "intro": "Hold until the car stops and the doors part. How far did the stack on the right travel?",
+    "parts": {
+      "frame": [
+        "Guide frame",
+        "Vertical rails guide the car and weight. The beam supports the sheave."
+      ],
+      "sheave": [
+        "Traction sheave",
+        "Friction between the rope and groove pulls the two sides as the wheel turns."
+      ],
+      "loop": [
+        "Rope over the wheel",
+        "The rope passes over the top between the car and its counterweight."
+      ],
+      "left": [
+        "Car side",
+        "The car side shortens as the car climbs."
+      ],
+      "right": [
+        "Weight side",
+        "The counterweight side lengthens by the same amount."
+      ],
+      "weight": [
+        "Counterweight",
+        "The stack balances part of the car and passenger weight, reducing the load on the drive."
+      ],
+      "car": [
+        "Lift car",
+        "The cab follows the left rails. Its doors wait for the car to stop upstairs."
+      ],
+      "west": [
+        "Left door",
+        "At the landing this panel slides left."
+      ],
+      "east": [
+        "Right door",
+        "The right panel mirrors the left. The car waits for both to close."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "电梯",
+      "Lift"
+    ],
+    "hint": [
+      "电梯上楼，右边的配重往哪儿走？",
+      "Which way does the counterweight go?"
+    ],
+    "paper": "#dee8e8"
+  },
+  "keywords": "升降机 对重 电梯 钢索 轿厢 elevator hoist traction",
+  "poster": 0.417,
+  "scope": [
+    "采用单绕绳示意，对重与轿厢等行程，省略制动和层门。",
+    "A simple one-to-one layout leaves out brakes and landing doors."
+  ],
+  "notes": {
+    "why": [
+      "钢索绕过曳引轮，两端分别挂着轿厢和对重。左边收起多长，右边就放出多长。对重抵消了一部分重力，电机起升时只需承担两边的差重和阻力。",
+      "Rope passes over a traction sheave. The car rises as far as the weight descends. The counterweight offsets part of the load, leaving the drive to overcome imbalance and resistance."
+    ],
+    "steps": [
+      [
+        "frame sheave",
+        "把曳引轮安在支架顶端。",
+        "Set the sheave at the head of the frame."
+      ],
+      [
+        "loop left right",
+        "绳子绕过轮顶，两边各垂一段。",
+        "Pass the rope over the rim and down both sides."
+      ],
+      [
+        "weight car",
+        "左端接轿厢，右端接对重。",
+        "Hang the car on the left and the weight on the right."
+      ],
+      [
+        "west east",
+        "让两扇门在轿厢正中合拢。",
+        "Meet both doors at the centre."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "english": {
+    "name": "Raffle ticket",
+    "intro": "Pull the stub away on a slant. Watch each little paper bridge part from the top down.",
+    "action": "Tear",
+    "stages": [
+      "Joined",
+      "Half torn",
+      "Free"
+    ],
+    "parts": {
+      "body": [
+        "Main ticket",
+        "The blue ticket has a row of cuts down its right edge."
+      ],
+      "print": [
+        "Print",
+        "The matching marks pair a stub with its ticket."
+      ],
+      "bridge0": [
+        "Link 1",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge1": [
+        "Link 2",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge2": [
+        "Link 3",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge3": [
+        "Link 4",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge4": [
+        "Link 5",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge5": [
+        "Link 6",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge6": [
+        "Link 7",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge7": [
+        "Link 8",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge8": [
+        "Link 9",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "bridge9": [
+        "Link 10",
+        "A tiny strip between holes carries the tear to the next gap."
+      ],
+      "stub": [
+        "Stub",
+        "Pull the top corner first. The remaining bridges tear in sequence."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "撕票存根",
+      "Raffle ticket"
+    ],
+    "hint": [
+      "撕开",
+      "Tear"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "一整排小孔减掉了需要撕开的纸。拉开第一个缺口，裂口会顺着下一个小孔走，撕下的边就比较齐。",
+      "Perforations reduce how much paper must break. A tear follows the next notch along the row."
+    ],
+    "steps": [
+      [
+        "body",
+        "让主票的蓝面朝前。",
+        "Turn the printed face forward."
+      ],
+      [
+        "print",
+        "把星形图案对齐票面左侧。",
+        "Align the star over the left panel."
+      ],
+      [
+        "bridge0 bridge1 bridge2 bridge3 bridge4 bridge5 bridge6 bridge7 bridge8 bridge9",
+        "沿虚线铺好十段纸桥。",
+        "Line up ten links between the cuts."
+      ],
+      [
+        "stub",
+        "让副券的短边紧贴纸桥。",
+        "Fit the stub against the bridges."
+      ]
+    ]
+  },
+  "keywords": "车票 票根 断点 撕纸 perforation ticket rip stub",
+  "scope": [
+    "用十段连接片演示断开过程，可向后拖动复原。",
+    "Ten reversible connections illustrate how the perforation parts."
+  ],
+  "poster": 0.627
+}

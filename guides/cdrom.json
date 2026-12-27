@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Optical drive tray",
+    "action": "Eject",
+    "stages": [
+      "Release",
+      "Mesh",
+      "Eject",
+      "Retract",
+      "Clamp"
+    ],
+    "intro": "Hold to eject the disc. On release, watch when the clamp drops.",
+    "parts": {
+      "tray": [
+        "Sliding tray",
+        "A circular seat locates the disc. A straight rack on the right meshes with the pinion."
+      ],
+      "case": [
+        "Drive enclosure",
+        "Long slots on both sides guide the tray out of the drive."
+      ],
+      "clamp": [
+        "Disc clamp",
+        "The central clamp lifts clear before the tray takes the disc out."
+      ],
+      "wheel": [
+        "Eject pinion",
+        "A small motor drives a pinion that pushes a rack on the tray."
+      ],
+      "disc": [
+        "Optical disc",
+        "The disc spins only after clamping. During ejection it travels with the tray."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "光驱",
+      "Disc tray"
+    ],
+    "hint": [
+      "按住看光盘出来。松手时，留意夹盘什么时候落下。",
+      "Hold to eject the disc. On release, watch when the clamp drops."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "夹盘先抬起，齿轮才把托盘推出来。回仓时顺序相反，等光盘中心对准主轴后，夹盘再落下。",
+      "The clamp rises before the pinion feeds the tray outward. The order reverses on return, securing the disc only after it is centred."
+    ],
+    "steps": [
+      [
+        "case",
+        "把光驱开口朝前。",
+        "Face the opening towards you."
+      ],
+      [
+        "clamp",
+        "夹盘装在上方，正对主轴。",
+        "Centre the clamp over the spindle."
+      ],
+      [
+        "wheel",
+        "把出仓齿轮靠在右侧导轨边。",
+        "Seat the pinion beside the right guide."
+      ],
+      [
+        "tray",
+        "托盘两边滑入导轨，右边齿条对准小齿轮。",
+        "Fit the tray into the guides and mesh the right-hand rack."
+      ],
+      [
+        "disc",
+        "把光盘放进托盘圆槽。",
+        "Rest the disc inside the circular recess."
+      ]
+    ]
+  },
+  "keywords": "光盘 光驱 出仓 托盘 碟片 CD DVD drive optical disc tray",
+  "scope": [
+    "只演示装卸，省去激光读头、传动皮带和旋转读盘。",
+    "Only loading and unloading are shown. The optical pickup, drive belt and reading rotation are omitted."
+  ],
+  "poster": 0.602
+}

@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Parasail",
+    "intro": "The towboat moves ahead. Letting out more line allows the rider to climb.",
+    "action": "Let out line",
+    "stages": [
+      "Start",
+      "Climb",
+      "High"
+    ],
+    "parts": {
+      "sea": [
+        "Wake",
+        "Two white streaks trail behind the towboat."
+      ],
+      "boat": [
+        "Towboat",
+        "The boat tensions the towline and pulls the canopy through the air."
+      ],
+      "rider": [
+        "Harness",
+        "Shoulder straps and a seat support the rider."
+      ],
+      "sail": [
+        "Canopy",
+        "Air flowing past the canopy generates lift."
+      ],
+      "line": [
+        "Towline",
+        "The taut line joins the harness to the stern."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "拖伞艇",
+      "Parasail"
+    ],
+    "hint": [
+      "放长牵引绳",
+      "Let out line"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "小艇向前拖，气流托起伞衣。牵引绳够长，伞在同样的仰角下就能升得更高。",
+      "The boat maintains airflow over the canopy. A longer line allows more height at a given line angle."
+    ],
+    "steps": [
+      [
+        "sea",
+        "让小艇沿长条水面前进。",
+        "Set the course along the water."
+      ],
+      [
+        "boat",
+        "把红艇放到水面右边。",
+        "Set the red boat on the right."
+      ],
+      [
+        "rider",
+        "把吊带扣在两边的伞绳上。",
+        "Attach the harness to both sets of lines."
+      ],
+      [
+        "sail",
+        "让鼓起的一面朝上。",
+        "Place the curved face upward."
+      ],
+      [
+        "line",
+        "把绳子从艇尾牵到吊带上。",
+        "Run the towline from stern to harness."
+      ]
+    ]
+  },
+  "keywords": "拖曳伞 海上降落伞 快艇 parasail towboat",
+  "scope": [
+    "只演示牵引绳与伞衣的位置关系，不计算风速。",
+    "Positions illustrate the tow geometry without a wind simulation."
+  ],
+  "poster": 0.745
+}

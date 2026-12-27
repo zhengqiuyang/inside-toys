@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Penalty save",
+    "intro": "The shot heads for the top left. Watch the outstretched glove turn the ball away.",
+    "action": "Save",
+    "stages": [
+      "Set",
+      "Kick",
+      "Dive",
+      "Parry",
+      "Stand"
+    ],
+    "parts": {
+      "keeper": [
+        "Keeper",
+        "The keeper dips and dives left. Turning sideways extends the glove well past the shoulder."
+      ],
+      "gloves": [
+        "Gloves",
+        "The outside glove deflects the shot beyond the left post without catching it."
+      ],
+      "ball": [
+        "Ball",
+        "The ball rises from the spot until the keeper turns its forward motion into a sideways deflection."
+      ],
+      "boot": [
+        "Kicking boot",
+        "The boot swings about the upper pivot. It draws back and sweeps low across the spot."
+      ],
+      "frame": [
+        "Goal",
+        "Two white posts and a crossbar frame the goal. The parry carries the ball across the front of the left post."
+      ],
+      "pitch": [
+        "Penalty area",
+        "The spot lines up with the middle of the goal. The white box shows where the ball lands relative to the line."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "扑点球",
+      "Penalty"
+    ],
+    "hint": [
+      "球朝左上角飞。留意守门员伸到最远的那只手，球碰到手套就改了方向。",
+      "The shot heads for the top left. Watch the outstretched glove turn the ball away."
+    ],
+    "paper": "#e6ead9"
+  },
+  "notes": {
+    "why": [
+      "手套迎着球伸出去，接触的那一小段时间里，球受到一个偏向侧面的力。即使球还在飞，只要把方向拨开，球也会从门前掠过去。",
+      "Brief contact with an angled glove gives the ball a sideways impulse. The ball can keep moving quickly and still miss the goal because its direction has changed."
+    ],
+    "steps": [
+      [
+        "pitch frame",
+        "摆好草地，白门柱对准门线两端。",
+        "Line up the white posts with the goal line."
+      ],
+      [
+        "keeper",
+        "把门将放到球门前方。",
+        "Stand the keeper in front of the goal."
+      ],
+      [
+        "gloves",
+        "两只手套套到伸出的手上。",
+        "Fit both gloves onto the raised hands."
+      ],
+      [
+        "boot ball",
+        "装回弹射靴，把黑白球放在白点上。",
+        "Mount the boot and put the ball on the spot."
+      ]
+    ]
+  },
+  "keywords": "点球 扑救 守门员 足球 goalkeeper penalty soccer save",
+  "scope": [
+    "桌面玩偶按预设轨迹完成扑救，球网固定，略去球靴的支架。",
+    "A scripted tabletop save uses a fixed net. The boot support is omitted."
+  ],
+  "poster": 0.456
+}

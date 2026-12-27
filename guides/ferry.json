@@ -1,0 +1,92 @@
+{
+  "english": {
+    "name": "Car ferry",
+    "intro": "Lower the bow ramp to the quay, then roll the car on deck.",
+    "action": "Drive aboard",
+    "stages": [
+      "Berth",
+      "Lower",
+      "Board"
+    ],
+    "parts": {
+      "quay": [
+        "Quay",
+        "A gap separates quay and bow."
+      ],
+      "hull": [
+        "Hull",
+        "The flat deck leaves a lane down the middle."
+      ],
+      "bridge": [
+        "Wheelhouse",
+        "The wheelhouse straddles the lane."
+      ],
+      "ramp": [
+        "Ramp",
+        "A hinge on the bow lets the lip meet the quay."
+      ],
+      "car": [
+        "Car",
+        "The lowered ramp carries the wheels across."
+      ],
+      "rear": [
+        "Rear axle",
+        "The tires roll along the deck."
+      ],
+      "front": [
+        "Front axle",
+        "The tires roll along the deck."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "汽车渡轮",
+      "Car ferry"
+    ],
+    "hint": [
+      "把车开上船",
+      "Drive aboard"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "跳板把原本分开的路面和甲板连成一条车道。汽车开上船，跳板就能收回船头。",
+      "The hinged plate links road and deck into one lane. Once the car is aboard the ramp can fold up."
+    ],
+    "steps": [
+      [
+        "quay",
+        "把码头放到水边。",
+        "Set the quay beside the water."
+      ],
+      [
+        "hull",
+        "让船头对准车道。",
+        "Line the bow up with the lane."
+      ],
+      [
+        "bridge",
+        "把驾驶台架在尾部。",
+        "Mount the wheelhouse over the stern."
+      ],
+      [
+        "ramp",
+        "用横轴把跳板装在船头。",
+        "Pin the ramp to the bow."
+      ],
+      [
+        "car rear front",
+        "把小车停在岸边。",
+        "Park the car on the quay."
+      ]
+    ]
+  },
+  "keywords": "汽车渡轮 跳板 轮渡 ferry ramp car",
+  "scope": [
+    "靠泊装车场景，略去船的起伏。",
+    "Loading at berth, without swell."
+  ],
+  "poster": 0.639
+}

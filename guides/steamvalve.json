@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Steam slide valve",
+    "action": "Run",
+    "stages": [
+      "Left",
+      "Rightward",
+      "Right",
+      "Leftward",
+      "Left"
+    ],
+    "intro": "The valve reverses ahead of the piston. Which two ports are covered by the red arch?",
+    "parts": {
+      "frame": [
+        "Bed and bearing",
+        "The bearing carries the flywheel on the right. A guide constrains the crosshead to horizontal motion."
+      ],
+      "wheel": [
+        "Flywheel and crank",
+        "Each turn of the wheel takes the connecting rod through one complete cycle."
+      ],
+      "link": [
+        "Rod",
+        "The crank end travels in a circle. The crosshead end follows the guide."
+      ],
+      "piston": [
+        "Piston and crosshead",
+        "Steam acts on alternate faces of the disc. The piston rod carries that motion to the crosshead."
+      ],
+      "chest": [
+        "Cylinder and port face",
+        "Two outside ports lead to cylinder ends. The middle port leads to the exhaust."
+      ],
+      "slide": [
+        "D slide valve",
+        "The hollow slide joins one outer port to exhaust, leaving the opposite port open to live steam."
+      ],
+      "eccentric": [
+        "Eccentric",
+        "A smaller eccentric shares the flywheel shaft. A pin and vertical slot illustrate its lead over the piston."
+      ],
+      "slot": [
+        "Valve yoke",
+        "The pin slides up and down in the slot. Only its horizontal travel reaches the valve rod."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "滑阀",
+      "Slide valve"
+    ],
+    "hint": [
+      "看上面换气，下面换向。",
+      "Compare valve and piston timing."
+    ],
+    "paper": "#e9e3d7"
+  },
+  "keywords": "蒸汽 进气 飞轮 偏心轮 D型滑阀 steam valve engine eccentric flywheel",
+  "poster": 0.21,
+  "scope": [
+    "用竖槽示意相位差，省略实际偏心拉杆、阀箱和蒸汽流动。",
+    "A slotted yoke illustrates timing in place of the eccentric rod. The chest cover and steam flow are omitted."
+  ],
+  "notes": {
+    "why": [
+      "红色滑阀把一侧气口接到中央排汽口，另一侧露出进汽。偏心销带着它提前换向，等活塞走到头，下一程的进排汽方向也跟着换过来。",
+      "The red slide joins one cylinder port to the centre exhaust while uncovering the opposite inlet. A quarter-cycle offset lets the slide reverse before the piston reaches either end."
+    ],
+    "steps": [
+      [
+        "frame wheel",
+        "把飞轮放回底座右端的轴承。",
+        "Centre the flywheel on the right bearing."
+      ],
+      [
+        "piston link",
+        "十字头放上导轨，连杆接上曲柄。",
+        "Seat the crosshead and link it to the crank."
+      ],
+      [
+        "chest slide",
+        "让滑阀的开口朝向三个气口。",
+        "Face the slide cavity towards the three ports."
+      ],
+      [
+        "eccentric slot",
+        "把小偏心销嵌入竖槽。",
+        "Fit the eccentric pin into its vertical slot."
+      ]
+    ]
+  }
+}

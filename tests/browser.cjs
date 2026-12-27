@@ -815,6 +815,7 @@ test('The full shelf works at phone size. Stars and recent survive a reload', as
   assert.equal(await p.locator(tile).count(), toys.length + ids.length);
   assert.equal(await p.evaluate(() => !!window.THREE), false);
   await p.tap('[data-group="new"]');
+  await showShelf(p);
   assert.equal(await p.locator(tile).count(), catalog.fresh.length);
   await p.tap('[data-group="all"]');
   await showShelf(p);
@@ -1285,7 +1286,18 @@ test('Topics narrow the tray for shuffle and exact searches cross topics', async
   );
   await p.tap('#pickRandom');
   await p.waitForSelector('#act[data-model]');
-  assert(catalog.topics[labs].items.includes(await p.getAttribute('#act', 'data-model')));
+  const chosen = await p.getAttribute('#act', 'data-model');
+  const members = catalog.order.filter((id) => catalog.topics[labs].items.includes(id));
+  assert(members.includes(chosen));
+  const tray = p.locator('#deskSwitch a');
+  assert.deepEqual(await tray.evaluateAll((links) => links.map((a) => a.hash.slice(6))), members);
+  await p.focus('#deskSwitch a[aria-current]');
+  await p.keyboard.press('ArrowRight');
+  const next = members[(members.indexOf(chosen) + 1) % members.length];
+  await p.waitForSelector('#act[data-model="' + next + '"]');
+  await p.keyboard.press('3');
+  await p.waitForSelector('#act[data-model="bell"]');
+  assert.equal(await tray.count(), catalog.order.length);
   await p.tap('#pickAll');
   assert.equal(await p.inputValue(select), key);
   await p.fill('#pickSearch', 'bell');

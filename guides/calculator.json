@@ -1,0 +1,78 @@
+{
+  "english": {
+    "name": "Pinwheel adder",
+    "action": "Add three",
+    "stages": [
+      "Set three",
+      "Mesh",
+      "Advance",
+      "Read",
+      "Reset"
+    ],
+    "intro": "Give the crank a full turn. How many steps does the right wheel take?",
+    "parts": {
+      "handle": [
+        "Crank arm",
+        "A full crank turn carries the active pins through the mesh. The recessed pins pass clear."
+      ],
+      "box": [
+        "Adder frame",
+        "The base holds the input and result shafts. A brass triangle marks the reading point."
+      ],
+      "rotor": [
+        "Three-pin rotor",
+        "With three selected, only three pins protrude. Each pin advances the result wheel one step."
+      ],
+      "dial": [
+        "Ten-tooth register",
+        "Ten equal divisions mark the result wheel. Three advances move the reading from zero to three."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "加法机",
+      "Adder"
+    ],
+    "hint": [
+      "摇一圈。左边转满一周，右边走了几格？",
+      "Give the crank a full turn. How many steps does the right wheel take?"
+    ],
+    "paper": "#eeebd7",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "拨齿盘只有三个齿伸出。转动一周，这三个齿依次拨动十齿轮，结果轮就前进三格。",
+      "Only three pins project. Each advances the ten-tooth register once, so a full crank turn adds three."
+    ],
+    "steps": [
+      [
+        "box",
+        "底座放平，读数三角朝上。",
+        "Seat the base with the index at the top."
+      ],
+      [
+        "rotor",
+        "拨盘装在左轴上，露出的齿朝左上。",
+        "Fit the rotor to the left spindle, teeth at upper left."
+      ],
+      [
+        "handle",
+        "摇臂拧在三齿盘中心。",
+        "Fasten the crank to the rotor hub."
+      ],
+      [
+        "dial",
+        "右轮的零位朝上，对准金色三角。",
+        "Align zero on the right dial with the triangle."
+      ]
+    ]
+  },
+  "keywords": "计算器 加法机 齿轮 机械计算 pinwheel calculator adding machine",
+  "scope": [
+    "固定输入三，只标出零到三，未画选数、止动和进位机构。",
+    "The input is fixed at three. Only 0–3 are marked. Selection, detent and carry parts are omitted."
+  ],
+  "poster": 0.377
+}

@@ -1,0 +1,514 @@
+{
+  "version": 1,
+  "id": "landinggear",
+  "name": "飞机起落架",
+  "intro": "转到机翼下面。舱门先让路，轮子转进轮舱，门最后才关严。",
+  "motion": "slide",
+  "action": "收轮",
+  "seconds": 2.647,
+  "stages": [
+    "放下",
+    "收轮",
+    "关门"
+  ],
+  "span": 9.69,
+  "expandedSpan": 14.8257,
+  "view": [
+    0.432,
+    -0.51,
+    1
+  ],
+  "parts": [
+    {
+      "id": "bay",
+      "name": "轮舱",
+      "note": "机翼下方的空腔容纳收起的轮子。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.631,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            2.101,
+            0
+          ],
+          "size": [
+            7.83,
+            0.38,
+            3.249
+          ],
+          "round": 0.13,
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.013,
+            1.405,
+            0
+          ],
+          "size": [
+            1.788,
+            1.481,
+            3.258
+          ],
+          "round": 0.051,
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.514,
+            -1.541
+          ],
+          "size": [
+            5.899,
+            1.089,
+            0.25
+          ],
+          "round": 0.051,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            3.013,
+            1.405,
+            0
+          ],
+          "size": [
+            1.788,
+            1.481,
+            3.258
+          ],
+          "round": 0.051,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            1.514,
+            1.541
+          ],
+          "size": [
+            5.899,
+            1.089,
+            0.25
+          ],
+          "round": 0.051,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.71,
+            1.243,
+            0
+          ],
+          "radius": 0.257,
+          "height": 3.492,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strut",
+      "name": "支柱",
+      "note": "上端的横轴让支柱向舱里转。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.672,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.71,
+            0.455,
+            0
+          ],
+          "radius": 0.273,
+          "height": 1.694,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.71,
+            -0.728,
+            0
+          ],
+          "radius": 0.163,
+          "height": 1.029,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.71,
+            -1.311,
+            0
+          ],
+          "radius": 0.213,
+          "height": 1.803,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "pivot": [
+        -1.71,
+        1.243,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.241,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.758,
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tire",
+      "name": "机轮",
+      "note": "两片轮毂共用下面一根轮轴。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.796,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "torus",
+          "at": [
+            -1.71,
+            -1.311,
+            -0.616
+          ],
+          "radius": 0.478,
+          "wire": 0.199,
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.71,
+            -1.311,
+            -0.616
+          ],
+          "radius": 0.377,
+          "height": 0.394,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            -1.71,
+            -1.311,
+            0.616
+          ],
+          "radius": 0.478,
+          "wire": 0.199,
+          "color": "#291f24",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.71,
+            -1.311,
+            0.616
+          ],
+          "radius": 0.377,
+          "height": 0.394,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ],
+      "pivot": [
+        -1.71,
+        1.243,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.241,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.758,
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "name": "后舱门",
+      "note": "轮子经过舱口时，门保持敞开。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.634
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.59,
+            -0.764
+          ],
+          "size": [
+            4.257,
+            0.143,
+            1.443
+          ],
+          "round": 0.051,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.76,
+            0.519,
+            -0.778
+          ],
+          "size": [
+            0.282,
+            0.044,
+            1.396
+          ],
+          "round": 0.022,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0.59,
+        -1.487
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            32,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.226,
+          "rotate": [
+            101,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.766,
+          "rotate": [
+            101,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "name": "前舱门",
+      "note": "轮子经过舱口时，门保持敞开。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.634
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.59,
+            0.764
+          ],
+          "size": [
+            4.257,
+            0.143,
+            1.443
+          ],
+          "round": 0.051,
+          "color": "#188bac",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.76,
+            0.519,
+            0.778
+          ],
+          "size": [
+            0.282,
+            0.044,
+            1.396
+          ],
+          "round": 0.022,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        0,
+        0.59,
+        1.487
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -32,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.226,
+          "rotate": [
+            -101,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.766,
+          "rotate": [
+            -101,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

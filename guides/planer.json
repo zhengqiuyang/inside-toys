@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Thickness planer",
+    "action": "Feed",
+    "stages": [
+      "Infeed",
+      "Grip",
+      "Plane",
+      "Outfeed",
+      "Clear"
+    ],
+    "intro": "Slide the board and see where its darker top layer ends. Open the cover to compare all three shafts.",
+    "parts": {
+      "bed": [
+        "Bed",
+        "The board bears on this bed. The gap to the cutter determines the finished thickness."
+      ],
+      "cover": [
+        "Hood",
+        "The yellow hood sits over the rotors with openings for the stock."
+      ],
+      "infeed": [
+        "Infeed roller",
+        "The left rubber roller grips the thicker stock and feeds it to the right."
+      ],
+      "outfeed": [
+        "Outfeed roller",
+        "The slightly lower roller takes over on the thinner side."
+      ],
+      "rotor": [
+        "Cutterhead",
+        "The middle head turns faster, opposing the feed. Each passing edge removes a little of the top layer."
+      ],
+      "board": [
+        "Board",
+        "The pale layer is the finished board. Its underside stays at one level."
+      ],
+      "stock": [
+        "Excess stock",
+        "The dark layer remains upstream. Its end marks the cutting position."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "压刨机",
+      "Planer"
+    ],
+    "hint": [
+      "过了中间的刨刀轴，木板薄了一层。",
+      "Watch the top layer end beneath the cutter."
+    ],
+    "paper": "#eee4d6"
+  },
+  "keywords": "木板 进料辊 厚度 刨木 cutterhead wood thickness planer",
+  "poster": 0.376,
+  "scope": [
+    "表层用长度变化表示，未模拟木屑、受力或实际切削。",
+    "A shortening layer shows stock removal. Chips and cutting forces are omitted."
+  ],
+  "notes": {
+    "why": [
+      "左边的胶辊把木板送向高速旋转的刨刀轴。木板底面贴着台面走，超过刀刃下沿的部分被刨掉。右边的出料辊位置低一些，刚好压住较薄的板面。",
+      "The infeed roller pulls stock under the faster head. The bottom stays on the bed as the cutter removes material above the finished level. A lower roller grips the thinner board."
+    ],
+    "steps": [
+      [
+        "bed board stock",
+        "把两层木板摞在台面上，深色在上。",
+        "Place both layers on the bed, dark side up."
+      ],
+      [
+        "infeed outfeed",
+        "左辊高，右辊低，分列两边。",
+        "Place the feed rollers, higher on the left."
+      ],
+      [
+        "rotor",
+        "把刨刀轴放回两辊中间。",
+        "Centre the cutter between the rollers."
+      ],
+      [
+        "cover",
+        "盖上黄罩，两端给木板留空。",
+        "Fit the hood with the ends open."
+      ]
+    ]
+  }
+}

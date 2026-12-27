@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Cable punt",
+    "intro": "The winch turns aboard the punt. Watch the boat pull itself along the fixed line.",
+    "action": "Haul across",
+    "stages": [
+      "Bank",
+      "Cross",
+      "Arrive"
+    ],
+    "parts": {
+      "banks": [
+        "Banks",
+        "A post on either bank anchors the line."
+      ],
+      "rope": [
+        "Towline",
+        "The line passes the side of the drum."
+      ],
+      "punt": [
+        "Punt",
+        "The flat hull runs both ways."
+      ],
+      "drum": [
+        "Drum",
+        "A turn takes up roughly a drum circumference."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "横缆渡船",
+      "Cable punt"
+    ],
+    "hint": [
+      "绞缆过河",
+      "Haul across"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "缆绳拴在两岸，绞盘往后推绳，绳就把小船拉向前。反转绞盘，船往回走。",
+      "The winch pushes against a line fixed to the banks. The line pulls the boat the other way. Reverse the crank to return."
+    ],
+    "steps": [
+      [
+        "banks",
+        "立起两岸的木桩。",
+        "Set posts on both banks."
+      ],
+      [
+        "rope",
+        "把缆绳拉到对岸。",
+        "Span the river with the line."
+      ],
+      [
+        "punt",
+        "让船边靠住绳子。",
+        "Place the punt beside the line."
+      ],
+      [
+        "drum",
+        "装好绞盘，摇把朝上。",
+        "Seat the drum with its crank on top."
+      ]
+    ]
+  },
+  "keywords": "渡口 河道 横渡 绞绳 cable punt river winch",
+  "scope": [
+    "横缆渡示意，略去压绳轮。",
+    "Cable ferry without pinch rollers."
+  ],
+  "poster": 0.5
+}

@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Metronome",
+    "intro": "Listen for the escapement tick as the arm passes the centre.",
+    "action": "Swing",
+    "stages": [
+      "Left",
+      "Right",
+      "Left"
+    ],
+    "parts": {
+      "case": [
+        "Case",
+        "The taper gives the pendulum room to swing."
+      ],
+      "wheel": [
+        "Escape wheel",
+        "The escapement advances one tooth on each pass."
+      ],
+      "arm": [
+        "Pendulum",
+        "A weight below the pivot works with the sliding one above."
+      ],
+      "slider": [
+        "Slider",
+        "Moving the weight along the rod adjusts the tempo."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "机械节拍器",
+      "Metronome"
+    ],
+    "hint": [
+      "摆一轮",
+      "Swing"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "摆杆控制擒纵轮放行的时刻，轮子又给摆杆一点推力。游码越往上，通常摆得越慢。",
+      "The pendulum releases the escapement, which returns a small impulse. Moving the upper weight higher usually slows the beat."
+    ],
+    "steps": [
+      [
+        "case",
+        "宽边朝下，摆正木壳。",
+        "Stand the case on the wide end."
+      ],
+      [
+        "wheel",
+        "把齿轮套在下方的转轴上。",
+        "Fit the wheel to the lower axle."
+      ],
+      [
+        "arm",
+        "把短而重的一端放在轴下。",
+        "Hang the short heavy end below the pivot."
+      ],
+      [
+        "slider",
+        "把金色游码卡在摆杆上半段。",
+        "Clip the slider above the pivot."
+      ]
+    ]
+  },
+  "keywords": "节拍器 摆锤 打拍 节奏 pendulum metronome tick",
+  "scope": [
+    "固定一个速度，简化轮齿并在循环末尾重置。",
+    "Fixed tempo. The simplified escape wheel resets after each swing cycle."
+  ],
+  "poster": 0.091
+}

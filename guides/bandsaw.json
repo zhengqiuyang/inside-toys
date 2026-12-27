@@ -1,0 +1,88 @@
+{
+  "english": {
+    "name": "Vertical bandsaw",
+    "action": "Run",
+    "stages": [
+      "Rise",
+      "Top wheel",
+      "Descend",
+      "Bottom wheel",
+      "Rise"
+    ],
+    "intro": "Only a short stretch of blade shows over the table. Open both covers to trace its yellow seam.",
+    "parts": {
+      "post": [
+        "Frame",
+        "The upright on the left carries both axles and leaves room for the table."
+      ],
+      "table": [
+        "Slotted table",
+        "A narrow gap in the table clears the passing blade."
+      ],
+      "drive": [
+        "Drive wheel",
+        "The bottom wheel pulls the blade. Follow the white rim mark to count turns."
+      ],
+      "guide": [
+        "Guide wheel",
+        "The upper wheel redirects the blade down towards the table."
+      ],
+      "band": [
+        "Continuous band",
+        "One continuous band runs down through the table and back up the frame."
+      ],
+      "seam": [
+        "Seam marker",
+        "A yellow mark tracks one seam. Both wheels complete two turns per lap."
+      ],
+      "guard": [
+        "Wheel covers",
+        "Both covers enclose the wheel rims and expose a short run at the table."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "带锯",
+      "Bandsaw"
+    ],
+    "hint": [
+      "追着黄线看锯带怎么绕回去。",
+      "Follow the yellow seam around the loop."
+    ],
+    "paper": "#e7e6df"
+  },
+  "keywords": "环形 锯带 导轮 锯条 band saw continuous blade",
+  "scope": [
+    "用黄色接缝表示环带行程，齿纹静置，无切削过程。",
+    "The seam tracks the belt. The tooth pattern stays still and no cutting is simulated."
+  ],
+  "notes": {
+    "why": [
+      "下轮靠摩擦带动整条环形锯带，上轮让它折向台面。两轮之间的直线段越长，锯带绕完一整圈需要的长度就越多。这里一圈锯带正好对应两圈轮缘。",
+      "The lower wheel pulls the band by friction. The upper wheel turns it towards the table. Longer straight runs require a longer band. Here each lap corresponds to two wheel revolutions."
+    ],
+    "steps": [
+      [
+        "post drive",
+        "将主动轮套到立架下面的轴上。",
+        "Set the drive wheel on the lower axle."
+      ],
+      [
+        "guide",
+        "上导轮的轮缘与下轮排齐。",
+        "Line up the upper and lower rims."
+      ],
+      [
+        "band seam",
+        "套上环带，再标出接缝。",
+        "Loop the band and mark its seam."
+      ],
+      [
+        "table guard",
+        "台面窄缝对准锯带，盖回轮罩。",
+        "Align the table slot and close the covers."
+      ]
+    ]
+  }
+}

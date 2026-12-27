@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Cord-drive radio",
+    "action": "Tune",
+    "stages": [
+      "Left",
+      "Turn",
+      "Middle",
+      "Pull",
+      "Right"
+    ],
+    "intro": "Turn the large knob and line up the red pointer with a long mark.",
+    "parts": {
+      "drum": [
+        "Tuning shaft",
+        "A large knob turns a narrow shaft with a cord wrapped around it."
+      ],
+      "case": [
+        "Radio cabinet",
+        "The tuning scale runs above the loudspeaker and tuning knob."
+      ],
+      "pulleys": [
+        "Cord and pulleys",
+        "Two pulleys turn the cord, leaving a straight run behind the scale."
+      ],
+      "scale": [
+        "Tuning scale",
+        "The scale stays fixed while a needle travels across its face."
+      ],
+      "index": [
+        "Dial pointer",
+        "The pointer is clipped to the cord and follows its travel one for one."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "收音机",
+      "Radio"
+    ],
+    "hint": [
+      "转动右边的大旋钮，把红针移到长刻度旁。",
+      "Turn the large knob and line up the red pointer with a long mark."
+    ],
+    "paper": "#e8eced",
+    "start": 0.143
+  },
+  "notes": {
+    "why": [
+      "小轴转动时拉动绕在上面的细绳。导轮把绳子带到刻度窗后面，夹在绳上的红针就沿着窗口平移。",
+      "The shaft pulls a loop of cord around two guides. A pointer clipped to the straight run follows the cord across the scale."
+    ],
+    "steps": [
+      [
+        "case",
+        "提手朝上，把机壳放平。",
+        "Stand the cabinet handle up."
+      ],
+      [
+        "drum",
+        "调谐轴穿过右下角的圆孔。",
+        "Slide the shaft into the lower right opening."
+      ],
+      [
+        "pulleys",
+        "绕过左右导轮，把拉线搭上调谐轴。",
+        "Guide the cord around both pulleys and the tuning shaft."
+      ],
+      [
+        "scale",
+        "将刻度板横放在两只导轮前。",
+        "Set the scale across the pulleys."
+      ],
+      [
+        "index",
+        "红针夹住拉线，针尖朝下。",
+        "Clip the pointer to the cord, tip down."
+      ]
+    ]
+  },
+  "keywords": "老收音机 调谐 指针 拉线 radio tuner cord dial boombox",
+  "scope": [
+    "固定绘出绳路，展示机械指示部分，不接收电台。",
+    "The cord path is fixed. This model shows the indicator and does not receive stations."
+  ],
+  "poster": 0.593
+}

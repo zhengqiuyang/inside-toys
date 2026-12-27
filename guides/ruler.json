@@ -1,0 +1,119 @@
+{
+  "english": {
+    "name": "Twang ruler",
+    "intro": "Watch the red end mark on the free end. Count the rebounds before it settles.",
+    "action": "Flick",
+    "stages": [
+      "Level",
+      "Bend",
+      "Release"
+    ],
+    "parts": {
+      "desk": [
+        "Desk edge",
+        "The desk edge separates the clamped part from the overhang."
+      ],
+      "fixed": [
+        "Fixed end",
+        "The clamped section stays still."
+      ],
+      "clip": [
+        "Clamp",
+        "The clamp sets the start of the bend at the edge."
+      ],
+      "r0": [
+        "Strip 1",
+        "Displacement grows towards the free tip."
+      ],
+      "r1": [
+        "Strip 2",
+        "Displacement grows towards the free tip."
+      ],
+      "r2": [
+        "Strip 3",
+        "Displacement grows towards the free tip."
+      ],
+      "r3": [
+        "Strip 4",
+        "Displacement grows towards the free tip."
+      ],
+      "r4": [
+        "Strip 5",
+        "Displacement grows towards the free tip."
+      ],
+      "r5": [
+        "Strip 6",
+        "Displacement grows towards the free tip."
+      ],
+      "r6": [
+        "Strip 7",
+        "Displacement grows towards the free tip."
+      ],
+      "r7": [
+        "Strip 8",
+        "Displacement grows towards the free tip."
+      ],
+      "r8": [
+        "Strip 9",
+        "Displacement grows towards the free tip."
+      ],
+      "r9": [
+        "Strip 10",
+        "Displacement grows towards the free tip."
+      ],
+      "r10": [
+        "Strip 11",
+        "Displacement grows towards the free tip."
+      ],
+      "r11": [
+        "Strip 12",
+        "Displacement grows towards the free tip."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "桌边弹尺",
+      "Twang ruler"
+    ],
+    "hint": [
+      "拨一下",
+      "Flick"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "尺子弯下去，松开后会越过水平位置，再往回弹。空气和材料内部的阻力让振幅一趟比一趟小。",
+      "The bent strip overshoots level and springs back. Losses in the material and air reduce each successive swing."
+    ],
+    "steps": [
+      [
+        "desk",
+        "把木桌沿放在左边。",
+        "Set the desk edge to the left."
+      ],
+      [
+        "fixed",
+        "把尺尾压在桌面上。",
+        "Lay the short end on the desk."
+      ],
+      [
+        "clip",
+        "把压块扣到靠近桌沿的地方。",
+        "Fit the clamp near the edge."
+      ],
+      [
+        "r0 r1 r2 r3 r4 r5 r6 r7 r8 r9 r10 r11",
+        "顺着桌沿伸出尺身，红色刻度在末端。",
+        "Extend the strip with the red tick at the far end."
+      ]
+    ]
+  },
+  "keywords": "直尺 弹尺 震动 悬臂 ruler twang oscillation elastic",
+  "scope": [
+    "尺身分十二段近似弯曲，回弹已放慢。",
+    "Twelve segments approximate the bend and rebound in slow motion."
+  ],
+  "poster": 0.415
+}

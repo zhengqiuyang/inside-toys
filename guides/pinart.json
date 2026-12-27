@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Pin art",
+    "intro": "Look from the side. Every raised pin has moved in by the same amount at the back.",
+    "action": "Press a face",
+    "stages": [
+      "Flush",
+      "Press",
+      "Raised"
+    ],
+    "parts": {
+      "frame": [
+        "Frame",
+        "A deep frame keeps the pins inside its rim."
+      ],
+      "plate": [
+        "Guide plate",
+        "Each guide hole allows a pin to slide straight through."
+      ],
+      "rest": [
+        "Background pins",
+        "Pins away from the pattern stay put."
+      ],
+      "face": [
+        "Raised pins",
+        "The pattern plate pushes only these pins forward."
+      ],
+      "mould": [
+        "Pattern",
+        "Raised bosses at the back contact the pins that form the face."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "针画板",
+      "Pin art"
+    ],
+    "hint": [
+      "压出一张脸",
+      "Press a face"
+    ],
+    "paper": "#e6eee8"
+  },
+  "notes": {
+    "why": [
+      "每根针只能前后滑。很多根针并排，每处被推高一点或低一点，就拼出了一个有深浅的图案。",
+      "Each pin moves along one axis. Their different heights reproduce the relief of the pattern behind the board."
+    ],
+    "steps": [
+      [
+        "frame",
+        "用四角的螺钉对齐边框。",
+        "Align the frame with the four corner screws."
+      ],
+      [
+        "plate",
+        "把导向板嵌进框内。",
+        "Seat the guide plate in the frame."
+      ],
+      [
+        "rest",
+        "先把背景针排好。",
+        "Start with the background pins."
+      ],
+      [
+        "face",
+        "把眼睛和嘴巴那几排针穿好。",
+        "Fill the eyes and smile with sliding pins."
+      ],
+      [
+        "mould",
+        "模板的小柱朝着针尾。",
+        "Turn the pattern bosses towards the pin ends."
+      ]
+    ]
+  },
+  "keywords": "针雕 克隆手印 立体画 pin board relief face",
+  "scope": [
+    "七乘七针阵采用平头圆柱，孔位和摩擦省略。",
+    "A seven-by-seven array of blunt cylinders omits holes and friction."
+  ],
+  "poster": 1
+}

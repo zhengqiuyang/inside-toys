@@ -1,0 +1,1502 @@
+{
+  "version": 1,
+  "id": "concertina",
+  "name": "六角手风琴",
+  "intro": "两只手柄往中间推，数一数有多少道褶子跟着合起来。",
+  "motion": "press",
+  "action": "推拉风箱",
+  "seconds": 1.42,
+  "stages": [
+    "拉开",
+    "压紧",
+    "回位"
+  ],
+  "span": 9.07,
+  "expandedSpan": 13.8771,
+  "view": [
+    0.617,
+    0.232,
+    1
+  ],
+  "parts": [
+    {
+      "id": "pleat0",
+      "name": "风褶 1",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.08,
+        -1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.998,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.762,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.88,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat1",
+      "name": "风褶 2",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.81,
+        1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.528,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.292,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.41,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat2",
+      "name": "风褶 3",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.54,
+        -1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -1.058,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.822,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.94,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat3",
+      "name": "风褶 4",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.27,
+        1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -0.588,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.352,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.47,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat4",
+      "name": "风褶 5",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -0.118,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.118,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat5",
+      "name": "风褶 6",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        0.27,
+        1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0.352,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.588,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.47,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat6",
+      "name": "风褶 7",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        0.54,
+        -1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0.822,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.058,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.94,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat7",
+      "name": "风褶 8",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        0.81,
+        1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            1.292,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.528,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.41,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pleat8",
+      "name": "风褶 9",
+      "note": "折边一层摞一层，风箱可以缩得很短。",
+      "evidence": "illustrative",
+      "explode": [
+        1.08,
+        -1.717,
+        -0.66
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            1.762,
+            0,
+            0
+          ],
+          "radius": 1.914,
+          "height": 0.236,
+          "color": "#df3229",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.53,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.998,
+            0,
+            0
+          ],
+          "radius": 1.53,
+          "height": 0.236,
+          "color": "#7f2a3c",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "topRadius": 1.914,
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.88,
+            0,
+            0
+          ],
+          "radius": 1.94,
+          "height": 0.067,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 0.5,
+          "scale": [
+            0.45,
+            1,
+            1
+          ]
+        },
+        {
+          "t": 1,
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bass",
+      "name": "低音板",
+      "note": "掌带帮助把两端拉开，风箱内的气压随之变化。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.326,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -2.488,
+            0,
+            0
+          ],
+          "radius": 2.03,
+          "height": 0.753,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.86,
+            0,
+            0
+          ],
+          "radius": 1.792,
+          "height": 0.122,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.182,
+            0,
+            0
+          ],
+          "radius": 2.087,
+          "height": 0.084,
+          "color": "#ffbd3d",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            -0.44,
+            0.5
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            -0.44,
+            0.81
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            -0.44,
+            1.12
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            0.003,
+            0.5
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            0.003,
+            0.81
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            0.003,
+            1.12
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            0.446,
+            0.5
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            0.446,
+            0.81
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.994,
+            0.446,
+            1.12
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -3.379,
+            0,
+            -0.429
+          ],
+          "size": [
+            0.202,
+            2.32,
+            0.642
+          ],
+          "round": 0.051,
+          "color": "#e6aa62",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.083,
+            -1.069,
+            -0.428
+          ],
+          "radius": 0.152,
+          "height": 0.632,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.083,
+            1.069,
+            -0.428
+          ],
+          "radius": 0.152,
+          "height": 0.632,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            1.16,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            1.16,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            1.16,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treble",
+      "name": "高音板",
+      "note": "指键控制气路，气流穿过簧片时簧片会振动。",
+      "evidence": "illustrative",
+      "explode": [
+        1.326,
+        0,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            2.488,
+            0,
+            0
+          ],
+          "radius": 2.03,
+          "height": 0.753,
+          "color": "#11857b",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.86,
+            0,
+            0
+          ],
+          "radius": 1.792,
+          "height": 0.122,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.182,
+            0,
+            0
+          ],
+          "radius": 2.087,
+          "height": 0.084,
+          "color": "#ffbd3d",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            90
+          ],
+          "sides": 6
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            -0.44,
+            0.5
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            -0.44,
+            0.81
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            -0.44,
+            1.12
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            0.003,
+            0.5
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            0.003,
+            0.81
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            0.003,
+            1.12
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            0.446,
+            0.5
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            0.446,
+            0.81
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.994,
+            0.446,
+            1.12
+          ],
+          "radius": 0.134,
+          "height": 0.224,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            3.379,
+            0,
+            -0.429
+          ],
+          "size": [
+            0.202,
+            2.32,
+            0.642
+          ],
+          "round": 0.051,
+          "color": "#e6aa62",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.083,
+            -1.069,
+            -0.428
+          ],
+          "radius": 0.152,
+          "height": 0.632,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.083,
+            1.069,
+            -0.428
+          ],
+          "radius": 0.152,
+          "height": 0.632,
+          "color": "#ffbd3d",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            -1.16,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            -1.16,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            -1.16,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Windmill putting",
+    "intro": "Putt the ball past a spinning windmill. Follow the gap it uses and watch where the ball settles.",
+    "action": "Putt",
+    "stages": [
+      "Aim",
+      "Stroke",
+      "Pass",
+      "Hole",
+      "Reset"
+    ],
+    "parts": {
+      "ball": [
+        "Ball",
+        "The ball follows a pale stripe and drops as its centre passes the lip of the cup."
+      ],
+      "club": [
+        "Putter",
+        "The putter has a flat face. At contact the head sweeps close to the green."
+      ],
+      "mill": [
+        "Sails",
+        "Four evenly spaced sails turn on a horizontal axle. The ball passes after one blade clears and before the next arrives."
+      ],
+      "tower": [
+        "Mill",
+        "The tower stands behind the lane. Its horizontal axle carries the sails over the green."
+      ],
+      "cup": [
+        "Cup and flag",
+        "A red flag marks the finish. Its pole stands clear of the opening as the ball approaches from the left."
+      ],
+      "green": [
+        "Green",
+        "The dashes lead to the cup. The ball disappears below the surface and returns at the start."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "迷你高尔夫",
+      "Mini golf"
+    ],
+    "hint": [
+      "推杆把白球送过风车前。看球从哪两片叶子之间钻过去，最后停在哪儿。",
+      "Putt the ball past a spinning windmill. Follow the gap it uses and watch where the ball settles."
+    ],
+    "paper": "#e8e9d6"
+  },
+  "notes": {
+    "why": [
+      "四片风叶之间各隔四分之一圈，球道会有一小段时间敞开。推杆把球推出去后，速度渐渐变慢。球到达风车下方的时刻，决定它能不能穿过空隙。",
+      "The blades are a quarter turn apart, leaving a brief opening. The ball slows after the stroke. Its arrival time determines whether it gets through the gap."
+    ],
+    "steps": [
+      [
+        "green cup",
+        "把旗杆装在球道右端的洞口后面。",
+        "Fit the flag behind the hole at the right."
+      ],
+      [
+        "tower",
+        "把磨坊装在白色虚线后方。",
+        "Fit the mill behind the dotted line."
+      ],
+      [
+        "mill",
+        "四叶风车装到伸出的横轴上。",
+        "Fit the four sails onto the axle."
+      ],
+      [
+        "club ball",
+        "推杆放到左端，白球对着虚线。",
+        "Fit the putter at the left with the ball on the line."
+      ]
+    ]
+  },
+  "keywords": "高尔夫 迷你 推杆 风车 mini golf putting windmill",
+  "scope": [
+    "用固定时序演示穿越风车，洞内的回球管道用隐藏位移代替。",
+    "The shot is timed to the sails. Hidden motion replaces the return tube under the course."
+  ],
+  "poster": 0.274
+}

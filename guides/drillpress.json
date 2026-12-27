@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Drill press",
+    "action": "Feed",
+    "stages": [
+      "Raised",
+      "Feed",
+      "Down",
+      "Return",
+      "Raised"
+    ],
+    "intro": "The red lever lowers the spinning bit. Open the head to see which part slides.",
+    "parts": {
+      "stand": [
+        "Base and column",
+        "The rear column carries the table and the drill head."
+      ],
+      "table": [
+        "Worktable",
+        "The opening is centred on the drill point. No workpiece is fitted."
+      ],
+      "head": [
+        "Head",
+        "The head guides the sliding quill beneath a belt cover."
+      ],
+      "quill": [
+        "Quill",
+        "The silver quill slides in the head without turning with the bit."
+      ],
+      "bit": [
+        "Spindle and bit",
+        "A chuck holds the fluted bit at the end of the spindle. They turn together while descending."
+      ],
+      "lever": [
+        "Feed lever",
+        "The knob sweeps an arc while the quill travels straight down."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "台钻",
+      "Drill press"
+    ],
+    "hint": [
+      "按住手柄，看钻尖接近台面。",
+      "Hold the lever to bring the bit down."
+    ],
+    "paper": "#e3e7ed"
+  },
+  "keywords": "钻孔 立柱 钻头 升降 drill spindle quill",
+  "poster": 0.241,
+  "scope": [
+    "空载展示旋转与升降，省略传动带和进给齿条。",
+    "Unloaded spindle and feed demonstration. Belt and internal rack omitted."
+  ],
+  "notes": {
+    "why": [
+      "主轴负责旋转，套筒负责升降。扳动手柄时，机头里的进给机构让套筒沿直线下滑，带着旋转的钻头接近工作台上的孔。",
+      "The spindle rotates inside a sliding quill. The feed lever lowers the quill in a straight line, carrying the spinning bit towards the opening in the table."
+    ],
+    "steps": [
+      [
+        "stand table",
+        "把工作台套到立柱下半段。",
+        "Seat the table low on the column."
+      ],
+      [
+        "quill bit",
+        "将主轴对准套筒，钻尖朝下。",
+        "Align the spindle with the quill, point down."
+      ],
+      [
+        "head",
+        "套上机头，钻尖正对台面圆孔。",
+        "Close the head above the table opening."
+      ],
+      [
+        "lever",
+        "把红球手柄接到机头右侧。",
+        "Fit the red lever on the right."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Training clicker",
+    "intro": "One click on the way down and one on release. Look under the cover for the snapping strip.",
+    "action": "Click",
+    "stages": [
+      "Raised",
+      "Snap",
+      "Return"
+    ],
+    "parts": {
+      "base": [
+        "Shell",
+        "Two supports leave space under the middle of the strip."
+      ],
+      "left": [
+        "Left half",
+        "Past a threshold the curved strip snaps into a hollow shape."
+      ],
+      "right": [
+        "Right half",
+        "Past a threshold the curved strip snaps into a hollow shape."
+      ],
+      "cover": [
+        "Cover",
+        "A central opening guides the button."
+      ],
+      "pad": [
+        "Button",
+        "A post transmits the fingertip load to the strip."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "训犬响片",
+      "Training clicker"
+    ],
+    "hint": [
+      "按响",
+      "Click"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "弯钢片突然翻过去，挤动周围的空气。松手时它再跳回原来的弧度，所以按下和回弹各响一下。",
+      "A curved steel strip snaps through, then jumps back on release. Each rapid change makes one click."
+    ],
+    "steps": [
+      [
+        "base",
+        "底壳的凹槽朝上。",
+        "Face the recess upward."
+      ],
+      [
+        "left right",
+        "两半连成一条拱起的钢片。",
+        "Join both halves into one arched strip."
+      ],
+      [
+        "cover",
+        "对齐圆孔，合好上盖。",
+        "Align the guide hole and fit the cover."
+      ],
+      [
+        "pad",
+        "把按键短柱伸进圆孔。",
+        "Drop the button stem through the hole."
+      ]
+    ]
+  },
+  "keywords": "响片 训练器 弹片 clicker dog trainer snap",
+  "scope": [
+    "用两段转动示意一整片弹性钢片的翻转。",
+    "Two moving halves illustrate one bending strip."
+  ],
+  "poster": 0.097
+}

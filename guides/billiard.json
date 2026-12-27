@@ -1,0 +1,101 @@
+{
+  "english": {
+    "name": "Pool break",
+    "intro": "Watch the cue ball break up the rack. Does the first ball it hits travel farthest?",
+    "action": "Break",
+    "stages": [
+      "Aim",
+      "Strike",
+      "Break",
+      "Slow",
+      "Rack"
+    ],
+    "parts": {
+      "ball0": [
+        "Cue ball",
+        "The tip strikes once. A slightly off-centre break redirects the cue ball too."
+      ],
+      "ball1": [
+        "Yellow",
+        "Yellow takes the first impact and immediately hits two neighbours."
+      ],
+      "ball2": [
+        "Blue",
+        "Blue starts just behind the point and passes motion deeper into the rack."
+      ],
+      "ball3": [
+        "Red",
+        "Red and blue share a row. Different contact points send them off at different angles."
+      ],
+      "ball4": [
+        "Violet",
+        "Violet sits on an outside corner with no other balls beyond it."
+      ],
+      "ball5": [
+        "Orange",
+        "Orange sits in the back row between possible hits from red and blue."
+      ],
+      "ball6": [
+        "Green",
+        "Green can roll straight from the corner of the rack to the cushion."
+      ],
+      "cue": [
+        "Cue",
+        "The blue tip travels towards the centre of the cue ball and withdraws after contact."
+      ],
+      "rail": [
+        "Cushions",
+        "A cushion reverses the perpendicular component of motion while preserving much of the motion along the rail."
+      ],
+      "felt": [
+        "Cloth",
+        "The cloth supports the balls. Rolling resistance slows them over time."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "台球开球",
+      "Pool break"
+    ],
+    "hint": [
+      "看白球撞上三角阵。第一只被撞的黄球跑得最远吗？",
+      "Watch the cue ball break up the rack. Does the first ball it hits travel farthest?"
+    ],
+    "paper": "#e6e6db"
+  },
+  "notes": {
+    "why": [
+      "球碰球时，挤压发生在两颗球的球心连线上。偏一点撞上阵尖，冲击便沿着不同的连线往后传。后排的球收到一推，往往先跑出球群。",
+      "At contact, the main force acts along the line joining two centres. An off-centre break transfers motion along several such lines, sending the outer balls clear of the cluster."
+    ],
+    "steps": [
+      [
+        "felt rail",
+        "铺好绿呢，围上四条库边。",
+        "Fit the cushions around the felt."
+      ],
+      [
+        "ball4 ball5 ball6",
+        "把紫、橙、绿三球摆成一排。",
+        "Line up violet, orange and green."
+      ],
+      [
+        "ball2 ball3 ball1",
+        "前排放蓝球和红球，黄球摆在阵尖。",
+        "Fit blue and red with yellow at the point."
+      ],
+      [
+        "ball0 cue",
+        "白球对着阵尖，推杆靠近白球。",
+        "Line the cue ball and cue up with the rack."
+      ]
+    ]
+  },
+  "keywords": "台球 斯诺克 开球 碰撞 billiards pool break",
+  "scope": [
+    "六颗彩球用平面等质量碰撞近似，省去袋口和旋转摩擦。",
+    "Six object balls use an equal-mass planar collision model. Pockets and spin friction are omitted."
+  ],
+  "poster": 0.093
+}

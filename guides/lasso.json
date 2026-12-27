@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Lasso post",
+    "intro": "The loop widens to clear the wooden horse and draws in around the post. Follow the brass slide as the opening changes.",
+    "action": "Cast",
+    "stages": [
+      "Ready",
+      "Cast",
+      "Drop",
+      "Cinch",
+      "Reset"
+    ],
+    "parts": {
+      "loop": [
+        "Loop",
+        "The loop opens wide enough to clear the ears and muzzle. It closes only after passing the head."
+      ],
+      "slide": [
+        "Slide",
+        "The slide stays on the handle side. As the loop shrinks, it moves closer to the post."
+      ],
+      "cord": [
+        "Line",
+        "Pulling more line through the slide leaves less rope in the loop."
+      ],
+      "head": [
+        "Wooden horse",
+        "The head is wider than the post. The opening must grow again to clear it on the return trip."
+      ],
+      "base": [
+        "Post and winder",
+        "The handle and post share one base. A round foot catches the falling loop."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "木马套索",
+      "Lasso"
+    ],
+    "hint": [
+      "绳圈先张开，越过木马头以后再收小。看铜扣往哪边滑，圈口就跟着往哪边变。",
+      "The loop widens to clear the wooden horse and draws in around the post. Follow the brass slide as the opening changes."
+    ],
+    "paper": "#eee4cf"
+  },
+  "notes": {
+    "why": [
+      "绳圈的一边穿过滑扣。把绳子往回拉，留在圈里的长度变短，圈口就会缩小。木马头宽、下面的立柱细，绳圈收小以后便卡在木桩上。",
+      "The line passes through a slide. Pulling rope out of the loop reduces its circumference. A wide head over a narrow post keeps the smaller loop from slipping off."
+    ],
+    "steps": [
+      [
+        "base",
+        "摆好木板，线轮朝左，立柱朝右。",
+        "Set the reel on the left and the post on the right."
+      ],
+      [
+        "head",
+        "把木马头扣到立柱顶端。",
+        "Fit the wooden horse to the post."
+      ],
+      [
+        "cord slide",
+        "牵引绳从线轮引到铜扣。",
+        "Run the line from reel to slide."
+      ],
+      [
+        "loop",
+        "把绳圈接在滑扣外侧。",
+        "Join the loop to the slide."
+      ]
+    ]
+  },
+  "keywords": "木马 套索 绳圈 滑扣 horse post lasso loop",
+  "scope": [
+    "以可变半径的圆圈演示套索动作，省略线轮内部和绳子松弛部分。",
+    "A variable-radius circle represents the loop. Reel internals and loose line are omitted."
+  ],
+  "poster": 0.293
+}

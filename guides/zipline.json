@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Twin-wheel zipline",
+    "intro": "The trolley picks up speed. When it reaches the yellow spring, the seat keeps swinging forwards.",
+    "action": "Ride",
+    "stages": [
+      "Start",
+      "Glide",
+      "Compress",
+      "Swing",
+      "Reset"
+    ],
+    "parts": {
+      "wheels": [
+        "Rollers",
+        "Two grooved wheels rest on the cable. White dots reveal the change in speed."
+      ],
+      "front": [
+        "Front marker",
+        "A white mark circles the axle and reverses with the trolley."
+      ],
+      "rear": [
+        "Rear marker",
+        "Equal wheel sizes give the same number of turns over the same distance."
+      ],
+      "cart": [
+        "Trolley",
+        "Two side plates link the wheel axles. Below them a cross pin lets the seat swing."
+      ],
+      "seat": [
+        "Seat",
+        "The hinged seat swings ahead as the trolley slows at the end."
+      ],
+      "spring": [
+        "Buffer spring",
+        "The right end stays fixed. The moving trolley closes the gaps between turns before the spring pushes back."
+      ],
+      "track": [
+        "Cable and towers",
+        "The cable runs downhill. A component of gravity accelerates the trolley along it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "滑索",
+      "Zipline"
+    ],
+    "hint": [
+      "小车越滑越快。碰到黄弹簧以后车先停，座椅还会朝前荡出去。",
+      "The trolley picks up speed. When it reaches the yellow spring, the seat keeps swinging forwards."
+    ],
+    "paper": "#dfece7"
+  },
+  "notes": {
+    "why": [
+      "滑车沿斜索越滑越快，到低处压缩弹簧，速度很快降下来。悬座和小人因为惯性继续向前，吊杆绕车架下方的横轴摆动，最后才停稳。",
+      "The trolley gains speed down the cable and slows abruptly against the spring. Inertia carries the rider forwards. A pin beneath the trolley lets the seat swing before settling."
+    ],
+    "steps": [
+      [
+        "track",
+        "把高架放左边，低架放右边。",
+        "Set the taller tower at the left."
+      ],
+      [
+        "spring",
+        "在索道低端套上缓冲簧。",
+        "Fit the buffer to the lower end."
+      ],
+      [
+        "wheels front rear",
+        "让轮槽骑在索上，两枚白点朝外。",
+        "Seat the rollers on the cable with the dots visible."
+      ],
+      [
+        "cart seat",
+        "合好车架，将悬座接在下方横轴上。",
+        "Close the trolley and attach the seat below."
+      ]
+    ]
+  },
+  "keywords": "高空滑索 轮槽 惯性 缓冲 zipline spring trolley inertia",
+  "scope": [
+    "索道用直线表示，摆动和回程按预设时序演示。",
+    "A straight cable and a timed swing represent the ride. Return is automatic."
+  ],
+  "poster": 0.477
+}

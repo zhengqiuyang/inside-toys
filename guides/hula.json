@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Hula hoop",
+    "intro": "Look down at the hoop. Its centre travels around the hips while the white star travels farther out.",
+    "action": "Spin",
+    "stages": [
+      "Left",
+      "Right",
+      "Left",
+      "Right",
+      "Left"
+    ],
+    "parts": {
+      "hoop": [
+        "Hoop",
+        "A large hoop touches just one side of the smaller waist. Follow the contact point as it travels."
+      ],
+      "hips": [
+        "Hip pivot",
+        "The waist rises and falls a little while tracing a small orbit. The hoop centre covers a much wider circle."
+      ],
+      "body": [
+        "Upper body",
+        "The shoulders counter the hip movement. Raised hands keep the entire orbit clear."
+      ],
+      "left": [
+        "Left leg",
+        "The legs lean alternately as the distance to the waist changes."
+      ],
+      "right": [
+        "Right leg",
+        "The shoe stays on its mark while the upper end follows the waist."
+      ],
+      "base": [
+        "Base",
+        "Fixed shoes stand apart. A white circle gives a reference for the off-centre motion."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "呼啦圈",
+      "Hula hoop"
+    ],
+    "hint": [
+      "从上往下看圈。圈心绕着小人的腰走，圈边的小白星又沿着外圈跑了一段。",
+      "Look down at the hoop. Its centre travels around the hips while the white star travels farther out."
+    ],
+    "paper": "#e6e9d8"
+  },
+  "notes": {
+    "why": [
+      "呼啦圈只在一小段贴着腰。腰部在合适的时刻向圈边推，能给转动补充能量。看白星经过身前时，圈心和小人的腰并不重合。",
+      "Only a short arc touches the waist. A well-timed push can replace energy lost in motion. As the star passes in front, notice that the centres of the hoop and waist are offset."
+    ],
+    "steps": [
+      [
+        "base",
+        "把两只鞋固定在白圈内。",
+        "Place both shoes inside the white circle."
+      ],
+      [
+        "left right",
+        "两条支腿朝中间靠拢。",
+        "Angle both legs in towards the centre."
+      ],
+      [
+        "hips",
+        "在支腿上方装入偏心腰轴。",
+        "Fit the moving waist above the legs."
+      ],
+      [
+        "body hoop",
+        "接好上身，让红圈套在腰间。",
+        "Add the torso and fit the hoop around the waist."
+      ]
+    ]
+  },
+  "keywords": "呼啦圈 偏心 旋转 hula hoop spin orbit",
+  "scope": [
+    "腰轴和圈心按设定偏距运动，省略衣物摩擦和圆圈下滑。",
+    "The waist and hoop follow offset paths. Friction and downward slip are omitted."
+  ],
+  "poster": 0.173
+}

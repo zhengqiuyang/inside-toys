@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Friction clutch",
+    "action": "Engage",
+    "stages": [
+      "Apart",
+      "Contact",
+      "Locked",
+      "Release",
+      "Apart"
+    ],
+    "intro": "The flywheel on the left keeps turning. Watch the brown disc catch up, then slow down.",
+    "parts": {
+      "frame": [
+        "Shaft supports",
+        "The supports line up the two shafts, leaving the space between them clear."
+      ],
+      "flywheel": [
+        "Flywheel",
+        "A red flywheel on the input shaft turns at a steady rate."
+      ],
+      "plate": [
+        "Pressure plate",
+        "The pressure plate turns with the flywheel and moves in to squeeze the disc."
+      ],
+      "disc": [
+        "Driven disc",
+        "Clamped friction rings transfer torque through the hub to the right shaft."
+      ],
+      "output": [
+        "Output shaft",
+        "A yellow stripe marks the output, which slows under load when released."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "离合器",
+      "Clutch"
+    ],
+    "hint": [
+      "盯住右轴上的黄线。",
+      "Follow the yellow line on the right shaft."
+    ],
+    "paper": "#eee6d9"
+  },
+  "keywords": "传动 摩擦片 飞轮 压盘 轴 clutch engagement friction plate",
+  "poster": 0.049,
+  "scope": [
+    "预设接合与减速过程，省略压盘驱动件和弹簧。",
+    "Engagement and coast-down follow a preset cycle. Springs and plate drive hardware are omitted."
+  ],
+  "notes": {
+    "why": [
+      "压盘把摩擦片夹在飞轮上，摩擦力带动右轴加速。两边转速相同时，黄线和白点的相对位置就固定了。压盘松开后，右轴在负载作用下慢慢停住。",
+      "Clamping the disc against the flywheel brings the output up to speed. Once locked, the markers hold their relative positions. The load slows the output after release."
+    ],
+    "steps": [
+      [
+        "frame flywheel",
+        "让红色飞轮朝向支架中间。",
+        "Seat the red flywheel facing inward."
+      ],
+      [
+        "output",
+        "把黄线轴装在右侧支座。",
+        "Set the striped shaft on the right support."
+      ],
+      [
+        "disc",
+        "将摩擦片的盘心对准右轴。",
+        "Centre the friction disc on the right shaft."
+      ],
+      [
+        "plate",
+        "套回压盘，平整的一面朝摩擦片。",
+        "Fit the plate with its flat face towards the disc."
+      ]
+    ]
+  }
+}

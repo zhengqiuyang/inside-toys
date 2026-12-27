@@ -1,0 +1,79 @@
+{
+  "english": {
+    "name": "Paddle steamer",
+    "intro": "Watch the red boards enter at the bow and sweep back under the axle.",
+    "action": "Turn wheels",
+    "stages": [
+      "Dip",
+      "Push",
+      "Lift"
+    ],
+    "parts": {
+      "body": [
+        "Hull",
+        "The two wheels sit outboard of the hull."
+      ],
+      "deck": [
+        "Cabin",
+        "A raised wheelhouse clears the wheels."
+      ],
+      "axle": [
+        "Axle",
+        "A common shaft keeps both wheels in step."
+      ],
+      "left": [
+        "Far wheel",
+        "Boards turn broadside to the water below the shaft."
+      ],
+      "right": [
+        "Near wheel",
+        "Boards turn broadside to the water below the shaft."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "明轮船",
+      "Paddle steamer"
+    ],
+    "hint": [
+      "转动明轮",
+      "Turn wheels"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "轮缘上的桨板往后推水，水也会向前推船。转动模型，能看到两侧明轮共用一根轴。",
+      "Paddles sweep water astern and the reaction drives the hull forward. Turn the model to find the shared shaft."
+    ],
+    "steps": [
+      [
+        "body",
+        "把甲板扣住船底。",
+        "Lay the deck on the hull."
+      ],
+      [
+        "deck",
+        "架好驾驶室和烟囱。",
+        "Stand the wheelhouse and funnels."
+      ],
+      [
+        "axle",
+        "将横轴穿过船身。",
+        "Run the shaft across the hull."
+      ],
+      [
+        "left right",
+        "让两只轮子的轮毂对准轴端。",
+        "Seat both hubs on the shaft ends."
+      ]
+    ]
+  },
+  "keywords": "明轮 蒸汽船 桨轮 steamer paddle wheel",
+  "scope": [
+    "定点演示，略去蒸汽机。",
+    "Stationary display, steam engine omitted."
+  ],
+  "poster": 0.07
+}

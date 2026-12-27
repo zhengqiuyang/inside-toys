@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "id": "clicker",
+  "name": "训犬响片",
+  "intro": "按下去响一下，松开又响一下。把上盖拿掉，看弧形铁片往哪边翻。",
+  "motion": "press",
+  "action": "按响",
+  "seconds": 0.33,
+  "stages": [
+    "鼓起",
+    "翻下",
+    "弹回"
+  ],
+  "span": 7.42,
+  "expandedSpan": 11.3526,
+  "view": [
+    0.39,
+    0.586,
+    1
+  ],
+  "parts": [
+    {
+      "id": "base",
+      "name": "塑料底座",
+      "note": "底座的两端给钢片提供支撑，中间留空。",
+      "evidence": "illustrative",
+      "explode": [
+        0.534,
+        -1.559,
+        0.539
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.14,
+            -0.731,
+            0
+          ],
+          "size": [
+            5.126,
+            0.71,
+            3.287
+          ],
+          "round": 0.326,
+          "color": "#f56955",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.841,
+            -0.295,
+            0
+          ],
+          "size": [
+            0.526,
+            0.516,
+            1.872
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.841,
+            -0.295,
+            0
+          ],
+          "size": [
+            0.526,
+            0.516,
+            1.872
+          ],
+          "round": 0.051,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            2.848,
+            0,
+            0
+          ],
+          "radius": 0.619,
+          "wire": 0.094,
+          "color": "#c5d0cd",
+          "material": "steel"
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "name": "左半片",
+      "note": "压到一定位置，钢片很快从向上拱变为向下凹。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.318,
+        0.156,
+        1.114
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -0.92,
+            0.167,
+            0
+          ],
+          "size": [
+            1.9,
+            0.138,
+            1.022
+          ],
+          "round": 0.052,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        -1.837,
+        0.167,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            12
+          ]
+        },
+        {
+          "t": 0.3,
+          "rotate": [
+            0,
+            0,
+            8
+          ]
+        },
+        {
+          "t": 0.376,
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "t": 0.61,
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "t": 0.69,
+          "rotate": [
+            0,
+            0,
+            10
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右半片",
+      "note": "压到一定位置，钢片很快从向上拱变为向下凹。",
+      "evidence": "illustrative",
+      "explode": [
+        1.318,
+        0.156,
+        1.114
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0.92,
+            0.167,
+            0
+          ],
+          "size": [
+            1.9,
+            0.138,
+            1.022
+          ],
+          "round": 0.052,
+          "color": "#c5d0cd",
+          "material": "plastic"
+        }
+      ],
+      "pivot": [
+        1.837,
+        0.167,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        },
+        {
+          "t": 0.3,
+          "rotate": [
+            0,
+            0,
+            -8
+          ]
+        },
+        {
+          "t": 0.376,
+          "rotate": [
+            0,
+            0,
+            12
+          ]
+        },
+        {
+          "t": 0.61,
+          "rotate": [
+            0,
+            0,
+            12
+          ]
+        },
+        {
+          "t": 0.69,
+          "rotate": [
+            0,
+            0,
+            -10
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "name": "护盖",
+      "note": "中间的圆孔限制按钮左右晃动。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.123,
+        1.333,
+        -0.65
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -1.694,
+            0.111,
+            0
+          ],
+          "size": [
+            1.542,
+            1.284,
+            3.28
+          ],
+          "round": 0.397,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.173,
+            -1.301
+          ],
+          "size": [
+            2.556,
+            1.136,
+            0.716
+          ],
+          "round": 0.311,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.694,
+            0.111,
+            0
+          ],
+          "size": [
+            1.542,
+            1.284,
+            3.28
+          ],
+          "round": 0.397,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.173,
+            1.301
+          ],
+          "size": [
+            2.556,
+            1.136,
+            0.716
+          ],
+          "round": 0.311,
+          "color": "#11857b",
+          "material": "plastic"
+        },
+        {
+          "type": "tube",
+          "at": [
+            0,
+            0.663,
+            0
+          ],
+          "radius": 1.186,
+          "inner": 0.849,
+          "height": 0.263,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.516,
+            0.253,
+            -0.723
+          ],
+          "radius": 0.105,
+          "height": 1.079,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.516,
+            0.253,
+            -0.241
+          ],
+          "radius": 0.105,
+          "height": 1.079,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.516,
+            0.253,
+            0.241
+          ],
+          "radius": 0.105,
+          "height": 1.079,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.516,
+            0.253,
+            0.723
+          ],
+          "radius": 0.105,
+          "height": 1.079,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pad",
+      "name": "按钮",
+      "note": "短柱把指尖的力送到钢片中央。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.93,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.187,
+            0
+          ],
+          "radius": 0.824,
+          "height": 0.771,
+          "color": "#f9be16",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.526,
+            0
+          ],
+          "radius": 1,
+          "scale": [
+            0.813,
+            0.171,
+            0.812
+          ],
+          "color": "#ff9e14",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0.69,
+            0
+          ],
+          "radius": 0.318,
+          "height": 0.217,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.42,
+          "move": [
+            0,
+            -0.714,
+            0
+          ]
+        },
+        {
+          "t": 0.5,
+          "move": [
+            0,
+            -0.714,
+            0
+          ]
+        },
+        {
+          "t": 0.63,
+          "move": [
+            0,
+            -0.714,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "id": "glider",
+  "name": "滑翔机",
+  "intro": "快落地时，机翼上方会立起两条红板。把模型转到侧面，看它们升得有多高。",
+  "motion": "slide",
+  "action": "伸出减速板",
+  "seconds": 1.83,
+  "stages": [
+    "收起",
+    "伸出",
+    "全开"
+  ],
+  "span": 11.87,
+  "expandedSpan": 18.1611,
+  "view": [
+    0.43,
+    0.879,
+    1
+  ],
+  "parts": [
+    {
+      "id": "body",
+      "name": "机身",
+      "note": "细尾梁把尾翼送到主翼后面。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        1.342
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            1.09
+          ],
+          "radius": 1,
+          "scale": [
+            0.493,
+            0.512,
+            2.023
+          ],
+          "color": "#f8eddd",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -1.338
+          ],
+          "radius": 0.352,
+          "height": 4.016,
+          "color": "#f8eddd",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ],
+          "topRadius": 0.124
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.374,
+            1.697
+          ],
+          "radius": 1,
+          "scale": [
+            0.387,
+            0.38,
+            1.058
+          ],
+          "color": "#188bac",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "name": "主翼",
+      "note": "机翼上各留了一条竖向导槽。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -1.52,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            -2.355,
+            0,
+            0.526
+          ],
+          "radius": 1,
+          "scale": [
+            2.911,
+            0.133,
+            1.004
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.047,
+            0.113,
+            0.469
+          ],
+          "size": [
+            2.486,
+            0.078,
+            0.2
+          ],
+          "round": 0.039,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -4.967,
+            0.023,
+            0.518
+          ],
+          "radius": 1,
+          "scale": [
+            0.354,
+            0.135,
+            0.538
+          ],
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            2.355,
+            0,
+            0.526
+          ],
+          "radius": 1,
+          "scale": [
+            2.911,
+            0.133,
+            1.004
+          ],
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.047,
+            0.113,
+            0.469
+          ],
+          "size": [
+            2.486,
+            0.078,
+            0.2
+          ],
+          "round": 0.039,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            4.967,
+            0.023,
+            0.518
+          ],
+          "radius": 1,
+          "scale": [
+            0.354,
+            0.135,
+            0.538
+          ],
+          "color": "#ed5038",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "name": "平尾和垂尾",
+      "note": "尾翼在主翼后方帮助稳定姿态。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        0,
+        -1.692
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.483,
+            -3.217
+          ],
+          "radius": 1,
+          "scale": [
+            0.111,
+            0.893,
+            0.531
+          ],
+          "color": "#ed5038",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            1.255,
+            -3.311
+          ],
+          "radius": 1,
+          "scale": [
+            1.553,
+            0.129,
+            0.511
+          ],
+          "color": "#f8eddd",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "brakes",
+      "name": "减速板",
+      "note": "左右同时伸出，阻力变大。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        1.688,
+        0
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            -2.047,
+            0.474,
+            0.469
+          ],
+          "size": [
+            2.261,
+            0.466,
+            0.116
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -2.825,
+            0.186,
+            0.469
+          ],
+          "radius": 0.058,
+          "height": 0.327,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -1.269,
+            0.186,
+            0.469
+          ],
+          "radius": 0.058,
+          "height": 0.327,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.047,
+            0.474,
+            0.469
+          ],
+          "size": [
+            2.261,
+            0.466,
+            0.116
+          ],
+          "round": 0.051,
+          "color": "#df3229",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            1.269,
+            0.186,
+            0.469
+          ],
+          "radius": 0.058,
+          "height": 0.327,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            2.825,
+            0.186,
+            0.469
+          ],
+          "radius": 0.058,
+          "height": 0.327,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "scale": [
+            1,
+            0.187,
+            1
+          ]
+        },
+        {
+          "t": 1
+        }
+      ]
+    }
+  ]
+}

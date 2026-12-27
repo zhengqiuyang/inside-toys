@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Railway turnout",
+    "action": "Divert",
+    "stages": [
+      "Main",
+      "Throw",
+      "Branch",
+      "Replay",
+      "Main"
+    ],
+    "intro": "Watch the yellow tie bar shift, then follow the red trolley. Release to reverse the route.",
+    "parts": {
+      "ties": [
+        "Sleepers",
+        "Longer sleepers carry both routes through the crossing."
+      ],
+      "main": [
+        "Stock rails",
+        "The long straight rails mark the original route. A blade tip can nest against a stock rail."
+      ],
+      "branch": [
+        "Diverging rails",
+        "The curve diverges towards you. The crossing, or frog, leaves a way through for wheel flanges."
+      ],
+      "switch": [
+        "Switch blades",
+        "A tie bar moves the two blades together, closing one gap while opening the other."
+      ],
+      "bar": [
+        "Tie bar",
+        "The yellow bar moves the points before the wheels enter."
+      ],
+      "stand": [
+        "Indicator",
+        "The arrow turns with the points to indicate main or branch."
+      ],
+      "cart": [
+        "Inspection trolley",
+        "The little trolley follows the chosen curve and changes heading along it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "道岔",
+      "Turnout"
+    ],
+    "hint": [
+      "先扳道岔，再让小车拐弯。",
+      "Set the points and send the trolley round."
+    ],
+    "paper": "#e6e7d9"
+  },
+  "keywords": "转辙器 尖轨 岔道 火车 轨道 railroad switch points turnout",
+  "poster": 0.409,
+  "scope": [
+    "示意尖轨横移和小车转向，简化辙叉间隙、车轮转动与联锁。",
+    "The trolley follows a preset curve. Frog gaps, wheel rotation and interlocking are simplified."
+  ],
+  "notes": {
+    "why": [
+      "道岔入口的两根尖轨由同一根拉杆带动。一根贴住基本轨时，另一根离开。车轮的轮缘受到引导，就沿着接通的轨道进入支线。",
+      "A tie bar moves the switch blades in unison. One closes against its stock rail and the other opens. The wheel flanges follow the selected route into the branch."
+    ],
+    "steps": [
+      [
+        "ties main",
+        "先在枕木上排好两根直轨。",
+        "Fit the straight rails to the sleepers."
+      ],
+      [
+        "branch",
+        "把前方曲轨接到分岔处。",
+        "Join the curve at the divergence."
+      ],
+      [
+        "bar switch",
+        "让两根尖轨的细端接上黄拉杆。",
+        "Link the blade tips to the yellow bar."
+      ],
+      [
+        "stand cart",
+        "装好标志，把小车放在岔口前。",
+        "Set the indicator and place the trolley before the points."
+      ]
+    ]
+  }
+}

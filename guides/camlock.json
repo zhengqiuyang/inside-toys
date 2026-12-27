@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Cam latch",
+    "intro": "Watch the red tongue behind the panel. A quarter turn clears the frame.",
+    "action": "Quarter turn",
+    "stages": [
+      "Latched",
+      "Turning",
+      "Clear"
+    ],
+    "parts": {
+      "panel": [
+        "Panel",
+        "The clear panel marks the barrel position."
+      ],
+      "strike": [
+        "Strike",
+        "The lip intercepts the tongue and keeps the panel closed."
+      ],
+      "barrel": [
+        "Barrel",
+        "The fixed barrel guides a separate spindle."
+      ],
+      "knob": [
+        "Knob",
+        "The knob shows the direction of the tongue behind it."
+      ],
+      "arm": [
+        "Tongue",
+        "The flat tongue turns through the same ninety degrees as the spindle."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "橱柜转舌锁",
+      "Cam latch"
+    ],
+    "hint": [
+      "拧四分之一圈",
+      "Quarter turn"
+    ],
+    "paper": "#e4e7ed"
+  },
+  "notes": {
+    "why": [
+      "旋钮和背面那片铁片共用一根轴。铁片横着就钩住门框，竖起来就能让门板通过。",
+      "The knob and tongue share a spindle. The horizontal tongue catches the frame. Upright it clears the opening."
+    ],
+    "steps": [
+      [
+        "panel",
+        "把门板放正，门框在右边。",
+        "Keep the frame on the right."
+      ],
+      [
+        "strike",
+        "把挡边固定在门框内侧。",
+        "Fix the strike to the edge of the frame."
+      ],
+      [
+        "barrel",
+        "把外筒套在中心安装位。",
+        "Seat the barrel at the centre."
+      ],
+      [
+        "knob",
+        "把前端旋钮的轴穿过锁筒。",
+        "Push the knob shaft through the barrel."
+      ],
+      [
+        "arm",
+        "红舌片朝右，锁到转轴背面。",
+        "Attach the red tongue to the back, pointing right."
+      ]
+    ]
+  },
+  "keywords": "门锁 储物柜 舌片 转闩 cabinet cam latch",
+  "scope": [
+    "用透明门板演示转舌行程，省略锁芯和紧固螺母。",
+    "The transparent panel reveals the cam. Key mechanism and fasteners are omitted."
+  ],
+  "poster": 0.871
+}

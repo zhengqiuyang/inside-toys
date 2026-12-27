@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Shuttle rally",
+    "intro": "Left lifts high and right plays a short return. Watch the cork flip to lead each flight.",
+    "action": "Rally",
+    "stages": [
+      "Serve",
+      "Clear",
+      "Block",
+      "Drop",
+      "Land"
+    ],
+    "parts": {
+      "cork": [
+        "Cork",
+        "A brief tumble follows each hit. The heavier cork leads once the shuttle settles."
+      ],
+      "feather": [
+        "Skirt",
+        "Ten vanes fan out. Air acting on the skirt helps turn the cork towards the direction of travel."
+      ],
+      "red": [
+        "Red racket",
+        "An upward lift sends the cork through a flip into a high arc."
+      ],
+      "blue": [
+        "Blue racket",
+        "A small blocking motion sends the shuttle back to land close to the net."
+      ],
+      "net": [
+        "Net",
+        "The white top tape marks the height to clear. The return passes much lower than the first shot."
+      ],
+      "court": [
+        "Court",
+        "Two short service lines flank the net. The return lands between it and the line on the left."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "羽毛球",
+      "Badminton"
+    ],
+    "hint": [
+      "左拍把球挑高，右拍轻轻一挡。换方向时，盯住软木球头，它会翻到前面。",
+      "Left lifts high and right plays a short return. Watch the cork flip to lead each flight."
+    ],
+    "paper": "#e0e8de"
+  },
+  "notes": {
+    "why": [
+      "羽裙张得宽，空气对它的阻力大。球头刚被拍子打得转向时，羽裙随后摆到后面，球头就会朝前飞。回拍那一下，看它怎样掉头。",
+      "The wide skirt creates considerable air resistance. When a hit reverses the shuttle, the skirt swings behind the cork. Watch it turn during the return."
+    ],
+    "steps": [
+      [
+        "court net",
+        "把球网立在两条白线之间。",
+        "Fit the net between the white lines."
+      ],
+      [
+        "red blue",
+        "红拍放左边，蓝拍放右边。",
+        "Set red at the left and blue at the right."
+      ],
+      [
+        "cork",
+        "让软木头靠近红拍拍面。",
+        "Place the cork by the red strings."
+      ],
+      [
+        "feather",
+        "把羽裙收窄的一端接到球头。",
+        "Fit the narrow end of the skirt to the cork."
+      ]
+    ]
+  },
+  "keywords": "羽毛球 对拍 翻转 阻力 shuttlecock badminton rally",
+  "scope": [
+    "羽裙简化为十片，翻转与飞行时序预设，不含真实气流计算。",
+    "Ten vanes represent the skirt. The flight and turnover are scripted without airflow simulation."
+  ],
+  "poster": 0.244
+}

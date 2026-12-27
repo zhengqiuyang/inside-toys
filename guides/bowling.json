@@ -1,0 +1,114 @@
+{
+  "english": {
+    "name": "Ten-pin bowling",
+    "intro": "Follow the blue ball past the head pin. What knocks the corner pins down, the ball or the other pins?",
+    "action": "Strike",
+    "stages": [
+      "Aim",
+      "Roll",
+      "Impact",
+      "Strike",
+      "Reset"
+    ],
+    "parts": {
+      "ball": [
+        "Ball",
+        "The approach is just right of centre. The ball clips one side of the head pin on its way into the second row."
+      ],
+      "pin1": [
+        "Pin 1",
+        "The head pin falls first, tipping back and left."
+      ],
+      "pin2": [
+        "Pin 2",
+        "The head pin sends this one towards the left."
+      ],
+      "pin3": [
+        "Pin 3",
+        "The ball squeezes past this pin on the right."
+      ],
+      "pin4": [
+        "Pin 4",
+        "Watch the outer left pin swing towards the corner."
+      ],
+      "pin5": [
+        "Pin 5",
+        "The centre pin is in the path of the ball and tips backwards."
+      ],
+      "pin6": [
+        "Pin 6",
+        "The right pin falls sideways towards the edge."
+      ],
+      "pin7": [
+        "Pin 7",
+        "The left corner falls even though the ball never reaches it."
+      ],
+      "pin8": [
+        "Pin 8",
+        "The inner left pin is pushed aside behind the ball."
+      ],
+      "pin9": [
+        "Pin 9",
+        "This inner pin in the back row falls to the right."
+      ],
+      "pin10": [
+        "Pin 10",
+        "Impacts from the nearer rows reach the far right corner."
+      ],
+      "lane": [
+        "Lane",
+        "Ten circular marks form a triangle. Each row adds one pin."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "保龄球",
+      "Bowling"
+    ],
+    "hint": [
+      "看蓝球从头瓶旁边钻进去。最后碰倒两边角瓶的是球，还是别的瓶子？",
+      "Follow the blue ball past the head pin. What knocks the corner pins down, the ball or the other pins?"
+    ],
+    "paper": "#e5e1d4"
+  },
+  "notes": {
+    "why": [
+      "球撞到头瓶的一侧，头瓶会一边移动一边翻倒。倒下的瓶子还能撞到旁边的瓶子，冲击就这样传到后排。留意最左边，球没碰它，它也倒了。",
+      "An off-centre hit makes the head pin move and tip. Falling pins knock their neighbours down in turn. Watch the left corner fall without the ball touching it."
+    ],
+    "steps": [
+      [
+        "lane",
+        "把画着十个圆点的一端转到远处。",
+        "Place the ten spots at the far end."
+      ],
+      [
+        "pin7 pin8 pin9 pin10",
+        "从后排开始，先立好四只。",
+        "Stand four pins along the back."
+      ],
+      [
+        "pin4 pin5 pin6",
+        "第三排的瓶子对着后排的空隙。",
+        "Set three over the gaps in the back row."
+      ],
+      [
+        "pin2 pin3 pin1",
+        "排好前面两排，尖端只留一只。",
+        "Fit two pins, then the head pin."
+      ],
+      [
+        "ball",
+        "把蓝球放在箭头前方。",
+        "Set the ball at the near end."
+      ]
+    ]
+  },
+  "keywords": "保龄球 碰撞 清瓶 全中 bowling strike pins",
+  "scope": [
+    "缩短球道，以分段动作演示一次全中，省略自动摆瓶机械。",
+    "A short lane and staged collisions show a strike. The pinsetter mechanism is omitted."
+  ],
+  "poster": 0.327
+}

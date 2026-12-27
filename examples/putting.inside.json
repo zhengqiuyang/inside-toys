@@ -1,0 +1,1561 @@
+{
+  "version": 1,
+  "id": "putting",
+  "name": "风车迷你高尔夫",
+  "intro": "推杆把白球送过风车前。看球从哪两片叶子之间钻过去，最后停在哪儿。",
+  "motion": "press",
+  "action": "推一杆",
+  "seconds": 3.639,
+  "stages": [
+    "瞄准",
+    "出杆",
+    "穿过",
+    "进洞",
+    "归球"
+  ],
+  "span": 11.861,
+  "expandedSpan": 17.732,
+  "view": [
+    0.709,
+    0.73,
+    1
+  ],
+  "parts": [
+    {
+      "id": "ball",
+      "name": "高尔夫球",
+      "note": "白球沿着浅色标线前进，到了黑色洞口，球心越过边沿就向下掉。",
+      "evidence": "illustrative",
+      "explode": [
+        0.538,
+        2.169,
+        1.772
+      ],
+      "shapes": [
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.287,
+          "color": "#fff9eb",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.025,
+            0.276
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.162229,
+            0.025,
+            0.223289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            36,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.262492,
+            0.025,
+            0.085289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            72,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.262492,
+            0.025,
+            -0.085289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            72,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0.162229,
+            0.025,
+            -0.223289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            36,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            0,
+            0.025,
+            -0.276
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            0,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.162229,
+            0.025,
+            -0.223289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -36,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.262492,
+            0.025,
+            -0.085289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            -180,
+            -72,
+            -180
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.262492,
+            0.025,
+            0.085289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -72,
+            0
+          ]
+        },
+        {
+          "type": "sphere",
+          "at": [
+            -0.162229,
+            0.025,
+            0.223289
+          ],
+          "radius": 0.022,
+          "color": "#c5d0cd",
+          "material": "plastic",
+          "rotate": [
+            0,
+            -36,
+            0
+          ]
+        },
+        {
+          "type": "torus",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.281,
+          "wire": 0.016,
+          "color": "#2276ac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            33
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            -2.79,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.198,
+          "move": [
+            -2.79,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.343,
+          "move": [
+            -1.068,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -343.774677
+          ]
+        },
+        {
+          "t": 0.488,
+          "move": [
+            0.424,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -641.632876
+          ]
+        },
+        {
+          "t": 0.618,
+          "move": [
+            1.739,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -904.15535
+          ]
+        },
+        {
+          "t": 0.746,
+          "move": [
+            2.729,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -1101.795844
+          ]
+        },
+        {
+          "t": 0.807,
+          "move": [
+            3.185,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -1192.830253
+          ]
+        },
+        {
+          "t": 0.833,
+          "move": [
+            3.333,
+            -1.088,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -1222.376509
+          ]
+        },
+        {
+          "t": 0.868,
+          "move": [
+            3.333,
+            -1.222,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -1222.376509
+          ]
+        },
+        {
+          "t": 0.914,
+          "move": [
+            3.333,
+            -1.222,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -1222.376509
+          ]
+        },
+        {
+          "t": 0.938,
+          "move": [
+            1.117,
+            -1.222,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            -779.981221
+          ]
+        },
+        {
+          "t": 0.972,
+          "move": [
+            -2.79,
+            -1.222,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            -2.79,
+            -0.908,
+            0.418
+          ],
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "club",
+      "name": "短推杆",
+      "note": "球杆下端有个平头，摆到白球后方的一刻，杆头离草面很近。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.438,
+        0.248,
+        0.486
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "size": [
+            0.212,
+            0.357,
+            0.824
+          ],
+          "round": 0.087,
+          "color": "#c5d0cd",
+          "material": "steel"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.293,
+            1.4525,
+            -0.2125
+          ],
+          "radius": 0.054,
+          "height": 2.907599,
+          "color": "#c5d0cd",
+          "material": "steel",
+          "rotate": [
+            -1.438659,
+            -0.146485,
+            11.627116
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.525,
+            2.5735,
+            -0.2425
+          ],
+          "radius": 0.113,
+          "height": 0.896742,
+          "color": "#1c3954",
+          "material": "plastic",
+          "rotate": [
+            -1.469711,
+            -0.145652,
+            11.31873
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            0.012,
+            0.434
+          ],
+          "size": [
+            0.148,
+            0.196,
+            0.077
+          ],
+          "round": 0.037,
+          "color": "#ff9e14",
+          "material": "plastic"
+        }
+      ],
+      "at": [
+        -3.175,
+        -0.964,
+        0.418
+      ],
+      "pivot": [
+        -0.543,
+        2.748,
+        -0.241
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            0,
+            0,
+            -9
+          ]
+        },
+        {
+          "t": 0.118,
+          "rotate": [
+            0,
+            0,
+            -23
+          ]
+        },
+        {
+          "t": 0.198,
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.276,
+          "rotate": [
+            0,
+            0,
+            22
+          ]
+        },
+        {
+          "t": 0.405,
+          "rotate": [
+            0,
+            0,
+            -9
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            0,
+            0,
+            -9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mill",
+      "name": "四叶风车",
+      "note": "四片叶子等距装在横轴上。白球通过时，叶片一片刚扫过，另一片还没来。",
+      "evidence": "illustrative",
+      "explode": [
+        1.444,
+        1.33,
+        0.793
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            1.126,
+            0
+          ],
+          "radius": 0.069,
+          "height": 2.194,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.017,
+            1.536,
+            0.164
+          ],
+          "size": [
+            0.118,
+            1.322,
+            0.501
+          ],
+          "round": 0.045,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            1.127,
+            0.154
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#f56955",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            1.536,
+            0.154
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#f56955",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            1.945,
+            0.154
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#f56955",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            1.126
+          ],
+          "radius": 0.069,
+          "height": 2.194,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.017,
+            -0.164,
+            1.536
+          ],
+          "size": [
+            0.118,
+            1.322,
+            0.501
+          ],
+          "round": 0.045,
+          "color": "#e43a22",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            -0.154,
+            1.127
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            -0.154,
+            1.536
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            -0.154,
+            1.945
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            -1.126,
+            0
+          ],
+          "radius": 0.069,
+          "height": 2.194,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.017,
+            -1.536,
+            -0.164
+          ],
+          "size": [
+            0.118,
+            1.322,
+            0.501
+          ],
+          "round": 0.045,
+          "color": "#fff3d6",
+          "material": "plastic",
+          "rotate": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            -1.127,
+            -0.154
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#f56955",
+          "material": "plastic",
+          "rotate": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            -1.536,
+            -0.154
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#f56955",
+          "material": "plastic",
+          "rotate": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            -1.945,
+            -0.154
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#f56955",
+          "material": "plastic",
+          "rotate": [
+            180,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            -1.126
+          ],
+          "radius": 0.069,
+          "height": 2.194,
+          "color": "#943e21",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.017,
+            0.164,
+            -1.536
+          ],
+          "size": [
+            0.118,
+            1.322,
+            0.501
+          ],
+          "round": 0.045,
+          "color": "#e43a22",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            0.154,
+            -1.127
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            0.154,
+            -1.536
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            0.083,
+            0.154,
+            -1.945
+          ],
+          "size": [
+            0.047,
+            0.094,
+            0.49
+          ],
+          "round": 0.019,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "rotate": [
+            -90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.316,
+          "height": 0.364,
+          "color": "#2276ac",
+          "material": "plastic",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.221,
+            0,
+            0
+          ],
+          "radius": 0.146,
+          "height": 0.143,
+          "color": "#ffbd3d",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        }
+      ],
+      "at": [
+        0.392,
+        1.211,
+        -0.907
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -81,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            279,
+            0,
+            0
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "tower",
+      "name": "磨坊塔",
+      "note": "小塔偏在球道后侧，一根横轴把叶片送到球道边上。",
+      "evidence": "illustrative",
+      "explode": [
+        -1.747,
+        0.938,
+        -0.923
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            -0.486,
+            0.248,
+            -0.907
+          ],
+          "radius": 0.821,
+          "height": 2.962,
+          "color": "#fff9eb",
+          "material": "plastic",
+          "topRadius": 0.509
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -0.486,
+            2.137,
+            -0.907
+          ],
+          "radius": 0.817,
+          "height": 0.894,
+          "color": "#e43a22",
+          "material": "plastic",
+          "topRadius": 0.062
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            0.08,
+            1.211,
+            -0.907
+          ],
+          "radius": 0.163,
+          "height": 0.826,
+          "color": "#c78029",
+          "material": "brass",
+          "rotate": [
+            0,
+            0,
+            90
+          ]
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.476,
+            -0.677,
+            -0.178
+          ],
+          "size": [
+            0.299,
+            0.419,
+            0.146
+          ],
+          "round": 0.064,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.476,
+            0.141,
+            -0.255
+          ],
+          "size": [
+            0.299,
+            0.419,
+            0.146
+          ],
+          "round": 0.064,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.476,
+            0.959,
+            -0.332
+          ],
+          "size": [
+            0.299,
+            0.419,
+            0.146
+          ],
+          "round": 0.064,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            -0.486,
+            1.668,
+            -0.907
+          ],
+          "radius": 0.566,
+          "wire": 0.094,
+          "color": "#1c3954",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "cup",
+      "name": "球洞和旗杆",
+      "note": "红旗标记终点，旗杆稍靠后，白球从圆孔的左侧滚进去。",
+      "evidence": "illustrative",
+      "explode": [
+        1.473,
+        0.578,
+        -1.178
+      ],
+      "shapes": [
+        {
+          "type": "cylinder",
+          "at": [
+            3.333,
+            -1.196,
+            0.418
+          ],
+          "radius": 0.438,
+          "height": 0.047,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "torus",
+          "at": [
+            3.333,
+            -1.171,
+            0.418
+          ],
+          "radius": 0.441,
+          "wire": 0.036,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.459,
+            0.137,
+            -0.138
+          ],
+          "radius": 0.059,
+          "height": 2.762,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "sphere",
+          "at": [
+            3.459,
+            1.511,
+            -0.138
+          ],
+          "radius": 0.109,
+          "color": "#ffbd3d",
+          "material": "plastic"
+        },
+        {
+          "type": "profile",
+          "at": [
+            3.459,
+            1.231,
+            -0.138
+          ],
+          "points": [
+            [
+              -0.024,
+              0.205
+            ],
+            [
+              -0.867,
+              0
+            ],
+            [
+              0,
+              -0.297
+            ]
+          ],
+          "depth": 0.049,
+          "color": "#e43a22",
+          "material": "plastic"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "直道草坪",
+      "note": "浅色短线对着球洞。球落下后藏进台面，下一杆才在原位露出来。",
+      "evidence": "illustrative",
+      "explode": [
+        0,
+        -2.491,
+        -0.149
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.812,
+            0
+          ],
+          "size": [
+            8.933,
+            0.605,
+            4.655
+          ],
+          "round": 0.271,
+          "color": "#1c3954",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.448,
+            0
+          ],
+          "size": [
+            9.225,
+            0.428,
+            4.819
+          ],
+          "round": 0.181,
+          "color": "#943e21",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.244,
+            0
+          ],
+          "size": [
+            8.909,
+            0.072,
+            4.503
+          ],
+          "round": 0.035,
+          "color": "#248e5d",
+          "material": "plastic"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.606975,
+            -1.712,
+            -1.672193
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            -3.606975,
+            -1.712,
+            1.672193
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.606975,
+            -1.712,
+            -1.672193
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "cylinder",
+          "at": [
+            3.606975,
+            -1.712,
+            1.672193
+          ],
+          "radius": 0.207,
+          "height": 0.137,
+          "color": "#1c3954",
+          "material": "rubber"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.813,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -2.392,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.971,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.55,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -1.129,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.708,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            -0.287,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.134,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.555,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0.976,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.397,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            1.818,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            2.239,
+            -1.207,
+            0.418
+          ],
+          "size": [
+            0.224,
+            0.023,
+            0.033
+          ],
+          "round": 0.011,
+          "color": "#fff3d6",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.199,
+            -2.286
+          ],
+          "size": [
+            9.194,
+            0.272,
+            0.206
+          ],
+          "round": 0.088,
+          "color": "#df9952",
+          "material": "plastic"
+        },
+        {
+          "type": "box",
+          "at": [
+            0,
+            -1.199,
+            2.286
+          ],
+          "size": [
+            9.194,
+            0.272,
+            0.206
+          ],
+          "round": 0.088,
+          "color": "#df9952",
+          "material": "plastic"
+        }
+      ]
+    }
+  ]
+}

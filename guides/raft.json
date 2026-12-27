@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Inflatable raft",
+    "intro": "Pull the orange loop. The folded tubes spread apart and the canopy lifts.",
+    "action": "Pull to inflate",
+    "stages": [
+      "Packed",
+      "Fill",
+      "Open"
+    ],
+    "parts": {
+      "bag": [
+        "Pack",
+        "The cylinder is secured inside the pack."
+      ],
+      "cord": [
+        "Pull cord",
+        "Pulling the ring opens the valve."
+      ],
+      "floor": [
+        "Floor and tube",
+        "The ring expands and holds the edge open."
+      ],
+      "rim": [
+        "Top tube",
+        "The ring expands and holds the edge open."
+      ],
+      "tent": [
+        "Canopy",
+        "Inflated arches raise the canopy."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "充气筏",
+      "Inflatable raft"
+    ],
+    "hint": [
+      "拉绳充气",
+      "Pull to inflate"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "气体从瓶里进入柔软的气室，浮筒展开，排开了更多的水。浮筒接着把篷顶支起来。",
+      "Gas expands the flexible tubes. The larger tubes displace more water and support the canopy."
+    ],
+    "steps": [
+      [
+        "bag",
+        "把气瓶装在底包边缘。",
+        "Clip the cylinder to the pack."
+      ],
+      [
+        "cord",
+        "接上拉环。",
+        "Hook on the pull ring."
+      ],
+      [
+        "floor",
+        "铺开带有浮筒的底布。",
+        "Spread the lower tube and floor."
+      ],
+      [
+        "rim",
+        "把第二层浮筒叠在上面。",
+        "Stack the upper tube."
+      ],
+      [
+        "tent",
+        "把篷布接在浮筒上沿。",
+        "Join the canopy to the upper rim."
+      ]
+    ]
+  },
+  "keywords": "气室 充气筏 拉索 raft inflatable canopy",
+  "scope": [
+    "玩具演示展开顺序，气路简化。",
+    "Toy deployment sequence with plumbing omitted."
+  ],
+  "poster": 1
+}

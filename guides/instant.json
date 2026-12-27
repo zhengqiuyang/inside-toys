@@ -1,0 +1,91 @@
+{
+  "english": {
+    "name": "Instant camera",
+    "action": "Eject",
+    "stages": [
+      "Release",
+      "Feed",
+      "Spread",
+      "Eject",
+      "Reset"
+    ],
+    "intro": "Press the orange button and follow the print between the rollers.",
+    "parts": {
+      "button": [
+        "Shutter release",
+        "The release triggers exposure. A pick then feeds the sheet into the rollers."
+      ],
+      "camera": [
+        "Body and lens",
+        "The film pack sits behind the lens. A narrow slot runs along the top."
+      ],
+      "cassette": [
+        "Film pack",
+        "The front sheet feeds first. A spring plate brings the rest of the stack forward."
+      ],
+      "rear": [
+        "Rear roller",
+        "Two rollers turn in opposite directions to feed the sheet out."
+      ],
+      "front": [
+        "Front roller",
+        "The nip applies even pressure to spread developer through the sheet."
+      ],
+      "print": [
+        "Instant print",
+        "A border holds the developer pod. The image takes time to appear after ejection."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "即拍相机",
+      "Instant"
+    ],
+    "hint": [
+      "按过橙色快门，看看照片从哪两根滚轮之间冒出来。",
+      "Press the orange button and follow the print between the rollers."
+    ],
+    "paper": "#eae4db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "曝光之后，滚轮夹住相纸往外送。它们还把封在相纸边缘的药剂挤开，铺到影像区域。",
+      "After exposure, rollers carry the sheet outside. Their pressure also bursts a pod of developer and spreads it across the image area."
+    ],
+    "steps": [
+      [
+        "camera",
+        "把相机摆正，让出片口朝上。",
+        "Stand the camera with the exit slot at the top."
+      ],
+      [
+        "cassette",
+        "相纸盒放在镜头后面。",
+        "Seat the pack behind the lens."
+      ],
+      [
+        "rear front",
+        "把两根压辊平行装在出片口下方。",
+        "Fit both rollers in parallel below the slot."
+      ],
+      [
+        "print",
+        "相纸上沿对准两根滚轮中间的缝。",
+        "Set the leading edge between the rollers."
+      ],
+      [
+        "button",
+        "橙色快门键放进右侧圆孔。",
+        "Fit the orange release on the right."
+      ]
+    ]
+  },
+  "keywords": "拍照 即拍 吐片 相机 即时摄影 instant print camera rollers",
+  "scope": [
+    "直接显示完成的照片，省略曝光、化学显影和送片拨爪。",
+    "The finished print is shown immediately. Exposure, chemical development and the pick mechanism are omitted."
+  ],
+  "poster": 0.655
+}

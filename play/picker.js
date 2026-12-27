@@ -200,8 +200,13 @@
             const terms = names.get(id);
             if (normalize(id) === normalized) return 0;
             if (terms.includes(normalized)) return 1;
-            if (terms.some((s) => s.startsWith(normalized))) return 2;
-            return terms.some((s) => s.includes(normalized)) ? 3 : 4;
+            let best = Number.MAX_SAFE_INTEGER;
+            for (const term of terms) {
+              if (!term.includes(normalized)) continue;
+              // Short names beat longer titles that mention the same object.
+              best = Math.min(best, 2 + term.length * 2 + (term.startsWith(normalized) ? 0 : 1));
+            }
+            return best;
           };
           cards.sort((a, b) => score(a) - score(b));
         }
@@ -376,6 +381,9 @@
     function history() {
       if (mode === 'unplayed' && app.classList.contains('browsing')) draw();
     }
-    return { bind, open, leave, key, remember, compare, paper, history };
+    function groupIds() {
+      return mode.startsWith('topic-') ? cards.map((o) => o.id) : null;
+    }
+    return { bind, open, leave, key, remember, compare, paper, history, groupIds };
   };
 })(globalThis);

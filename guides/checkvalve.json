@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Ball check valve",
+    "intro": "Water from the left lifts the ball off its seat. Stop pumping and it seals again.",
+    "action": "Pump",
+    "stages": [
+      "Shut",
+      "Open",
+      "Reseat"
+    ],
+    "parts": {
+      "tube": [
+        "Valve body",
+        "The wider centre leaves room for the ball to move."
+      ],
+      "seat": [
+        "Seat",
+        "The aperture is smaller than the ball."
+      ],
+      "ball": [
+        "Ball",
+        "Sufficient pressure moves the ball right and opens a path around it."
+      ],
+      "spring": [
+        "Return spring",
+        "The spring reseats the ball as the pressure difference falls."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "钢珠止回阀",
+      "Ball check valve"
+    ],
+    "hint": [
+      "压水",
+      "Pump"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "正向压差克服弹簧力，钢珠离座。反过来施压，水反而把球压得更紧。",
+      "Forward pressure can overcome the spring. Reverse pressure pushes the ball more firmly against the seat."
+    ],
+    "steps": [
+      [
+        "tube",
+        "把带箭头的阀体放平。",
+        "Lay the body with the arrow pointing right."
+      ],
+      [
+        "seat",
+        "让橙色座圈靠近左端。",
+        "Fit the orange seat near the inlet."
+      ],
+      [
+        "ball",
+        "把球贴在阀座右面。",
+        "Place the ball against the seat."
+      ],
+      [
+        "spring",
+        "让弹簧抵在球和右端之间。",
+        "Fit the spring between ball and outlet."
+      ]
+    ]
+  },
+  "keywords": "单向阀 止回阀 弹簧 压差 check valve one way flow",
+  "scope": [
+    "只画阀件位移，流体与密封面细节未画。",
+    "Valve travel is shown without flow or seal deformation."
+  ],
+  "poster": 0.359
+}

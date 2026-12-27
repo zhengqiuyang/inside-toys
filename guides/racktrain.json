@@ -1,0 +1,89 @@
+{
+  "english": {
+    "name": "Rack railway",
+    "action": "Climb",
+    "stages": [
+      "Foot",
+      "Climb",
+      "Halfway",
+      "Approach",
+      "Summit"
+    ],
+    "intro": "Slide the train uphill. Open the cab to find the pinion running on a rack between the rails.",
+    "parts": {
+      "hill": [
+        "Slope and piers",
+        "Rising piers keep the grade constant."
+      ],
+      "rail": [
+        "Running rails",
+        "Two rails carry the wheels and the sleepers maintain their spacing."
+      ],
+      "rack": [
+        "Centre rack",
+        "Upward teeth form a fixed rack between the rails."
+      ],
+      "gear": [
+        "Pinion",
+        "Each passing tooth advances the train by one pitch. A red dot marks a tooth."
+      ],
+      "rear": [
+        "Rear wheels",
+        "The rear pair runs on the smooth rails."
+      ],
+      "front": [
+        "Front wheels",
+        "Front wheels guide the body. The central pinion supplies traction."
+      ],
+      "car": [
+        "Mountain coach",
+        "A third axle under the coach carries the pinion. Open the body to inspect its mesh."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "齿轨车",
+      "Rack train"
+    ],
+    "hint": [
+      "看小齿轮怎样沿斜坡往上爬。",
+      "Follow the pinion up the slope."
+    ],
+    "paper": "#e2e9e1"
+  },
+  "keywords": "登山 齿条 齿轨铁路 小火车 cog railway rack train",
+  "poster": 0.543,
+  "scope": [
+    "按齿距联动位移与转角，简化轮齿和轮轴支承。",
+    "Pinion travel follows tooth pitch with simplified teeth and axle supports."
+  ],
+  "notes": {
+    "why": [
+      "列车两侧的车轮承重，中间的小齿轮咬住固定齿条。轮齿向坡下推，齿条反过来给车一个向坡上的力，让列车能爬上较陡的坡。",
+      "The running wheels carry the load. The pinion pushes downhill on the fixed rack, which exerts an uphill force on the train. This gives positive traction on a steep grade."
+    ],
+    "steps": [
+      [
+        "hill rail",
+        "把双轨顺着桥脚铺在斜坡上。",
+        "Run both rails along the piers."
+      ],
+      [
+        "rack",
+        "齿条居中，齿尖朝上。",
+        "Centre the rack with teeth up."
+      ],
+      [
+        "rear front gear",
+        "车轮落在钢轨上，驱动轮对准齿条。",
+        "Seat the wheels and mesh the central pinion."
+      ],
+      [
+        "car",
+        "把车厢接回三根轴上方。",
+        "Fit the coach above the three axles."
+      ]
+    ]
+  }
+}

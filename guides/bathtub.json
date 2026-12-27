@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Pop-up drain",
+    "intro": "The duck follows the water down. Turn the tub to see which way the stopper moves first.",
+    "action": "Drain tub",
+    "stages": [
+      "Full",
+      "Pop",
+      "Drain"
+    ],
+    "parts": {
+      "bowl": [
+        "Tub",
+        "The outlet sits near one end."
+      ],
+      "seat": [
+        "Outlet",
+        "A pipe connects beneath the dark ring."
+      ],
+      "plug": [
+        "Plug",
+        "A press past the catch releases the plug."
+      ],
+      "water": [
+        "Water",
+        "The water falls once the gap opens."
+      ],
+      "duck": [
+        "Duck",
+        "The duck comes to rest on the floor."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "浴缸弹跳塞",
+      "Pop-up drain"
+    ],
+    "hint": [
+      "按下放水",
+      "Drain tub"
+    ],
+    "paper": "#e4f0ee"
+  },
+  "notes": {
+    "why": [
+      "塞帽压紧密封圈时，水留在缸里。再按一下，弹簧把塞帽顶开，水就从周围的缝里流走了。",
+      "The cap rests against a seal. A second push lets a spring lift it so water can escape around the edge."
+    ],
+    "steps": [
+      [
+        "bowl",
+        "把缸壁围在底板四周。",
+        "Fit the rim around the floor."
+      ],
+      [
+        "seat",
+        "在右侧装入排水口。",
+        "Seat the outlet on the right."
+      ],
+      [
+        "plug",
+        "将塞杆插入排水口。",
+        "Fit the stopper into the outlet."
+      ],
+      [
+        "water",
+        "沿缸壁放入蓝色水面。",
+        "Lower the blue insert between the walls."
+      ],
+      [
+        "duck",
+        "把鸭子放在水面上。",
+        "Float the duck on top."
+      ]
+    ]
+  },
+  "keywords": "鸭子 水塞 排水口 浴室 bath plug duck",
+  "scope": [
+    "用薄板表示水面，暗装卡扣从略。",
+    "A moving surface represents water. The catch is omitted."
+  ],
+  "poster": 0.235
+}

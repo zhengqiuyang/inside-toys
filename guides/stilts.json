@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Stilt walker",
+    "intro": "Follow the rubber feet. Blue lifts first and red waits for it to land. The shoulders sway from side to side.",
+    "action": "Walk",
+    "stages": [
+      "Ready",
+      "Step",
+      "Shift",
+      "Close",
+      "Reset"
+    ],
+    "parts": {
+      "torso": [
+        "Walker",
+        "The shoulders shift towards the supporting side. The torso follows the midpoint of the two poles."
+      ],
+      "near": [
+        "Red stilt",
+        "Red lifts after blue lands. The footrest projects inwards from its pole."
+      ],
+      "nearleg": [
+        "Near leg",
+        "The leg shortens as the platform rises."
+      ],
+      "neararm": [
+        "Red-side arm",
+        "The hand and foot stay on the same red pole."
+      ],
+      "far": [
+        "Blue stilt",
+        "Blue starts the walk. Pole, platform and shoe rise together before landing by the next mark."
+      ],
+      "farleg": [
+        "Far leg",
+        "The foot moves ahead of the hips and waits there for the torso."
+      ],
+      "fararm": [
+        "Blue-side arm",
+        "The other hand reaches forwards as the blue pole advances."
+      ],
+      "walk": [
+        "Walkway",
+        "Staggered dots make it easier to see which stilt is moving."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "高跷",
+      "Stilts"
+    ],
+    "hint": [
+      "看两只橡胶脚。蓝脚先离地，红脚等它落稳才迈出去。小人的肩膀也跟着左右晃。",
+      "Follow the rubber feet. Blue lifts first and red waits for it to land. The shoulders sway from side to side."
+    ],
+    "paper": "#eee5ce"
+  },
+  "notes": {
+    "why": [
+      "橡胶脚落地时，摩擦力让杆底暂时停在原地。小人先把重心移向支撑的一侧，另一边的杆和脚才能一起抬起来。看脚下的圆点就能分清先后。",
+      "Friction helps a planted rubber tip stay put. Shifting weight towards that side frees the other foot and pole to rise together. The dots reveal the order of the steps."
+    ],
+    "steps": [
+      [
+        "walk",
+        "把红蓝点位沿长边排开。",
+        "Set out the walkway with its alternating dots."
+      ],
+      [
+        "near far",
+        "让两根高跷的踏板都朝内。",
+        "Turn both footrests inwards."
+      ],
+      [
+        "nearleg farleg",
+        "把两条裤腿接到踏板上的鞋子。",
+        "Fit the legs to the shoes on the platforms."
+      ],
+      [
+        "torso neararm fararm",
+        "接好上身，手臂连到各自的杆上。",
+        "Seat the torso and connect the arms to their poles."
+      ]
+    ]
+  },
+  "keywords": "高跷 步态 平衡 交替 stilts balance walk",
+  "scope": [
+    "交替步态用分段位移表示，四肢长度变化示意屈伸，末尾整体归位。",
+    "Scripted steps and variable limb lengths represent flexion. The full toy resets at the end."
+  ],
+  "poster": 0.459
+}

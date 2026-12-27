@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Optical trackball",
+    "action": "Spin",
+    "stages": [
+      "Start",
+      "Speed up",
+      "Turn",
+      "Coast",
+      "Stop"
+    ],
+    "intro": "Follow one yellow speck until it rolls underneath.",
+    "parts": {
+      "sphere": [
+        "Speckled trackball",
+        "Fingers turn the ball directly. Its contrasting speckles let the sensor track surface motion."
+      ],
+      "frame": [
+        "Stationary base",
+        "The body stays on the desk. Two buttons sit to the left of a large ball socket."
+      ],
+      "rests": [
+        "Three supports",
+        "Three small contacts support the ball, leaving a gap above the optical sensor."
+      ],
+      "sensor": [
+        "Optical sensor",
+        "An LED lights a patch of surface texture for the sensor to sample repeatedly."
+      ],
+      "pattern": [
+        "Illuminated patch",
+        "The illuminated patch stays over the sensor while different speckles pass through it."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "轨迹球",
+      "Trackball"
+    ],
+    "hint": [
+      "拨动红球，挑一个黄点，看看它什么时候转到底下。",
+      "Follow one yellow speck until it rolls underneath."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "底座不用移动，手指直接滚动球体。读头对比前后两次看到的斑点位置，算出指针该往哪里走。",
+      "The base stays still while a finger turns the ball. A sensor compares successive views of the speckles to determine pointer motion."
+    ],
+    "steps": [
+      [
+        "frame",
+        "底座放平，圆孔朝上。",
+        "Set the body down with the socket up."
+      ],
+      [
+        "rests",
+        "三个支点均匀放在圆座里。",
+        "Space the three contacts around the socket."
+      ],
+      [
+        "sensor",
+        "把光学读头对准球底，镜片朝上。",
+        "Aim the sensor lens at the underside of the ball."
+      ],
+      [
+        "pattern",
+        "光斑对准镜片和滚球之间。",
+        "Align the light patch between the lens and ball."
+      ],
+      [
+        "sphere",
+        "把轨迹球放回三个支点上。",
+        "Lower the ball onto all three supports."
+      ]
+    ]
+  },
+  "keywords": "轨迹球 电脑 鼠标 光学传感 斑点 trackball optical sensor ball",
+  "scope": [
+    "放大了球面斑点和光斑，没有计算实际的光学图像。",
+    "The speckles and light patch are enlarged. No optical image is calculated."
+  ],
+  "poster": 0.363
+}

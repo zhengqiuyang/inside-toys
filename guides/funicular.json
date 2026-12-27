@@ -1,0 +1,93 @@
+{
+  "english": {
+    "name": "Water-balance funicular",
+    "action": "Depart",
+    "stages": [
+      "Fill",
+      "Descend",
+      "Meet",
+      "Arrive",
+      "Drain"
+    ],
+    "intro": "Fill the red car at the summit. As its tank gets heavier, it descends and pulls the blue car up the other track.",
+    "parts": {
+      "track": [
+        "Twin incline",
+        "Two tracks allow the cars to pass without sharing rails."
+      ],
+      "wheel": [
+        "Summit sheave",
+        "A half turn around the summit sheave sends the rope back down the opposite track."
+      ],
+      "marker": [
+        "Sheave marker",
+        "The red marker shows how far the rope has turned the sheave."
+      ],
+      "blue": [
+        "Blue carriage",
+        "The lighter blue car is pulled uphill by its heavier partner."
+      ],
+      "rope-b": [
+        "Blue cable",
+        "The exposed cable changes length in step with the car, opposite to its partner."
+      ],
+      "red": [
+        "Ballast car",
+        "The red car gains ballast at the top and descends under gravity."
+      ],
+      "rope-a": [
+        "Red cable",
+        "The exposed cable changes length in step with the car, opposite to its partner."
+      ],
+      "tank": [
+        "Ballast level",
+        "The blue strip represents ballast in the red car. Draining it at the foot reduces the weight."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "水箱缆车",
+      "Funicular"
+    ],
+    "hint": [
+      "拖到半程，看两辆车怎样交会。",
+      "Stop at halfway to see the cars pass."
+    ],
+    "paper": "#e5eadd"
+  },
+  "keywords": "斜坡 铁路 山地 缆索 水箱 升降 water ballast funicular inclined train",
+  "poster": 0.378,
+  "scope": [
+    "用水位条和等距位移表示水箱平衡式缆车，省略制动与供排水管路。",
+    "A fill bar and equal travel illustrate water ballast. Brakes and plumbing are omitted."
+  ],
+  "notes": {
+    "why": [
+      "山顶车装水增重后，下坡方向的拉力大于另一辆车。两辆车由同一根缆索连接，红车下行多远，蓝车就上行多远。红车到山脚后放掉配重水。",
+      "Water ballast makes the upper car heavier. Its downhill pull raises the other car by the same distance along the track. At the foot the ballast tank drains."
+    ],
+    "steps": [
+      [
+        "track wheel marker",
+        "把绳轮放在两条轨道的上端。",
+        "Fit the sheave at the top of the incline."
+      ],
+      [
+        "rope-a rope-b",
+        "从绳轮两边各引出一段缆索。",
+        "Run one line down each side."
+      ],
+      [
+        "red blue",
+        "红车放在山顶，蓝车放在山脚。",
+        "Set the red car high and the blue one low."
+      ],
+      [
+        "tank",
+        "把水位条放回红车侧面的窗口。",
+        "Fit the level strip to the red car."
+      ]
+    ]
+  }
+}

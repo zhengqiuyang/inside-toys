@@ -1,0 +1,84 @@
+{
+  "english": {
+    "name": "Suction cup",
+    "intro": "Lower the handle. The middle rises but the rim stays on the glass.",
+    "action": "Lock",
+    "stages": [
+      "Rest",
+      "Lift",
+      "Release"
+    ],
+    "parts": {
+      "glass": [
+        "Plate",
+        "A smooth plate lets the soft rim seal."
+      ],
+      "cup": [
+        "Cup",
+        "The rim stays down and the centre lifts with the rod."
+      ],
+      "rim": [
+        "Collar",
+        "The collar braces the outer edge and supports the lever."
+      ],
+      "rod": [
+        "Pull rod",
+        "The cam bears on the support and lifts the pull rod."
+      ],
+      "lever": [
+        "Cam lever",
+        "The eccentric hub changes the axle height as it turns."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "真空吸盘",
+      "Suction cup"
+    ],
+    "hint": [
+      "压下手柄",
+      "Lock"
+    ],
+    "paper": "#f3e9da"
+  },
+  "notes": {
+    "why": [
+      "边缘密封时，提起中心会增大内部空间，使里面的气压降低。外侧的大气压就把吸盘压在平板上。",
+      "Raising the sealed centre increases the enclosed volume and lowers the pressure. Outside air presses the cup against the plate."
+    ],
+    "steps": [
+      [
+        "glass",
+        "把透明板放平。",
+        "Lay the transparent plate flat."
+      ],
+      [
+        "cup",
+        "宽口贴在平板上。",
+        "Place the broad lip on the plate."
+      ],
+      [
+        "rim",
+        "套入压圈，两边耳板朝上。",
+        "Fit the collar with its lugs up."
+      ],
+      [
+        "rod",
+        "把拉杆穿到吸盘中心。",
+        "Connect the rod to the centre."
+      ],
+      [
+        "lever",
+        "把扳手销轴接到拉杆顶端。",
+        "Fit the lever pin to the top of the rod."
+      ]
+    ]
+  },
+  "keywords": "真空 负压 玻璃 吸盘 vacuum suction rubber",
+  "scope": [
+    "拉杆行程放大，偏心接触和密封圈形变为示意。",
+    "Travel is exaggerated. Cam contact and seal deformation are illustrative."
+  ],
+  "poster": 0.23
+}

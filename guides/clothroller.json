@@ -1,0 +1,91 @@
+{
+  "english": {
+    "name": "Lint roller",
+    "intro": "Roll from left to right. The thread sticks on contact and follows the drum around.",
+    "action": "Roll",
+    "stages": [
+      "Approach",
+      "Pick up",
+      "Lift"
+    ],
+    "parts": {
+      "mat": [
+        "Cloth",
+        "Coloured threads rest on a dark piece of fabric."
+      ],
+      "handle": [
+        "Handle",
+        "The handle travels straight ahead. The drum spins around its axle."
+      ],
+      "roller": [
+        "Adhesive roll",
+        "Sticky paper covers the cylinder. A used layer can peel away."
+      ],
+      "lint0": [
+        "Lint 1",
+        "On contact the thread travels with the roll."
+      ],
+      "lint1": [
+        "Lint 2",
+        "On contact the thread travels with the roll."
+      ],
+      "lint2": [
+        "Lint 3",
+        "On contact the thread travels with the roll."
+      ],
+      "lint3": [
+        "Lint 4",
+        "On contact the thread travels with the roll."
+      ],
+      "lint4": [
+        "Lint 5",
+        "On contact the thread travels with the roll."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "粘毛滚筒",
+      "Lint roller"
+    ],
+    "hint": [
+      "滚过去",
+      "Roll"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "滚筒往前走，胶面依次接触布上的线头。胶面对线头的黏附力足够大，就能把它们带走。",
+      "The rolling surface contacts each thread in turn. Strong enough adhesion lifts the threads off the cloth."
+    ],
+    "steps": [
+      [
+        "mat",
+        "把布面平铺在滚筒下面。",
+        "Lay the fabric flat."
+      ],
+      [
+        "handle",
+        "滚轴穿过纸筒中心。",
+        "Thread the axle through the core."
+      ],
+      [
+        "roller",
+        "胶面朝外，装上两边轴套。",
+        "Fit both end caps with the sticky face out."
+      ],
+      [
+        "lint0 lint1 lint2 lint3 lint4",
+        "把五根线头错开放在布上。",
+        "Scatter five threads on the cloth."
+      ]
+    ]
+  },
+  "keywords": "粘尘纸 胶辊 滚毛器 lint roller sticky brush",
+  "scope": [
+    "圆筒按无滑动滚动，线头接触后直接附着。",
+    "The cylinder rolls without slipping. Threads attach at contact."
+  ],
+  "poster": 0.61
+}

@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Reflex bag",
+    "intro": "The red glove taps once and pulls back. Count the swings before the bag settles over the yellow dot.",
+    "action": "Tap",
+    "stages": [
+      "Ready",
+      "Tap",
+      "Return",
+      "Oscillate",
+      "Rest"
+    ],
+    "parts": {
+      "bag": [
+        "Bag",
+        "The bag swings past centre after the glove retreats. The pale band shows the changing angle."
+      ],
+      "rod": [
+        "Stem",
+        "The bag is fixed to a long stem. A small turn at its base moves the top a considerable distance."
+      ],
+      "spring": [
+        "Spring",
+        "The fixed base carries a flexible coil. A bigger bend creates a stronger restoring tendency."
+      ],
+      "glove": [
+        "Glove",
+        "One tap starts the motion. The spring takes care of the later swings."
+      ],
+      "link": [
+        "Slide",
+        "A sliding arm advances the glove and pulls it back along the same rail."
+      ],
+      "base": [
+        "Rail base",
+        "A short rail on the left faces a circular spring mount on the right."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "速度球",
+      "Reflex bag"
+    ],
+    "hint": [
+      "红拳套轻点一下就缩回去。看看蓝球要来回晃几次，才重新停在黄点上方。",
+      "The red glove taps once and pulls back. Count the swings before the bag settles over the yellow dot."
+    ],
+    "paper": "#e7e3d9"
+  },
+  "notes": {
+    "why": [
+      "拳套退回去了，弹簧还在把球杆往中间拉。球回到正中时已经有了速度，于是又摆到另一侧。弹簧内部的损耗和空气阻力让摆幅逐渐变小。",
+      "The spring pulls the bag upright after the glove withdraws. Momentum carries it past centre. Losses in the spring and air resistance make each swing smaller."
+    ],
+    "steps": [
+      [
+        "base",
+        "把滑轨放在圆座左边。",
+        "Set the guide rail to the left of the mount."
+      ],
+      [
+        "spring rod",
+        "弹簧坐进圆座，顶端接上球杆。",
+        "Fit the spring to the mount and join the stem."
+      ],
+      [
+        "bag",
+        "把蓝色球囊扣到杆头。",
+        "Fit the blue bag onto the stem."
+      ],
+      [
+        "link glove",
+        "推架装进滑轨，拳面朝向球囊。",
+        "Fit the slide and turn the glove towards the bag."
+      ]
+    ]
+  },
+  "keywords": "速度球 拳击 弹簧 阻尼 boxing reflex bag damping",
+  "scope": [
+    "根部弯曲用整体倾角表示，摆幅按预设节奏衰减。",
+    "A tilting base represents flexion. Preset angles show the decay of the swings."
+  ],
+  "poster": 0.237
+}

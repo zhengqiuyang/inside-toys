@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Moving-coil loudspeaker",
+    "action": "Pulse",
+    "stages": [
+      "Forward",
+      "Return",
+      "Back",
+      "Pulse",
+      "Rest"
+    ],
+    "intro": "Watch the cone from the side. Cut away the front to find the copper coil.",
+    "parts": {
+      "coil": [
+        "Voice coil",
+        "Current in the magnetic field pushes the coil. Reversing the current reverses the force."
+      ],
+      "yoke": [
+        "Magnet assembly",
+        "The magnet assembly leaves a narrow annular gap for the coil to slide in."
+      ],
+      "frame": [
+        "Basket",
+        "The basket holds the suspension and magnet apart, with vents between the spokes."
+      ],
+      "cone": [
+        "Cone and dust cap",
+        "The broad cone moves air. A domed cap keeps dust out of the centre."
+      ],
+      "suspension": [
+        "Surround and spider",
+        "The flexible surround and spider let the cone move while keeping the coil centred in the gap."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "扬声器",
+      "Speaker"
+    ],
+    "hint": [
+      "从侧面看纸盆，再打开剖面找里面那圈铜线。",
+      "Watch the cone from the side. Cut away the front to find the copper coil."
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "音圈处在磁隙里。电流方向反复变化时，线圈来回移动，带着纸盆推动周围的空气。",
+      "A current through the coil in a magnetic gap produces a force. Reversing that current moves the cone back and forth, pushing air."
+    ],
+    "steps": [
+      [
+        "yoke",
+        "把导磁柱插入环形磁钢中央。",
+        "Fit the pole into the ring magnet."
+      ],
+      [
+        "frame",
+        "把盆架接到磁钢外缘。",
+        "Seat the basket on the magnet rim."
+      ],
+      [
+        "coil",
+        "把铜线音圈滑入磁隙，留出前后行程。",
+        "Lower the coil into the gap with room to slide."
+      ],
+      [
+        "cone",
+        "纸盆中心接到音圈筒的前端。",
+        "Fit the cone neck to the coil former."
+      ],
+      [
+        "suspension",
+        "外圈接到盆架，内圈托住音圈筒。",
+        "Seat the surround in the rim and centre the coil with the spider."
+      ]
+    ]
+  },
+  "keywords": "扬声器 喇叭 音箱 纸盆 动圈 音圈 speaker woofer cone electromagnet",
+  "scope": [
+    "放慢并放大振幅，纸盆形变用缩放示意，不播放音乐。",
+    "The stroke is slowed and enlarged. Scaling suggests cone flex and no music is included."
+  ],
+  "poster": 0.303
+}

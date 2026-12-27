@@ -1,0 +1,96 @@
+{
+  "english": {
+    "name": "Telephone switchhook",
+    "action": "Pick up",
+    "stages": [
+      "Rest",
+      "Lift",
+      "Connect",
+      "Replace",
+      "Open"
+    ],
+    "intro": "Lift the red receiver and watch the two silver plungers.",
+    "parts": {
+      "receiver": [
+        "Handset",
+        "One end carries the earpiece and the other a microphone. The grip holds down the switchhook."
+      ],
+      "shell": [
+        "Desk set",
+        "The sloping shell has a raised cradle to support both ends of the handset."
+      ],
+      "dial": [
+        "Rotary dial",
+        "The dial sends pulses on a call. Picking up the receiver connects the line first."
+      ],
+      "contacts": [
+        "Hook contacts",
+        "A resting handset holds the contacts apart. The leaf springs back when released, closing the pair."
+      ],
+      "hook": [
+        "Switchhook",
+        "Two plungers share a crossbar. They rise as soon as the handset lifts."
+      ],
+      "cord": [
+        "Coiled cord",
+        "The coils spread apart as the handset moves away."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "老电话",
+      "Desk phone"
+    ],
+    "hint": [
+      "拿起红听筒，看看底下的两根银色短柱。",
+      "Lift the red receiver and watch the two silver plungers."
+    ],
+    "paper": "#e8eced",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "听筒的重量把压杆按下，触点分开。拿起听筒时，叉簧弹回，触点闭合，电话线路就接通了。",
+      "The handset holds the plungers down and the contacts apart. Lifting it lets the switchhook rise and close the line contacts."
+    ],
+    "steps": [
+      [
+        "shell",
+        "机身放平，两只听筒托朝后。",
+        "Stand the set with the cradle at the back."
+      ],
+      [
+        "dial",
+        "拨号盘放在斜面上，挡指片靠右。",
+        "Fit the dial on the slope with the stop to the right."
+      ],
+      [
+        "contacts",
+        "把两片触点装在叉簧下面。",
+        "Seat the contact pair below the cradle."
+      ],
+      [
+        "hook",
+        "压杆穿过机身，金属片对准下方触点。",
+        "Slide the plungers through the case and line up the contacts."
+      ],
+      [
+        "cord",
+        "卷线两端分别接到机身和听筒上。",
+        "Connect the cord to the base and handset."
+      ],
+      [
+        "receiver",
+        "听筒横放在托架上，线头朝右。",
+        "Lay the handset across the cradle, cord on the right."
+      ]
+    ]
+  },
+  "keywords": "电话 话机 座机 叉簧 接听 拨号盘 telephone receiver hook switch rotary",
+  "scope": [
+    "只演示叉簧开关，拨号盘固定，触点间隙放大。",
+    "Only the switchhook moves. The dial stays fixed and the contact gap is exaggerated."
+  ],
+  "poster": 0.37
+}

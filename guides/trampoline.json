@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Trampoline",
+    "intro": "Follow the shoes and yellow ring as they sink together. The bed keeps moving after takeoff.",
+    "action": "Bounce",
+    "stages": [
+      "Stand",
+      "Load",
+      "Jump",
+      "Bounce",
+      "Stand"
+    ],
+    "parts": {
+      "jumper": [
+        "Jumper",
+        "The jumper rises with arms raised, slows at the top and falls back towards the centre."
+      ],
+      "legs": [
+        "Legs",
+        "The legs shorten on contact and straighten at takeoff. The change in length represents bent knees."
+      ],
+      "centre": [
+        "Landing spot",
+        "The feet land inside the yellow ring. The bed moves gently after the feet leave."
+      ],
+      "fabric": [
+        "Bed",
+        "The outer edge stays high while the centre dips beneath the feet. The deepest point is near the middle."
+      ],
+      "springs": [
+        "Springs",
+        "Each extension spring pulls the fabric outward. As the feet leave, tension draws the bed back."
+      ],
+      "frame": [
+        "Frame",
+        "Six legs leave space beneath the dipping centre. The outer ring stays steady."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "蹦床",
+      "Trampoline"
+    ],
+    "hint": [
+      "看双脚和黄圈。落地时两者一起沉下去，腾空以后，床面还会自己起伏一会儿。",
+      "Follow the shoes and yellow ring as they sink together. The bed keeps moving after takeoff."
+    ],
+    "paper": "#e7e4d9"
+  },
+  "notes": {
+    "why": [
+      "双脚压低床心，织面和周围的弹簧一起受力。它们收回时给人向上的推力。脚已经离开，床面还会继续上下摆几次。",
+      "As the feet sink, the bed and springs stretch. Their restoring force pushes the jumper upwards. After takeoff, the unloaded bed continues to oscillate."
+    ],
+    "steps": [
+      [
+        "frame",
+        "把六只脚放稳，圆框保持水平。",
+        "Set the six legs under the level hoop."
+      ],
+      [
+        "springs",
+        "让十八根弹簧沿半径排开。",
+        "Arrange the eighteen springs radially."
+      ],
+      [
+        "fabric centre",
+        "铺好织面，把黄圈接在中间。",
+        "Fit the bed with the yellow ring in the middle."
+      ],
+      [
+        "legs jumper",
+        "接上腿和躯干，双脚对准黄圈。",
+        "Join the legs and torso above the yellow mark."
+      ]
+    ]
+  },
+  "keywords": "弹力蹦床 弹簧 形变 跳跃 trampoline spring bounce",
+  "scope": [
+    "以轴对称曲面示意床面下凹，簧圈伸缩与膝关节动作简化。",
+    "An axisymmetric surface represents the dip. Spring extension and knee movement are simplified."
+  ],
+  "poster": 0.388
+}

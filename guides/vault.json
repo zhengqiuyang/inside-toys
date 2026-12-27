@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Vaulting horse",
+    "intro": "Feet touch the board, then hands meet the table. Watch the gymnast pass upside down before pushing off.",
+    "action": "Vault",
+    "stages": [
+      "Takeoff",
+      "Turn",
+      "Support",
+      "Flight",
+      "Land"
+    ],
+    "parts": {
+      "athlete": [
+        "Gymnast",
+        "The gymnast leans forwards into takeoff. Both arms briefly support the body over the table."
+      ],
+      "legs": [
+        "Legs",
+        "The legs trail briefly, then swing forwards after the push from the table to prepare for landing."
+      ],
+      "board": [
+        "Springboard",
+        "The board dips and recoils. For a moment between takeoff and hand support, both hands and feet are clear."
+      ],
+      "springs": [
+        "Springs",
+        "A rear pivot lets the tip move against two springs. They shorten under load and recover after takeoff."
+      ],
+      "horse": [
+        "Table",
+        "The orange table supports the hands near its centre while the body passes over it."
+      ],
+      "floor": [
+        "Landing mat",
+        "The blue landing mat sits below the springboard. White lines frame the landing area."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "跳马台",
+      "Vault"
+    ],
+    "hint": [
+      "先踩板，再撑马。看双手离开台面的那一刻，小人已经翻过了半圈。",
+      "Feet touch the board, then hands meet the table. Watch the gymnast pass upside down before pushing off."
+    ],
+    "paper": "#eee6d9"
+  },
+  "notes": {
+    "why": [
+      "从左到右有两次推离。脚先压下助跳板，弹起后身体向前翻。双手短暂撑在台面上，再向下推，身体就有第二段腾空时间，把双脚转回下面。",
+      "There are two pushes. Feet load the board and its recoil launches a forward rotation. Hands press down on the table for a second flight, giving time to bring the feet underneath."
+    ],
+    "steps": [
+      [
+        "floor",
+        "把落地垫放在右端。",
+        "Set the landing mat on the right."
+      ],
+      [
+        "springs board",
+        "左端装入两只压簧，接好助跳板。",
+        "Fit both springs and the board on the left."
+      ],
+      [
+        "horse",
+        "把跳马台安在两块垫子中间。",
+        "Seat the table between takeoff and landing."
+      ],
+      [
+        "legs athlete",
+        "接好双腿，小人面向橙色台面。",
+        "Fit the legs with the gymnast facing the orange top."
+      ]
+    ]
+  },
+  "keywords": "体操 跳马 助跳板 撑手 vaulting gymnastics springboard",
+  "scope": [
+    "用预设翻转表现腾越，落地和回到起点的动作都经过简化。",
+    "The vault follows a set rotation. Landing and the return to the start are simplified."
+  ],
+  "poster": 0.418
+}

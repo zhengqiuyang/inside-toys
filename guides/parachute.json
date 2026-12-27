@@ -1,0 +1,75 @@
+{
+  "english": {
+    "name": "Parachute",
+    "intro": "Follow the parcel down. The lines tighten, the canopy billows and the fall slows.",
+    "action": "Open canopy",
+    "stages": [
+      "Fall",
+      "Open",
+      "Drift"
+    ],
+    "parts": {
+      "cargo": [
+        "Parcel",
+        "Webbing holds the parcel under the canopy."
+      ],
+      "strap": [
+        "Harness",
+        "The straps run beneath the box."
+      ],
+      "line": [
+        "Lines",
+        "Taut lines transmit the canopy load to the harness."
+      ],
+      "silk": [
+        "Canopy",
+        "The open canopy exposes a broad area to air."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "小降落伞",
+      "Parachute"
+    ],
+    "hint": [
+      "拉开伞包",
+      "Open canopy"
+    ],
+    "paper": "#dee9e9"
+  },
+  "notes": {
+    "why": [
+      "伞面张开后，同样速度下的空气阻力大了许多。货箱会减速，最后以较低的速度继续下落。",
+      "The open canopy produces much more drag at a given speed. The parcel slows towards a lower steady speed."
+    ],
+    "steps": [
+      [
+        "cargo",
+        "把侧板围成货箱。",
+        "Assemble the parcel."
+      ],
+      [
+        "strap",
+        "用两根带子托住箱子。",
+        "Cradle the box in both straps."
+      ],
+      [
+        "line",
+        "将伞绳接到吊带的环上。",
+        "Clip the lines to the harness rings."
+      ],
+      [
+        "silk",
+        "把伞衣下沿接在绳端。",
+        "Attach the canopy skirt to the lines."
+      ]
+    ]
+  },
+  "keywords": "空投 降落伞 阻力 货箱 parachute drop drag",
+  "scope": [
+    "动作展示投送玩具，下落速度为示意。",
+    "Toy cargo drop with illustrative timing."
+  ],
+  "poster": 0.93
+}

@@ -1,0 +1,100 @@
+{
+  "english": {
+    "name": "Compact cassette",
+    "action": "Spool",
+    "stages": [
+      "Feed",
+      "Read",
+      "Wind",
+      "Full",
+      "Rewind"
+    ],
+    "intro": "Follow the red dots. Which hub finishes a turn first?",
+    "parts": {
+      "supply": [
+        "Supply reel",
+        "The brown tape pack on the left gets thinner as the reel pays out."
+      ],
+      "back": [
+        "Rear shell and guides",
+        "Two guides route the tape from the reels past the window at the bottom."
+      ],
+      "take": [
+        "Take-up reel",
+        "The right reel collects the tape. A larger pack needs less rotation to wind the same length."
+      ],
+      "left": [
+        "Supply pack",
+        "Each layer that unwinds makes the outer diameter a little smaller."
+      ],
+      "right": [
+        "Take-up pack",
+        "The right pack grows at the expense of the left, visible through the central window."
+      ],
+      "loop": [
+        "Tape path",
+        "The player pinches the tape against a capstan to carry it past the head at a steady speed."
+      ],
+      "face": [
+        "Front window",
+        "The window exposes both hubs so you can compare how far they turn."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "磁带",
+      "Cassette"
+    ],
+    "hint": [
+      "盯住两只红点，看哪一边先转完一圈。",
+      "Follow the red dots. Which hub finishes a turn first?"
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "磁带经过磁头时速度大致不变。盘上绕的磁带越少，盘芯就得转得越快，才能送出同样长的一段。",
+      "Tape travels past the head at nearly constant speed. A reel with less tape must spin faster to move the same length."
+    ],
+    "steps": [
+      [
+        "back",
+        "后壳平放，两根导柱在下方。",
+        "Set the rear plate down with the guides at the bottom."
+      ],
+      [
+        "supply",
+        "左盘套上放带轴。",
+        "Fit the supply reel on the left."
+      ],
+      [
+        "take",
+        "右盘套上收带轴。",
+        "Fit the take-up reel on the right."
+      ],
+      [
+        "left right",
+        "把两卷磁带套在白色盘芯外。",
+        "Seat the two tape packs around the hubs."
+      ],
+      [
+        "loop",
+        "带子绕过导柱，贴住中间的压带垫。",
+        "Thread the tape past the guides and pressure pad."
+      ],
+      [
+        "face",
+        "对准轴孔，扣上透明前盖。",
+        "Align the holes and close the clear front."
+      ]
+    ]
+  },
+  "keywords": "磁带 录音带 卡带 卷盘 compact cassette tape reel player",
+  "scope": [
+    "卷径变化加快，导带路径固定，未模拟播放器及录音信号。",
+    "Pack changes are accelerated. The guide path stays fixed and the player and recording are omitted."
+  ],
+  "poster": 0.217
+}

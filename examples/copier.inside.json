@@ -1,0 +1,1050 @@
+{
+  "version": 1,
+  "id": "copier",
+  "name": "平板扫描仪",
+  "intro": "跟着橙色细线，看读头从纸张左边走到右边。",
+  "motion": "turn",
+  "action": "扫一页",
+  "seconds": 2.98,
+  "stages": [
+    "就位",
+    "亮灯",
+    "逐行读取",
+    "到边",
+    "回程"
+  ],
+  "view": [
+    0.396,
+    0.843,
+    1
+  ],
+  "span": 9.525,
+  "expandedSpan": 13.981,
+  "parts": [
+    {
+      "id": "sensor",
+      "name": "线阵读头",
+      "note": "窄窄的一排感光元件每次读取一行，沿着直线走一遍就能扫完整页。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.93,
+        0.099,
+        0.682
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            0.547,
+            0.252,
+            3.473
+          ],
+          "round": 0.10332,
+          "at": [
+            0,
+            -0.036,
+            0
+          ],
+          "material": "rubber",
+          "color": "#383a45"
+        },
+        {
+          "type": "tube",
+          "radius": 0.146,
+          "inner": 0.092,
+          "height": 0.761,
+          "at": [
+            0,
+            -0.013,
+            -1.32
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "tube",
+          "radius": 0.146,
+          "inner": 0.092,
+          "height": 0.761,
+          "at": [
+            0,
+            -0.013,
+            1.32
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.113,
+            0.123,
+            3.353
+          ],
+          "round": 0.04633,
+          "at": [
+            0,
+            0.126,
+            0
+          ],
+          "material": "plastic",
+          "color": "#36acbc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            -1.469
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            -1.203
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            -0.937
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            -0.671
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            -0.405
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            -0.139
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            0.127
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            0.393
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            0.659
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            0.925
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            1.191
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.059,
+            0.036,
+            0.151
+          ],
+          "round": 0.01476,
+          "at": [
+            0.119,
+            0.108,
+            1.457
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.134,
+            0.023,
+            3.251
+          ],
+          "round": 0.00943,
+          "at": [
+            0,
+            0.347,
+            0
+          ],
+          "material": "red",
+          "color": "#ec671d"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.197,
+            0.27,
+            3.392
+          ],
+          "round": 0.029,
+          "at": [
+            0,
+            0.241,
+            0
+          ],
+          "material": "red",
+          "color": "#8bc8ac",
+          "opacity": 0.364
+        }
+      ],
+      "at": [
+        -2.472,
+        0,
+        0
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.125,
+          "move": [
+            0.311472,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.671,
+          "move": [
+            4.815456,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.727,
+          "move": [
+            4.944,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.934,
+          "move": [
+            0.454848,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "move": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "扫描仪底壳",
+      "note": "长边有两条直导轨。中间留出空间，扫描头可以从一端走到另一端。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.346,
+        -1.269,
+        -0.523
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            6.571,
+            0.867,
+            4.522
+          ],
+          "round": 0.284,
+          "at": [
+            0,
+            -0.558,
+            0.038
+          ],
+          "material": "dark",
+          "color": "#1d3b4c"
+        },
+        {
+          "type": "box",
+          "size": [
+            6.364,
+            0.482,
+            0.438
+          ],
+          "round": 0.17958,
+          "at": [
+            0,
+            0.048,
+            -1.923
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            6.364,
+            0.482,
+            0.438
+          ],
+          "round": 0.17958,
+          "at": [
+            0,
+            0.048,
+            1.923
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.441,
+            0.564,
+            3.851
+          ],
+          "round": 0.18081,
+          "at": [
+            -2.988,
+            0.112,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            0.441,
+            0.564,
+            3.851
+          ],
+          "round": 0.18081,
+          "at": [
+            2.988,
+            0.112,
+            0
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.081,
+          "height": 5.844,
+          "at": [
+            0,
+            0.009,
+            -1.319
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.081,
+          "height": 5.844,
+          "at": [
+            0,
+            0.009,
+            1.319
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.139,
+          "height": 0.18,
+          "at": [
+            -2.612,
+            -1.067,
+            -1.714
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.139,
+          "height": 0.18,
+          "at": [
+            -2.612,
+            -1.067,
+            1.714
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.139,
+          "height": 0.18,
+          "at": [
+            2.612,
+            -1.067,
+            -1.714
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.139,
+          "height": 0.18,
+          "at": [
+            2.612,
+            -1.067,
+            1.714
+          ],
+          "material": "rubber",
+          "color": "#181a21"
+        },
+        {
+          "type": "box",
+          "size": [
+            1.321,
+            0.377,
+            0.046
+          ],
+          "round": 0.023,
+          "at": [
+            -1.551,
+            -0.441,
+            2.314
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.093791,
+            0.21112,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.939374,
+            -0.441,
+            2.343
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.093791,
+            0.15457,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.745187,
+            -0.441,
+            2.343
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.093791,
+            0.21112,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.551,
+            -0.441,
+            2.343
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.093791,
+            0.15457,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.356813,
+            -0.441,
+            2.343
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "box",
+          "size": [
+            0.093791,
+            0.21112,
+            0.019
+          ],
+          "round": 0.009,
+          "at": [
+            -1.162626,
+            -0.441,
+            2.343
+          ],
+          "material": "dark",
+          "color": "#1d3b4c",
+          "rotate": [
+            0,
+            0,
+            -15
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.137,
+          "height": 0.121,
+          "at": [
+            1.024,
+            -0.447,
+            2.329
+          ],
+          "material": "red",
+          "color": "#8bc8ac",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.137,
+          "height": 0.121,
+          "at": [
+            1.441,
+            -0.447,
+            2.329
+          ],
+          "material": "red",
+          "color": "#8bc8ac",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.137,
+          "height": 0.121,
+          "at": [
+            1.858,
+            -0.447,
+            2.329
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "rotate": [
+            90,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "name": "翻盖",
+      "note": "盖子压住原稿，减少从纸张背面透进来的光。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.511,
+        1.184,
+        -0.998
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            6.416,
+            0.253,
+            4.248
+          ],
+          "round": 0.1,
+          "at": [
+            0,
+            0.42,
+            -0.038
+          ],
+          "material": "red",
+          "color": "#087671"
+        },
+        {
+          "type": "box",
+          "size": [
+            5.599,
+            0.112,
+            3.621
+          ],
+          "round": 0.056,
+          "at": [
+            0,
+            0.306,
+            0
+          ],
+          "material": "ivory",
+          "color": "#fff2dc"
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.174,
+          "height": 5.979,
+          "at": [
+            0,
+            0.344,
+            -1.998
+          ],
+          "material": "steel",
+          "color": "#d4e0ec",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.230202,
+          "height": 0.079,
+          "at": [
+            -2.9895,
+            0.344,
+            -1.998
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        },
+        {
+          "type": "cylinder",
+          "radius": 0.230202,
+          "height": 0.079,
+          "at": [
+            2.9895,
+            0.344,
+            -1.998
+          ],
+          "material": "brass",
+          "color": "#e7aa51",
+          "rotate": [
+            0,
+            0,
+            -90
+          ]
+        }
+      ],
+      "pivot": [
+        0,
+        0.344,
+        -1.998
+      ],
+      "frames": [
+        {
+          "t": 0,
+          "rotate": [
+            -57,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.131,
+          "rotate": [
+            -47,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.658,
+          "rotate": [
+            -47,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 0.771,
+          "rotate": [
+            -21,
+            0,
+            0
+          ]
+        },
+        {
+          "t": 1,
+          "rotate": [
+            -57,
+            0,
+            0
+          ]
+        }
+      ],
+      "shell": true
+    },
+    {
+      "id": "glass",
+      "name": "玻璃稿台",
+      "note": "纸张放在玻璃上，扫描头从玻璃下方读取图案。",
+      "evidence": "illustrative",
+      "explode": [
+        -0.864,
+        0.671,
+        1.212
+      ],
+      "shapes": [
+        {
+          "type": "box",
+          "size": [
+            5.657,
+            0.116,
+            3.457
+          ],
+          "round": 0.052,
+          "at": [
+            0,
+            0.237,
+            0
+          ],
+          "material": "plastic",
+          "color": "#77bce4",
+          "opacity": 0.206
+        },
+        {
+          "type": "box",
+          "size": [
+            4.984,
+            0.039,
+            3.16
+          ],
+          "round": 0.018,
+          "at": [
+            0,
+            0.306,
+            0
+          ],
+          "material": "ivory",
+          "color": "#ffefc9",
+          "opacity": 0.443
+        },
+        {
+          "type": "box",
+          "size": [
+            0.087,
+            0.018,
+            1.919
+          ],
+          "round": 0.007,
+          "at": [
+            -1.551,
+            0.329,
+            -0.169
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "opacity": 0.412
+        },
+        {
+          "type": "box",
+          "size": [
+            0.087,
+            0.018,
+            1.736
+          ],
+          "round": 0.007,
+          "at": [
+            -0.99,
+            0.329,
+            -0.169
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "opacity": 0.412
+        },
+        {
+          "type": "box",
+          "size": [
+            0.087,
+            0.018,
+            1.553
+          ],
+          "round": 0.007,
+          "at": [
+            -0.429,
+            0.329,
+            -0.169
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "opacity": 0.412
+        },
+        {
+          "type": "box",
+          "size": [
+            0.087,
+            0.018,
+            1.919
+          ],
+          "round": 0.007,
+          "at": [
+            0.132,
+            0.329,
+            -0.169
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "opacity": 0.412
+        },
+        {
+          "type": "box",
+          "size": [
+            0.087,
+            0.018,
+            1.736
+          ],
+          "round": 0.007,
+          "at": [
+            0.693,
+            0.329,
+            -0.169
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "opacity": 0.412
+        },
+        {
+          "type": "box",
+          "size": [
+            0.087,
+            0.018,
+            1.553
+          ],
+          "round": 0.007,
+          "at": [
+            1.254,
+            0.329,
+            -0.169
+          ],
+          "material": "steel",
+          "color": "#65717d",
+          "opacity": 0.412
+        },
+        {
+          "type": "box",
+          "size": [
+            0.491,
+            0.018,
+            1.127
+          ],
+          "round": 0.007,
+          "at": [
+            1.761,
+            0.337,
+            0.162
+          ],
+          "material": "red",
+          "color": "#ec671d",
+          "opacity": 0.519
+        }
+      ],
+      "shell": true
+    }
+  ],
+  "sources": []
+}

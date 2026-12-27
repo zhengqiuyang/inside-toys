@@ -1,0 +1,81 @@
+{
+  "english": {
+    "name": "Curling takeout",
+    "intro": "Follow red past the blue guard and into the side of yellow. Which stone ends closest to the button?",
+    "action": "Deliver",
+    "stages": [
+      "Release",
+      "Sweep",
+      "Hit",
+      "Rest",
+      "Reset"
+    ],
+    "parts": {
+      "red": [
+        "Red shooter",
+        "The handle turns as red curves towards the house. Contact with yellow deflects it to one side."
+      ],
+      "target": [
+        "Yellow target",
+        "Yellow starts on the red circle. The hit pushes it towards the back right of the blue ring."
+      ],
+      "guard": [
+        "Guard",
+        "Blue blocks a straight approach to the house. Red slides past it on the left."
+      ],
+      "brush": [
+        "Broom",
+        "The broom sweeps ahead of red. Sweeping can change the distance and curl without touching the stone."
+      ],
+      "rink": [
+        "House",
+        "Blue, white and red share the same centre. Compare stone centres with that mark to tell which lies closest."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "冰壶",
+      "Curling"
+    ],
+    "hint": [
+      "看红壶绕开前方的蓝壶，擦上黄壶一侧。最后哪一只离圆心最近？",
+      "Follow red past the blue guard and into the side of yellow. Which stone ends closest to the button?"
+    ],
+    "paper": "#dcecf1"
+  },
+  "notes": {
+    "why": [
+      "壶底只有一圈窄边接触冰面。带着自转滑出去，路线会略微弯曲。碰撞时，两只壶的中心连线斜着指向右后方，黄壶就沿那个方向滑出去。",
+      "Only a narrow band underneath touches the ice. A spinning stone can follow a curved path. At impact, the line between the two centres points back and right, the direction yellow takes."
+    ],
+    "steps": [
+      [
+        "rink",
+        "把圆垒朝远端放好。",
+        "Set the house at the far end."
+      ],
+      [
+        "target",
+        "把黄壶放在圆心附近。",
+        "Place yellow near the button."
+      ],
+      [
+        "guard",
+        "将蓝壶放到圆垒前面。",
+        "Set the guard in front of the house."
+      ],
+      [
+        "red brush",
+        "红壶放在近端，冰刷放在前方。",
+        "Start red at the near end with the broom ahead."
+      ]
+    ]
+  },
+  "keywords": "冰壶 冰刷 滑动 碰撞 curling ice stone sweep",
+  "scope": [
+    "缩短冰道，滑行和刷冰动作按预设轨迹演示。",
+    "A shortened sheet shows preset paths for the stones and broom."
+  ],
+  "poster": 0.297
+}

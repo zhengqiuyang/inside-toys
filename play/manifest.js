@@ -2,184 +2,274 @@
 window.InsideCatalog = {
   "order": [
     "mokugyo",
+    "lathe",
     "bulldozer",
     "scissorjack",
+    "bowling",
     "excavator",
     "domino",
+    "stress",
     "zipper",
     "frog",
+    "rotaryphone",
     "lotus",
     "duck",
+    "drillpress",
     "carousel",
     "salad",
+    "pinart",
     "dispenser",
     "capsule",
+    "curling",
     "roadroller",
     "popcorn",
+    "cassette",
     "diver",
     "kendama",
+    "ruler",
     "espresso",
     "lucky",
+    "bandsaw",
     "slicer",
     "ratchet",
+    "goal",
     "camera",
     "dandelion",
+    "checkvalve",
     "maraca",
     "elephant",
+    "record",
     "sweeper",
     "typewriter",
+    "planer",
     "drum",
     "hanoi",
+    "metronome",
     "corrector",
     "forklift",
+    "diving",
     "cherry",
     "gears",
+    "boombox",
     "magnet",
     "garbage",
+    "snapband",
     "doorstop",
     "viking",
+    "loom",
     "flytrap",
     "microscope",
+    "billiard",
     "rocket",
     "marblerun",
+    "suction",
     "roly",
     "dino",
+    "speaker",
     "garlic",
     "juicer",
+    "injection",
     "whack",
     "firetruck",
+    "ticket",
     "compass",
     "joystick",
+    "croquet",
     "jacob",
     "triangle",
+    "film",
     "sandtrace",
     "watering",
+    "concertina",
     "smash",
     "flipclock",
+    "universal",
     "nutcracker",
     "telescope",
+    "putting",
     "helicopter",
     "dumptruck",
+    "camlock",
     "cradle",
     "jellyfish",
+    "instant",
     "kaleido",
     "switch",
+    "clutch",
     "claw",
     "icecream",
+    "safebox",
     "projector",
     "cork",
+    "frisbee",
     "sprinkler",
     "hourglass",
+    "slideviewer",
     "periscope",
     "towtruck",
+    "coinspin",
     "mixer",
     "pen",
+    "gearbox",
     "tangram",
     "vise",
+    "trampoline",
     "ufo",
     "egg",
+    "clicker",
     "guiro",
     "seal",
+    "floppy",
     "harvester",
     "jack",
+    "piston",
     "stamp",
     "honey",
+    "inverter",
     "piano",
     "locomotive",
+    "rowing",
     "spiro",
     "chatter",
+    "harddisk",
     "prism",
     "pasta",
+    "clothroller",
     "planet",
     "pinball",
+    "steamvalve",
     "baler",
     "windturbine",
+    "vault",
     "iris",
     "zoetrope",
+    "lighthouse",
     "pump",
     "peacock",
+    "mouse",
     "greenhouse",
     "waffle",
+    "differential",
     "dancer",
     "sifter",
+    "hotair",
     "pencil",
     "lock",
+    "swing",
     "snowblower",
     "castanet",
+    "trackball",
     "airfoil",
     "gyroscope",
+    "ballooncar",
     "windshield",
     "rocker",
+    "elevator",
     "kitchenroll",
     "dynamo",
+    "zipline",
     "drawbridge",
     "wheelbarrow",
+    "parasail",
     "toaster",
     "turtle",
+    "calculator",
     "conveyor",
     "umbrella",
+    "garage",
     "duckpond",
     "springwalk",
+    "cableboat",
     "abacus",
     "lipstick",
+    "stilts",
     "potato",
     "scissors",
+    "printer",
     "pulley",
     "millstone",
+    "lavabottle",
     "soda",
     "bunny",
+    "parking",
     "weathercock",
     "balance",
+    "lasso",
     "tape",
     "ballmaze",
+    "bathtub",
     "bolang",
     "crab",
+    "shredder",
     "bottle",
     "punch",
+    "shiplock",
     "yoyo",
     "waterwheel",
+    "dock",
     "holebinder",
     "cablecar",
+    "badminton",
     "ringtoss",
     "seesaw",
+    "copier",
     "wave",
     "rainmeter",
+    "ferry",
     "dial",
     "shooter",
+    "racktrain",
     "kettle",
     "winch",
+    "darts",
     "stapler",
     "oilpump",
+    "raft",
     "pinwheel",
     "butterfly",
+    "cdrom",
     "tablefootball",
     "tap",
+    "railpoint",
     "switches",
     "candy",
+    "paddle",
     "blender",
     "crane",
+    "boxing",
     "sundial",
     "kalimba",
+    "relaybell",
     "siphon",
     "trebuchet",
+    "glider",
     "pop",
     "bird",
+    "pantograph",
     "cupstack",
     "turnstile",
+    "skipping",
     "cycle",
     "scale",
+    "windsock",
     "penguin",
     "snail",
+    "dryer",
     "drawell",
     "counter",
+    "funicular",
     "rockhorse",
     "windchime",
+    "landinggear",
     "foldchair",
     "wheel",
+    "hula",
     "quoit",
     "semaphore",
+    "liveplug",
     "bottlebank",
     "timer",
+    "parachute",
     "washer",
     "bell",
     "propeller",
@@ -213,66 +303,96 @@ window.InsideCatalog = {
     "rainstick"
   ],
   "fresh": [
-    "bulldozer",
-    "domino",
-    "lotus",
-    "salad",
-    "roadroller",
-    "kendama",
-    "slicer",
-    "dandelion",
-    "sweeper",
-    "hanoi",
-    "cherry",
-    "garbage",
-    "flytrap",
-    "marblerun",
-    "garlic",
-    "firetruck",
-    "jacob",
-    "watering",
-    "nutcracker",
-    "dumptruck",
-    "kaleido",
-    "icecream",
-    "sprinkler",
-    "towtruck",
-    "tangram",
-    "egg",
-    "harvester",
-    "honey",
-    "spiro",
-    "pasta",
-    "baler",
-    "zoetrope",
-    "greenhouse",
-    "sifter",
-    "snowblower",
-    "gyroscope",
-    "kitchenroll",
-    "wheelbarrow",
-    "conveyor",
-    "springwalk",
-    "potato",
-    "millstone",
-    "weathercock",
-    "ballmaze",
-    "bottle",
-    "waterwheel",
-    "ringtoss",
-    "rainmeter",
-    "kettle",
-    "oilpump",
-    "tablefootball",
-    "candy",
-    "sundial",
-    "trebuchet",
-    "cupstack",
-    "scale",
-    "drawell",
-    "windchime",
-    "quoit",
-    "timer"
+    "lathe",
+    "bowling",
+    "stress",
+    "rotaryphone",
+    "drillpress",
+    "pinart",
+    "curling",
+    "cassette",
+    "ruler",
+    "bandsaw",
+    "goal",
+    "checkvalve",
+    "record",
+    "planer",
+    "metronome",
+    "diving",
+    "boombox",
+    "snapband",
+    "loom",
+    "billiard",
+    "suction",
+    "speaker",
+    "injection",
+    "ticket",
+    "croquet",
+    "film",
+    "concertina",
+    "universal",
+    "putting",
+    "camlock",
+    "instant",
+    "clutch",
+    "safebox",
+    "frisbee",
+    "slideviewer",
+    "coinspin",
+    "gearbox",
+    "trampoline",
+    "clicker",
+    "floppy",
+    "piston",
+    "inverter",
+    "rowing",
+    "harddisk",
+    "clothroller",
+    "steamvalve",
+    "vault",
+    "lighthouse",
+    "mouse",
+    "differential",
+    "hotair",
+    "swing",
+    "trackball",
+    "ballooncar",
+    "elevator",
+    "zipline",
+    "parasail",
+    "calculator",
+    "garage",
+    "cableboat",
+    "stilts",
+    "printer",
+    "lavabottle",
+    "parking",
+    "lasso",
+    "bathtub",
+    "shredder",
+    "shiplock",
+    "dock",
+    "badminton",
+    "copier",
+    "ferry",
+    "racktrain",
+    "darts",
+    "raft",
+    "cdrom",
+    "railpoint",
+    "paddle",
+    "boxing",
+    "relaybell",
+    "glider",
+    "pantograph",
+    "skipping",
+    "windsock",
+    "dryer",
+    "funicular",
+    "landinggear",
+    "hula",
+    "liveplug",
+    "parachute"
   ],
   "shortcuts": [
     "bird",
@@ -312,7 +432,22 @@ window.InsideCatalog = {
         "fan",
         "stamp",
         "punch",
-        "pen"
+        "pen",
+        "stress",
+        "pinart",
+        "ruler",
+        "checkvalve",
+        "metronome",
+        "snapband",
+        "suction",
+        "ticket",
+        "concertina",
+        "camlock",
+        "safebox",
+        "coinspin",
+        "clicker",
+        "inverter",
+        "clothroller"
       ]
     },
     {
@@ -423,7 +558,15 @@ window.InsideCatalog = {
         "towtruck",
         "harvester",
         "baler",
-        "snowblower"
+        "snowblower",
+        "elevator",
+        "garage",
+        "parking",
+        "shiplock",
+        "racktrain",
+        "railpoint",
+        "pantograph",
+        "funicular"
       ]
     },
     {
@@ -490,7 +633,13 @@ window.InsideCatalog = {
         "gyroscope",
         "waterwheel",
         "trebuchet",
-        "scale"
+        "scale",
+        "universal",
+        "clutch",
+        "gearbox",
+        "piston",
+        "steamvalve",
+        "differential"
       ]
     },
     {
@@ -572,7 +721,13 @@ window.InsideCatalog = {
         "waterwheel",
         "oilpump",
         "trebuchet",
-        "drawell"
+        "drawell",
+        "lathe",
+        "drillpress",
+        "bandsaw",
+        "planer",
+        "loom",
+        "injection"
       ]
     },
     {
@@ -632,6 +787,105 @@ window.InsideCatalog = {
         "bird",
         "woodpecker"
       ]
+    },
+    {
+      "name": [
+        "运动",
+        "Sports"
+      ],
+      "items": [
+        "bowling",
+        "curling",
+        "goal",
+        "diving",
+        "billiard",
+        "croquet",
+        "putting",
+        "frisbee",
+        "trampoline",
+        "rowing",
+        "vault",
+        "swing",
+        "zipline",
+        "stilts",
+        "lasso",
+        "badminton",
+        "darts",
+        "boxing",
+        "skipping",
+        "hula",
+        "shooter",
+        "rockhorse",
+        "skate"
+      ]
+    },
+    {
+      "name": [
+        "电器",
+        "Devices"
+      ],
+      "items": [
+        "rotaryphone",
+        "cassette",
+        "record",
+        "boombox",
+        "speaker",
+        "film",
+        "instant",
+        "slideviewer",
+        "floppy",
+        "harddisk",
+        "mouse",
+        "trackball",
+        "calculator",
+        "printer",
+        "shredder",
+        "copier",
+        "cdrom",
+        "relaybell",
+        "dryer",
+        "liveplug",
+        "washer",
+        "blender",
+        "espresso",
+        "juicer",
+        "mixer",
+        "soda",
+        "vacuum",
+        "lamp",
+        "ironer",
+        "projector",
+        "piano"
+      ]
+    },
+    {
+      "name": [
+        "远行",
+        "Travel"
+      ],
+      "items": [
+        "lighthouse",
+        "hotair",
+        "ballooncar",
+        "parasail",
+        "cableboat",
+        "lavabottle",
+        "bathtub",
+        "dock",
+        "ferry",
+        "raft",
+        "paddle",
+        "glider",
+        "windsock",
+        "landinggear",
+        "parachute",
+        "sailboat",
+        "helicopter",
+        "telescope",
+        "cablecar",
+        "cycle",
+        "escalator"
+      ]
     }
   ]
 };
@@ -643,6 +897,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "解压 木鱼 敲敲 打击 连敲 空格 功德 木槌 wooden fish percussion temple block fidget"
+  },
+  "lathe": {
+    "name": [
+      "卧式车床",
+      "Centre lathe"
+    ],
+    "motion": "turn",
+    "keywords": "机加工 丝杆 卡盘 车刀 cutting turning lathe chuck",
+    "poster": 0.227
   },
   "bulldozer": {
     "name": [
@@ -662,6 +925,15 @@ window.InsideManifest = {
     "keywords": "剪式升降 千斤顶 螺纹 丝杠 菱形 升降 scissor jack screw linkage",
     "poster": 0.68
   },
+  "bowling": {
+    "name": [
+      "十瓶保龄球",
+      "Ten-pin bowling"
+    ],
+    "motion": "press",
+    "keywords": "保龄球 碰撞 清瓶 全中 bowling strike pins",
+    "poster": 0.327
+  },
   "excavator": {
     "name": [
       "液压挖掘机",
@@ -678,6 +950,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "骨牌 多米诺 重力 dominoes gravity tipping",
     "poster": 0.331
+  },
+  "stress": {
+    "name": [
+      "网兜捏捏球",
+      "Mesh squeeze ball"
+    ],
+    "motion": "press",
+    "keywords": "捏捏乐 解压球 葡萄球 mesh stress squishy squeeze",
+    "poster": 0.47
   },
   "zipper": {
     "name": [
@@ -697,6 +978,15 @@ window.InsideManifest = {
     "keywords": "纸青蛙 折纸 蹦跳 青蛙 弹性 frog origami leap spring",
     "poster": 0.638
   },
+  "rotaryphone": {
+    "name": [
+      "转盘座机的叉簧",
+      "Telephone switchhook"
+    ],
+    "motion": "press",
+    "keywords": "电话 话机 座机 叉簧 接听 拨号盘 telephone receiver hook switch rotary",
+    "poster": 0.37
+  },
   "lotus": {
     "name": [
       "木莲花",
@@ -713,6 +1003,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "鸭子 小黄鸭 弹簧 摇头 回弹 黄色 rubber duck bounce bobble bath"
+  },
+  "drillpress": {
+    "name": [
+      "台式钻床",
+      "Drill press"
+    ],
+    "motion": "press",
+    "keywords": "钻孔 立柱 钻头 升降 drill spindle quill",
+    "poster": 0.241
   },
   "carousel": {
     "name": [
@@ -732,6 +1031,15 @@ window.InsideManifest = {
     "keywords": "厨房 洗菜 生菜 甩水篮 蔬菜 沙拉 salad spinner rinse basket lettuce",
     "poster": 0.114
   },
+  "pinart": {
+    "name": [
+      "针画板",
+      "Pin art"
+    ],
+    "motion": "slide",
+    "keywords": "针雕 克隆手印 立体画 pin board relief face",
+    "poster": 1
+  },
   "dispenser": {
     "name": [
       "桌面切胶带座",
@@ -749,6 +1057,15 @@ window.InsideManifest = {
     "motion": "turn",
     "keywords": "扭蛋机 糖果机 盲盒 gacha gumball"
   },
+  "curling": {
+    "name": [
+      "冰壶双碰",
+      "Curling takeout"
+    ],
+    "motion": "press",
+    "keywords": "冰壶 冰刷 滑动 碰撞 curling ice stone sweep",
+    "poster": 0.297
+  },
   "roadroller": {
     "name": [
       "振动压路机",
@@ -765,6 +1082,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "玉米 爆米花 小推车 影院 零食 popping popcorn corn snack cart",
     "poster": 0.5
+  },
+  "cassette": {
+    "name": [
+      "盒式磁带",
+      "Compact cassette"
+    ],
+    "motion": "turn",
+    "keywords": "磁带 录音带 卡带 卷盘 compact cassette tape reel player",
+    "poster": 0.217
   },
   "diver": {
     "name": [
@@ -784,6 +1110,15 @@ window.InsideManifest = {
     "keywords": "剑玉 皿 接球 轨迹 kendama string cup catch",
     "poster": 0.052
   },
+  "ruler": {
+    "name": [
+      "桌边弹尺",
+      "Twang ruler"
+    ],
+    "motion": "press",
+    "keywords": "直尺 弹尺 震动 悬臂 ruler twang oscillation elastic",
+    "poster": 0.415
+  },
   "espresso": {
     "name": [
       "拉杆咖啡机",
@@ -799,6 +1134,14 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "猫咪 小猫 好运 招手 猫爪 福 lucky cat beckoning maneki neko"
+  },
+  "bandsaw": {
+    "name": [
+      "立式带锯",
+      "Vertical bandsaw"
+    ],
+    "motion": "turn",
+    "keywords": "环形 锯带 导轮 锯条 band saw continuous blade"
   },
   "slicer": {
     "name": [
@@ -818,6 +1161,15 @@ window.InsideManifest = {
     "keywords": "棘轮 套筒 扭力 扳手 止逆 棘爪 ratchet tool wrench socket pawl",
     "poster": 0.039
   },
+  "goal": {
+    "name": [
+      "点球守门员",
+      "Penalty save"
+    ],
+    "motion": "press",
+    "keywords": "点球 扑救 守门员 足球 goalkeeper penalty soccer save",
+    "poster": 0.456
+  },
   "camera": {
     "name": [
       "旁轴相机",
@@ -834,6 +1186,15 @@ window.InsideManifest = {
     "motion": "slide",
     "keywords": "白绒毛 花盆 植物 种子 风 dandelion fruit seed wind",
     "poster": 0.17
+  },
+  "checkvalve": {
+    "name": [
+      "钢珠止回阀",
+      "Ball check valve"
+    ],
+    "motion": "press",
+    "keywords": "单向阀 止回阀 弹簧 压差 check valve one way flow",
+    "poster": 0.359
   },
   "maraca": {
     "name": [
@@ -853,6 +1214,15 @@ window.InsideManifest = {
     "keywords": "大象 玩水 喷水 吸水 泵 阀门 elephant trunk pump water squirt",
     "poster": 0.382
   },
+  "record": {
+    "name": [
+      "直驱黑胶唱机",
+      "Direct-drive turntable"
+    ],
+    "motion": "turn",
+    "keywords": "黑胶 唱片 直驱 留声机 唱针 vinyl record turntable gramophone platter",
+    "poster": 0.357
+  },
   "sweeper": {
     "name": [
       "双刷扫路车",
@@ -869,6 +1239,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "打字机 复古 机械键盘 字锤 墨带 色带 打印 星星 typewriter keys letter ribbon carriage print"
+  },
+  "planer": {
+    "name": [
+      "木工压刨机",
+      "Thickness planer"
+    ],
+    "motion": "slide",
+    "keywords": "木板 进料辊 厚度 刨木 cutterhead wood thickness planer",
+    "poster": 0.376
   },
   "drum": {
     "name": [
@@ -887,6 +1266,15 @@ window.InsideManifest = {
     "keywords": "汉诺塔 河内塔 递归 益智 hanoi recursion puzzle",
     "poster": 0.043
   },
+  "metronome": {
+    "name": [
+      "机械节拍器",
+      "Metronome"
+    ],
+    "motion": "turn",
+    "keywords": "节拍器 摆锤 打拍 节奏 pendulum metronome tick",
+    "poster": 0.091
+  },
   "corrector": {
     "name": [
       "按压修正带",
@@ -903,6 +1291,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "仓库 物流 货车 叉车 液压 升降 链轮 门架 滑轮 forklift lift truck warehouse parcel chains"
+  },
+  "diving": {
+    "name": [
+      "小小跳水台",
+      "Springboard dive"
+    ],
+    "motion": "press",
+    "keywords": "跳水 弹跳板 回弹 水花 diving springboard splash",
+    "poster": 0.409
   },
   "cherry": {
     "name": [
@@ -922,6 +1319,15 @@ window.InsideManifest = {
     "keywords": "星星齿轮 齿轮箱 变速器 gear train",
     "paper": "#e2e7ed"
   },
+  "boombox": {
+    "name": [
+      "拉线调谐收音机",
+      "Cord-drive radio"
+    ],
+    "motion": "slide",
+    "keywords": "老收音机 调谐 指针 拉线 radio tuner cord dial boombox",
+    "poster": 0.593
+  },
   "magnet": {
     "name": [
       "电磁吊盘",
@@ -939,6 +1345,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "环卫车 垃圾桶 举升 翻转 垃圾运输 bin lifter refuse truck recycling",
     "poster": 0.291
+  },
+  "snapband": {
+    "name": [
+      "啪嗒手环",
+      "Slap band"
+    ],
+    "motion": "slide",
+    "keywords": "啪圈 手环 卷尺钢片 弹力 双稳态 slap bracelet bistable",
+    "poster": 0.554
   },
   "doorstop": {
     "name": [
@@ -958,6 +1373,15 @@ window.InsideManifest = {
     "keywords": "海盗船 游乐场 秋千 摆 锤 船 pirate ship swing pendulum viking",
     "poster": 0.173
   },
+  "loom": {
+    "name": [
+      "双综手织机",
+      "Two-shaft loom"
+    ],
+    "motion": "turn",
+    "keywords": "经纬 梭子 织布机 织物 warp weft weaving loom shuttle",
+    "poster": 0.105
+  },
   "flytrap": {
     "name": [
       "捕蝇草",
@@ -976,6 +1400,15 @@ window.InsideManifest = {
     "keywords": "显微镜 透镜 调焦 齿条 玻片 放大 microscope rack focus slide optics",
     "poster": 0.469
   },
+  "billiard": {
+    "name": [
+      "迷你台球开球",
+      "Pool break"
+    ],
+    "motion": "press",
+    "keywords": "台球 斯诺克 开球 碰撞 billiards pool break",
+    "poster": 0.093
+  },
   "rocket": {
     "name": [
       "小火箭发射台",
@@ -992,6 +1425,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "滚珠 弹珠 滑道 重力 势能 marble run ramps gravity",
     "poster": 0.108
+  },
+  "suction": {
+    "name": [
+      "真空吸盘",
+      "Suction cup"
+    ],
+    "motion": "press",
+    "keywords": "真空 负压 玻璃 吸盘 vacuum suction rubber",
+    "poster": 0.23
   },
   "roly": {
     "name": [
@@ -1010,6 +1452,15 @@ window.InsideManifest = {
     "keywords": "恐龙 咬合 霸王龙 开合 跷跷板 dinosaur lever chomp t rex",
     "poster": 0.491
   },
+  "speaker": {
+    "name": [
+      "动圈扬声器",
+      "Moving-coil loudspeaker"
+    ],
+    "motion": "turn",
+    "keywords": "扬声器 喇叭 音箱 纸盆 动圈 音圈 speaker woofer cone electromagnet",
+    "poster": 0.303
+  },
   "garlic": {
     "name": [
       "长柄压蒜器",
@@ -1026,6 +1477,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "橙汁 手动 柠檬 柑橘 橙子 果汁 榨汁器 桔子 squeeze citrus juice lemon orange reamer"
+  },
+  "injection": {
+    "name": [
+      "星形件注塑模",
+      "Star mould"
+    ],
+    "motion": "press",
+    "keywords": "注塑机 模具 脱模 成型 推杆 mould injection ejection plastic",
+    "poster": 0.461
   },
   "whack": {
     "name": [
@@ -1045,6 +1505,15 @@ window.InsideManifest = {
     "keywords": "消防车 云梯车 救援 升降 平台 ladder truck fire engine",
     "poster": 0.536
   },
+  "ticket": {
+    "name": [
+      "撕票存根",
+      "Raffle ticket"
+    ],
+    "motion": "slide",
+    "keywords": "车票 票根 断点 撕纸 perforation ticket rip stub",
+    "poster": 0.627
+  },
   "compass": {
     "name": [
       "制图圆规",
@@ -1061,6 +1530,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "街机游戏机 手柄 摇杆 joystick arcade"
+  },
+  "croquet": {
+    "name": [
+      "双门槌球",
+      "Garden croquet"
+    ],
+    "motion": "press",
+    "keywords": "门球 槌球 钟摆 滚动 croquet wicket mallet bell",
+    "poster": 0.292
   },
   "jacob": {
     "name": [
@@ -1080,6 +1558,15 @@ window.InsideManifest = {
     "keywords": "三角铃 打击乐 铁棒 triangle beater percussion",
     "poster": 0.32
   },
+  "film": {
+    "name": [
+      "手动过片机构",
+      "Film advance"
+    ],
+    "motion": "press",
+    "keywords": "过片器 相机 胶卷 底片 摄影 手动扳手 胶片 camera sprocket advance film",
+    "poster": 0.431
+  },
   "sandtrace": {
     "name": [
       "沙摆",
@@ -1098,6 +1585,15 @@ window.InsideManifest = {
     "keywords": "园艺 花盆 喷壶 洒水 watering can rose garden",
     "poster": 0.474
   },
+  "concertina": {
+    "name": [
+      "六角手风琴",
+      "Concertina"
+    ],
+    "motion": "press",
+    "keywords": "手风琴 六角琴 风箱 折叠 concertina accordion bellows",
+    "poster": 0.12
+  },
   "smash": {
     "name": [
       "街机大按钮",
@@ -1113,6 +1609,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "时间 时钟 翻页 机械钟 闹钟 数字 翻牌 clock flap flip cards counter split flap"
+  },
+  "universal": {
+    "name": [
+      "十字轴万向节",
+      "Universal joint"
+    ],
+    "motion": "turn",
+    "keywords": "联轴器 万向联轴节 转向轴 传动轴 Cardan joint U-joint shaft",
+    "poster": 0.11
   },
   "nutcracker": {
     "name": [
@@ -1131,6 +1636,15 @@ window.InsideManifest = {
     "motion": "slide",
     "keywords": "古典 观星 目镜 物镜 套筒 望远镜 telescope stargaze refractor tripod optical"
   },
+  "putting": {
+    "name": [
+      "风车迷你高尔夫",
+      "Windmill putting"
+    ],
+    "motion": "press",
+    "keywords": "高尔夫 迷你 推杆 风车 mini golf putting windmill",
+    "poster": 0.274
+  },
   "helicopter": {
     "name": [
       "双桨小直升机",
@@ -1148,6 +1662,15 @@ window.InsideManifest = {
     "keywords": "工程车 翻斗车 自卸车 车厢 液压 dump truck tipper bed",
     "poster": 0.315
   },
+  "camlock": {
+    "name": [
+      "橱柜转舌锁",
+      "Cam latch"
+    ],
+    "motion": "slide",
+    "keywords": "门锁 储物柜 舌片 转闩 cabinet cam latch",
+    "poster": 0.871
+  },
   "cradle": {
     "name": [
       "牛顿摆",
@@ -1164,6 +1687,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "水母 海洋 伞体 触手 反冲 jellyfish medusa pulse",
     "poster": 0.517
+  },
+  "instant": {
+    "name": [
+      "即影即有相机",
+      "Instant camera"
+    ],
+    "motion": "turn",
+    "keywords": "拍照 即拍 吐片 相机 即时摄影 instant print camera rollers",
+    "poster": 0.655
   },
   "kaleido": {
     "name": [
@@ -1183,6 +1715,15 @@ window.InsideManifest = {
     "keywords": "红轴 机械轴 keyboard switch",
     "paper": "#f3e5de"
   },
+  "clutch": {
+    "name": [
+      "摩擦片离合器",
+      "Friction clutch"
+    ],
+    "motion": "turn",
+    "keywords": "传动 摩擦片 飞轮 压盘 轴 clutch engagement friction plate",
+    "poster": 0.049
+  },
   "claw": {
     "name": [
       "抓娃娃机",
@@ -1200,6 +1741,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "冰淇淋 冰激凌 挖球勺 雪糕 甜筒 ice cream scoop disher cone",
     "poster": 0.51
+  },
+  "safebox": {
+    "name": [
+      "玩具保险箱",
+      "Toy vault"
+    ],
+    "motion": "slide",
+    "keywords": "存钱柜 保险柜 门闩 手轮 toy vault door handwheel",
+    "poster": 0.74
   },
   "projector": {
     "name": [
@@ -1219,6 +1769,15 @@ window.InsideManifest = {
     "keywords": "双翼 软木塞 红酒 葡萄酒 瓶盖 开瓶器 起子 螺旋 齿条 翅膀 corkscrew wine cork opener wings rack",
     "poster": 0.48
   },
+  "frisbee": {
+    "name": [
+      "双人飞盘",
+      "Flying disc"
+    ],
+    "motion": "press",
+    "keywords": "飞盘 双人 传接 旋转 flying disc frisbee catch spin",
+    "poster": 0.315
+  },
   "sprinkler": {
     "name": [
       "旋转喷头",
@@ -1235,6 +1794,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "时间 计时器 沙子 sand timer"
+  },
+  "slideviewer": {
+    "name": [
+      "轮盘幻灯看片器",
+      "Slide wheel viewer"
+    ],
+    "motion": "press",
+    "keywords": "幻灯片 看片器 轮盘 胶片 slide wheel viewer film carousel",
+    "poster": 0.447
   },
   "periscope": {
     "name": [
@@ -1254,6 +1822,15 @@ window.InsideManifest = {
     "keywords": "清障车 拖车 跑车 运输车 平板绞车 tow truck winch car carrier",
     "poster": 0.141
   },
+  "coinspin": {
+    "name": [
+      "旋转硬币",
+      "Wobbling coin"
+    ],
+    "motion": "slide",
+    "keywords": "硬币 进动 欧拉盘 旋转 coin wobble precession",
+    "poster": 0.217
+  },
   "mixer": {
     "name": [
       "立式打蛋机",
@@ -1270,6 +1847,15 @@ window.InsideManifest = {
     "motion": "toggle",
     "keywords": "笔芯 自动笔 按压笔 ballpoint biro",
     "paper": "#e6ebea"
+  },
+  "gearbox": {
+    "name": [
+      "两挡变速箱",
+      "Two-speed gearbox"
+    ],
+    "motion": "turn",
+    "keywords": "齿轮 换挡 传动比 滑套 常啮合 gearbox selector transmission",
+    "poster": 0.09
   },
   "tangram": {
     "name": [
@@ -1289,6 +1875,15 @@ window.InsideManifest = {
     "keywords": "老虎钳 虎钳 螺杆 夹具 丝杠 bench vise vice screw clamp",
     "poster": 0.156
   },
+  "trampoline": {
+    "name": [
+      "弧面蹦床",
+      "Trampoline"
+    ],
+    "motion": "press",
+    "keywords": "弹力蹦床 弹簧 形变 跳跃 trampoline spring bounce",
+    "poster": 0.388
+  },
   "ufo": {
     "name": [
       "飞碟吊奶牛",
@@ -1306,6 +1901,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "鸡蛋 熟蛋 切片器 蛋黄 egg slicer wires kitchen",
     "poster": 0.721
+  },
+  "clicker": {
+    "name": [
+      "训犬响片",
+      "Training clicker"
+    ],
+    "motion": "press",
+    "keywords": "响片 训练器 弹片 clicker dog trainer snap",
+    "poster": 0.097
   },
   "guiro": {
     "name": [
@@ -1325,6 +1929,15 @@ window.InsideManifest = {
     "keywords": "海豹 顶球 杂技 接球 力 冲量 seal bounce ball circus",
     "poster": 0.324
   },
+  "floppy": {
+    "name": [
+      "软盘防尘门",
+      "Floppy disk shutter"
+    ],
+    "motion": "press",
+    "keywords": "软盘 防尘门 磁盘 电脑 存储 floppy diskette shutter magnetic",
+    "poster": 0.433
+  },
   "harvester": {
     "name": [
       "谷物联合收割机",
@@ -1341,6 +1954,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "弹跳盒 惊喜盒 小熊 星星 魔术箱 玩偶 jack in the box bear surprise pop up",
     "poster": 0.5
+  },
+  "piston": {
+    "name": [
+      "四冲程汽缸剖面",
+      "Four-stroke cutaway"
+    ],
+    "motion": "turn",
+    "keywords": "曲轴 发动机 气门 活塞 内燃机 four stroke engine piston",
+    "poster": 0.148
   },
   "stamp": {
     "name": [
@@ -1359,6 +1981,15 @@ window.InsideManifest = {
     "keywords": "摇蜜 蜂蜜 蜂巢 离心 蜂箱 honey centrifuge beehive",
     "poster": 0.137
   },
+  "inverter": {
+    "name": [
+      "翻跳半球",
+      "Popper dome"
+    ],
+    "motion": "press",
+    "keywords": "弹跳碗 反转 橡胶 popper elastic inversion rubber jump",
+    "poster": 0.737
+  },
   "piano": {
     "name": [
       "钢琴单键",
@@ -1375,6 +2006,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "蒸汽机车 小火车 铁路 车轮 偏心 曲柄连杆 piston locomotive steam train connecting rod"
+  },
+  "rowing": {
+    "name": [
+      "双桨小艇",
+      "Sculling boat"
+    ],
+    "motion": "turn",
+    "keywords": "划艇 双桨 杠杆 rowing oars sculling leverage",
+    "poster": 0.352
   },
   "spiro": {
     "name": [
@@ -1394,6 +2034,15 @@ window.InsideManifest = {
     "keywords": "牙齿 发条 嘴巴 张嘴 咬合 windup chattering teeth denture toy",
     "poster": 0.5
   },
+  "harddisk": {
+    "name": [
+      "硬盘寻道机构",
+      "Hard drive actuator"
+    ],
+    "motion": "turn",
+    "keywords": "硬盘 机械硬盘 寻道 摆臂 电脑 computer hard disk drive hdd read head",
+    "poster": 0.481
+  },
   "prism": {
     "name": [
       "棱镜分光台",
@@ -1412,6 +2061,15 @@ window.InsideManifest = {
     "keywords": "面条 擀面皮 压面机 滚轴 意大利面 pasta maker roller dough",
     "poster": 0.539
   },
+  "clothroller": {
+    "name": [
+      "粘毛滚筒",
+      "Lint roller"
+    ],
+    "motion": "slide",
+    "keywords": "粘尘纸 胶辊 滚毛器 lint roller sticky brush",
+    "poster": 0.61
+  },
   "planet": {
     "name": [
       "日地月仪",
@@ -1428,6 +2086,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "弹珠台 弹珠游戏 发射弹簧 钢珠 反弹 arcade pinball marble launcher flipper",
     "poster": 0.53
+  },
+  "steamvalve": {
+    "name": [
+      "蒸汽机滑阀",
+      "Steam slide valve"
+    ],
+    "motion": "turn",
+    "keywords": "蒸汽 进气 飞轮 偏心轮 D型滑阀 steam valve engine eccentric flywheel",
+    "poster": 0.21
   },
   "baler": {
     "name": [
@@ -1447,6 +2114,15 @@ window.InsideManifest = {
     "keywords": "风力发电 风车 海上 增速箱 风机 wind turbine rotor gearbox energy",
     "poster": 0.092
   },
+  "vault": {
+    "name": [
+      "跳马腾越",
+      "Vaulting horse"
+    ],
+    "motion": "press",
+    "keywords": "体操 跳马 助跳板 撑手 vaulting gymnastics springboard",
+    "poster": 0.418
+  },
   "iris": {
     "name": [
       "镜头光圈",
@@ -1464,6 +2140,15 @@ window.InsideManifest = {
     "motion": "turn",
     "keywords": "走马筒 动画 视觉 狭缝 zoetrope animation frames",
     "poster": 0.094
+  },
+  "lighthouse": {
+    "name": [
+      "海岬灯塔",
+      "Lighthouse"
+    ],
+    "motion": "turn",
+    "keywords": "航海 灯塔 远航 透镜 lighthouse beam boat beacon",
+    "poster": 0.131
   },
   "pump": {
     "name": [
@@ -1483,6 +2168,15 @@ window.InsideManifest = {
     "keywords": "开屏 孔雀 羽毛 折扇 尾巴 鸟 peacock feather fan plumage",
     "poster": 0.492
   },
+  "mouse": {
+    "name": [
+      "机械滚球鼠标",
+      "Ball mouse"
+    ],
+    "motion": "turn",
+    "keywords": "鼠标 滚球 码盘 光电 机械 电脑 computer ball mouse encoder",
+    "poster": 0.355
+  },
   "greenhouse": {
     "name": [
       "温室天窗",
@@ -1499,6 +2193,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "华夫饼机 格子饼 松饼 烤盘 早餐 waffle iron press baking plate"
+  },
+  "differential": {
+    "name": [
+      "锥齿轮差速器",
+      "Bevel differential"
+    ],
+    "motion": "turn",
+    "keywords": "转弯 车轮 半轴 齿轮 差速器 vehicle axle pinion differential",
+    "poster": 0.277
   },
   "dancer": {
     "name": [
@@ -1517,6 +2220,15 @@ window.InsideManifest = {
     "keywords": "面粉筛 糕点 烘焙 筛子 flour baking sifter sieve",
     "poster": 0.474
   },
+  "hotair": {
+    "name": [
+      "热气球",
+      "Hot-air balloon"
+    ],
+    "motion": "press",
+    "keywords": "热气球 升空 浮力 basket hot air balloon lift",
+    "poster": 0.331
+  },
   "pencil": {
     "name": [
       "自动铅笔",
@@ -1533,6 +2245,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "锁头 开锁 解锁 padlock"
+  },
+  "swing": {
+    "name": [
+      "蹬腿秋千",
+      "Playground swing"
+    ],
+    "motion": "turn",
+    "keywords": "秋千 摆动 蹬腿 重心 swing pendulum kick playground",
+    "poster": 0.224
   },
   "snowblower": {
     "name": [
@@ -1552,6 +2273,15 @@ window.InsideManifest = {
     "keywords": "响板 木壳 castanet clack percussion",
     "poster": 0
   },
+  "trackball": {
+    "name": [
+      "光学轨迹球",
+      "Optical trackball"
+    ],
+    "motion": "turn",
+    "keywords": "轨迹球 电脑 鼠标 光学传感 斑点 trackball optical sensor ball",
+    "poster": 0.363
+  },
   "airfoil": {
     "name": [
       "小风洞",
@@ -1569,6 +2299,15 @@ window.InsideManifest = {
     "motion": "turn",
     "keywords": "陀螺仪 万向节 飞轮 角动量 gyroscope gimbal angular momentum",
     "poster": 0.043
+  },
+  "ballooncar": {
+    "name": [
+      "气球小车",
+      "Balloon car"
+    ],
+    "motion": "slide",
+    "keywords": "气球车 反冲 推进 jet balloon car thrust",
+    "poster": 0.315
   },
   "windshield": {
     "name": [
@@ -1588,6 +2327,15 @@ window.InsideManifest = {
     "keywords": "电源按钮 rocker switch",
     "paper": "#eee8dc"
   },
+  "elevator": {
+    "name": [
+      "曳引电梯",
+      "Traction lift"
+    ],
+    "motion": "press",
+    "keywords": "升降机 对重 电梯 钢索 轿厢 elevator hoist traction",
+    "poster": 0.417
+  },
   "kitchenroll": {
     "name": [
       "立式厨房纸架",
@@ -1605,6 +2353,15 @@ window.InsideManifest = {
     "motion": "turn",
     "keywords": "磁铁 发电 手摇 电磁感应 交流 generator dynamo magnet coil",
     "poster": 0.234
+  },
+  "zipline": {
+    "name": [
+      "双轮滑索",
+      "Twin-wheel zipline"
+    ],
+    "motion": "press",
+    "keywords": "高空滑索 轮槽 惯性 缓冲 zipline spring trolley inertia",
+    "poster": 0.477
   },
   "drawbridge": {
     "name": [
@@ -1624,6 +2381,15 @@ window.InsideManifest = {
     "keywords": "小推车 花园 杠杆 独轮车 wheelbarrow yard lever",
     "poster": 0.232
   },
+  "parasail": {
+    "name": [
+      "拖伞艇",
+      "Parasail"
+    ],
+    "motion": "slide",
+    "keywords": "拖曳伞 海上降落伞 快艇 parasail towboat",
+    "poster": 0.745
+  },
   "toaster": {
     "name": [
       "复古烤面包机",
@@ -1640,6 +2406,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "小乌龟 缩头 滑槽 龟壳 turtle shell slider",
     "poster": 0.036
+  },
+  "calculator": {
+    "name": [
+      "拨齿式机械加法机",
+      "Pinwheel adder"
+    ],
+    "motion": "turn",
+    "keywords": "计算器 加法机 齿轮 机械计算 pinwheel calculator adding machine",
+    "poster": 0.377
   },
   "conveyor": {
     "name": [
@@ -1659,6 +2434,15 @@ window.InsideManifest = {
     "keywords": "雨伞 折叠伞 打伞 下雨 雨具 套筒 连杆 收伞 开伞 umbrella canopy fold ribs rain parasol",
     "poster": 1
   },
+  "garage": {
+    "name": [
+      "翻板车库门",
+      "Up-and-over door"
+    ],
+    "motion": "press",
+    "keywords": "翻门 导轨 车库门 滚轮 garage door track roller",
+    "poster": 0.292
+  },
   "duckpond": {
     "name": [
       "磁力钓鱼",
@@ -1677,6 +2461,15 @@ window.InsideManifest = {
     "keywords": "弹簧 下台阶 弹性 楼梯 walking spring steps",
     "poster": 0.117
   },
+  "cableboat": {
+    "name": [
+      "横缆渡船",
+      "Cable punt"
+    ],
+    "motion": "slide",
+    "keywords": "渡口 河道 横渡 绞绳 cable punt river winch",
+    "poster": 0.5
+  },
   "abacus": {
     "name": [
       "七档算盘",
@@ -1694,6 +2487,15 @@ window.InsideManifest = {
     "motion": "slide",
     "keywords": "口红 唇膏"
   },
+  "stilts": {
+    "name": [
+      "木杆高跷",
+      "Stilt walker"
+    ],
+    "motion": "press",
+    "keywords": "高跷 步态 平衡 交替 stilts balance walk",
+    "poster": 0.459
+  },
   "potato": {
     "name": [
       "手摇苹果旋削机",
@@ -1710,6 +2512,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "剪纸 剪子"
+  },
+  "printer": {
+    "name": [
+      "喷墨打印机",
+      "Inkjet printer"
+    ],
+    "motion": "turn",
+    "keywords": "打印机 墨盒 墨水 喷头 扫描 printer inkjet ink carriage",
+    "poster": 0.233
   },
   "pulley": {
     "name": [
@@ -1729,6 +2540,15 @@ window.InsideManifest = {
     "keywords": "磨盘 磨豆 石磨 谷粒 millstone hand quern grain",
     "poster": 0.103
   },
+  "lavabottle": {
+    "name": [
+      "熔岩灯",
+      "Lava lamp"
+    ],
+    "motion": "turn",
+    "keywords": "蜡灯 漂浮 对流 密度 lava lamp wax convection",
+    "poster": 0.23
+  },
   "soda": {
     "name": [
       "汽水贩卖机",
@@ -1745,6 +2565,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "兔子 礼帽 魔术 剪式升降机 魔杖 magic bunny rabbit top hat scissor lift",
     "poster": 0.5
+  },
+  "parking": {
+    "name": [
+      "双层停车台",
+      "Stack parking lift"
+    ],
+    "motion": "press",
+    "keywords": "停车位 立体车库 平行四边形 举升 parking stacker 4-bar linkage",
+    "poster": 0.382
   },
   "weathercock": {
     "name": [
@@ -1764,6 +2593,15 @@ window.InsideManifest = {
     "keywords": "天平 砝码 称重 平衡 杠杆 scale balance lever mass",
     "poster": 0.493
   },
+  "lasso": {
+    "name": [
+      "木马套索",
+      "Lasso post"
+    ],
+    "motion": "press",
+    "keywords": "木马 套索 绳圈 滑扣 horse post lasso loop",
+    "poster": 0.293
+  },
   "tape": {
     "name": [
       "钢卷尺",
@@ -1780,6 +2618,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "迷宫 重力 滚珠 倾斜 marble tilt gravity maze",
     "poster": 0.22
+  },
+  "bathtub": {
+    "name": [
+      "浴缸弹跳塞",
+      "Pop-up drain"
+    ],
+    "motion": "slide",
+    "keywords": "鸭子 水塞 排水口 浴室 bath plug duck",
+    "poster": 0.235
   },
   "bolang": {
     "name": [
@@ -1799,6 +2646,15 @@ window.InsideManifest = {
     "keywords": "螃蟹 横着走 钳子 蟹钳 crab pincer sidestep",
     "poster": 0.177
   },
+  "shredder": {
+    "name": [
+      "条切式碎纸机",
+      "Strip-cut shredder"
+    ],
+    "motion": "turn",
+    "keywords": "碎纸机 碎纸 文件 办公 shredding shredder paper cutter",
+    "poster": 0.367
+  },
   "bottle": {
     "name": [
       "按键弹盖水壶",
@@ -1816,6 +2672,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "打洞 打孔机 hole punch"
   },
+  "shiplock": {
+    "name": [
+      "双闸门船闸",
+      "Canal lock"
+    ],
+    "motion": "slide",
+    "keywords": "航运 运河 升降水位 船闸 gate ship canal lock water",
+    "poster": 0.633
+  },
   "yoyo": {
     "name": [
       "溜溜球",
@@ -1832,6 +2697,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "水车 灌溉 竹筒 农田 waterwheel noria irrigation"
+  },
+  "dock": {
+    "name": [
+      "浮码头",
+      "Floating dock"
+    ],
+    "motion": "slide",
+    "keywords": "栈桥 潮汐 浮桥 dock tide gangway",
+    "poster": 0.12
   },
   "holebinder": {
     "name": [
@@ -1851,6 +2725,15 @@ window.InsideManifest = {
     "keywords": "雪山 观光车 缆车 索道 滚轮 车厢 alpine tram gondola cable car ski lift",
     "poster": 0.145
   },
+  "badminton": {
+    "name": [
+      "羽毛球对拍",
+      "Shuttle rally"
+    ],
+    "motion": "press",
+    "keywords": "羽毛球 对拍 翻转 阻力 shuttlecock badminton rally",
+    "poster": 0.244
+  },
   "ringtoss": {
     "name": [
       "十字套圈桩",
@@ -1867,6 +2750,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "小马 木马 摇摇马 跷跷板 独角兽 马戏团 杠杆 seesaw rocking pony unicorn circus lever"
+  },
+  "copier": {
+    "name": [
+      "平板扫描仪",
+      "Flatbed scanner"
+    ],
+    "motion": "turn",
+    "keywords": "扫描仪 扫描头 复印机 文档 copier flatbed scanner sensor",
+    "poster": 0.423
   },
   "wave": {
     "name": [
@@ -1886,6 +2778,15 @@ window.InsideManifest = {
     "keywords": "降水 雨水 翻斗 测雨 rain gauge tipping bucket",
     "poster": 0.159
   },
+  "ferry": {
+    "name": [
+      "汽车渡轮",
+      "Car ferry"
+    ],
+    "motion": "slide",
+    "keywords": "汽车渡轮 跳板 轮渡 ferry ramp car",
+    "poster": 0.639
+  },
   "dial": {
     "name": [
       "旋转拨号盘",
@@ -1902,6 +2803,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "篮球机 迷你投篮 街机 篮球 抛物线 hoop basketball arcade shot",
     "poster": 0.329
+  },
+  "racktrain": {
+    "name": [
+      "齿轨登山列车",
+      "Rack railway"
+    ],
+    "motion": "slide",
+    "keywords": "登山 齿条 齿轨铁路 小火车 cog railway rack train",
+    "poster": 0.543
   },
   "kettle": {
     "name": [
@@ -1921,6 +2831,15 @@ window.InsideManifest = {
     "keywords": "船锚 锚链 绞盘 链轮 船舶 anchor windlass chain ship",
     "poster": 0.264
   },
+  "darts": {
+    "name": [
+      "吸盘软头镖",
+      "Suction darts"
+    ],
+    "motion": "press",
+    "keywords": "软头镖 吸盘 气压 投掷 soft suction dart pressure target",
+    "poster": 0.678
+  },
   "stapler": {
     "name": [
       "订书机",
@@ -1939,6 +2858,15 @@ window.InsideManifest = {
     "keywords": "采油机 磕头机 连杆 曲柄 oil pumpjack walking beam",
     "poster": 0.298
   },
+  "raft": {
+    "name": [
+      "充气筏",
+      "Inflatable raft"
+    ],
+    "motion": "slide",
+    "keywords": "气室 充气筏 拉索 raft inflatable canopy",
+    "poster": 1
+  },
   "pinwheel": {
     "name": [
       "纸风车",
@@ -1955,6 +2883,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "蝴蝶 扑翼 翅膀 翅脉 butterfly wings flutter",
     "poster": 0.33
+  },
+  "cdrom": {
+    "name": [
+      "光驱出仓机构",
+      "Optical drive tray"
+    ],
+    "motion": "press",
+    "keywords": "光盘 光驱 出仓 托盘 碟片 CD DVD drive optical disc tray",
+    "poster": 0.602
   },
   "tablefootball": {
     "name": [
@@ -1974,6 +2911,15 @@ window.InsideManifest = {
     "keywords": "水龙头 十字阀 陶瓷片 水槽 洗手 水流 faucet valve tap sink water handle",
     "poster": 0.5
   },
+  "railpoint": {
+    "name": [
+      "铁路道岔",
+      "Railway turnout"
+    ],
+    "motion": "press",
+    "keywords": "转辙器 尖轨 岔道 火车 轨道 railroad switch points turnout",
+    "poster": 0.409
+  },
   "switches": {
     "name": [
       "四联拨杆",
@@ -1990,6 +2936,15 @@ window.InsideManifest = {
     "motion": "turn",
     "keywords": "糖果 糖豆 扭糖机 螺旋 输送 candy machine spiral auger dispenser",
     "poster": 0.564
+  },
+  "paddle": {
+    "name": [
+      "明轮船",
+      "Paddle steamer"
+    ],
+    "motion": "turn",
+    "keywords": "明轮 蒸汽船 桨轮 steamer paddle wheel",
+    "poster": 0.07
   },
   "blender": {
     "name": [
@@ -2009,6 +2964,15 @@ window.InsideManifest = {
     "keywords": "吊车 吊机 码头 木箱 吊钩 滑轮 卷扬机 绞盘 crane freight crate hoist winch pulley",
     "poster": 0.21
   },
+  "boxing": {
+    "name": [
+      "回弹速度球",
+      "Reflex bag"
+    ],
+    "motion": "press",
+    "keywords": "速度球 拳击 弹簧 阻尼 boxing reflex bag damping",
+    "poster": 0.237
+  },
   "sundial": {
     "name": [
       "桌上日晷",
@@ -2026,6 +2990,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "拇指琴 卡林巴 弹片 木琴 thumb piano tine pluck",
     "poster": 0.2
+  },
+  "relaybell": {
+    "name": [
+      "断续式电铃",
+      "Self-interrupting bell"
+    ],
+    "motion": "turn",
+    "keywords": "电铃 电磁铁 断续 继电器 门铃 relay electric doorbell armature",
+    "poster": 0.405
   },
   "siphon": {
     "name": [
@@ -2045,6 +3018,15 @@ window.InsideManifest = {
     "keywords": "玩具球 投篮 杠杆 重力 投球台 seesaw toss counterweight ball hoop",
     "poster": 0.311
   },
+  "glider": {
+    "name": [
+      "滑翔机",
+      "Sailplane"
+    ],
+    "motion": "slide",
+    "keywords": "翼面 滑翔机 扰流板 飞机 glider spoilers",
+    "poster": 0.978
+  },
   "pop": {
     "name": [
       "按泡板",
@@ -2060,6 +3042,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "木鸟 小鸟"
+  },
+  "pantograph": {
+    "name": [
+      "菱形受电弓",
+      "Diamond pantograph"
+    ],
+    "motion": "press",
+    "keywords": "接触网 电车 受电弓 铁轨 tram catenary pantograph",
+    "poster": 0.386
   },
   "cupstack": {
     "name": [
@@ -2079,6 +3070,15 @@ window.InsideManifest = {
     "keywords": "刷卡 闸机 三辊 门禁 栏杆 车站 旋转 tripod gate turnstile station",
     "poster": 0.013
   },
+  "skipping": {
+    "name": [
+      "跳绳小人",
+      "Jump rope"
+    ],
+    "motion": "turn",
+    "keywords": "跳绳 转动 圆周 计时 skipping rope jump timing",
+    "poster": 0.032
+  },
   "cycle": {
     "name": [
       "自行车链传动",
@@ -2095,6 +3095,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "称重 厨房秤 指针 弹簧秤 scales spring weighing dial",
     "poster": 0.478
+  },
+  "windsock": {
+    "name": [
+      "风向袋",
+      "Windsock"
+    ],
+    "motion": "slide",
+    "keywords": "机场 风袋 风速 风标 windsock airport",
+    "poster": 0.524
   },
   "penguin": {
     "name": [
@@ -2114,6 +3123,15 @@ window.InsideManifest = {
     "keywords": "蜗牛 触角 眼柄 伸缩 snail feelers eyestalk",
     "poster": 0.879
   },
+  "dryer": {
+    "name": [
+      "电吹风",
+      "Hair dryer"
+    ],
+    "motion": "turn",
+    "keywords": "电吹风 风扇 叶轮 加热丝 头发 hair dryer blower impeller",
+    "poster": 0.521
+  },
   "drawell": {
     "name": [
       "井口辘轳",
@@ -2130,6 +3148,15 @@ window.InsideManifest = {
     ],
     "motion": "press",
     "keywords": "数字 tally"
+  },
+  "funicular": {
+    "name": [
+      "水箱平衡缆车",
+      "Water-balance funicular"
+    ],
+    "motion": "slide",
+    "keywords": "斜坡 铁路 山地 缆索 水箱 升降 water ballast funicular inclined train",
+    "poster": 0.378
   },
   "rockhorse": {
     "name": [
@@ -2149,6 +3176,15 @@ window.InsideManifest = {
     "keywords": "风铃 玻璃 吊铃 风吹 wind chime glass bell",
     "poster": 0.317
   },
+  "landinggear": {
+    "name": [
+      "飞机起落架",
+      "Landing gear"
+    ],
+    "motion": "slide",
+    "keywords": "收放 飞机 轮舱 机轮 landing gear strut",
+    "poster": 0.546
+  },
   "foldchair": {
     "name": [
       "帆布折叠椅",
@@ -2165,6 +3201,15 @@ window.InsideManifest = {
     ],
     "motion": "turn",
     "keywords": "ferris"
+  },
+  "hula": {
+    "name": [
+      "呼啦圈玩偶",
+      "Hula hoop"
+    ],
+    "motion": "turn",
+    "keywords": "呼啦圈 偏心 旋转 hula hoop spin orbit",
+    "poster": 0.173
   },
   "quoit": {
     "name": [
@@ -2183,6 +3228,15 @@ window.InsideManifest = {
     "motion": "press",
     "keywords": "铁路 信号灯 铁道 信号臂 扳手 车站 拉杆 train railway signal semaphore arm lever"
   },
+  "liveplug": {
+    "name": [
+      "自动收线插板",
+      "Retractable power strip"
+    ],
+    "motion": "press",
+    "keywords": "收线器 插座 插板 卷簧 伸缩线 cord reel extension retractable plug",
+    "poster": 0.347
+  },
   "bottlebank": {
     "name": [
       "硬币分选盒",
@@ -2200,6 +3254,15 @@ window.InsideManifest = {
     "motion": "turn",
     "keywords": "厨房计时器 发条 番茄钟 闹铃 kitchen timer tomato mechanical wind up",
     "poster": 0.294
+  },
+  "parachute": {
+    "name": [
+      "小降落伞",
+      "Parachute"
+    ],
+    "motion": "slide",
+    "keywords": "空投 降落伞 阻力 货箱 parachute drop drag",
+    "poster": 0.93
   },
   "washer": {
     "name": [

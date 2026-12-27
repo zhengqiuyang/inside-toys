@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Inkjet printer",
+    "action": "Print",
+    "stages": [
+      "Start",
+      "Print",
+      "Feed",
+      "Return",
+      "Reset"
+    ],
+    "intro": "Watch the coloured cartridges cross the sheet. When does the paper move?",
+    "parts": {
+      "head": [
+        "Ink carriage",
+        "Cyan, magenta, yellow and black travel with the carriage. The nozzles point down at the sheet."
+      ],
+      "case": [
+        "Base and guide",
+        "A guide keeps the carriage level. The platen supports the sheet just below it."
+      ],
+      "belt": [
+        "Timing belt",
+        "Two pulleys carry a loop of belt. The carriage is clamped to one run."
+      ],
+      "paper": [
+        "Sheet and first pass",
+        "After the first pass the feed roller advances the sheet by one row."
+      ],
+      "ink": [
+        "Ink tracks",
+        "Tiny drops land where colour is needed. Rows of dots build up a picture."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "喷墨打印",
+      "Inkjet"
+    ],
+    "hint": [
+      "彩色墨盒来回走一趟。看纸是在什么时候往前挪的。",
+      "Watch the coloured cartridges cross the sheet. When does the paper move?"
+    ],
+    "paper": "#ede8de",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "皮带带着喷头横着走，喷嘴在纸面上留下墨点。进纸辊再把纸送出一小段，下一趟就能接着印。",
+      "A belt carries the head across the sheet as the nozzles deposit ink. The feed rollers then advance the paper for the next pass."
+    ],
+    "steps": [
+      [
+        "case",
+        "托板朝前，导轨两端插进侧板。",
+        "Fit the guide between the side plates with the platen forward."
+      ],
+      [
+        "belt",
+        "同步带绕过两端的小轮。",
+        "Loop the belt over both pulleys."
+      ],
+      [
+        "paper",
+        "纸张铺在托板上，前端伸出机身。",
+        "Lay the sheet on the platen with the leading edge forward."
+      ],
+      [
+        "head",
+        "墨盒滑车套到导轨上，底面朝向纸张。",
+        "Fit the carriage to the guide with the nozzles down."
+      ],
+      [
+        "ink",
+        "把两条色带对准喷嘴的行程。",
+        "Align the colour tracks with the path of the nozzles."
+      ]
+    ]
+  },
+  "keywords": "打印机 墨盒 墨水 喷头 扫描 printer inkjet ink carriage",
+  "scope": [
+    "用两条色带表示第一趟落墨，省略墨滴和进纸辊，回程空走。",
+    "Two stripes represent the first pass. Droplets and feed rollers are omitted. The return pass is idle."
+  ],
+  "poster": 0.233
+}

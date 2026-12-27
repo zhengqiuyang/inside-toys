@@ -1,0 +1,87 @@
+{
+  "english": {
+    "name": "Retractable power strip",
+    "action": "Pull",
+    "stages": [
+      "Pull",
+      "Turn",
+      "Wind",
+      "Reel",
+      "Stop"
+    ],
+    "intro": "Pull out the orange plug. What stops it going inside on release?",
+    "parts": {
+      "plug": [
+        "Plug and stop",
+        "A moulded stop is wider than the opening, keeping the plug outside when the cable retracts."
+      ],
+      "housing": [
+        "Outlet case",
+        "A side opening guides the cable. The outer case stays still as the reel turns inside."
+      ],
+      "spring": [
+        "Rewind spring",
+        "Pulling the lead winds the spring. Releasing the latch lets the spring drive the spool back."
+      ],
+      "spool": [
+        "Cable spool",
+        "Flanges keep the cable on the spool as it winds."
+      ],
+      "lead": [
+        "Retractable lead",
+        "The cable wraps around the drum and exits through a small port."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "收线插板",
+      "Cable reel"
+    ],
+    "hint": [
+      "拉出橙色插头再松开，看看它为什么停在出线口外面。",
+      "Pull out the orange plug. What stops it going inside on release?"
+    ],
+    "paper": "#eae4db",
+    "start": 0
+  },
+  "notes": {
+    "why": [
+      "抽出线时，线盘带着卷簧收紧。松开后，卷簧带动线盘回转，把线收回。粗止挡把插头留在盒子外面。",
+      "Pulling the lead winds the spring. On release the spring spins the spool back, and a thick stop keeps the plug outside."
+    ],
+    "steps": [
+      [
+        "housing",
+        "插孔朝前，出线口朝右。",
+        "Face the sockets forward and the cable port to the right."
+      ],
+      [
+        "spring",
+        "卷簧中心套在固定轴上。",
+        "Hook the spring centre over the spindle."
+      ],
+      [
+        "spool",
+        "卷筒接上卷簧的外端。",
+        "Connect the spool to the outside end of the spring."
+      ],
+      [
+        "lead",
+        "电线穿过出线口。",
+        "Thread the lead through the guide."
+      ],
+      [
+        "plug",
+        "把止挡套到电线末端。",
+        "Fit the stop to the cable end."
+      ]
+    ]
+  },
+  "keywords": "收线器 插座 插板 卷簧 伸缩线 cord reel extension retractable plug",
+  "scope": [
+    "只示意卷线与止挡，省略锁止机构、电气连接和内部布线。",
+    "Only the retraction mechanism and stop are shown. Latch, electrical contacts and wiring are omitted."
+  ],
+  "poster": 0.347
+}

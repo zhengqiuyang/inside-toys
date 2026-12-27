@@ -1,0 +1,85 @@
+{
+  "english": {
+    "name": "Garden croquet",
+    "intro": "Watch the mallet swing back, then follow the red stripe through both wickets to the bell.",
+    "action": "Swing",
+    "stages": [
+      "Backswing",
+      "Strike",
+      "Gates",
+      "Bell",
+      "Reset"
+    ],
+    "parts": {
+      "mallet": [
+        "Mallet",
+        "At the bottom of the swing the flat face is nearly upright and meets the centre of the ball."
+      ],
+      "ball": [
+        "Striped ball",
+        "The stripes keep turning through the first wicket. The short rebound reverses their direction."
+      ],
+      "near": [
+        "First wicket",
+        "The teal opening is just wider than the ball. A slight miss would catch an upright."
+      ],
+      "far": [
+        "Second wicket",
+        "Yellow matches the first opening. Both centres line up with the stripe."
+      ],
+      "bell": [
+        "Bell",
+        "The rim swings to the right on contact, then oscillates briefly."
+      ],
+      "lawn": [
+        "Lawn",
+        "A white stripe runs through both hoops. The end posts carry the mallet and bell."
+      ]
+    }
+  },
+  "tray": {
+    "label": [
+      "槌球",
+      "Croquet"
+    ],
+    "hint": [
+      "木槌往后抬，敲中白球。看球上的红线滚过两道门，最后碰一下小铜铃。",
+      "Watch the mallet swing back, then follow the red stripe through both wickets to the bell."
+    ],
+    "paper": "#e8e6d5"
+  },
+  "notes": {
+    "why": [
+      "槌头贴着一段圆弧摆动，经过最低点时大致沿水平方向扫过。槌面正对球心，球就顺着白线穿过两道门，剩下的速度还能把铜铃撞得晃起来。",
+      "The mallet follows an arc and moves nearly horizontally at the bottom. A square hit drives the ball through both wickets with enough speed left to set the bell swinging."
+    ],
+    "steps": [
+      [
+        "lawn",
+        "把白线朝左右摆，两端立起支架。",
+        "Set the field across the table with both posts upright."
+      ],
+      [
+        "near far",
+        "两道门横跨白线，黄门在右。",
+        "Straddle the stripe with teal then yellow."
+      ],
+      [
+        "bell",
+        "把铜铃挂在黄门后方。",
+        "Hang the bell beyond the yellow gate."
+      ],
+      [
+        "mallet ball",
+        "接回木槌，把球摆在槌面前。",
+        "Fit the mallet and set the ball in front of it."
+      ]
+    ]
+  },
+  "keywords": "门球 槌球 钟摆 滚动 croquet wicket mallet bell",
+  "scope": [
+    "桌面版把木槌装到转轴上，并在终点加铃。球沿原路自动滚回。",
+    "The tabletop version adds a mallet pivot and finish bell. The ball rolls back automatically."
+  ],
+  "poster": 0.292
+}
